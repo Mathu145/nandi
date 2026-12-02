@@ -84,6 +84,7 @@ P = {
 assert len(P["yr"]) == 60 and len(P["nk"]) == 27
 def tr(x, s): return x if s == "iast" else (t.process("IAST", SCRIPTS[s], x).strip() if isinstance(x, str) else [tr(y, s) for y in x])
 PNAMES = {s: {k: tr(v, s) for k, v in P.items()} for s in SCRIPTS}
+for _s in SCRIPTS: PNAMES[_s]["om"] = "oṃ namaḥ śivāya" if _s == "iast" else t.process("Devanagari", SCRIPTS[_s], "ॐ नमः शिवाय").strip()
 def dm(c):
     sign = -1 if c[0] == "-" else 1; c = c[1:]
     return sign * (int(c[:2 if len(c) in (4, 6) else 3]) + int(c[(2 if len(c) in (4, 6) else 3):][:2]) / 60)
