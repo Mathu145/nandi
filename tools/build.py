@@ -6,7 +6,7 @@ warnings.filterwarnings("ignore")
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from aksharamukha import transliterate as t
-import gu_text, gu_content, gu_ta, ps_text, ps_content, ns_text, ns_content
+import gu_text, gu_content, gu_ta, ps_text, ps_content, ns_text, ns_content, sp_text
 
 SCRIPTS = {"gran": "Grantha", "taml": "Tamil", "deva": "Devanagari", "iast": "IAST"}
 NUMS = {"gran": "௦௧௨௩௪௫௬௭௮௯", "taml": "௦௧௨௩௪௫௬௭௮௯", "deva": "०१२३४५६७८९", "iast": "0123456789"}
@@ -76,8 +76,20 @@ TEXTS = [
   "src": [["https://sanskritdocuments.org/doc_veda/narayanasukta.html", "sanskritdocuments.org · sasvara (Rajagopal Iyer)"],
           ["https://en.wikipedia.org/wiki/Narayana_sukta", "Wikipedia"]],
   "units": convert(ns_units)},
+ {"id": "sp", "title": "Śivapūjā Vedamantrāḥ", "unit": "man",
+  "lede": {"ta": "சிவபூஜையில் ஓதப்படும் 176 வேத மந்திரங்கள், நூலில் உள்ள எண்ணிக்கைப்படி.",
+           "de": "Die 176 Vedamantras der Shiva-Puja, nummeriert wie in der Vorlage.",
+           "en": "The 176 Vedic mantras of the Shiva puja, numbered as in the source book.",
+           "fr": "Les 176 mantras védiques de la Shiva puja, numérotés comme dans le livre source.",
+           "es": "Los 176 mantras védicos de la Shiva puja, numerados como en el libro fuente."},
+  "note": {"ta": "அச்சிட்ட கிரந்த நூலிலிருந்து (பக். 123–160) படிப்படியாக எழுதப்படுகிறது. வரைவு, இன்னும் சரிபார்க்கப்படவில்லை; மொழிபெயர்ப்புகள் பின்னர் வரும்.",
+           "de": "Wird Schritt für Schritt aus der gedruckten Grantha-Vorlage (S. 123–160) übertragen. Entwurf, noch nicht geprüft; Übersetzungen folgen.",
+           "en": "Being transcribed step by step from the printed Grantha source (pp. 123–160). Draft, not yet checked; translations will follow.",
+           "fr": "Transcrit pas à pas d'après la source imprimée en grantha (p. 123–160). Brouillon, pas encore vérifié ; les traductions suivront.",
+           "es": "Se transcribe paso a paso desde la fuente impresa en grantha (pp. 123–160). Borrador, aún sin revisar; las traducciones llegarán."},
+  "src": [],
+  "units": convert(sp_text.units())},
 ]
-
 data = json.dumps({"texts": TEXTS, "nums": NUMS}, ensure_ascii=False)
 tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
 open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(tpl.replace("__DATA__", data))
@@ -118,7 +130,7 @@ chars = set(chr(c) for c in range(32, 127)) | set("ʼ꞉⁴²³‘’“”–�
 for tx in TEXTS:
     for u in tx["units"]:
         for x in u["l"]["iast"]: chars |= set(x)
-        for w, m in u["w"]: chars |= set(w)
+        for w, m in u.get("w", []): chars |= set(w)
 for v in PNAMES["iast"].values():
     chars |= set("".join(v) if isinstance(v, list) else v)
 chars |= set("SaṃvatsaraAyanaṚtuMāsaPakṣaTithiVāraNakṣatra")
