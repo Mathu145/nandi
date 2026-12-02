@@ -104,11 +104,11 @@ def dm(c):
     sign = -1 if c[0] == "-" else 1; c = c[1:]
     return sign * (int(c[:2 if len(c) in (4, 6) else 3]) + int(c[(2 if len(c) in (4, 6) else 3):][:2]) / 60)
 ZONES = {}
-for line in open("/usr/share/zoneinfo/zone1970.tab", encoding="utf-8"):
+for line in open("/usr/share/zoneinfo/zone.tab", encoding="utf-8"):
     if line.startswith("#"): continue
     f = line.rstrip("\n").split("\t")
     m = re.match(r"([+-]\d+)([+-]\d+)", f[1])
-    ZONES[f[2]] = [round(dm(m.group(1)), 2), round(dm(m.group(2)), 2)]
+    ZONES[f[2]] = [round(dm(m.group(1)), 2), round(dm(m.group(2)), 2), f[0]]
 ALIAS = {}
 for line in open("/usr/share/zoneinfo/tzdata.zi", encoding="utf-8"):
     if line.startswith("L "):

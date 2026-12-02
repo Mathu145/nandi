@@ -444,22 +444,20 @@ function ringSvg(nr,n,sz){const R=sz/2-2.5,C=2*Math.PI*R;return `<svg class="big
 const GO='<svg class="go" width="9" height="15" viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l8 8-8 8"/></svg>';
 __PANCHJS__
 const PNM=__PANCHNAMES__,ZC=__ZONES__,ZA=__ZALIAS__;
-const CITY=[
-["eu","Zürich","Europe/Zurich",47.38,8.54],["eu","Genève","Europe/Zurich",46.2,6.15],["eu","Basel","Europe/Zurich",47.56,7.59],["eu","Berlin","Europe/Berlin",52.52,13.4],["eu","Frankfurt","Europe/Berlin",50.11,8.68],["eu","München","Europe/Berlin",48.14,11.58],["eu","Wien","Europe/Vienna",48.21,16.37],["eu","Paris","Europe/Paris",48.86,2.35],["eu","London","Europe/London",51.51,-0.13],["eu","Amsterdam","Europe/Amsterdam",52.37,4.9],["eu","Bruxelles","Europe/Brussels",50.85,4.35],["eu","København","Europe/Copenhagen",55.68,12.57],["eu","Oslo","Europe/Oslo",59.91,10.75],["eu","Stockholm","Europe/Stockholm",59.33,18.07],["eu","Roma","Europe/Rome",41.9,12.5],["eu","Madrid","Europe/Madrid",40.42,-3.7],
-["as","Chennai","Asia/Kolkata",13.08,80.27],["as","Madurai","Asia/Kolkata",9.93,78.12],["as","Coimbatore","Asia/Kolkata",11.02,76.96],["as","Bengaluru","Asia/Kolkata",12.97,77.59],["as","Hyderabad","Asia/Kolkata",17.39,78.49],["as","Mumbai","Asia/Kolkata",19.08,72.88],["as","Delhi","Asia/Kolkata",28.61,77.21],["as","Kolkata","Asia/Kolkata",22.57,88.36],["as","Varanasi","Asia/Kolkata",25.32,83.01],["as","Jaffna","Asia/Colombo",9.66,80.02],["as","Colombo","Asia/Colombo",6.93,79.86],["as","Kathmandu","Asia/Kathmandu",27.72,85.32],["as","Singapore","Asia/Singapore",1.35,103.82],["as","Kuala Lumpur","Asia/Kuala_Lumpur",3.14,101.69],["as","Dubai","Asia/Dubai",25.2,55.27],["as","Doha","Asia/Qatar",25.29,51.53],
-["am","Toronto","America/Toronto",43.65,-79.38],["am","Montréal","America/Toronto",45.5,-73.57],["am","New York","America/New_York",40.71,-74.01],["am","Chicago","America/Chicago",41.88,-87.63],["am","Houston","America/Chicago",29.76,-95.37],["am","Los Angeles","America/Los_Angeles",34.05,-118.24],["am","San Francisco","America/Los_Angeles",37.77,-122.42],["am","Vancouver","America/Vancouver",49.28,-123.12],["am","Port of Spain","America/Port_of_Spain",10.65,-61.52],["am","Georgetown","America/Guyana",6.8,-58.16],["am","Paramaribo","America/Paramaribo",5.85,-55.2],["am","São Paulo","America/Sao_Paulo",-23.55,-46.63],
-["af","Durban","Africa/Johannesburg",-29.86,31.02],["af","Johannesburg","Africa/Johannesburg",-26.2,28.05],["af","Port Louis","Indian/Mauritius",-20.16,57.5],["af","Saint-Denis (Réunion)","Indian/Reunion",-20.88,55.45],["af","Nairobi","Africa/Nairobi",-1.29,36.82],
-["oc","Sydney","Australia/Sydney",-33.87,151.21],["oc","Melbourne","Australia/Melbourne",-37.81,144.96],["oc","Perth","Australia/Perth",-31.95,115.86],["oc","Auckland","Pacific/Auckland",-36.85,174.76],["oc","Suva","Pacific/Fiji",-18.14,178.44]];
-const REG={ta:{eu:"ஐரோப்பா",as:"ஆசியா",am:"அமெரிக்கா",af:"ஆப்பிரிக்கா",oc:"ஓசியானியா"},de:{eu:"Europa",as:"Asien",am:"Amerika",af:"Afrika",oc:"Ozeanien"},en:{eu:"Europe",as:"Asia",am:"Americas",af:"Africa",oc:"Oceania"},fr:{eu:"Europe",as:"Asie",am:"Amériques",af:"Afrique",oc:"Océanie"},es:{eu:"Europa",as:"Asia",am:"América",af:"África",oc:"Oceanía"}};
 const ZONES=(()=>{let z=[];try{z=Intl.supportedValuesOf("timeZone")}catch(e){}z=z.map(x=>ZA[x]||x);const all=new Set([...z,...Object.keys(ZC)]);all.delete("UTC");return [...all].sort()})();
 const city=z=>z.split("/").pop().replace(/_/g," ");
 const offs=z=>{try{return new Intl.DateTimeFormat("en-US",{timeZone:z,timeZoneName:"shortOffset"}).formatToParts(new Date()).find(p=>p.type==="timeZoneName").value.replace("GMT","UTC")}catch(e){return""}};
 const devTz=(()=>{let z="";try{z=Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){}z=ZA[z]||z;return z&&(ZONES.includes(z)||ZC[z])?z:"Europe/Zurich"})();
-if(!st.tz||!CITY.some(c=>c[1]===st.tz))st.tz="auto";
-const place=()=>{if(st.tz!=="auto"){const c=CITY.find(c=>c[1]===st.tz);return{z:c[2],name:c[1],lat:c[3],lon:c[4]}}
-  const zc=ZC[devTz];return{z:devTz,name:city(devTz),lat:zc?zc[0]:null,lon:zc?zc[1]:null}};
-function fillTz(){const R=REG[st.l]||REG.en,u=UI[st.l];
-  $("tz").innerHTML=`<option value="auto" ${st.tz==="auto"?"selected":""}>${esc(u.tzAuto.replace("{z}",city(devTz)+" ("+offs(devTz)+")"))}</option>`+["eu","as","am","af","oc"].map(r=>`<optgroup label="${esc(R[r])}">${CITY.filter(c=>c[0]===r).map(c=>`<option value="${esc(c[1])}" ${st.tz===c[1]?"selected":""}>${esc(c[1])} (${esc(offs(c[2]))})</option>`).join("")}</optgroup>`).join("")}
+if(!st.tz||!ZC[st.tz])st.tz="auto";
+const place=()=>{const z=st.tz==="auto"?devTz:st.tz,zc=ZC[z];return{z,name:city(z),lat:zc?zc[0]:null,lon:zc?zc[1]:null}};
+const offMin=z=>{const o=offs(z).replace("UTC","");if(!o)return 0;const m=o.match(/([+-])(\d+)(?::(\d+))?/);return m?(m[1]==="-"?-1:1)*(+m[2]*60+(+m[3]||0)):0};
+const offLab=m=>"UTC"+(m===0?"±0":(m<0?"−":"+")+Math.floor(Math.abs(m)/60)+(Math.abs(m)%60?":"+String(Math.abs(m)%60).padStart(2,"0"):""));
+function fillTz(){const u=UI[st.l];let dn=null;try{dn=new Intl.DisplayNames([st.l==="ta"?"ta":st.l],{type:"region"})}catch(e){}
+  const cn=cc=>{try{return dn?dn.of(cc):cc}catch(e){return cc}};
+  const seen=new Set(),G={},multi={};
+  Object.keys(ZC).forEach(z=>{const cc=ZC[z][2],m=offMin(z),k=m+"|"+cc;if(seen.has(k))return;seen.add(k);(G[m]=G[m]||[]).push([cc,z]);multi[cc]=(multi[cc]||0)+1});
+  $("tz").innerHTML=`<option value="auto" ${st.tz==="auto"?"selected":""}>${esc(u.tzAuto.replace("{z}",city(devTz)+" ("+offLab(offMin(devTz))+")"))}</option>`+
+   Object.keys(G).map(Number).sort((a,b)=>a-b).map(m=>`<optgroup label="${offLab(m)}">${G[m].map(([cc,z])=>[cn(cc)+(multi[cc]>1?" – "+city(z):""),z]).sort((a,b)=>a[0].localeCompare(b[0],st.l)).map(([n,z])=>`<option value="${esc(z)}" ${st.tz===z?"selected":""}>${esc(n)}</option>`).join("")}</optgroup>`).join("")}
 function renderPanch(){const u=UI[st.l],P=place(),z=P.z,cname=P.name,s=st.s;let r;
   try{r=PN.compute(z,P.lat,P.lon)}catch(e){$("ptab").innerHTML="";return}
   const N=PNM[s],NI=PNM.iast,ti=r.ti%15,tiN=r.ti===14?"purn":r.ti===29?"ama":ti;
