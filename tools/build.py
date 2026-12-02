@@ -141,6 +141,9 @@ CONT.pop("AQ", None)
 SKT = [["jambū-dvīpe","bhārata-varṣe","bhārata-khaṇḍe"],["krauñca-dvīpe","ramaṇaka-varṣe","aindra-khaṇḍe"],
        ["śāka-dvīpe","ānanda-varṣe","ānanda-khaṇḍe"],["śālmala-dvīpe","śveta-varṣe","śveta-khaṇḍe"],
        ["jambū-dvīpe","kimpuruṣa-varṣe","hari-khaṇḍe"]]
+SKW = ["deśe", "prānte", "nagare", "gṛhe"]
+chars |= set("".join(SKW))
+SKWS = {s: [x if s == "iast" else tr(x, s) for x in SKW] for s in SCRIPTS}
 SK = {s: [[x if s == "iast" else tr(x.replace("-", ""), s) for x in row] for row in SKT] for s in SCRIPTS}
 for row in SKT:
     for x in row: chars |= set(x)
@@ -153,7 +156,7 @@ html = (html.replace("__PANCHJS__", open(os.path.join(HERE, "panchanga.js"), enc
             .replace("__ZALIAS__", json.dumps(ALIAS, separators=(",", ":")))
             .replace("__FAVICON__", fav)
             .replace("__SERIFLINK__", serif_link)
-            .replace("__SKDATA__", json.dumps({"sub": SUB, "cont": CONT, "sk": SK}, ensure_ascii=False, separators=(",", ":"))))
+            .replace("__SKDATA__", json.dumps({"sub": SUB, "cont": CONT, "sk": SK, "w": SKWS}, ensure_ascii=False, separators=(",", ":"))))
 open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(html)
 print("Pañcāṅgam:", len(ZONES), "Zeitzonen mit Koordinaten")
 print("Saṅkalpam:", len(CONT), "Länder,", sum(len(v) for v in SUB.values()), "Regionen")
