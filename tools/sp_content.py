@@ -1725,3 +1725,96 @@ w=W(("puṣpavatīḥ","மலர்கள் உடையவை","blühend","fl
     ("phalinīḥ","பழம் உடையவை","fruchttragend","fruit-bearing","qui portent des fruits","que dan fruto"),
     ("sajitvarīḥ","வெல்லும்","siegend","winning","victorieux","vencedores"),
     ("pārayiṣṇvaḥ","கரைசேர்ப்பவை","hinüberbringend","carrying across","qui font passer","que llevan a la otra orilla")))
+
+# ---- 161–170 ----
+C[161] = dict(t=_ps.C["u6"]["t"], w=_ps.C["u6"]["w"],
+e=X("உத்தர நாராயணம், தைத்திரீய ஆரண்யகம் 3.13 (புருஷ சூக்தத்தின் தொடர்ச்சி). பரம்பொருளின் பிரபஞ்ச வடிவத்தை விவரித்து எல்லா நலன்களையும் வேண்டுகிறது.",
+    "Uttaranārāyaṇa, Taittirīya Āraṇyaka 3.13 (Fortsetzung des Puruṣa Sūktam). Es beschreibt die kosmische Gestalt des Höchsten und bittet um alles Gute.",
+    "Uttaranārāyaṇa, Taittirīya Āraṇyaka 3.13 (continuation of the Puruṣa Sūktam). It describes the cosmic form of the Supreme and asks for every good.",
+    "Uttaranārāyaṇa, Taittirīya Āraṇyaka 3.13 (suite du Puruṣa Sūktam). Il décrit la forme cosmique du Suprême et demande tout bien.",
+    "Uttaranārāyaṇa, Taittirīya Āraṇyaka 3.13 (continuación del Puruṣa Sūktam). Describe la forma cósmica de lo Supremo y pide todo bien."))
+
+C[163] = dict(
+t=X("அனுமதியே, ‘அனுமதி தா’ என்று (வேண்டுகிறோம்). கண்ணையும் உயிர்மூச்சையும், இங்கே அனுபவத்தையும் எங்களுக்குத் தா. நீண்ட காலம் உதிக்கும் சூரியனைக் காண்போமாக. அனுமதியே, எங்களுக்கு அருளி நலம் தா.",
+    "Anumati, gewähre uns deine Zustimmung. Gib uns hier Auge, Atem und Genuss. Lange mögen wir die aufgehende Sonne sehen. Anumati, sei uns gnädig, zum Heil.",
+    "Anumati, grant us your favour. Give us here sight, breath and enjoyment. Long may we see the rising sun. Anumati, be gracious to us, for our well-being.",
+    "Anumati, accorde-nous ta faveur. Donne-nous ici la vue, le souffle et la jouissance. Puissions-nous longtemps voir le soleil se lever. Anumati, sois-nous propice, pour notre bien.",
+    "Anumati, concédenos tu favor. Danos aquí la vista, el aliento y el disfrute. Que veamos por largo tiempo el sol naciente. Anumati, sé propicia, para nuestro bienestar."),
+e=X("ரிக் வேதம் 10.59.6; தைத்திரீய சம்ஹிதை 3.3.11. அனுமதி – தேவர்களின் அருள்மிகு ஒப்புதலின் தேவி; நீண்ட ஆயுளுக்கான வேண்டுதல். வரைவு.",
+    "Ṛgveda 10.59.6; Taittirīya Saṃhitā 3.3.11. Anumati, die Göttin der gnädigen Zustimmung; Bitte um langes Leben. Entwurf.",
+    "Ṛgveda 10.59.6; Taittirīya Saṃhitā 3.3.11. Anumati, goddess of gracious consent; a prayer for long life. Draft.",
+    "Ṛgveda 10.59.6 ; Taittirīya Saṃhitā 3.3.11. Anumati, déesse du consentement bienveillant ; une prière pour une longue vie. Brouillon.",
+    "Ṛgveda 10.59.6; Taittirīya Saṃhitā 3.3.11. Anumati, diosa del consentimiento benévolo; una plegaria por larga vida. Borrador."),
+w=W(("anumate","அனுமதியே","o Anumati","O Anumati","ô Anumati","oh Anumati"),
+    ("cakṣuḥ prāṇam","கண்ணும் உயிர்மூச்சும்","Auge und Atem","sight and breath","la vue et le souffle","la vista y el aliento"),
+    ("bhogam","அனுபவம்","Genuss","enjoyment","jouissance","disfrute"),
+    ("jyok paśyema","நீண்ட காலம் காண்போம்","lange mögen wir sehen","long may we see","puissions-nous longtemps voir","que veamos largo tiempo"),
+    ("mṛḍayā","அருள்","sei gnädig","be gracious","sois propice","sé propicia")))
+
+C[164] = dict(
+t=X("நூறு ஆண்டுகள் வாழ்பவனாகிறான். மனிதன் நூறு ஆண்டுகள் வாழ்பவன், நூறு புலன் வலிமைகள் உடையவன். ஆயுளிலும் புலன் வலிமையிலும் அவன் நிலைபெறுகிறான்.",
+    "Er wird hundertjährig. Der Mensch lebt hundert Jahre und hat hundertfache Sinneskraft. In Lebenskraft und Sinneskraft steht er fest.",
+    "He comes to live a hundred years. The human being lives a hundred years and has a hundredfold strength of the senses. In life and in the strength of the senses he stands firm.",
+    "Il vit cent ans. L'homme vit cent ans et a une force des sens centuple. Dans la vie et la force des sens, il se tient ferme.",
+    "Llega a vivir cien años. El ser humano vive cien años y tiene una fuerza de los sentidos céntuple. En la vida y en la fuerza de los sentidos se afirma."),
+e=X("தைத்திரீய பிராமணத்தில் அடிக்கடி வரும் பலன் வாக்கியம்: நூறு ஆண்டு ஆயுளும் முழு வலிமையும். நினைவிலிருந்து, ஸ்வரங்கள் இல்லை.",
+    "Eine häufige Fruchtformel des Taittirīya Brāhmaṇa: hundert Jahre Leben und volle Kraft. Aus dem Gedächtnis, ohne Svaras.",
+    "A frequent fruit formula of the Taittirīya Brāhmaṇa: a hundred years of life and full strength. From memory, without svaras.",
+    "Une formule de fruit fréquente du Taittirīya Brāhmaṇa : cent ans de vie et pleine force. De mémoire, sans svaras.",
+    "Una fórmula de fruto frecuente del Taittirīya Brāhmaṇa: cien años de vida y plena fuerza. De memoria, sin svaras."),
+w=W(("śatāyuḥ","நூறு ஆண்டு வாழ்பவன்","hundertjährig","living a hundred years","centenaire","de cien años"),
+    ("puruṣaḥ","மனிதன்","der Mensch","the human being","l'homme","el ser humano"),
+    ("śatendriyaḥ","நூறு புலன் வலிமை","hundertfache Sinneskraft","hundredfold sense strength","force des sens centuple","fuerza de los sentidos céntuple"),
+    ("indriye","புலன் வலிமையில்","in der Sinneskraft","in sense strength","dans la force des sens","en la fuerza de los sentidos"),
+    ("pratitiṣṭhati","நிலைபெறுகிறான்","steht fest","stands firm","se tient ferme","se afirma")))
+
+C[167] = dict(
+t=X("பூமியில் உள்ள எல்லாப் பாம்புகளுக்கும் வணக்கம்; அந்தரிக்ஷத்திலும் வானிலும் உள்ள பாம்புகளுக்கும் வணக்கம். வானின் ஒளிரும் பகுதியில் உள்ளவை, சூரியனின் கதிர்களில் உள்ளவை, நீரில் இருப்பிடம் உள்ளவை – அந்தப் பாம்புகளுக்கு வணக்கம். தீய சக்திகளின் அம்புகளாக உள்ளவை, மரங்களில் உள்ளவை, குழிகளில் உறங்குபவை – அந்தப் பாம்புகளுக்கு வணக்கம்.",
+    "Verehrung den Schlangen, welche auch immer auf der Erde sind; die im Luftraum, die im Himmel sind – diesen Schlangen Verehrung. Die im Leuchten des Himmels sind oder in den Strahlen der Sonne, deren Sitz in den Wassern bereitet ist – diesen Schlangen Verehrung. Die die Pfeile der Unholde sind, oder die in den Bäumen, oder die in den Höhlen liegen – diesen Schlangen Verehrung.",
+    "Salutation to the serpents, whichever are on the earth; those in the mid-air, those in the sky – to these serpents salutation. Those in the bright realm of heaven or in the rays of the sun, whose seat is made in the waters – to these serpents salutation. Those that are the arrows of evil beings, or in the trees, or that lie in hollows – to these serpents salutation.",
+    "Salut aux serpents, tous ceux qui sont sur la terre ; ceux de l'espace intermédiaire, ceux du ciel – à ces serpents, salut. Ceux qui sont dans l'éclat du ciel ou dans les rayons du soleil, dont le siège est fait dans les eaux – à ces serpents, salut. Ceux qui sont les flèches des êtres malfaisants, ou dans les arbres, ou qui gisent dans les creux – à ces serpents, salut.",
+    "Saludo a las serpientes, cuantas haya sobre la tierra; las del espacio intermedio, las del cielo: a esas serpientes, saludo. Las que están en el resplandor del cielo o en los rayos del sol, cuyo asiento está hecho en las aguas: a esas serpientes, saludo. Las que son las flechas de los seres malignos, o están en los árboles, o yacen en las cavidades: a esas serpientes, saludo."),
+e=X("தைத்திரீய சம்ஹிதை 4.2.8 (சர்ப்ப சூக்தம்). எல்லா இடங்களிலும் உள்ள நாகங்களுக்கு வணக்கம்; சிவன் நாகங்களை ஆபரணமாக அணிவதால் சிவபூஜையில் முக்கியமானது.",
+    "Taittirīya Saṃhitā 4.2.8 (Sarpa-Sūkta). Verehrung der Schlangen an allen Orten; wichtig in der Śiva-Puja, denn Śiva trägt Schlangen als Schmuck.",
+    "Taittirīya Saṃhitā 4.2.8 (Sarpa Sūkta). Salutation to serpents in all places; important in the Śiva puja, since Śiva wears serpents as ornaments.",
+    "Taittirīya Saṃhitā 4.2.8 (Sarpa Sūkta). Salut aux serpents en tous lieux ; important dans la Śiva puja, car Śiva porte des serpents comme parures.",
+    "Taittirīya Saṃhitā 4.2.8 (Sarpa Sūkta). Saludo a las serpientes en todos los lugares; importante en la Śiva puja, pues Śiva lleva serpientes como adorno."),
+w=W(("sarpebhyaḥ","பாம்புகளுக்கு","den Schlangen","to the serpents","aux serpents","a las serpientes"),
+    ("antarikṣe","அந்தரிக்ஷத்தில்","im Luftraum","in the mid-air","dans l'espace intermédiaire","en el espacio intermedio"),
+    ("sūryasya raśmiṣu","சூரியனின் கதிர்களில்","in den Sonnenstrahlen","in the sun's rays","dans les rayons du soleil","en los rayos del sol"),
+    ("vanaspatīn anu","மரங்களில்","in den Bäumen","in the trees","dans les arbres","en los árboles"),
+    ("avaṭeṣu śerate","குழிகளில் உறங்குபவை","in Höhlen liegend","lying in hollows","gisant dans les creux","que yacen en cavidades")))
+
+C[169] = dict(
+t=X("ஒளிவீசும் சூரியன் ஆதித்யன்; அவனுடைய ஒளி அழியாததை வீசுகிறது; அது தேனைப் பொழிகிறது – அதுவே சாரம். அந்த சாரம் உண்மையில் சத்தியம்; நீர், ஒளி, சாரம், அமிர்தம், பிரம்மம், பூர் புவஸ் ஸுவ:, ஓம்.",
+    "Strahlend ist die Sonne, Āditya; sein Glanz verströmt das Unvergängliche; Honig strömt er aus – das ist die Essenz. Diese Essenz ist wahrlich die Wahrheit: Wasser, Licht, Essenz, Unsterblichkeit, Brahman, bhūr bhuvas suvaḥ, Om.",
+    "Radiant is the sun, Āditya; its brilliance pours out the imperishable; it streams honey – that is the essence. That essence is truly the truth: water, light, essence, immortality, Brahman, bhūr bhuvas suvaḥ, Om.",
+    "Rayonnant est le soleil, Āditya ; son éclat répand l'impérissable ; il fait couler le miel – c'est l'essence. Cette essence est vraiment la vérité : eau, lumière, essence, immortalité, Brahman, bhūr bhuvas suvaḥ, Om.",
+    "Radiante es el sol, Āditya; su brillo derrama lo imperecedero; hace fluir la miel: esa es la esencia. Esa esencia es verdaderamente la verdad: agua, luz, esencia, inmortalidad, Brahman, bhūr bhuvas suvaḥ, Om."),
+e=X("தைத்திரீய ஆரண்யகம் 10 (மஹாநாராயண உபநிஷத்), சூரிய மந்திரம். பூஜையில் சூரியனுக்கு அர்க்யம் அல்லது ஆரத்தியுடன் ஓதப்படலாம். வரைவு.",
+    "Taittirīya Āraṇyaka 10 (Mahānārāyaṇa Upaniṣad), ein Sonnenmantra. In der Puja vermutlich beim Arghya an die Sonne oder beim Lichtschwenken. Entwurf.",
+    "Taittirīya Āraṇyaka 10 (Mahānārāyaṇa Upaniṣad), a sun mantra. In the puja probably with the arghya to the sun or the waving of light. Draft.",
+    "Taittirīya Āraṇyaka 10 (Mahānārāyaṇa Upaniṣad), un mantra du soleil. Dans la puja, sans doute avec l'arghya au soleil ou l'agitation de la lumière. Brouillon.",
+    "Taittirīya Āraṇyaka 10 (Mahānārāyaṇa Upaniṣad), un mantra del sol. En la puja probablemente con el arghya al sol o el movimiento de la luz. Borrador."),
+w=W(("ghṛṇiḥ","ஒளிவீசும்","strahlend","radiant","rayonnant","radiante"),
+    ("ādityaḥ","ஆதித்யன் (சூரியன்)","Āditya (die Sonne)","Āditya (the sun)","Āditya (le soleil)","Āditya (el sol)"),
+    ("akṣaram","அழியாதது","das Unvergängliche","the imperishable","l'impérissable","lo imperecedero"),
+    ("madhu kṣaranti","தேனைப் பொழிகின்றன","Honig strömt","honey streams","le miel coule","fluye la miel"),
+    ("rasam","சாரம்","Essenz","essence","essence","esencia")))
+
+C[170] = dict(
+t=X("அக்னியே, எல்லா வழிகளையும் அறிந்த தேவனே, நல்ல பாதையில் எங்களைச் செல்வத்துக்கு வழிநடத்து. வளைந்த பாவத்தை எங்களிடமிருந்து விலக்கு. உனக்கு மிக அதிகமான வணக்கச் சொற்களைச் சமர்ப்பிக்கிறோம்.",
+    "Agni, führe uns auf gutem Pfad zum Reichtum, Gott, der du alle Wege kennst. Halte von uns die krumme Sünde fern. Die reichste Huldigung wollen wir dir darbringen.",
+    "Agni, lead us by a good path to wealth, O god who knows all ways. Keep away from us the crooked sin. We offer you the fullest words of homage.",
+    "Agni, conduis-nous par un bon chemin vers la richesse, ô dieu qui connais toutes les voies. Éloigne de nous le péché tortueux. Nous t'offrons les plus amples paroles d'hommage.",
+    "Agni, guíanos por un buen camino hacia la riqueza, oh dios que conoces todos los caminos. Aparta de nosotros el pecado torcido. Te ofrecemos las más plenas palabras de homenaje."),
+e=X("ரிக் வேதம் 1.189.1; தைத்திரீய சம்ஹிதை 1.1.14; ஈச உபநிஷத் 18. நல்ல வழியில் வழிநடத்த வேண்டும் புகழ்பெற்ற பிரார்த்தனை; பூஜையின் இறுதியில் வணக்கத்துடன் ஓதப்படலாம்.",
+    "Ṛgveda 1.189.1; Taittirīya Saṃhitā 1.1.14; Īśa Upaniṣad 18. Das berühmte Gebet um Führung auf gutem Weg; vermutlich gegen Ende der Puja mit der Verneigung.",
+    "Ṛgveda 1.189.1; Taittirīya Saṃhitā 1.1.14; Īśa Upaniṣad 18. The famous prayer for guidance on the good path; probably near the end of the puja with the prostration.",
+    "Ṛgveda 1.189.1 ; Taittirīya Saṃhitā 1.1.14 ; Īśa Upaniṣad 18. La célèbre prière pour être guidé sur le bon chemin ; sans doute vers la fin de la puja avec la prosternation.",
+    "Ṛgveda 1.189.1; Taittirīya Saṃhitā 1.1.14; Īśa Upaniṣad 18. La célebre plegaria para ser guiado por el buen camino; probablemente hacia el final de la puja con la postración."),
+w=W(("agne naya","அக்னியே வழிநடத்து","Agni, führe","Agni, lead","Agni, conduis","Agni, guía"),
+    ("supathā","நல்ல பாதையில்","auf gutem Pfad","by a good path","par un bon chemin","por buen camino"),
+    ("vayunāni","வழிகள்","Wege","ways","voies","caminos"),
+    ("juhurāṇam enaḥ","வளைந்த பாவம்","krumme Sünde","crooked sin","péché tortueux","pecado torcido"),
+    ("nama uktim","வணக்கச் சொல்","Huldigung","words of homage","paroles d'hommage","palabras de homenaje")))
