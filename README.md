@@ -21,6 +21,11 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
   - Gaṇapati Upaniṣad (Shanti, Abschnitte 1–14, Schlussgebet)
   - Puruṣa Sūktam, Taittirīya Āraṇyaka (Shanti, Mantras 1–18, Uttaranārāyaṇa 1–6, Shanti)
   - Nārāyaṇa Sūktam, Taittirīya Āraṇyaka 10.13 (Shanti, Mantras 1–14)
+  - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
+
+## Pendent
+- Śivapūjā Vedamantrāḥ, noch nicht übertragen (Grantha-Druck nicht sicher lesbar, keine Vedastelle zugeordnet): 9–18, 41–47, 49, 51, 62, 71, 79, 83, 85, 87, 89–91, 93, 98, 101, 102, 107, 116, 118, 122–129, 140, 142–144, 147, 148, 151, 152, 156, 162, 165, 166, 168, 171, 176. Hilfe: pro Nummer die ersten Worte angeben.
+- Śivapūjā Vedamantrāḥ, als unsicher markiert und mit dem Buch zu prüfen: 8, 30, 36, 38, 39, 48, 50, 52–58, 60, 66–68, 73, 76, 77, 84, 88, 109, 115, 119–121, 132–134, 136, 139, 141, 150, 153, 154, 160, 163, 164, 169, 174, 175.
 
 ## Geplant
 - Purāṇa (beginnend mit dem Śiva Purāṇa)
