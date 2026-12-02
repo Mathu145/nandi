@@ -67,3 +67,37 @@ data = json.dumps({"texts": TEXTS, "nums": NUMS}, ensure_ascii=False)
 tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
 open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(tpl.replace("__DATA__", data))
 print("index.html gebaut:", ", ".join(f"{x['id']}={len(x['units'])}" for x in TEXTS))
+
+# ---- Pañcāṅgam, Zeitzonen, Favicon
+import re, urllib.parse
+P = {
+ "yr": "prabhava vibhava śukla pramoda prajotpatti āṅgīrasa śrīmukha bhava yuva dhātṛ īśvara bahudhānya pramāthi vikrama vṛṣa citrabhānu svabhānu tāraṇa pārthiva vyaya sarvajit sarvadhāri virodhi vikṛti khara nandana vijaya jaya manmatha durmukhi hevilambi vilambi vikāri śārvari plava śubhakṛt śobhakṛt krodhi viśvāvasu parābhava plavaṅga kīlaka saumya sādhāraṇa virodhikṛt paridhāvi pramādīca ānanda rākṣasa nala piṅgala kālayukti siddhārthi raudri durmati dundubhi rudhirodgāri raktākṣi krodhana akṣaya".split(),
+ "ay": ["uttarāyaṇe", "dakṣiṇāyane"],
+ "rtu": "vasanta grīṣma varṣa śarad hemanta śiśira".split(),
+ "masa": "meṣa vṛṣabha mithuna karkaṭaka siṃha kanyā tulā vṛścika dhanus makara kumbha mīna".split(),
+ "pk": ["śukla", "kṛṣṇa"],
+ "ti": "prathamāyām dvitīyāyām tṛtīyāyām caturthyām pañcamyām ṣaṣṭhyām saptamyām aṣṭamyām navamyām daśamyām ekādaśyām dvādaśyām trayodaśyām caturdaśyām".split(),
+ "vara": "bhānu indu bhauma saumya guru bhṛgu sthira".split(),
+ "nk": ["aśvinī","bharaṇī","kṛttikā","rohiṇī","mṛgaśīrṣa","ārdrā","punarvasu","puṣya","āśleṣā","maghā","pūrva phalgunī","uttara phalgunī","hasta","citrā","svātī","viśākhā","anurādhā","jyeṣṭhā","mūla","pūrva āṣāḍhā","uttara āṣāḍhā","śravaṇa","dhaniṣṭhā","śatabhiṣaj","pūrva bhādrapadā","uttara bhādrapadā","revatī"],
+ "purn": "paurṇamāsyām", "ama": "amāvāsyāyām",
+}
+assert len(P["yr"]) == 60 and len(P["nk"]) == 27
+def tr(x, s): return x if s == "iast" else (t.process("IAST", SCRIPTS[s], x).strip() if isinstance(x, str) else [tr(y, s) for y in x])
+PNAMES = {s: {k: tr(v, s) for k, v in P.items()} for s in SCRIPTS}
+def dm(c):
+    sign = -1 if c[0] == "-" else 1; c = c[1:]
+    return sign * (int(c[:2 if len(c) in (4, 6) else 3]) + int(c[(2 if len(c) in (4, 6) else 3):][:2]) / 60)
+ZONES = {}
+for line in open("/usr/share/zoneinfo/zone1970.tab", encoding="utf-8"):
+    if line.startswith("#"): continue
+    f = line.rstrip("\n").split("\t")
+    m = re.match(r"([+-]\d+)([+-]\d+)", f[1])
+    ZONES[f[2]] = [round(dm(m.group(1)), 2), round(dm(m.group(2)), 2)]
+fav = "data:image/svg+xml," + urllib.parse.quote(open(os.path.join(HERE, "..", "favicon.svg"), encoding="utf-8").read())
+html = open(os.path.join(HERE, "..", "index.html"), encoding="utf-8").read()
+html = (html.replace("__PANCHJS__", open(os.path.join(HERE, "panchanga.js"), encoding="utf-8").read())
+            .replace("__PANCHNAMES__", json.dumps(PNAMES, ensure_ascii=False))
+            .replace("__ZONES__", json.dumps(ZONES, separators=(",", ":")))
+            .replace("__FAVICON__", fav))
+open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(html)
+print("Pañcāṅgam:", len(ZONES), "Zeitzonen mit Koordinaten")
