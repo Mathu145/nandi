@@ -1347,3 +1347,23 @@ w=W(("samudrāya","கடலுக்கு","dem Meer","to the ocean","à l'oc�
     ("nadīnām pitre","நதிகளின் தந்தைக்கு","dem Vater der Flüsse","to the father of rivers","au père des rivières","al padre de los ríos"),
     ("viśvakarmaṇe","விஸ்வகர்மாவுக்கு","Viśvakarman","to Viśvakarman","à Viśvakarman","a Viśvakarman"),
     ("amartyam haviḥ","அழியாத காணிக்கை","unsterbliche Gabe","immortal oblation","oblation immortelle","oblación inmortal")))
+
+# ---- 121–130 ----
+C[121] = dict(
+t=X("எவனால் விண்ணும் வானமும் பெரும் பூமியும் சூழப்பட்டுள்ளனவோ, எவனுடைய ஒளியாலும் பிரகாசத்தாலும் சூரியன் சுடுகிறானோ, கடலின் உள்ளே கவிகள் எவனை நெய்கின்றனரோ, அழியாத பரம்பொருளில் உயிர்கள் (வாழ்கின்றன).",
+    "Durch den Raum, Himmel und die grosse Erde umschlossen sind, durch dessen Glut und Glanz die Sonne brennt, den die Weisen im Innern des Meeres weben – im unvergänglichen Höchsten (leben) die Geschöpfe.",
+    "By whom space, heaven and the great earth are enclosed, by whose heat and brilliance the sun burns, whom the sages weave within the ocean – in the imperishable Supreme (live) the creatures.",
+    "Par qui l'espace, le ciel et la grande terre sont enveloppés, par la chaleur et l'éclat de qui le soleil brûle, que les sages tissent au sein de l'océan – dans l'impérissable Suprême (vivent) les créatures.",
+    "Por quien el espacio, el cielo y la gran tierra están envueltos, por cuyo ardor y esplendor el sol arde, a quien los sabios tejen en el interior del océano: en el imperecedero Supremo (viven) las criaturas."),
+e=X("தைத்திரீய ஆரண்யகம் 10.1 (மஹாநாராயண உபநிஷத்). எல்லாவற்றையும் தாங்கும் பரம்பொருளைப் பற்றியது. வரைவு; வரியின் முடிவு நூலுடன் ஒப்பிட வேண்டும்.",
+    "Taittirīya Āraṇyaka 10.1 (Mahānārāyaṇa Upaniṣad). Über das Höchste, das alles trägt. Entwurf; das Versende bitte mit dem Buch abgleichen.",
+    "Taittirīya Āraṇyaka 10.1 (Mahānārāyaṇa Upaniṣad). On the Supreme that upholds everything. Draft; please check the end of the verse against the book.",
+    "Taittirīya Āraṇyaka 10.1 (Mahānārāyaṇa Upaniṣad). Sur le Suprême qui soutient tout. Brouillon ; vérifier la fin du verset avec le livre.",
+    "Taittirīya Āraṇyaka 10.1 (Mahānārāyaṇa Upaniṣad). Sobre lo Supremo que sostiene todo. Borrador; comprobar el final del verso con el libro."),
+w=W(("āvṛtam","சூழப்பட்டது","umschlossen","enclosed","enveloppé","envuelto"),
+    ("kham divam mahīm","விண், வானம், பூமி","Raum, Himmel, Erde","space, heaven, earth","espace, ciel, terre","espacio, cielo, tierra"),
+    ("tapati","சுடுகிறான்","brennt","burns","brûle","arde"),
+    ("vayanti","நெய்கின்றனர்","weben","weave","tissent","tejen"),
+    ("akṣare parame","அழியாத பரம்பொருளில்","im unvergänglichen Höchsten","in the imperishable Supreme","dans l'impérissable Suprême","en el imperecedero Supremo")))
+
+C[130] = C[82]
