@@ -175,3 +175,168 @@ w=W(("vāmadevāya","வாமதேவனுக்கு","Vāmadeva","to Vāma
     ("kālāya","காலனுக்கு","der Zeit","to Time","au Temps","al Tiempo"),
     ("sarvabhūtadamanāya","எல்லா உயிர்களையும் அடக்குபவனுக்கு","dem Bändiger aller Wesen","to the tamer of all beings","au maître de tous les êtres","al que doma a todos los seres"),
     ("manonmanāya","மனதை உயர்த்துபவனுக்கு","dem Erheber des Geistes","to the one who lifts the mind","à celui qui élève l'esprit","al que eleva la mente")))
+
+# ---- 21–30 ----
+C[21] = dict(
+t=X("அகோரமானவர்களுக்கும், கோரமானவர்களுக்கும், கோரத்திலும் கோரமானவர்களுக்கும் – சர்வா, உன் எல்லா வடிவங்களுக்கும், எல்லா இடங்களிலும் உள்ள ருத்ர வடிவங்களுக்கும் வணக்கம்.",
+    "Den Nicht-Schrecklichen, den Schrecklichen und den Allerschrecklichsten – dir, Śarva, in all deinen Gestalten, überall, Verehrung sei deinen Rudra-Formen.",
+    "To the non-terrifying, to the terrifying and to the most terrifying – to you, Śarva, in all your forms everywhere, salutation be to your Rudra forms.",
+    "Aux non-terribles, aux terribles et aux plus terribles – à toi, Śarva, dans toutes tes formes, partout, salut à tes formes de Rudra.",
+    "A los no terribles, a los terribles y a los más terribles – a ti, Śarva, en todas tus formas, en todas partes, saludo a tus formas de Rudra."),
+e=X("தைத்திரீய ஆரண்யகம் 10.45. பஞ்சப்பிரம்மத்தின் மூன்றாவது; தெற்கு நோக்கிய அகோர முகம், அக்னி தத்துவம். சிவனின் அமைதியான மற்றும் பயங்கரமான வடிவங்கள் அனைத்தும் ஒரே இறைவனே என்று சொல்கிறது.",
+    "Taittirīya Āraṇyaka 10.45. Das dritte Pañcabrahma-Mantra; Aghora ist das nach Süden gewandte Gesicht, verbunden mit dem Feuer. Es sagt: Milde und furchterregende Formen Śivas sind alle der eine Gott.",
+    "Taittirīya Āraṇyaka 10.45. The third Pañcabrahma mantra; Aghora is the south-facing face, linked with fire. It says that Śiva's gentle and fearsome forms are all the one God.",
+    "Taittirīya Āraṇyaka 10.45. Le troisième mantra Pañcabrahma ; Aghora est le visage tourné vers le sud, lié au feu. Il dit que les formes douces et terribles de Śiva sont toutes le même Dieu.",
+    "Taittirīya Āraṇyaka 10.45. El tercer mantra Pañcabrahma; Aghora es el rostro que mira al sur, ligado al fuego. Dice que las formas suaves y terribles de Śiva son todas el mismo Dios."),
+w=W(("aghorebhyaḥ","அகோரமானவர்களுக்கு","den Nicht-Schrecklichen","to the non-terrifying","aux non-terribles","a los no terribles"),
+    ("ghoraghoratarebhyaḥ","மிகக் கோரமானவர்களுக்கு","den Allerschrecklichsten","to the most terrifying","aux plus terribles","a los más terribles"),
+    ("śarva","சர்வா","Śarva (Name Śivas)","Śarva (name of Śiva)","Śarva (nom de Śiva)","Śarva (nombre de Śiva)"),
+    ("rudrarūpebhyaḥ","ருத்ர வடிவங்களுக்கு","den Rudra-Formen","to the Rudra forms","aux formes de Rudra","a las formas de Rudra")))
+
+C[22] = dict(
+t=X("அந்தப் பரம புருஷனை அறிவோமாக; மகாதேவனைத் தியானிப்போமாக. அந்த ருத்ரன் எங்களைத் தூண்டட்டும்.",
+    "Jenen höchsten Puruṣa wollen wir erkennen, über Mahādeva wollen wir meditieren. Möge Rudra uns erleuchten.",
+    "May we know that supreme Puruṣa, may we meditate on Mahādeva. May Rudra inspire us.",
+    "Puissions-nous connaître ce Puruṣa suprême, méditer sur Mahādeva. Que Rudra nous inspire.",
+    "Que conozcamos a ese Puruṣa supremo, que meditemos en Mahādeva. Que Rudra nos inspire."),
+e=X("தைத்திரீய ஆரண்யகம் 10.46 – ருத்ர காயத்ரி. பஞ்சப்பிரம்மத்தின் நான்காவது; கிழக்கு நோக்கிய தத்புருஷ முகம், காற்று தத்துவம். காயத்ரி மந்திரத்தின் அமைப்பில் உள்ளது.",
+    "Taittirīya Āraṇyaka 10.46 – die Rudra-Gāyatrī. Das vierte Pañcabrahma-Mantra; Tatpuruṣa ist das nach Osten gewandte Gesicht, verbunden mit der Luft. Es folgt dem Muster der Gāyatrī.",
+    "Taittirīya Āraṇyaka 10.46 – the Rudra Gāyatrī. The fourth Pañcabrahma mantra; Tatpuruṣa is the east-facing face, linked with air. It follows the pattern of the Gāyatrī.",
+    "Taittirīya Āraṇyaka 10.46 – la Rudra Gāyatrī. Le quatrième mantra Pañcabrahma ; Tatpuruṣa est le visage tourné vers l'est, lié à l'air. Il suit le modèle de la Gāyatrī.",
+    "Taittirīya Āraṇyaka 10.46 – la Rudra Gāyatrī. El cuarto mantra Pañcabrahma; Tatpuruṣa es el rostro que mira al este, ligado al aire. Sigue el modelo de la Gāyatrī."),
+w=W(("tatpuruṣāya","அந்தப் புருஷனுக்கு","jenem Puruṣa","to that Puruṣa","à ce Puruṣa","a ese Puruṣa"),
+    ("vidmahe","அறிவோமாக","wir wollen erkennen","may we know","puissions-nous connaître","que conozcamos"),
+    ("dhīmahi","தியானிப்போமாக","wir meditieren","may we meditate","méditons","meditemos"),
+    ("pracodayāt","தூண்டட்டும்","möge erleuchten","may he inspire","qu'il inspire","que inspire")))
+
+C[23] = dict(
+t=X("எல்லா அறிவுகளுக்கும் ஈசானன், எல்லா உயிர்களுக்கும் ஈஸ்வரன், வேதத்தின் அதிபதி, பிரம்மாவின் அதிபதி – அந்தப் பிரம்மம், சிவன், எனக்கு அருள்புரிவானாக. ஓம் சதாசிவா.",
+    "Herr aller Wissenschaften, Gebieter aller Wesen, Oberhaupt des Veda, Oberhaupt Brahmās – das Brahman, Śiva, sei mir gnädig. Om, Sadāśiva.",
+    "Lord of all knowledge, ruler of all beings, overlord of the Veda, overlord of Brahmā – may Brahman, Śiva, be gracious to me. Om, Sadāśiva.",
+    "Seigneur de tous les savoirs, souverain de tous les êtres, maître du Véda, maître de Brahmā – que le Brahman, Śiva, me soit propice. Om, Sadāśiva.",
+    "Señor de todos los saberes, soberano de todos los seres, señor del Veda, señor de Brahmā – que el Brahman, Śiva, me sea propicio. Om, Sadāśiva."),
+e=X("தைத்திரீய ஆரண்யகம் 10.47. பஞ்சப்பிரம்மத்தின் ஐந்தாவது; மேல்நோக்கிய ஈசான முகம், ஆகாச தத்துவம். ஐந்து முகங்களில் மிக உயர்ந்தது.",
+    "Taittirīya Āraṇyaka 10.47. Das fünfte Pañcabrahma-Mantra; Īśāna ist das nach oben gewandte Gesicht, verbunden mit dem Raum (Ākāśa). Es ist das höchste der fünf Gesichter.",
+    "Taittirīya Āraṇyaka 10.47. The fifth Pañcabrahma mantra; Īśāna is the upward-facing face, linked with space (ākāśa). It is the highest of the five faces.",
+    "Taittirīya Āraṇyaka 10.47. Le cinquième mantra Pañcabrahma ; Īśāna est le visage tourné vers le haut, lié à l'espace (ākāśa). C'est le plus élevé des cinq visages.",
+    "Taittirīya Āraṇyaka 10.47. El quinto mantra Pañcabrahma; Īśāna es el rostro que mira hacia arriba, ligado al espacio (ākāśa). Es el más alto de los cinco rostros."),
+w=W(("īśānaḥ","ஈசானன்","Herr","lord","seigneur","señor"),
+    ("sarvavidyānām","எல்லா அறிவுகளுக்கும்","aller Wissenschaften","of all knowledge","de tous les savoirs","de todos los saberes"),
+    ("brahmādhipatiḥ","வேதத்தின் அதிபதி","Oberhaupt des Veda","overlord of the Veda","maître du Véda","señor del Veda"),
+    ("śivo me astu","எனக்கு மங்களமாகட்டும்","sei mir gnädig","be gracious to me","me soit propice","me sea propicio")))
+
+C[24] = dict(
+t=X("செல்வம் அருள்பவர்களும் தேவர்களின் இதயமானவர்களுமான உங்களுக்கு வணக்கம். பாவத்தை அழிப்பவர்களுக்கு வணக்கம்; வேண்டியதைத் தேடித் தருபவர்களுக்கு வணக்கம்; பாவத்தை வெளியேற்றுபவர்களுக்கு வணக்கம்; எங்கும் நிறைந்தவர்களுக்கு வணக்கம்.",
+    "Verehrung euch, den Schenkenden, den Herzen der Götter. Verehrung den Vernichtern der Sünde, Verehrung denen, die das Erwünschte herbeisuchen, Verehrung den Austreibern des Bösen, Verehrung den Allgegenwärtigen.",
+    "Salutation to you, the givers, the hearts of the gods. Salutation to the destroyers of sin, to those who seek out what is wished for, to those who drive out evil, to the all-pervading ones.",
+    "Salut à vous, les donateurs, les cœurs des dieux. Salut aux destructeurs du péché, à ceux qui cherchent ce qui est souhaité, à ceux qui chassent le mal, aux omniprésents.",
+    "Saludo a vosotros, los dadores, los corazones de los dioses. Saludo a los destructores del pecado, a los que buscan lo deseado, a los que expulsan el mal, a los omnipresentes."),
+e=X("தைத்திரீய சம்ஹிதை 4.5.9 – ஸ்ரீ ருத்ரம் (நமகம்), ஒன்பதாம் அனுவாகத்தின் முடிவு. ருத்ரனின் கருணையான வடிவங்களுக்கு வணக்கம் சொல்கிறது. சொற்களின் பொருள் பாரம்பரிய விளக்கவுரைகளைப் பின்பற்றுகிறது.",
+    "Taittirīya Saṃhitā 4.5.9 – aus dem Śrī Rudram (Namakam), Ende des 9. Anuvāka. Es grüsst die gütigen Formen Rudras. Die Wortbedeutungen folgen den traditionellen Kommentaren.",
+    "Taittirīya Saṃhitā 4.5.9 – from the Śrī Rudram (Namakam), end of the 9th anuvāka. It salutes Rudra's benevolent forms. The word meanings follow the traditional commentaries.",
+    "Taittirīya Saṃhitā 4.5.9 – du Śrī Rudram (Namakam), fin du 9ᵉ anuvāka. Il salue les formes bienveillantes de Rudra. Le sens des mots suit les commentaires traditionnels.",
+    "Taittirīya Saṃhitā 4.5.9 – del Śrī Rudram (Namakam), final del 9.º anuvāka. Saluda las formas benévolas de Rudra. El sentido de las palabras sigue los comentarios tradicionales."),
+w=W(("kirikebhyaḥ","அருள்பவர்களுக்கு","den Schenkenden","to the givers","aux donateurs","a los dadores"),
+    ("devānāṃ hṛdayebhyaḥ","தேவர்களின் இதயங்களுக்கு","den Herzen der Götter","to the hearts of the gods","aux cœurs des dieux","a los corazones de los dioses"),
+    ("vikṣīṇakebhyaḥ","அழிப்பவர்களுக்கு","den Vernichtern","to the destroyers","aux destructeurs","a los destructores"),
+    ("āmīvatkebhyaḥ","எங்கும் நிறைந்தவர்களுக்கு","den Allgegenwärtigen","to the all-pervading","aux omniprésents","a los omnipresentes")))
+
+C[25] = dict(
+t=X("பூமியில் உள்ள எண்ணற்ற ஆயிரக்கணக்கான ருத்ரர்கள் – அவர்களுடைய வில்களை ஆயிரம் யோசனை தொலைவுக்கு அப்பால் நாண் தளர்த்தி வைக்கிறோம்.",
+    "Die unzähligen Tausende von Rudras auf der Erde – ihre Bogen entspannen wir in tausend Yojanas Entfernung.",
+    "The countless thousands of Rudras upon the earth – their bows we unstring a thousand yojanas away.",
+    "Les milliers innombrables de Rudras sur la terre – nous détendons leurs arcs à mille yojanas d'ici.",
+    "Los miles incontables de Rudras sobre la tierra: destensamos sus arcos a mil yojanas de distancia."),
+e=X("ஸ்ரீ ருத்ரம், தைத்திரீய சம்ஹிதை 4.5.11. ருத்ரனின் சக்திகள் எண்ணற்றவை; அவை எங்களைத் துன்புறுத்தாமல் தொலைவில் இருக்க வேண்டும் என்ற வேண்டுதல். ஒரு யோசனை சுமார் பத்து கிலோமீட்டர்.",
+    "Śrī Rudram, Taittirīya Saṃhitā 4.5.11. Rudras Kräfte sind unzählbar; die Bitte ist, dass sie fern bleiben und niemandem schaden. Ein Yojana sind etwa zehn Kilometer.",
+    "Śrī Rudram, Taittirīya Saṃhitā 4.5.11. Rudra's powers are countless; the prayer asks that they stay far away and harm no one. A yojana is roughly ten kilometres.",
+    "Śrī Rudram, Taittirīya Saṃhitā 4.5.11. Les forces de Rudra sont innombrables ; on demande qu'elles restent au loin et ne blessent personne. Un yojana fait environ dix kilomètres.",
+    "Śrī Rudram, Taittirīya Saṃhitā 4.5.11. Las fuerzas de Rudra son incontables; se pide que permanezcan lejos y no dañen a nadie. Un yojana son unos diez kilómetros."),
+w=W(("asaṅkhyātā","எண்ணற்ற","unzählbar","countless","innombrables","incontables"),
+    ("sahasrāṇi","ஆயிரக்கணக்கான","Tausende","thousands","milliers","miles"),
+    ("adhi bhūmyām","பூமியில்","auf der Erde","on the earth","sur la terre","sobre la tierra"),
+    ("dhanvāni tanmasi","வில்களை நாண் தளர்த்துகிறோம்","wir entspannen die Bogen","we unstring the bows","nous détendons les arcs","destensamos los arcos")))
+
+C[26] = dict(
+t=X("ருத்ரா, உன்னுடைய மங்களமான, பயமற்ற, புண்ணியத்தை வெளிப்படுத்தும் வடிவம் எதுவோ – மலையில் வசிப்பவனே, அந்த மிக அமைதியான வடிவத்துடன் எங்களைப் பார்த்தருள்வாயாக.",
+    "Rudra, deine gütige, nicht schreckliche Gestalt, die nur Gutes offenbart – mit dieser friedvollsten Gestalt, Bergbewohner, blicke auf uns.",
+    "Rudra, your auspicious form, not terrifying, revealing only goodness – with that most peaceful form, dweller of the mountain, look upon us.",
+    "Rudra, ta forme propice, non terrible, qui ne révèle que le bien – avec cette forme très paisible, toi qui habites la montagne, regarde-nous.",
+    "Rudra, tu forma propicia, no terrible, que solo revela el bien – con esa forma tan apacible, morador de la montaña, míranos."),
+e=X("ஸ்ரீ ருத்ரம் 1, தைத்திரீய சம்ஹிதை 4.5.1. ருத்ரனின் அமைதியான ‘சிவ’ வடிவத்தை வேண்டுகிறது; ‘சிவன்’ என்ற பெயரின் வேர் இங்கேயே தெரிகிறது.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. Es bittet um Rudras friedvolle, „śiva“ (gütige) Gestalt – hier sieht man die Wurzel des Namens Śiva.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. It asks for Rudra's peaceful, “śiva” (auspicious) form – here you can see the root of the name Śiva.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. Il demande la forme paisible, « śiva » (propice), de Rudra – on voit ici la racine du nom Śiva.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. Pide la forma apacible, «śiva» (propicia), de Rudra; aquí se ve la raíz del nombre Śiva."),
+w=W(("śivā tanūḥ","மங்கள வடிவம்","gütige Gestalt","auspicious form","forme propice","forma propicia"),
+    ("aghorā","பயமற்ற","nicht schrecklich","not terrifying","non terrible","no terrible"),
+    ("śantamayā","மிக அமைதியான","friedvollste","most peaceful","très paisible","muy apacible"),
+    ("giriśanta","மலையில் வசிப்பவனே","Bergbewohner","mountain-dweller","habitant de la montagne","morador de la montaña"),
+    ("abhicākaśīhi","பார்த்தருள்","blicke auf uns","look upon us","regarde-nous","míranos")))
+
+C[27] = dict(
+t=X("முதன்மையான தெய்வீக மருத்துவனான அவன் எங்களுக்காகப் பேசட்டும்; எல்லாப் பாம்புகளையும் எல்லாத் தீய சக்திகளையும் அழிக்கட்டும்.",
+    "Er, der erste göttliche Arzt, trete für uns ein; er vernichte alle Schlangen und alle bösen Geister.",
+    "May he, the first divine physician, speak up for us; may he crush all serpents and all evil spirits.",
+    "Que lui, le premier médecin divin, parle en notre faveur ; qu'il écrase tous les serpents et tous les esprits malfaisants.",
+    "Que él, el primer médico divino, hable en nuestro favor; que aplaste a todas las serpientes y a todos los espíritus malignos."),
+e=X("ஸ்ரீ ருத்ரம் 1, தைத்திரீய சம்ஹிதை 4.5.1. ருத்ரன் ‘பிஷக்’ – குணப்படுத்துபவன் என்று போற்றப்படுகிறான்; நோயையும் அச்சத்தையும் நீக்குபவன்.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. Rudra wird als „bhiṣak“, als Heiler, gepriesen – er nimmt Krankheit und Angst.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. Rudra is praised as “bhiṣak”, the healer – he removes sickness and fear.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. Rudra est loué comme « bhiṣak », le guérisseur – il ôte la maladie et la peur.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. Rudra es alabado como «bhiṣak», el sanador: quita la enfermedad y el miedo."),
+w=W(("adhivaktā","பரிந்து பேசுபவன்","Fürsprecher","advocate","avocat","abogado"),
+    ("prathamaḥ","முதன்மையான","der erste","the first","le premier","el primero"),
+    ("daivyo bhiṣak","தெய்வீக மருத்துவன்","göttlicher Arzt","divine physician","médecin divin","médico divino"),
+    ("jambhayan","அழித்து","zermalmend","crushing","écrasant","aplastando")))
+
+C[28] = dict(
+t=X("நறுமணமுடையவனும் வளத்தைப் பெருக்குபவனுமான முக்கண்ணனை வழிபடுகிறோம். வெள்ளரிப் பழம் கொடியிலிருந்து விடுபடுவது போல, மரணத்திலிருந்து என்னை விடுவி; அமிர்தத்திலிருந்து அல்ல.",
+    "Wir verehren den Dreiäugigen, den Duftenden, der Gedeihen mehrt. Wie die Gurke vom Stängel möge ich vom Tod befreit werden – nicht aber von der Unsterblichkeit.",
+    "We worship the three-eyed one, the fragrant, who increases nourishment. Like a cucumber from its stem, may I be freed from death – but not from immortality.",
+    "Nous adorons celui aux trois yeux, le parfumé, qui accroît la prospérité. Comme le concombre de sa tige, que je sois délivré de la mort – mais non de l'immortalité.",
+    "Adoramos al de tres ojos, el fragante, que aumenta la prosperidad. Como el pepino de su tallo, que yo sea liberado de la muerte, pero no de la inmortalidad."),
+e=X("ரிக் வேதம் 7.59.12; தைத்திரீய சம்ஹிதை 1.8.6 – மகா ம்ருத்யுஞ்ஜய மந்திரம். பழுத்த பழம் தானாகக் கொடியிலிருந்து விழுவது போல, இயல்பாக, அச்சமின்றி விடுதலை வேண்டப்படுகிறது.",
+    "Ṛgveda 7.59.12; Taittirīya Saṃhitā 1.8.6 – das Mahāmṛtyuñjaya-Mantra. Wie eine reife Frucht sich von selbst löst, wird um eine natürliche, angstfreie Befreiung gebeten.",
+    "Ṛgveda 7.59.12; Taittirīya Saṃhitā 1.8.6 – the Mahāmṛtyuñjaya mantra. Just as a ripe fruit falls away by itself, it asks for a natural, fearless liberation.",
+    "Ṛgveda 7.59.12 ; Taittirīya Saṃhitā 1.8.6 – le mantra Mahāmṛtyuñjaya. Comme un fruit mûr se détache tout seul, on demande une libération naturelle, sans peur.",
+    "Ṛgveda 7.59.12; Taittirīya Saṃhitā 1.8.6 – el mantra Mahāmṛtyuñjaya. Como una fruta madura se desprende sola, se pide una liberación natural y sin miedo."),
+w=W(("tryambakam","முக்கண்ணனை","den Dreiäugigen","the three-eyed one","celui aux trois yeux","al de tres ojos"),
+    ("sugandhim","நறுமணமுடையவனை","den Duftenden","the fragrant","le parfumé","al fragante"),
+    ("puṣṭivardhanam","வளம் பெருக்குபவனை","der Gedeihen mehrt","who increases nourishment","qui accroît la prospérité","que aumenta la prosperidad"),
+    ("urvārukam iva","வெள்ளரிப் பழம் போல","wie eine Gurke","like a cucumber","comme un concombre","como un pepino"),
+    ("mṛtyor mukṣīya","மரணத்திலிருந்து விடுபடுவேனாக","möge ich vom Tod befreit werden","may I be freed from death","que je sois délivré de la mort","que sea liberado de la muerte")))
+
+C[29] = dict(
+t=X("உன் வில்லின் இரு முனைகளிலிருந்தும் நாணை விடுவி. பகவானே, உன் கையிலுள்ள அம்புகளை தூர எறிந்துவிடு.",
+    "Löse die Sehne von beiden Enden deines Bogens. Und die Pfeile in deiner Hand, Erhabener, wirf sie weit fort.",
+    "Release the string from both ends of your bow. And the arrows in your hand, O Lord, cast them far away.",
+    "Libère la corde des deux extrémités de ton arc. Et les flèches dans ta main, ô Seigneur, jette-les au loin.",
+    "Suelta la cuerda de ambos extremos de tu arco. Y las flechas de tu mano, oh Señor, arrójalas lejos."),
+e=X("ஸ்ரீ ருத்ரம் 1, தைத்திரீய சம்ஹிதை 4.5.1. ருத்ரன் தன் ஆயுதங்களைக் கீழே வைத்து அமைதியான வடிவில் வர வேண்டும் என்ற வேண்டுதல்.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. Die Bitte, dass Rudra seine Waffen ablegt und in friedlicher Gestalt kommt.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. A prayer that Rudra lays down his weapons and comes in peaceful form.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. La prière que Rudra dépose ses armes et vienne sous une forme paisible.",
+    "Śrī Rudram 1, Taittirīya Saṃhitā 4.5.1. La súplica de que Rudra deje sus armas y venga en forma apacible."),
+w=W(("pramuñca","விடுவி","löse","release","libère","suelta"),
+    ("dhanvanaḥ","வில்லின்","des Bogens","of the bow","de l'arc","del arco"),
+    ("jyām","நாணை","die Sehne","the string","la corde","la cuerda"),
+    ("iṣavaḥ","அம்புகள்","die Pfeile","the arrows","les flèches","las flechas"),
+    ("parā vapa","தூர எறி","wirf fort","cast away","jette au loin","arroja lejos")))
+
+C[30] = dict(
+t=X("அக்னியே, நீயே ருத்ரன், வானத்தின் பெரும் அசுரன் (வலிமை மிக்கவன்); மருத்துகளின் படையை நீ ஆள்கிறாய். செந்நிறக் காற்றுகளுடன் நீ செல்கிறாய்; நீயே பூஷன், உன்னை வணங்குபவனைக் காக்கிறாய். வேள்வியின் அரசனும், அழைப்பவனும், உண்மையாக வழிபடுபவனும், வானம் பூமி இரண்டிலும் இருப்பவனும், பொன் வடிவினனுமான ருத்ர அக்னியை, இடி இடிக்கும் முன்பே, உங்கள் பாதுகாப்புக்காக அழையுங்கள்.",
+    "Du, Agni, bist Rudra, der gewaltige Herr des Himmels; du gebietest über die Schar der Maruts. Mit rötlichen Winden fährst du, segensreich; als Pūṣan schützt du den, der dich verehrt. Den König des Opfers, Rudra, den Rufer, der wahrhaft zwischen Himmel und Erde opfert, Agni von goldener Gestalt – ruft ihn zum Schutz, ehe der Donner unversehens kommt.",
+    "You, Agni, are Rudra, mighty lord of heaven; you rule the host of the Maruts. You travel with ruddy winds, bringing blessing; as Pūṣan you protect the one who worships you. The king of the sacrifice, Rudra, the invoker who truly offers between heaven and earth, Agni of golden form – call him for protection before the thunder strikes unawares.",
+    "Toi, Agni, tu es Rudra, puissant seigneur du ciel ; tu commandes la troupe des Maruts. Tu voyages avec les vents rougeoyants, porteur de bien ; comme Pūṣan tu protèges celui qui t'honore. Le roi du sacrifice, Rudra, l'invocateur qui offre en vérité entre ciel et terre, Agni à la forme d'or – appelez-le pour vous protéger avant que le tonnerre ne frappe à l'improviste.",
+    "Tú, Agni, eres Rudra, poderoso señor del cielo; gobiernas la hueste de los Maruts. Viajas con vientos rojizos, trayendo bien; como Pūṣan proteges a quien te honra. Al rey del sacrificio, Rudra, el invocador que ofrece en verdad entre cielo y tierra, Agni de forma dorada: llamadlo para protegeros antes de que el trueno golpee de improviso."),
+e=X("ரிக் வேதம் 2.1.6 மற்றும் தைத்திரீய சம்ஹிதை 1.3.14. அக்னியும் ருத்ரனும் ஒன்றே என்று இங்கு சொல்லப்படுகிறது. வரைவு; ஸ்வரங்களை நூலுடன் ஒப்பிட வேண்டும்.",
+    "Ṛgveda 2.1.6 und Taittirīya Saṃhitā 1.3.14. Hier wird Agni mit Rudra gleichgesetzt. Entwurf; die Svaras bitte mit dem Buch vergleichen.",
+    "Ṛgveda 2.1.6 and Taittirīya Saṃhitā 1.3.14. Here Agni is identified with Rudra. Draft; please compare the svaras with the book.",
+    "Ṛgveda 2.1.6 et Taittirīya Saṃhitā 1.3.14. Agni y est identifié à Rudra. Brouillon ; comparez les svaras avec le livre.",
+    "Ṛgveda 2.1.6 y Taittirīya Saṃhitā 1.3.14. Aquí Agni se identifica con Rudra. Borrador; compara los svaras con el libro."),
+w=W(("tvam agne rudraḥ","அக்னியே நீ ருத்ரன்","du, Agni, bist Rudra","you, Agni, are Rudra","toi, Agni, tu es Rudra","tú, Agni, eres Rudra"),
+    ("śardho mārutam","மருத்துகளின் படை","Schar der Maruts","host of the Maruts","troupe des Maruts","hueste de los Maruts"),
+    ("hotāram","அழைப்பவனை","den Rufer","the invoker","l'invocateur","al invocador"),
+    ("hiraṇyarūpam","பொன் வடிவினனை","von goldener Gestalt","of golden form","à la forme d'or","de forma dorada"),
+    ("avase","பாதுகாப்புக்காக","zum Schutz","for protection","pour la protection","para protección")))
