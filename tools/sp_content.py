@@ -140,3 +140,38 @@ w=W(("vedaṃ vidvāṃsam","வேதம் அறிந்தவனை","den V
     ("haṃsam","ஹம்ஸம் (பரமாத்மா)","den Haṃsa (das höchste Selbst)","the Haṃsa (supreme self)","le Haṃsa (le Soi suprême)","el Haṃsa (el Ser supremo)"),
     ("namaskuryāt","வணங்க வேண்டும்","man soll ehren","one should honour","on doit honorer","se debe honrar"),
     ("prīṇāti","மகிழ்விக்கிறான்","erfreut","pleases","réjouit","complace")))
+
+# ---- 11–20 ----
+C[19] = dict(
+t=X("சத்யோஜாதனை நான் சரணடைகிறேன்; சத்யோஜாதனுக்கு வணக்கம், வணக்கம். பிறவிதோறும் என்னைப் பிறவியில் தள்ளாதே; பிறவியைக் கடந்தவனாக எனக்கு அருள். பிறவிக்கு மூலமானவனுக்கு வணக்கம்.",
+    "Zu Sadyojāta nehme ich Zuflucht; Sadyojāta sei Verehrung, Verehrung. Wirf mich nicht von Geburt zu Geburt; führe mich über die Geburt hinaus. Verehrung dem Ursprung allen Werdens.",
+    "I take refuge in Sadyojāta; to Sadyojāta be salutation, salutation. Do not cast me from birth to birth; lead me beyond birth. Salutation to the source of all becoming.",
+    "Je prends refuge en Sadyojāta ; à Sadyojāta salut, salut. Ne me jette pas de naissance en naissance ; mène-moi au-delà de la naissance. Salut à la source de tout devenir.",
+    "Me refugio en Sadyojāta; a Sadyojāta saludo, saludo. No me arrojes de nacimiento en nacimiento; llévame más allá del nacimiento. Saludo al origen de todo devenir."),
+e=X("தைத்திரீய ஆரண்யகம் 10.43 (மஹாநாராயண உபநிஷத்). சிவனின் ஐந்து முகங்களைப் போற்றும் பஞ்சப்பிரம்ம மந்திரங்களில் முதலாவது; மேற்கு நோக்கிய முகம், பூமி தத்துவத்துடன் தொடர்புடையது. பூஜையில் லிங்கத்தின் ஐந்து முகங்களுக்கும் இவை ஓதப்படுகின்றன.",
+    "Taittirīya Āraṇyaka 10.43 (Mahānārāyaṇa Upaniṣad). Das erste der fünf Pañcabrahma-Mantras an die fünf Gesichter Śivas; Sadyojāta ist das nach Westen gewandte Gesicht, verbunden mit der Erde. In der Puja werden diese fünf Mantras an das Liṅga gerichtet.",
+    "Taittirīya Āraṇyaka 10.43 (Mahānārāyaṇa Upaniṣad). The first of the five Pañcabrahma mantras to Śiva's five faces; Sadyojāta is the west-facing face, linked with earth. In the puja these five mantras are addressed to the liṅga.",
+    "Taittirīya Āraṇyaka 10.43 (Mahānārāyaṇa Upaniṣad). Le premier des cinq mantras Pañcabrahma adressés aux cinq visages de Śiva ; Sadyojāta est le visage tourné vers l'ouest, lié à la terre. Dans la puja, ces cinq mantras s'adressent au liṅga.",
+    "Taittirīya Āraṇyaka 10.43 (Mahānārāyaṇa Upaniṣad). El primero de los cinco mantras Pañcabrahma a los cinco rostros de Śiva; Sadyojāta es el rostro que mira al oeste, ligado a la tierra. En la puja estos cinco mantras se dirigen al liṅga."),
+w=W(("sadyojātam","சத்யோஜாதனை","Sadyojāta, den sogleich Geborenen","Sadyojāta, the one born at once","Sadyojāta, le né à l'instant","Sadyojāta, el nacido al instante"),
+    ("prapadyāmi","சரணடைகிறேன்","ich nehme Zuflucht","I take refuge","je prends refuge","me refugio"),
+    ("bhave bhave","பிறவிதோறும்","in jeder Geburt","in birth after birth","de naissance en naissance","en cada nacimiento"),
+    ("atibhave","பிறவிக்கு அப்பால்","über die Geburt hinaus","beyond birth","au-delà de la naissance","más allá del nacimiento"),
+    ("bhavodbhavāya","பிறவிக்கு மூலமானவனுக்கு","dem Ursprung des Werdens","to the source of becoming","à la source du devenir","al origen del devenir")))
+
+C[20] = dict(
+t=X("வாமதேவனுக்கு வணக்கம்; மூத்தவனுக்கு வணக்கம்; சிறந்தவனுக்கு வணக்கம்; ருத்ரனுக்கு வணக்கம்; காலனுக்கு வணக்கம்; காலத்தைப் பிரிப்பவனுக்கு, வலிமைகளைப் பிரிப்பவனுக்கு, வலிமையானவனுக்கு, வலிமையை அடக்குபவனுக்கு, எல்லா உயிர்களையும் அடக்குபவனுக்கு, மனதை உயர்த்துபவனுக்கு வணக்கம்.",
+    "Verehrung Vāmadeva, Verehrung dem Ältesten, Verehrung dem Besten, Verehrung Rudra, Verehrung Kāla, der Zeit; Verehrung dem, der die Teile der Zeit ordnet, der die Kräfte ordnet, dem Starken, dem Bezwinger der Kraft, dem Bändiger aller Wesen, dem, der den Geist emporhebt.",
+    "Salutation to Vāmadeva, to the eldest, to the best, to Rudra, to Kāla, Time; salutation to the one who divides time, who divides the powers, to the mighty, to the subduer of might, to the tamer of all beings, to the one who lifts the mind on high.",
+    "Salut à Vāmadeva, à l'aîné, au meilleur, à Rudra, à Kāla, le Temps ; salut à celui qui divise le temps, qui divise les forces, au puissant, au dompteur de la force, au maître de tous les êtres, à celui qui élève l'esprit.",
+    "Saludo a Vāmadeva, al mayor, al mejor, a Rudra, a Kāla, el Tiempo; saludo al que divide el tiempo, al que divide las fuerzas, al poderoso, al que somete la fuerza, al que doma a todos los seres, al que eleva la mente."),
+e=X("தைத்திரீய ஆரண்யகம் 10.44. பஞ்சப்பிரம்மத்தின் இரண்டாவது மந்திரம்; வடக்கு நோக்கிய வாமதேவ முகம், நீர் தத்துவம். ‘மனோன்மனன்’ என்பது மனதைக் கடந்த நிலைக்கு உயர்த்துபவன்.",
+    "Taittirīya Āraṇyaka 10.44. Das zweite Pañcabrahma-Mantra; Vāmadeva ist das nach Norden gewandte Gesicht, verbunden mit dem Wasser. „Manonmana“ ist der, der den Geist über sich hinaushebt.",
+    "Taittirīya Āraṇyaka 10.44. The second Pañcabrahma mantra; Vāmadeva is the north-facing face, linked with water. “Manonmana” is the one who lifts the mind beyond itself.",
+    "Taittirīya Āraṇyaka 10.44. Le deuxième mantra Pañcabrahma ; Vāmadeva est le visage tourné vers le nord, lié à l'eau. « Manonmana » est celui qui élève l'esprit au-delà de lui-même.",
+    "Taittirīya Āraṇyaka 10.44. El segundo mantra Pañcabrahma; Vāmadeva es el rostro que mira al norte, ligado al agua. «Manonmana» es quien eleva la mente más allá de sí misma."),
+w=W(("vāmadevāya","வாமதேவனுக்கு","Vāmadeva","to Vāmadeva","à Vāmadeva","a Vāmadeva"),
+    ("jyeṣṭhāya","மூத்தவனுக்கு","dem Ältesten","to the eldest","à l'aîné","al mayor"),
+    ("kālāya","காலனுக்கு","der Zeit","to Time","au Temps","al Tiempo"),
+    ("sarvabhūtadamanāya","எல்லா உயிர்களையும் அடக்குபவனுக்கு","dem Bändiger aller Wesen","to the tamer of all beings","au maître de tous les êtres","al que doma a todos los seres"),
+    ("manonmanāya","மனதை உயர்த்துபவனுக்கு","dem Erheber des Geistes","to the one who lifts the mind","à celui qui élève l'esprit","al que eleva la mente")))
