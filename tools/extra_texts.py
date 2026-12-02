@@ -62,3 +62,10 @@ add("ayushya", "Āyuṣya Sūktam", "man",
       "The hymn for long life, with ghee offerings to Śiva, the sun, the goddess and all gods – recited on birthdays and at the Āyuṣya homa.",
       "L'hymne pour une longue vie, avec des offrandes de ghee à Śiva, au soleil, à la déesse et à tous les dieux – récité aux anniversaires et lors de l'Āyuṣya homa.",
       "El himno por la larga vida, con ofrendas de ghee a Śiva, al sol, a la diosa y a todos los dioses, recitado en cumpleaños y en el Āyuṣya homa."), [])
+
+add("proksha", "Prokṣaṇa Mantra", "man",
+    X("பூஜைக்கு முன் நீர் தெளித்துத் தூய்மைப்படுத்தும் மந்திரம்: ‘ஆபோ ஹி ஷ்டா’ (தைத்திரீய சம்ஹிதை 4.1.5).",
+      "Das Mantra zum Besprengen und Reinigen mit Wasser vor der Pūjā: »Āpo hi ṣṭhā« (Taittirīya Saṃhitā 4.1.5).",
+      "The mantra for sprinkling and purifying with water before pūjā: 'Āpo hi ṣṭhā' (Taittirīya Saṃhitā 4.1.5).",
+      "Le mantra pour asperger et purifier avec de l'eau avant la pūjā : « Āpo hi ṣṭhā » (Taittirīya Saṃhitā 4.1.5).",
+      "El mantra para rociar y purificar con agua antes de la pūjā: «Āpo hi ṣṭhā» (Taittirīya Saṃhitā 4.1.5)."), [])
