@@ -1367,3 +1367,156 @@ w=W(("āvṛtam","சூழப்பட்டது","umschlossen","enclosed","e
     ("akṣare parame","அழியாத பரம்பொருளில்","im unvergänglichen Höchsten","in the imperishable Supreme","dans l'impérissable Suprême","en el imperecedero Supremo")))
 
 C[130] = C[82]
+
+# ---- 131–140 ----
+C[131] = dict(
+t=X("அக்னியே, உனக்கு ஏழு சமித்துகள், ஏழு நாக்குகள், ஏழு ரிஷிகள், ஏழு அன்பான இருப்பிடங்கள். ஏழு ஹோதாக்கள் உன்னை ஏழு வகையாக வழிபடுகின்றனர்; ஏழு பிறப்பிடங்களையும் நெய்யால் நிரப்புவாயாக.",
+    "Sieben Brennhölzer hast du, Agni, sieben Zungen, sieben Ṛṣis, sieben liebe Stätten. Sieben Priester verehren dich siebenfach; fülle die sieben Schösse mit Ghee.",
+    "Seven kindling sticks are yours, Agni, seven tongues, seven seers, seven dear abodes. Seven priests worship you sevenfold; fill the seven wombs with ghee.",
+    "Sept bûchettes sont à toi, Agni, sept langues, sept voyants, sept demeures chères. Sept prêtres t'honorent de sept façons ; remplis les sept matrices de ghee.",
+    "Siete leños son tuyos, Agni, siete lenguas, siete videntes, siete moradas queridas. Siete sacerdotes te honran de siete maneras; llena las siete matrices de ghee."),
+e=X("தைத்திரீய சம்ஹிதை 1.5.3. அக்னியின் ஏழு சுடர்கள் (நாக்குகள்); ஹோமம் அல்லது தீபத்துடன் தொடர்புடையது.",
+    "Taittirīya Saṃhitā 1.5.3. Die sieben Flammen (Zungen) Agnis; verbunden mit Homa oder Lichtopfer.",
+    "Taittirīya Saṃhitā 1.5.3. Agni's seven flames (tongues); linked with the homa or the light offering.",
+    "Taittirīya Saṃhitā 1.5.3. Les sept flammes (langues) d'Agni ; liées au homa ou à l'offrande de lumière.",
+    "Taittirīya Saṃhitā 1.5.3. Las siete llamas (lenguas) de Agni; ligadas al homa o a la ofrenda de luz."),
+w=W(("sapta","ஏழு","sieben","seven","sept","siete"),
+    ("samidhaḥ","சமித்துகள்","Brennhölzer","kindling sticks","bûchettes","leños"),
+    ("jihvāḥ","நாக்குகள் (சுடர்கள்)","Zungen (Flammen)","tongues (flames)","langues (flammes)","lenguas (llamas)"),
+    ("hotrāḥ","ஹோதாக்கள்","Priester","priests","prêtres","sacerdotes"),
+    ("ghṛtena","நெய்யால்","mit Ghee","with ghee","de ghee","con ghee")))
+
+C[132] = dict(
+t=X("யாகத்தில் அறியாமலோ அறிந்தோ தவறாகச் செய்யப்பட்டது எதுவோ, அக்னியே, அதைச் சரிசெய்வாய்; ஏனெனில் நீயே உண்மையாக அறிவாய்.",
+    "Was beim Opfer unwissentlich oder wissentlich verkehrt getan wird – Agni, bringe es in Ordnung; denn du weisst es, wie es wirklich ist.",
+    "Whatever is done wrongly in the sacrifice, unknowingly or knowingly – Agni, set it right; for you know it as it truly is.",
+    "Tout ce qui est fait de travers dans le sacrifice, sans le savoir ou en le sachant – Agni, remets-le en ordre ; car tu le connais tel qu'il est vraiment.",
+    "Lo que se hace mal en el sacrificio, sin saberlo o sabiéndolo – Agni, ordénalo; pues tú lo conoces tal como es."),
+e=X("தைத்திரீய பிராமணம் 3.7.11 (பிராயச்சித்த மந்திரம்). பூஜையின் இறுதியில் தெரியாமல் நடந்த தவறுகளுக்கு மன்னிப்பு வேண்டுவது. வரைவு.",
+    "Taittirīya Brāhmaṇa 3.7.11 (Sühnemantra). Gegen Ende der Puja die Bitte, unbemerkte Fehler gutzumachen. Entwurf.",
+    "Taittirīya Brāhmaṇa 3.7.11 (expiation mantra). Near the end of the puja, asking that unnoticed mistakes be set right. Draft.",
+    "Taittirīya Brāhmaṇa 3.7.11 (mantra d'expiation). Vers la fin de la puja, on demande que les erreurs inaperçues soient réparées. Brouillon.",
+    "Taittirīya Brāhmaṇa 3.7.11 (mantra de expiación). Hacia el final de la puja se pide que se reparen los errores inadvertidos. Borrador."),
+w=W(("anājñātam","அறியாமல்","unwissentlich","unknowingly","sans le savoir","sin saberlo"),
+    ("ājñātam","அறிந்து","wissentlich","knowingly","en le sachant","sabiéndolo"),
+    ("mithu","தவறாக","verkehrt","wrongly","de travers","mal"),
+    ("kalpaya","சரிசெய்","bring in Ordnung","set right","remets en ordre","ordena"),
+    ("yathātatham","உள்ளபடி","wie es wirklich ist","as it truly is","tel qu'il est","tal como es")))
+
+C[133] = dict(
+t=X("யாகம் மனிதனின் அளவுடையது; மனிதன் யாகத்தின் அளவுடையவன். அக்னியே, அதைச் சரிசெய்வாய்; ஏனெனில் நீயே உண்மையாக அறிவாய்.",
+    "Das Opfer ist am Menschen bemessen; der Mensch ist am Opfer bemessen. Agni, bringe es in Ordnung; denn du weisst es, wie es wirklich ist.",
+    "The sacrifice is measured by the human being; the human being is measured by the sacrifice. Agni, set it right; for you know it as it truly is.",
+    "Le sacrifice est à la mesure de l'homme ; l'homme est à la mesure du sacrifice. Agni, remets-le en ordre ; car tu le connais tel qu'il est vraiment.",
+    "El sacrificio tiene la medida del ser humano; el ser humano tiene la medida del sacrificio. Agni, ordénalo; pues tú lo conoces tal como es."),
+e=X("தைத்திரீய பிராமணம் 3.7.11. முந்தைய மந்திரத்தின் தொடர்ச்சி; மனிதனின் குறையுள்ள வழிபாட்டை அக்னி நிறைவு செய்யட்டும் என்ற வேண்டுதல். வரைவு.",
+    "Taittirīya Brāhmaṇa 3.7.11. Fortsetzung des vorigen Mantras: Agni möge die unvollkommene Verehrung des Menschen vollenden. Entwurf.",
+    "Taittirīya Brāhmaṇa 3.7.11. Continuation of the previous mantra: may Agni complete the imperfect worship of humans. Draft.",
+    "Taittirīya Brāhmaṇa 3.7.11. Suite du mantra précédent : qu'Agni complète le culte imparfait des hommes. Brouillon.",
+    "Taittirīya Brāhmaṇa 3.7.11. Continuación del mantra anterior: que Agni complete el culto imperfecto de los humanos. Borrador."),
+w=W(("puruṣasammitaḥ","மனிதனின் அளவுடைய","am Menschen bemessen","measured by the human","à la mesure de l'homme","a la medida del humano"),
+    ("yajñaḥ","யாகம்","das Opfer","the sacrifice","le sacrifice","el sacrificio"),
+    ("kalpaya","சரிசெய்","bring in Ordnung","set right","remets en ordre","ordena"),
+    ("vettha","அறிவாய்","du weisst","you know","tu sais","sabes")))
+
+C[134] = dict(
+t=X("மனிதர்கள் எளிய, பலவீனமான மனதுடன் யாகத்தை எண்ணும்போது, ஹோதாவும் செயலை அறிந்தவனுமான அக்னி, சிறந்த வழிபாட்டாளனாக, பருவந்தோறும் தேவர்களை வழிபடுவானாக.",
+    "Wenn Sterbliche mit schlichtem Sinn, schwach an Kraft, das Opfer nicht recht bedenken, dann möge Agni, der Rufer, der das Werk kennt und versteht, als bester Opferer die Götter zur rechten Zeit verehren.",
+    "When mortals of simple mind, weak in skill, do not rightly think out the sacrifice, may Agni, the invoker who knows and understands the work, as best of worshippers honour the gods at the right times.",
+    "Quand les mortels à l'esprit simple, faibles en habileté, ne pensent pas bien le sacrifice, qu'Agni, l'invocateur qui connaît et comprend l'œuvre, en meilleur des sacrifiants honore les dieux aux bons moments.",
+    "Cuando los mortales de mente sencilla, débiles en habilidad, no piensan bien el sacrificio, que Agni, el invocador que conoce y entiende la obra, como el mejor de los oferentes honre a los dioses en los momentos justos."),
+e=X("ரிக் வேதம் 10.2.5; தைத்திரீய சம்ஹிதை. மனிதனின் குறைகளை அக்னி நிறைவு செய்கிறான் என்ற பிராயச்சித்த மந்திரம். வரைவு.",
+    "Ṛgveda 10.2.5; Taittirīya Saṃhitā. Ein Sühnemantra: Agni ergänzt, was dem Menschen fehlt. Entwurf.",
+    "Ṛgveda 10.2.5; Taittirīya Saṃhitā. An expiation mantra: Agni completes what humans lack. Draft.",
+    "Ṛgveda 10.2.5 ; Taittirīya Saṃhitā. Un mantra d'expiation : Agni complète ce qui manque aux hommes. Brouillon.",
+    "Ṛgveda 10.2.5; Taittirīya Saṃhitā. Un mantra de expiación: Agni completa lo que les falta a los humanos. Borrador."),
+w=W(("pākatrā manasā","எளிய மனதுடன்","mit schlichtem Sinn","with simple mind","d'un esprit simple","con mente sencilla"),
+    ("dīnadakṣāḥ","பலவீனமான","schwach an Kraft","weak in skill","faibles en habileté","débiles en habilidad"),
+    ("kratuvit","செயலை அறிந்தவன்","Kenner des Werkes","knower of the work","connaisseur de l'œuvre","conocedor de la obra"),
+    ("ṛtuśaḥ","பருவந்தோறும்","zur rechten Zeit","at the right times","aux bons moments","en los momentos justos"),
+    ("yajāti","வழிபடுவான்","möge verehren","may he worship","qu'il honore","que honre")))
+
+C[135] = dict(
+t=X("அன்பானவனும், வீட்டின் விருந்தினனுமான அக்னியே, அறிந்தவனாக எங்கள் இந்த யாகத்துக்கு வா. எல்லாத் தாக்குதல்களையும் வென்று, பகைவர்களின் செல்வங்களை எங்களுக்குக் கொண்டு வா.",
+    "Gern gesehen, häuslich, Gast im Hause, komm als Kundiger zu diesem unserem Opfer. Alle Angriffe zerschlagend, Agni, bring uns die Güter der Feindseligen.",
+    "Welcome, homely, guest in the house, come as the knowing one to this sacrifice of ours. Shattering all assaults, Agni, bring us the goods of the hostile.",
+    "Bienvenu, familier, hôte de la maison, viens en connaisseur à notre sacrifice. Brisant toutes les attaques, Agni, apporte-nous les biens des hostiles.",
+    "Bienvenido, hogareño, huésped de la casa, ven como conocedor a este sacrificio nuestro. Quebrando todos los ataques, Agni, tráenos los bienes de los hostiles."),
+e=X("ரிக் வேதம் 5.4.5; தைத்திரீய சம்ஹிதை. அக்னியை வீட்டின் விருந்தினனாக வரவேற்பது; பூஜையில் ஆவாஹனம் அல்லது ஹோமத்துடன் தொடர்புடையது.",
+    "Ṛgveda 5.4.5; Taittirīya Saṃhitā. Agni wird als Gast des Hauses empfangen; in der Puja mit Anrufung oder Homa verbunden.",
+    "Ṛgveda 5.4.5; Taittirīya Saṃhitā. Agni is welcomed as the guest of the house; in the puja linked with invocation or homa.",
+    "Ṛgveda 5.4.5 ; Taittirīya Saṃhitā. Agni est accueilli comme hôte de la maison ; dans la puja, lié à l'invocation ou au homa.",
+    "Ṛgveda 5.4.5; Taittirīya Saṃhitā. Agni es recibido como huésped de la casa; en la puja, ligado a la invocación o al homa."),
+w=W(("juṣṭaḥ","அன்பானவன்","gern gesehen","welcome","bienvenu","bienvenido"),
+    ("atithiḥ","விருந்தினன்","Gast","guest","hôte","huésped"),
+    ("duroṇe","வீட்டில்","im Hause","in the house","dans la maison","en la casa"),
+    ("abhiyujaḥ","தாக்குதல்கள்","Angriffe","assaults","attaques","ataques"),
+    ("bhojanāni","செல்வங்கள்","Güter","goods","biens","bienes")))
+
+C[136] = dict(
+t=X("விராஜ்களின் தந்தையும், செல்வங்களின் காளையுமான பல வடிவினன் அந்தரிக்ஷத்தில் நுழைந்தான். பிரம்மமாக இருக்கும் அந்தக் கன்றை மந்திரத்தால் வளர்த்து, துதிகளால் அவர்கள் வழிபடுகின்றனர்.",
+    "Der Vater der Virāj, der Stier der Reichtümer, der Allgestaltige ist in den Luftraum eingegangen. Ihn, das Kalb, das Brahman ist, preisen sie mit Liedern und mehren ihn mit heiligem Wort.",
+    "The father of the Virājs, the bull of riches, the all-formed one has entered the mid-space. Him, the calf who is Brahman, they praise with songs, increasing him with sacred word.",
+    "Le père des Virāj, le taureau des richesses, celui aux formes multiples est entré dans l'espace intermédiaire. Lui, le veau qui est Brahman, ils le louent par des chants, le faisant croître par la parole sacrée.",
+    "El padre de las Virāj, el toro de las riquezas, el de todas las formas ha entrado en el espacio intermedio. A él, el ternero que es Brahman, lo alaban con cantos, haciéndolo crecer con la palabra sagrada."),
+e=X("தைத்திரீய பிராமணம் 2.8.8 பகுதி. இந்தப் பூஜையில் இதன் இடம் தெளிவாக இல்லை. வரைவு; நூலுடன் ஒப்பிட வேண்டும்.",
+    "Aus Taittirīya Brāhmaṇa 2.8.8. Seine Stelle in dieser Puja ist nicht eindeutig. Entwurf; mit dem Buch abgleichen.",
+    "From Taittirīya Brāhmaṇa 2.8.8. Its place in this puja is not clear. Draft; compare with the book.",
+    "Extrait du Taittirīya Brāhmaṇa 2.8.8. Sa place dans cette puja n'est pas claire. Brouillon ; à comparer avec le livre.",
+    "Del Taittirīya Brāhmaṇa 2.8.8. Su lugar en esta puja no está claro. Borrador; compáralo con el libro."),
+w=W(("pitā virājām","விராஜ்களின் தந்தை","Vater der Virāj","father of the Virājs","père des Virāj","padre de las Virāj"),
+    ("ṛṣabhaḥ rayīṇām","செல்வங்களின் காளை","Stier der Reichtümer","bull of riches","taureau des richesses","toro de las riquezas"),
+    ("viśvarūpaḥ","பல வடிவினன்","der Allgestaltige","the all-formed","aux formes multiples","el de todas las formas"),
+    ("vatsam","கன்று","das Kalb","the calf","le veau","el ternero"),
+    ("vardhayantaḥ","வளர்த்து","mehrend","increasing","faisant croître","haciendo crecer")))
+
+C[137] = dict(
+t=X("தன் மகிமையால் மூச்சுவிடுவதும் கண் இமைப்பதுமான உலகுக்கு ஒரே அரசனானவன், இருகால் நாற்கால் உயிர்களை ஆள்பவன் – அந்தத் தேவனுக்கு அன்றி வேறு யாருக்குக் காணிக்கையுடன் வழிபடுவோம்?",
+    "Der durch seine Grösse der einzige König der atmenden und blinzelnden Welt geworden ist, der über Zwei- und Vierfüssler herrscht – welchem Gott sonst sollen wir mit Opfergabe dienen?",
+    "He who by his greatness has become the sole king of the breathing and blinking world, who rules over two-footed and four-footed beings – to what other god shall we offer with oblation?",
+    "Celui qui, par sa grandeur, est devenu le seul roi du monde qui respire et cligne des yeux, qui règne sur bipèdes et quadrupèdes – à quel autre dieu offrirons-nous l'oblation ?",
+    "Aquel que por su grandeza se ha hecho el único rey del mundo que respira y parpadea, que gobierna a bípedos y cuadrúpedos: ¿a qué otro dios ofreceremos la oblación?"),
+e=X("ரிக் வேதம் 10.121.3 (ஹிரண்யகர்ப்ப சூக்தம்); தைத்திரீய சம்ஹிதை 4.1.8. ‘கஸ்மை தேவாய’ – ‘எந்தத் தேவனுக்கு?’ – என்பது பிரஜாபதி ‘க’ என்ற பெயரையும் குறிக்கிறது.",
+    "Ṛgveda 10.121.3 (Hiraṇyagarbha-Sūkta); Taittirīya Saṃhitā 4.1.8. „Kasmai devāya“ – „welchem Gott?“ – deutet zugleich auf Prajāpati, der „Ka“ genannt wird.",
+    "Ṛgveda 10.121.3 (Hiraṇyagarbha Sūkta); Taittirīya Saṃhitā 4.1.8. “Kasmai devāya” – “to which god?” – also points to Prajāpati, called “Ka”.",
+    "Ṛgveda 10.121.3 (Hiraṇyagarbha Sūkta) ; Taittirīya Saṃhitā 4.1.8. « Kasmai devāya » – « à quel dieu ? » – désigne aussi Prajāpati, appelé « Ka ».",
+    "Ṛgveda 10.121.3 (Hiraṇyagarbha Sūkta); Taittirīya Saṃhitā 4.1.8. «Kasmai devāya» – «¿a qué dios?» – señala también a Prajāpati, llamado «Ka»."),
+w=W(("prāṇataḥ","மூச்சுவிடுவதன்","des Atmenden","of the breathing","de ce qui respire","de lo que respira"),
+    ("nimiṣataḥ","கண் இமைப்பதன்","des Blinzelnden","of the blinking","de ce qui cligne","de lo que parpadea"),
+    ("eka id rājā","ஒரே அரசன்","der einzige König","the sole king","le seul roi","el único rey"),
+    ("īśe","ஆள்கிறான்","herrscht","rules","règne","gobierna"),
+    ("kasmai devāya","எந்தத் தேவனுக்கு","welchem Gott","to which god","à quel dieu","a qué dios")))
+
+C[138] = dict(
+t=X("ஆத்மாவையும் வலிமையையும் தருபவன், எவனுடைய ஆணையை எல்லாரும் தேவர்களும் போற்றுகின்றனரோ, எவனுடைய நிழல் அமிர்தமோ, எவனுடைய நிழல் மரணமோ – அந்தத் தேவனுக்கு அன்றி வேறு யாருக்குக் காணிக்கையுடன் வழிபடுவோம்?",
+    "Der Atem und Kraft gibt, dessen Gebot alle, dessen Gebot die Götter ehren, dessen Schatten Unsterblichkeit ist, dessen Schatten der Tod – welchem Gott sonst sollen wir mit Opfergabe dienen?",
+    "He who gives breath and strength, whose command all honour, whose command the gods honour, whose shadow is immortality, whose shadow is death – to what other god shall we offer with oblation?",
+    "Celui qui donne le souffle et la force, dont tous honorent le commandement, dont les dieux honorent le commandement, dont l'ombre est l'immortalité, dont l'ombre est la mort – à quel autre dieu offrirons-nous l'oblation ?",
+    "El que da el aliento y la fuerza, cuyo mandato todos honran, cuyo mandato honran los dioses, cuya sombra es la inmortalidad, cuya sombra es la muerte: ¿a qué otro dios ofreceremos la oblación?"),
+e=X("ரிக் வேதம் 10.121.2 (ஹிரண்யகர்ப்ப சூக்தம்); தைத்திரீய சம்ஹிதை 4.1.8. வாழ்வும் மரணமும் அவனுடைய நிழலே – எல்லாம் அவனில் அடங்கும்.",
+    "Ṛgveda 10.121.2 (Hiraṇyagarbha-Sūkta); Taittirīya Saṃhitā 4.1.8. Leben und Tod sind sein Schatten – alles ist in ihm enthalten.",
+    "Ṛgveda 10.121.2 (Hiraṇyagarbha Sūkta); Taittirīya Saṃhitā 4.1.8. Life and death are his shadow – everything is contained in him.",
+    "Ṛgveda 10.121.2 (Hiraṇyagarbha Sūkta) ; Taittirīya Saṃhitā 4.1.8. La vie et la mort sont son ombre – tout est contenu en lui.",
+    "Ṛgveda 10.121.2 (Hiraṇyagarbha Sūkta); Taittirīya Saṃhitā 4.1.8. La vida y la muerte son su sombra: todo está contenido en él."),
+w=W(("ātmadāḥ","ஆத்மாவைத் தருபவன்","Atemgeber","giver of breath","qui donne le souffle","dador de aliento"),
+    ("baladāḥ","வலிமையைத் தருபவன்","Kraftgeber","giver of strength","qui donne la force","dador de fuerza"),
+    ("praśiṣam","ஆணை","Gebot","command","commandement","mandato"),
+    ("chāyā","நிழல்","Schatten","shadow","ombre","sombra"),
+    ("mṛtyuḥ","மரணம்","Tod","death","mort","muerte")))
+
+C[139] = dict(
+t=X("உணவை உயிர்மூச்சு என்றும், உணவை அபானன் என்றும் சொல்கின்றனர். உணவை மரணம் என்றும், அதையே வாழ்வு என்றும் சொல்கின்றனர். உணவை முதுமை என்று பிராமணர்கள் சொல்கின்றனர். உணவை உயிர்களின் பிறப்பிடம் என்று சொல்கின்றனர்.",
+    "Die Nahrung nennt man den Einhauch, die Nahrung den Aushauch. Die Nahrung nennt man den Tod, und sie zugleich das Leben. Die Nahrung nennen die Weisen das Altern. Die Nahrung nennt man die Zeugung der Geschöpfe.",
+    "Food they call the in-breath, food the out-breath. Food they call death, and the same they call life. Food the knowers of Brahman call old age. Food they call the begetting of creatures.",
+    "La nourriture, on l'appelle souffle entrant, la nourriture souffle sortant. La nourriture, on l'appelle mort, et la même, vie. La nourriture, les sages l'appellent vieillesse. La nourriture, on l'appelle génération des créatures.",
+    "Al alimento lo llaman aliento entrante, al alimento aliento saliente. Al alimento lo llaman muerte, y al mismo, vida. Al alimento los sabios lo llaman vejez. Al alimento lo llaman la generación de las criaturas."),
+e=X("தைத்திரீய பிராமணம் 2.8.8. உணவின் மேன்மையைப் போற்றுவது; பூஜையில் நைவேத்தியம் சமர்ப்பிக்கும்போது ஓதப்படுகிறது என்று கருதப்படுகிறது. வரைவு.",
+    "Taittirīya Brāhmaṇa 2.8.8. Ein Lob der Nahrung; vermutlich beim Darbringen der Speise (Naivedya) rezitiert. Entwurf.",
+    "Taittirīya Brāhmaṇa 2.8.8. A praise of food; probably recited when food (naivedya) is offered. Draft.",
+    "Taittirīya Brāhmaṇa 2.8.8. Un éloge de la nourriture ; sans doute récité lors de l'offrande de nourriture (naivedya). Brouillon.",
+    "Taittirīya Brāhmaṇa 2.8.8. Un elogio del alimento; probablemente se recita al ofrecer el alimento (naivedya). Borrador."),
+w=W(("annam","உணவு","Nahrung","food","nourriture","alimento"),
+    ("prāṇam apānam","உள்மூச்சு, வெளிமூச்சு","Ein- und Aushauch","in-breath and out-breath","souffle entrant et sortant","aliento entrante y saliente"),
+    ("jīvātum","வாழ்வு","Leben","life","vie","vida"),
+    ("jarasam","முதுமை","Altern","old age","vieillesse","vejez"),
+    ("prajananam","பிறப்பிடம்","Zeugung","begetting","génération","generación")))
