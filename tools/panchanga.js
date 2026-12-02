@@ -20,8 +20,8 @@ const ymd=(z,date)=>{const p=new Intl.DateTimeFormat("en-CA",{timeZone:z,year:"n
 function compute(z,lat,lon,now=new Date()){
   const[y,m,d]=ymd(z,now);let ut=lat==null?null:sunrise(y,m,d,lat,lon),inst,approx=false;
   if(ut==null){approx=true;// 6:00 Ortszeit
-    const off=(Date.UTC(y,m-1,d,6)-new Date(new Date(Date.UTC(y,m-1,d,6)).toLocaleString("en-US",{timeZone:z})+"Z").getTime());
-    inst=new Date(Date.UTC(y,m-1,d,6)+off)}
+    const g=Date.UTC(y,m-1,d,6),pt=new Intl.DateTimeFormat("en-US",{timeZone:z,hourCycle:"h23",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric"}).formatToParts(new Date(g)),v=k=>+pt.find(x=>x.type===k).value;
+    const asLocal=Date.UTC(v("year"),v("month")-1,v("day"),v("hour"),v("minute"));inst=new Date(g-(asLocal-g))}
   else{inst=new Date(Date.UTC(y,m-1,d)+ut*36e5);for(const k of[-1,1]){const q=ymd(z,inst);if(q[2]!==d){const c=new Date(inst.getTime()+k*864e5);if(ymd(z,c)[2]===d)inst=c}}}
   const jd=inst.getTime()/864e5+2440587.5,T=(jd-2451545)/36525,a=ayan(jd);
   const s=sunLon(T),mo=moonLon(T),ss=n360(s-a),ms=n360(mo-a),el=n360(mo-s);
