@@ -1,0 +1,58 @@
+# Viṣṇu Sūktam: Übersetzung (t), Erklärung (e), Wörter (w) in ta, de, en, fr, es. Entwurf.
+def X(ta, de, en, fr, es): return dict(ta=ta, de=de, en=en, fr=fr, es=es)
+def W(*rows): return [(r[0], X(*r[1:])) for r in rows]
+C = {}
+C["v1"] = dict(
+t=X("பூமியின் பகுதிகளை அளந்தவரும், மேலுள்ள இருப்பிடத்தைத் தாங்கி நிறுத்தியவரும், மூன்று அடிகளால் பரந்து நடந்தவரும், பரந்த அடி வைப்பவரும் ஆன விஷ்ணுவின் வீரச் செயல்களை இப்போது நான் சொல்கிறேன்.",
+    "Viṣṇus Heldentaten will ich nun verkünden, der die irdischen Räume ausmaß, der den oberen Sitz befestigte, der in drei Schritten ausschritt, der Weitschreitende.",
+    "Now I shall proclaim the mighty deeds of Viṣṇu, who measured out the earthly regions, who propped up the upper abode, striding out in three steps, the wide-striding one.",
+    "Je vais maintenant proclamer les hauts faits de Viṣṇu, qui mesura les espaces terrestres, qui affermit la demeure supérieure, s'avançant en trois pas, lui aux vastes enjambées.",
+    "Ahora proclamaré las hazañas de Viṣṇu, que midió las regiones terrestres, que afianzó la morada superior, avanzando en tres pasos, el de las grandes zancadas."),
+e=X("விஷ்ணு சூக்தம் விஷ்ணுவின் மூன்று அடிகளைப் போற்றுகிறது: பூமி, அந்தரிக்ஷம், வானம் – முழு பிரபஞ்சமும் அவனால் அளக்கப்படுகிறது. பின்னாளில் இதுவே வாமன அவதாரக் கதையாக விரிந்தது.",
+    "Das Viṣṇu Sūktam preist Viṣṇus drei Schritte: Erde, Luftraum, Himmel – der ganze Kosmos wird von ihm durchmessen. Später entfaltete sich daraus die Erzählung von der Vāmana-Herabkunft.",
+    "The Viṣṇu Sūktam praises Viṣṇu's three steps: earth, mid-space, heaven – the whole cosmos is measured by him. Later this unfolded into the story of the Vāmana avatāra.",
+    "Le Viṣṇu Sūktam loue les trois pas de Viṣṇu : terre, espace intermédiaire, ciel – tout le cosmos est mesuré par lui. Plus tard, cela s'est développé en récit de l'avatāra Vāmana.",
+    "El Viṣṇu Sūktam alaba los tres pasos de Viṣṇu: tierra, espacio intermedio, cielo; todo el cosmos es medido por él. Más tarde esto se desarrolló en el relato del avatāra Vāmana."),
+w=W(("वीर्याणि","வீரச் செயல்கள்","Heldentaten","mighty deeds","hauts faits","hazañas"),
+    ("प्रवोचम्","சொல்கிறேன்","ich verkünde","I proclaim","je proclame","proclamo"),
+    ("पार्थिवानि रजांसि","பூமியின் பகுதிகள்","irdische Räume","earthly regions","espaces terrestres","regiones terrestres"),
+    ("विममे","அளந்தார்","maß aus","measured out","mesura","midió"),
+    ("अस्कभायत्","தாங்கி நிறுத்தினார்","befestigte","propped up","affermit","afianzó"),
+    ("त्रेधा","மூன்று முறை","dreifach","threefold","en trois","en tres"),
+    ("उरुगायः","பரந்து நடப்பவர்","der Weitschreitende","wide-striding","aux vastes enjambées","de grandes zancadas")))
+C["v2"] = dict(
+t=X("தேவர்களை நாடும் மனிதர்கள் மகிழும் அவனுடைய அன்பான இருப்பிடத்தை நான் அடைவேனாக. பரந்த அடி வைப்பவனுடைய மேலான பதத்தில் தேன் ஊற்று உள்ளது; அவனே உண்மையான உறவினன். மலையில் வாழும் பயங்கரமான சிங்கம் போல விஷ்ணு தன் வீரத்தால் போற்றப்படுகிறான்; அவனுடைய மூன்று பரந்த அடிகளில் எல்லா உலகங்களும் வசிக்கின்றன. அளவுக்கு அப்பால் உடலால் வளர்பவனே, உன் மகிமையை யாரும் அடைவதில்லை.",
+    "Möge ich seinen lieben Ort erreichen, wo die gottsuchenden Menschen sich freuen. In des Weitschreitenden höchstem Schritt ist ein Quell von Honig; er ist wahrhaft der Verwandte. Viṣṇu wird für seine Heldenkraft gepriesen, furchtbar wie ein Raubtier, das auf Bergen umherstreift; in seinen drei weiten Schritten wohnen alle Welten. Du, der über jedes Maß hinaus mit dem Leib wächst – deine Größe erreicht niemand.",
+    "May I reach his beloved abode, where god-seeking people rejoice. In the highest step of the wide-strider is a spring of honey; he is truly the kinsman. Viṣṇu is praised for his might, fearsome like a wild beast roaming the mountains; in his three wide strides all worlds dwell. You who grow in body beyond all measure – no one attains your greatness.",
+    "Puissé-je atteindre sa demeure aimée, où se réjouissent les hommes qui cherchent les dieux. Dans le pas le plus haut de celui aux vastes enjambées est une source de miel ; il est vraiment le parent. Viṣṇu est loué pour sa puissance, redoutable comme un fauve parcourant les montagnes ; dans ses trois vastes pas demeurent tous les mondes. Toi qui grandis en corps au-delà de toute mesure – nul n'atteint ta grandeur.",
+    "Que alcance su amada morada, donde se alegran los hombres que buscan a los dioses. En el paso más alto del de grandes zancadas hay un manantial de miel; él es verdaderamente el pariente. Viṣṇu es alabado por su poder, temible como una fiera que recorre los montes; en sus tres grandes pasos moran todos los mundos. Tú que creces en cuerpo más allá de toda medida: nadie alcanza tu grandeza."),
+e=X("‘விஷ்ணோः பதே பரமே மத்வ உத்ஸः’ – விஷ்ணுவின் மேலான பதத்தில் தேன் ஊற்று – பக்தர்களின் இறுதி இலக்கை (வைகுண்டம், பரமபதம்) குறிக்கும் புகழ்பெற்ற வரி. விஷ்ணு எல்லோருக்கும் ‘பந்து’ – உறவினன்.",
+    "»Viṣṇoḥ pade parame madhva utsaḥ« – in Viṣṇus höchstem Schritt ist ein Honigquell – ist eine berühmte Zeile für das letzte Ziel der Verehrer (Paramapada). Viṣṇu ist allen »bandhu«, Verwandter.",
+    "'Viṣṇoḥ pade parame madhva utsaḥ' – in Viṣṇu's highest step is a spring of honey – is a famous line for the final goal of devotees (paramapada). Viṣṇu is 'bandhu', kinsman, to all.",
+    "« Viṣṇoḥ pade parame madhva utsaḥ » – dans le pas suprême de Viṣṇu est une source de miel – est une ligne célèbre pour le but ultime des dévots (paramapada). Viṣṇu est « bandhu », parent, de tous.",
+    "«Viṣṇoḥ pade parame madhva utsaḥ» – en el paso supremo de Viṣṇu hay un manantial de miel – es una línea famosa para la meta final de los devotos (paramapada). Viṣṇu es «bandhu», pariente, de todos."),
+w=W(("प्रियम् पाथः","அன்பான இருப்பிடம்","lieber Ort","beloved abode","demeure aimée","amada morada"),
+    ("देवयवः","தேவர்களை நாடுபவர்கள்","Gottsuchende","god-seeking","qui cherchent les dieux","que buscan a los dioses"),
+    ("बन्धुः","உறவினன்","Verwandter","kinsman","parent","pariente"),
+    ("पदे परमे","மேலான பதத்தில்","im höchsten Schritt","in the highest step","dans le pas suprême","en el paso supremo"),
+    ("मध्वः उत्सः","தேன் ஊற்று","Honigquell","spring of honey","source de miel","manantial de miel"),
+    ("त्रिषु विक्रमणेषु","மூன்று அடிகளில்","in drei Schritten","in three strides","en trois pas","en tres pasos"),
+    ("महित्वम्","மகிமை","Größe","greatness","grandeur","grandeza")))
+C["v3"] = dict(
+t=X("விஷ்ணுவே, பூமியிலிருந்து தொடங்கும் இரண்டு உலகங்களையும் நாங்கள் அறிவோம்; ஆனால் தேவனே, மேலானதை நீயே அறிவாய். மனுவுக்கு (மனிதர்களுக்கு) வசிப்பிடம் தர விரும்பி விஷ்ணு இந்தப் பூமியில் அடி வைத்தார். அவருடைய போற்றுபவர்கள் நிலையானவர்கள்; அவர் நல்ல பிறப்புடைய பரந்த வசிப்பிடத்தைப் படைத்தார். இந்தத் தேவன் மூன்று முறை இந்தப் பூமியை தன் மகிமையால் கடந்தார். வலிமையானவர்களிலும் வலிமையான விஷ்ணு முன்னே வரட்டும்; உறுதியான அவனுடைய பெயர் ஒளிமிக்கது.",
+    "Wir kennen deine beiden Welten von der Erde her, Viṣṇu; das Höchste aber kennst du, Gott. Um dem Menschen (Manu) einen Wohnort zu schenken, durchschritt Viṣṇu diese Erde. Seine Lobsänger sind beständig; er schuf weiten Wohnraum für gute Geburt. Dreimal durchschritt dieser Gott die Erde in seiner Größe. Viṣṇu, der Stärkste der Starken, trete hervor; glänzend ist der Name des Festen.",
+    "We know your two worlds from the earth, O Viṣṇu; but the highest you know, O god. Wishing to give a dwelling to man (Manu), Viṣṇu strode over this earth. Steadfast are his praisers; he made wide dwelling for good birth. Three times this god strode over the earth in his greatness. Let Viṣṇu, mightiest of the mighty, come forth; brilliant is the name of the firm one.",
+    "Nous connaissons tes deux mondes à partir de la terre, ô Viṣṇu ; mais le plus haut, c'est toi qui le connais, ô dieu. Voulant donner une demeure à l'homme (Manu), Viṣṇu parcourut cette terre. Ses chantres sont constants ; il fit une vaste demeure pour une bonne naissance. Trois fois ce dieu parcourut la terre dans sa grandeur. Que Viṣṇu, le plus fort des forts, s'avance ; éclatant est le nom de l'inébranlable.",
+    "Conocemos tus dos mundos desde la tierra, oh Viṣṇu; pero lo más alto lo conoces tú, oh dios. Queriendo dar morada al hombre (Manu), Viṣṇu recorrió esta tierra. Firmes son sus alabadores; hizo amplia morada para buen nacimiento. Tres veces este dios recorrió la tierra con su grandeza. Que Viṣṇu, el más fuerte de los fuertes, avance; brillante es el nombre del firme."),
+e=X("நாம் இந்த உலகத்தை அறிகிறோம், ஆனால் மேலானதை விஷ்ணுவே அறிவான் – மனிதனின் அறிவுக்கும் தெய்வீக அறிவுக்கும் உள்ள வேறுபாட்டைச் சொல்லும் பணிவான வரி. விஷ்ணு பூமியை மனிதர்கள் வாழ ஏற்ற இடமாக்குகிறான்.",
+    "Wir kennen diese Welt, das Höchste aber kennt Viṣṇu allein – eine demütige Zeile über die Grenze menschlichen Wissens. Viṣṇu macht die Erde zu einem Ort, an dem Menschen wohnen können.",
+    "We know this world, but the highest only Viṣṇu knows – a humble line about the limit of human knowledge. Viṣṇu makes the earth a place where people can dwell.",
+    "Nous connaissons ce monde, mais le plus haut, seul Viṣṇu le connaît – une ligne humble sur la limite du savoir humain. Viṣṇu fait de la terre un lieu où les hommes peuvent habiter.",
+    "Conocemos este mundo, pero lo más alto solo lo conoce Viṣṇu: una línea humilde sobre el límite del saber humano. Viṣṇu hace de la tierra un lugar donde los hombres pueden habitar."),
+w=W(("उभे रजसी","இரண்டு உலகங்கள்","beide Welten","both worlds","les deux mondes","ambos mundos"),
+    ("विद्म","அறிவோம்","wir kennen","we know","nous connaissons","conocemos"),
+    ("परमस्य विथ्से","மேலானதை நீ அறிவாய்","das Höchste kennst du","you know the highest","tu connais le suprême","conoces lo supremo"),
+    ("मनुषे दशस्यन्","மனுவுக்குத் தர விரும்பி","dem Menschen schenkend","wishing to give to man","voulant donner à l'homme","queriendo dar al hombre"),
+    ("उरुक्षितिम्","பரந்த வசிப்பிடம்","weiter Wohnraum","wide dwelling","vaste demeure","amplia morada"),
+    ("तवसः तवीयान्","வலிமையானவர்களில் வலிமையானவன்","Stärkster der Starken","mightiest of the mighty","le plus fort des forts","el más fuerte de los fuertes"),
+    ("त्वेषं नाम","ஒளிமிக்க பெயர்","glänzender Name","brilliant name","nom éclatant","nombre brillante")))

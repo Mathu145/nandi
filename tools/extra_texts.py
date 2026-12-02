@@ -69,3 +69,11 @@ add("proksha", "Prokṣaṇa Mantra", "man",
       "The mantra for sprinkling and purifying with water before pūjā: 'Āpo hi ṣṭhā' (Taittirīya Saṃhitā 4.1.5).",
       "Le mantra pour asperger et purifier avec de l'eau avant la pūjā : « Āpo hi ṣṭhā » (Taittirīya Saṃhitā 4.1.5).",
       "El mantra para rociar y purificar con agua antes de la pūjā: «Āpo hi ṣṭhā» (Taittirīya Saṃhitā 4.1.5)."), [])
+
+add("vishnu", "Viṣṇu Sūktam", "man",
+    X("விஷ்ணுவின் மூன்று அடிகளைப் போற்றும் சூக்தம், தைத்திரீய சம்ஹிதையிலிருந்து (ரிக் வேதம் 1.154 உடன் தொடர்புடையது).",
+      "Der Hymnus an Viṣṇus drei Schritte, aus der Taittirīya Saṃhitā (verwandt mit Ṛgveda 1.154).",
+      "The hymn to Viṣṇu's three strides, from the Taittirīya Saṃhitā (related to Ṛgveda 1.154).",
+      "L'hymne aux trois pas de Viṣṇu, tiré de la Taittirīya Saṃhitā (apparenté au Ṛgveda 1.154).",
+      "El himno a los tres pasos de Viṣṇu, de la Taittirīya Saṃhitā (relacionado con el Ṛgveda 1.154)."),
+    [["https://sanskritdocuments.org/doc_veda/vishnusukta.html", SD]])
