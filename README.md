@@ -25,6 +25,7 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
   - Śrī Sūktam (Mantras 1–16 sasvara, Śeṣam 1–11)
   - Brahma Sūktam, Taittirīya Brāhmaṇa 2.8.8 (4 Teile)
   - Pañca Śānti (5 Śānti-Mantras)
+  - Āyuṣya Sūktam (Mantras 1–10)
   - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
 
 ## Pendent
