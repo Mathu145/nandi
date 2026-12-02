@@ -764,3 +764,124 @@ w=W(("saktum","மாவு","Mehl","flour","farine","harina"),
     ("dhīrāḥ","அறிவாளிகள்","die Weisen","the wise","les sages","los sabios"),
     ("sakhyāni","நட்புகள்","Freundschaften","friendships","amitiés","amistades"),
     ("lakṣmīḥ","மங்கள அடையாளம்","Glückszeichen","auspicious mark","marque propice","señal propicia")))
+
+# ---- 71–80 ----
+C[72] = dict(
+t=X("நிலத்தின் தலைவனின் துணையால், நண்பனின் துணையால் போல நாங்கள் வெற்றி பெறுவோம். பசுவையும் குதிரையையும் வளர்க்கும் அவன் இத்தகைய நிலையில் எங்களுக்கு அருள்புரிவானாக.",
+    "Mit dem Herrn des Feldes wollen wir siegen wie mit einem Verbündeten. Er, der Rind und Ross gedeihen lässt, sei uns in solcher Lage gnädig.",
+    "With the lord of the field we shall win, as with a friend. May he, who makes cow and horse thrive, be gracious to us in such a state.",
+    "Avec le seigneur du champ nous vaincrons, comme avec un allié. Que lui, qui fait prospérer vache et cheval, nous soit clément en un tel état.",
+    "Con el señor del campo venceremos, como con un aliado. Que él, que hace prosperar a la vaca y al caballo, nos sea propicio en tal estado."),
+e=X("ரிக் வேதம் 4.57.1. ‘க்ஷேத்ரபதி’ – இடத்தின் காவல் தேவன். கோவில் மற்றும் பூஜை இடத்தின் காவலரை வணங்க ஓதப்படுகிறது என்று கருதப்படுகிறது.",
+    "Ṛgveda 4.57.1. „Kṣetrapati“ ist der Schutzgott des Ortes. Vermutlich zur Verehrung des Hüters von Tempel und Puja-Platz rezitiert.",
+    "Ṛgveda 4.57.1. “Kṣetrapati” is the guardian deity of the place. Probably recited to honour the guardian of the temple and puja space.",
+    "Ṛgveda 4.57.1. « Kṣetrapati » est le dieu gardien du lieu. Sans doute récité pour honorer le gardien du temple et du lieu de la puja.",
+    "Ṛgveda 4.57.1. «Kṣetrapati» es el dios guardián del lugar. Probablemente se recita para honrar al guardián del templo y del lugar de la puja."),
+w=W(("kṣetrasya patinā","நிலத்தின் தலைவனுடன்","mit dem Herrn des Feldes","with the lord of the field","avec le seigneur du champ","con el señor del campo"),
+    ("hiteneva","நண்பனுடன் போல","wie mit einem Verbündeten","as with a friend","comme avec un allié","como con un aliado"),
+    ("jayāmasi","வெற்றி பெறுவோம்","wir siegen","we shall win","nous vaincrons","venceremos"),
+    ("poṣayitnu","வளர்ப்பவன்","der gedeihen lässt","who makes thrive","qui fait prospérer","que hace prosperar"),
+    ("mṛḍāti","அருள்புரிவான்","sei gnädig","may he be gracious","qu'il soit clément","que sea propicio")))
+
+C[73] = dict(
+t=X("ஈயத்தால் தறியையும், கம்பளி நூலால் மனதையும் கொண்டு அறிஞர்களான கவிகள் நெய்கின்றனர். அஸ்வினிகளும் சவிதாவும் சரஸ்வதியும் யாகத்தை நெய்தனர்; வருணன் இந்திரனின் வடிவத்தைக் குணப்படுத்தினான்.",
+    "Mit Blei als Webstuhl, mit Wollfaden weben die Weisen mit dem Geist. Die Aśvins, Savitṛ und Sarasvatī wirkten das Opfer; Varuṇa heilte die Gestalt Indras.",
+    "With lead as the loom, with woollen thread the wise poets weave with their mind. The Aśvins, Savitṛ and Sarasvatī wove the sacrifice; Varuṇa healed Indra's form.",
+    "Avec le plomb pour métier, avec le fil de laine, les sages poètes tissent par l'esprit. Les Aśvins, Savitṛ et Sarasvatī tissèrent le sacrifice ; Varuṇa guérit la forme d'Indra.",
+    "Con el plomo por telar, con hilo de lana, los sabios poetas tejen con la mente. Los Aśvins, Savitṛ y Sarasvatī tejieron el sacrificio; Varuṇa sanó la forma de Indra."),
+e=X("வாஜசனேயி சம்ஹிதை 19.80; தைத்திரீய பிராமணம் 2.6.4 (சௌத்ராமணி). யாகம் நெசவாகவும், தேவர்கள் நெசவாளர்களாகவும் உருவகப்படுத்தப்படுகின்றனர்; பூஜையில் வஸ்திரம் சமர்ப்பிக்கும்போது ஓதப்படலாம். வரைவு.",
+    "Vājasaneyi Saṃhitā 19.80; Taittirīya Brāhmaṇa 2.6.4 (Sautrāmaṇī). Das Opfer wird als Gewebe, die Götter als Weber gedacht; in der Puja vermutlich beim Darbringen des Gewandes (Vastra). Entwurf.",
+    "Vājasaneyi Saṃhitā 19.80; Taittirīya Brāhmaṇa 2.6.4 (Sautrāmaṇī). The sacrifice is pictured as weaving, the gods as weavers; in the puja probably used when offering cloth (vastra). Draft.",
+    "Vājasaneyi Saṃhitā 19.80 ; Taittirīya Brāhmaṇa 2.6.4 (Sautrāmaṇī). Le sacrifice est vu comme un tissage, les dieux comme des tisserands ; dans la puja, sans doute lors de l'offrande d'étoffe (vastra). Brouillon.",
+    "Vājasaneyi Saṃhitā 19.80; Taittirīya Brāhmaṇa 2.6.4 (Sautrāmaṇī). El sacrificio se imagina como un tejido y los dioses como tejedores; en la puja probablemente al ofrecer la tela (vastra). Borrador."),
+w=W(("sīsena","ஈயத்தால்","mit Blei","with lead","avec le plomb","con plomo"),
+    ("tantram","தறி","Webstuhl","loom","métier à tisser","telar"),
+    ("ūrṇāsūtreṇa","கம்பளி நூலால்","mit Wollfaden","with woollen thread","avec le fil de laine","con hilo de lana"),
+    ("vayanti","நெய்கின்றனர்","sie weben","they weave","ils tissent","tejen"),
+    ("bhiṣajyan","குணப்படுத்தி","heilend","healing","guérissant","sanando")))
+
+C[74] = dict(
+t=X("முதலில் தோன்றிய பிரம்மம் கிழக்கில் ஒளிரும் எல்லைகளிலிருந்து பிரகாசமாக வெளிப்பட்டது. அதன் ஆழத்திலிருந்து அதன் உயர்ந்த வடிவங்களையும், உள்ளதன் மூலத்தையும் இல்லாததன் மூலத்தையும் அது வெளிப்படுத்தியது.",
+    "Das Brahman, im Anfang im Osten geboren, hat der Strahlende aus den leuchtenden Grenzen enthüllt. Er enthüllte seine tiefsten, höchsten Stätten, den Schoss des Seienden und des Nichtseienden.",
+    "Brahman, born first in the east, the shining one revealed from the bright horizons. He revealed its deepest, highest abodes, the womb of the existent and of the non-existent.",
+    "Le Brahman, né d'abord à l'est, l'être resplendissant l'a révélé depuis les horizons lumineux. Il a révélé ses demeures les plus profondes et les plus hautes, la matrice de l'être et du non-être.",
+    "El Brahman, nacido primero en el este, el resplandeciente lo reveló desde los horizontes brillantes. Reveló sus moradas más profundas y altas, la matriz de lo existente y de lo no existente."),
+e=X("தைத்திரீய சம்ஹிதை 4.2.8; அதர்வ வேதம் 4.1.1. படைப்பின் தொடக்கமும் பரம்பொருளும் பற்றிய மந்திரம்; பூஜையில் இறைவனின் ஆவாஹனம் அல்லது மந்திரபுஷ்பத்தில் ஓதப்படலாம்.",
+    "Taittirīya Saṃhitā 4.2.8; Atharvaveda 4.1.1. Ein Mantra über den Anfang der Schöpfung und das Höchste; in der Puja vermutlich bei der Anrufung (Āvāhana) oder im Mantrapuṣpa.",
+    "Taittirīya Saṃhitā 4.2.8; Atharvaveda 4.1.1. A mantra on the beginning of creation and the Supreme; in the puja probably at the invocation (āvāhana) or in the mantrapuṣpa.",
+    "Taittirīya Saṃhitā 4.2.8 ; Atharvaveda 4.1.1. Un mantra sur le commencement de la création et le Suprême ; dans la puja, sans doute lors de l'invocation (āvāhana) ou dans le mantrapuṣpa.",
+    "Taittirīya Saṃhitā 4.2.8; Atharvaveda 4.1.1. Un mantra sobre el comienzo de la creación y lo Supremo; en la puja probablemente en la invocación (āvāhana) o en el mantrapuṣpa."),
+w=W(("brahma","பிரம்மம்","Brahman","Brahman","Brahman","Brahman"),
+    ("jajñānam prathamam","முதலில் தோன்றியது","zuerst geboren","born first","né d'abord","nacido primero"),
+    ("venaḥ","ஒளிர்பவன்","der Strahlende","the shining one","le resplendissant","el resplandeciente"),
+    ("viṣṭhāḥ","இருப்பிடங்கள்","Stätten","abodes","demeures","moradas"),
+    ("sataś ca asataś ca yonim","உள்ளதும் இல்லாததுமான மூலம்","Schoss von Sein und Nichtsein","womb of existent and non-existent","matrice de l'être et du non-être","matriz de lo existente y lo no existente")))
+
+C[75] = dict(
+t=X("கங்கையே, யமுனையே, சரஸ்வதியே, சுதுத்ரியே, பருஷ்ணியுடன் என் இந்தத் துதியை ஏற்றுக்கொள்ளுங்கள். அஸிக்னியுடன் மருத்வ்ருதையே, விதஸ்தாவுடனும் சுஷோமாவுடனும் ஆர்ஜீகீயையே, கேளுங்கள்.",
+    "O Gaṅgā, Yamunā, Sarasvatī, Śutudrī, mit Paruṣṇī nehmt dieses mein Lied an. Mit Asiknī, o Marudvṛdhā, mit Vitastā, o Ārjīkīyā, mit Suṣomā – hört!",
+    "O Gaṅgā, Yamunā, Sarasvatī, Śutudrī, with Paruṣṇī accept this hymn of mine. With Asiknī, O Marudvṛdhā, with Vitastā, O Ārjīkīyā, with Suṣomā – hear!",
+    "Ô Gaṅgā, Yamunā, Sarasvatī, Śutudrī, avec Paruṣṇī, recevez mon hymne. Avec Asiknī, ô Marudvṛdhā, avec Vitastā, ô Ārjīkīyā, avec Suṣomā – écoutez !",
+    "Oh Gaṅgā, Yamunā, Sarasvatī, Śutudrī, con Paruṣṇī, acoged este himno mío. Con Asiknī, oh Marudvṛdhā, con Vitastā, oh Ārjīkīyā, con Suṣomā: ¡escuchad!"),
+e=X("ரிக் வேதம் 10.75.5 (நதி சூக்தம்). புனித நதிகளை அழைக்கும் மந்திரம்; பூஜையில் கலசத்து நீரில் புனித நதிகளை அழைக்கவும் அபிஷேக நீருக்கும் ஓதப்படுகிறது.",
+    "Ṛgveda 10.75.5 (Nadī-Sūkta). Anrufung der heiligen Flüsse; in der Puja, um die Flüsse ins Wasser des Kalaśa zu rufen, und für das Abhiṣeka-Wasser.",
+    "Ṛgveda 10.75.5 (Nadī Sūkta). An invocation of the holy rivers; in the puja it calls the rivers into the water of the kalaśa and is used for the abhiṣeka water.",
+    "Ṛgveda 10.75.5 (Nadī Sūkta). Invocation des fleuves sacrés ; dans la puja, il appelle les fleuves dans l'eau du kalaśa et sert pour l'eau de l'abhiṣeka.",
+    "Ṛgveda 10.75.5 (Nadī Sūkta). Invocación de los ríos sagrados; en la puja llama a los ríos al agua del kalaśa y se usa para el agua del abhiṣeka."),
+w=W(("gaṅge yamune sarasvati","கங்கை, யமுனை, சரஸ்வதி","Gaṅgā, Yamunā, Sarasvatī","Gaṅgā, Yamunā, Sarasvatī","Gaṅgā, Yamunā, Sarasvatī","Gaṅgā, Yamunā, Sarasvatī"),
+    ("stomam","துதி","Lied","hymn","hymne","himno"),
+    ("sacata","ஏற்றுக்கொள்ளுங்கள்","nehmt an","accept","recevez","acoged"),
+    ("śṛṇuhi","கேள்","höre","hear","écoute","escucha")))
+
+C[76] = dict(
+t=X("நீரைக் கொண்டு வருகிறான். நீர் சிரத்தை; சிரத்தையைப் பற்றிக்கொண்டே கொண்டு வந்து செயல்படுகிறான். நீர் யாகம்; யாகத்தைப் பற்றிக்கொண்டே செயல்படுகிறான். நீர் வஜ்ரம்; எதிரிகள் மீது வஜ்ரத்தை எறிந்தே செயல்படுகிறான். நீர் தீய சக்திகளை அழிப்பது; அவற்றை விரட்டவே. நீர் தேவர்களின் அன்பான இருப்பிடம்; அதையே கொண்டு வருகிறான். நீர் எல்லாத் தேவர்களும்; தேவர்களைப் பற்றிக்கொண்டே செயல்படுகிறான். நீர் அமைதியானது; அமைதியானவற்றால் அவனுடைய துன்பத்தைத் தணிக்கிறான். தேவனான சவிதா குறையற்ற வடிகட்டியாலும், சூரியனின் கதிர்களாலும் உங்களைத் தூய்மைப்படுத்தட்டும்.",
+    "Er führt das Wasser herbei. Wasser ist Vertrauen (Śraddhā); am Vertrauen festhaltend handelt er. Wasser ist das Opfer; am Opfer festhaltend handelt er. Wasser ist der Donnerkeil; ihn gegen die Feinde schleudernd handelt er. Wasser vertreibt das Böse; zur Abwehr der Dämonen. Wasser ist die liebe Wohnstatt der Götter; diese führt er herbei. Wasser sind alle Götter; an den Göttern festhaltend handelt er. Wasser ist beruhigend; mit dem Beruhigenden stillt er seinen Schmerz. Der Gott Savitṛ läutere euch mit lückenlosem Sieb, mit den Strahlen der guten Sonne.",
+    "He brings forward the water. Water is faith (śraddhā); holding on to faith he acts. Water is the sacrifice; holding on to the sacrifice he acts. Water is the thunderbolt; hurling it at the enemies he acts. Water drives away evil; for warding off demons. Water is the dear abode of the gods; that he brings forward. Water is all the gods; holding on to the gods he acts. Water is calming; with what calms he soothes his pain. May the god Savitṛ purify you with a flawless strainer, with the rays of the good sun.",
+    "Il apporte l'eau. L'eau est la foi (śraddhā) ; tenant ferme à la foi, il agit. L'eau est le sacrifice ; tenant au sacrifice, il agit. L'eau est la foudre ; la lançant contre les ennemis, il agit. L'eau chasse le mal ; pour écarter les démons. L'eau est la demeure chère aux dieux ; c'est elle qu'il apporte. L'eau est tous les dieux ; tenant aux dieux, il agit. L'eau apaise ; par ce qui apaise il calme sa douleur. Que le dieu Savitṛ vous purifie avec un filtre sans défaut, avec les rayons du bon soleil.",
+    "Trae el agua. El agua es fe (śraddhā); aferrado a la fe actúa. El agua es el sacrificio; aferrado al sacrificio actúa. El agua es el rayo; lanzándolo contra los enemigos actúa. El agua aleja el mal; para rechazar a los demonios. El agua es la morada querida de los dioses; esa trae. El agua son todos los dioses; aferrado a los dioses actúa. El agua calma; con lo que calma apacigua su dolor. Que el dios Savitṛ os purifique con un colador sin falla, con los rayos del buen sol."),
+e=X("தைத்திரீய பிராமணம் 3.2.4 (பிரணீதா நீர்). யாகத்துக்கு நீரைக் கொண்டு வருவதன் பொருளை விளக்குகிறது. பூஜையில் அபிஷேகத்துக்கான நீரைத் தயாரிக்கும்போது ஓதப்படலாம். நினைவிலிருந்து, ஸ்வரங்கள் இல்லை.",
+    "Taittirīya Brāhmaṇa 3.2.4 (Praṇītā-Wasser). Es erklärt den Sinn des Herbeiführens des Wassers zum Opfer; in der Puja vermutlich beim Bereiten des Abhiṣeka-Wassers. Aus dem Gedächtnis, ohne Svaras.",
+    "Taittirīya Brāhmaṇa 3.2.4 (praṇītā water). It explains the meaning of bringing water to the sacrifice; in the puja probably when preparing the abhiṣeka water. From memory, without svaras.",
+    "Taittirīya Brāhmaṇa 3.2.4 (eau praṇītā). Il explique le sens de l'apport de l'eau au sacrifice ; dans la puja, sans doute lors de la préparation de l'eau de l'abhiṣeka. De mémoire, sans svaras.",
+    "Taittirīya Brāhmaṇa 3.2.4 (agua praṇītā). Explica el sentido de traer el agua al sacrificio; en la puja probablemente al preparar el agua del abhiṣeka. De memoria, sin svaras."),
+w=W(("apaḥ praṇayati","நீரைக் கொண்டு வருகிறான்","er führt das Wasser herbei","he brings the water","il apporte l'eau","trae el agua"),
+    ("śraddhā","சிரத்தை","Vertrauen","faith","foi","fe"),
+    ("vajraḥ","வஜ்ரம்","Donnerkeil","thunderbolt","foudre","rayo"),
+    ("rakṣoghnīḥ","தீய சக்திகளை அழிப்பவை","das Böse vertreibend","driving away evil","chassant le mal","que alejan el mal"),
+    ("śāntāḥ","அமைதியானவை","beruhigend","calming","apaisantes","calmantes")))
+
+C[77] = dict(
+t=X("நீரே இவை அனைத்தும்; எல்லா உயிர்களும் நீரே. உயிர்மூச்சுகள் நீர்; விலங்குகள் நீர்; உணவு நீர்; அமிர்தம் நீர். பேரரசன் நீர், ஒளிரும் அரசன் நீர், தன்னரசன் நீர். சந்தஸ்கள் நீர், ஒளிகள் நீர், யஜுஸ்கள் நீர், சத்தியம் நீர். எல்லாத் தேவர்களும் நீர். பூர் புவஸ் ஸுவ: – நீர், ஓம்.",
+    "Wasser ist all dies; alle Wesen sind Wasser. Die Lebenshauche sind Wasser, die Tiere Wasser, die Nahrung Wasser, das Unsterbliche Wasser. Wasser ist Allherrscher, Wasser strahlender Herrscher, Wasser Selbstherrscher. Wasser sind die Versmasse, Wasser die Lichter, Wasser die Opfersprüche, Wasser die Wahrheit. Wasser sind alle Götter. Bhūr bhuvas suvaḥ – Wasser, Om.",
+    "Water is all this; all beings are water. The life-breaths are water, the animals water, food water, the immortal water. Water is the sovereign, water the radiant ruler, water the self-ruler. The metres are water, the lights water, the sacrificial formulas water, truth water. All the gods are water. Bhūr bhuvas suvaḥ – water, Om.",
+    "L'eau est tout cela ; tous les êtres sont eau. Les souffles vitaux sont eau, les animaux eau, la nourriture eau, l'immortel eau. L'eau est souverain, souverain resplendissant, souverain de soi. Les mètres sont eau, les lumières eau, les formules sacrificielles eau, la vérité eau. Tous les dieux sont eau. Bhūr bhuvas suvaḥ – eau, Om.",
+    "El agua es todo esto; todos los seres son agua. Los alientos vitales son agua, los animales agua, el alimento agua, lo inmortal agua. El agua es soberano, soberano resplandeciente, soberano de sí. Los metros son agua, las luces agua, las fórmulas sacrificiales agua, la verdad agua. Todos los dioses son agua. Bhūr bhuvas suvaḥ – agua, Om."),
+e=X("தைத்திரீய ஆரண்யகம் 10.22 (மஹாநாராயண உபநிஷத்). நீரே எல்லாவற்றின் சாரம் என்று போற்றுகிறது; பூஜையில் அபிஷேகத்துக்கு அல்லது சுத்த நீர் சமர்ப்பிக்கும்போது ஓதப்படுகிறது. வரைவு.",
+    "Taittirīya Āraṇyaka 10.22 (Mahānārāyaṇa Upaniṣad). Es preist das Wasser als Wesen von allem; in der Puja beim Abhiṣeka oder beim Darbringen reinen Wassers. Entwurf.",
+    "Taittirīya Āraṇyaka 10.22 (Mahānārāyaṇa Upaniṣad). It praises water as the essence of everything; in the puja at the abhiṣeka or when pure water is offered. Draft.",
+    "Taittirīya Āraṇyaka 10.22 (Mahānārāyaṇa Upaniṣad). Il loue l'eau comme l'essence de tout ; dans la puja, lors de l'abhiṣeka ou de l'offrande d'eau pure. Brouillon.",
+    "Taittirīya Āraṇyaka 10.22 (Mahānārāyaṇa Upaniṣad). Alaba el agua como esencia de todo; en la puja, en el abhiṣeka o al ofrecer agua pura. Borrador."),
+w=W(("āpaḥ","நீர்","Wasser","water","eau","agua"),
+    ("viśvā bhūtāni","எல்லா உயிர்கள்","alle Wesen","all beings","tous les êtres","todos los seres"),
+    ("prāṇāḥ","உயிர்மூச்சுகள்","Lebenshauche","life-breaths","souffles vitaux","alientos vitales"),
+    ("amṛtam","அமிர்தம்","das Unsterbliche","the immortal","l'immortel","lo inmortal"),
+    ("satyam","சத்தியம்","Wahrheit","truth","vérité","verdad")))
+
+C[78] = C[34]
+
+C[80] = dict(
+t=X("விஷ்ணு இந்த உலகைக் கடந்து சென்றான்; மூன்று முறை தன் அடியை வைத்தான். அவனுடைய புழுதி நிறைந்த அடியில் இவை அனைத்தும் அடங்கியுள்ளன.",
+    "Viṣṇu schritt durch diese Welt; dreifach setzte er seinen Fuss. In seinem staubigen Schritt ist das All gesammelt.",
+    "Viṣṇu strode through this world; three times he set down his foot. In his dusty footprint all is gathered.",
+    "Viṣṇu a parcouru ce monde ; trois fois il a posé son pied. Dans son pas poussiéreux, tout est rassemblé.",
+    "Viṣṇu recorrió este mundo; tres veces puso su pie. En su huella polvorienta todo está reunido."),
+e=X("ரிக் வேதம் 1.22.17. விஷ்ணுவின் மூன்று அடிகள் (திரிவிக்ரமன்). சிவபூஜையில் விஷ்ணுவும் வணங்கப்படுகிறார்; இது பூஜை இடத்தில் அல்லது ஆசனத்தில் ஓதப்படலாம்.",
+    "Ṛgveda 1.22.17. Die drei Schritte Viṣṇus (Trivikrama). Auch in der Śiva-Puja wird Viṣṇu geehrt; vermutlich beim Bereiten des Sitzes oder des Platzes.",
+    "Ṛgveda 1.22.17. Viṣṇu's three strides (Trivikrama). Viṣṇu is also honoured in the Śiva puja; probably when preparing the seat or the place.",
+    "Ṛgveda 1.22.17. Les trois pas de Viṣṇu (Trivikrama). Viṣṇu est aussi honoré dans la Śiva puja ; sans doute lors de la préparation du siège ou du lieu.",
+    "Ṛgveda 1.22.17. Los tres pasos de Viṣṇu (Trivikrama). También se honra a Viṣṇu en la Śiva puja; probablemente al preparar el asiento o el lugar."),
+w=W(("idam","இதை","dies","this","ceci","esto"),
+    ("vicakrame","கடந்து சென்றான்","schritt durch","strode through","a parcouru","recorrió"),
+    ("tredhā","மூன்று முறை","dreifach","three times","trois fois","tres veces"),
+    ("padam","அடி","Schritt","step","pas","paso"),
+    ("pāṃsure","புழுதியில்","im Staub","in the dust","dans la poussière","en el polvo")))
