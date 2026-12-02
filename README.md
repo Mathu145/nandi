@@ -20,6 +20,14 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
   - Puruṣa Sūktam, Taittirīya Āraṇyaka (Shanti, Mantras 1–18, Uttaranārāyaṇa 1–6, Shanti)
   - Nārāyaṇa Sūktam, Taittirīya Āraṇyaka 10.13 (Shanti, Mantras 1–14)
 
+## Geplant
+- Purāṇa (beginnend mit dem Śiva Purāṇa)
+- Tirumurai (Tevaram, Tiruvacakam …)
+- Tiruppugazh
+- Itihāsa: Rāmāyaṇam, Mahābhāratam
+- Bhagavad Gītā
+- Rezitationen (Audio) für alle Texte
+
 ## Aufbau
 | Datei | Zweck |
 |---|---|
