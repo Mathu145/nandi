@@ -55,3 +55,10 @@ add("shanti", "Pañca Śānti", "man",
       "Les cinq mantras de paix de la Taittirīya Upaniṣad et de l'Āraṇyaka, récités avant et après l'étude du Veda.",
       "Los cinco mantras de paz del Taittirīya Upaniṣad y del Āraṇyaka, recitados antes y después del estudio védico."),
     [["https://sanskritdocuments.org/doc_veda/shaantipaatha.html", SD]])
+
+add("ayushya", "Āyuṣya Sūktam", "man",
+    X("நீண்ட ஆயுளுக்கான சூக்தம்: சிவன், சூரியன், தேவி, எல்லாத் தேவர்களுக்கும் நெய் அர்ப்பணத்துடன்; பிறந்த நாளிலும் ஆயுஷ்ய ஹோமத்திலும் ஓதப்படுவது.",
+      "Der Hymnus um langes Leben, mit Ghee-Gaben an Śiva, die Sonne, die Göttin und alle Götter – gesprochen an Geburtstagen und beim Āyuṣya-Homa.",
+      "The hymn for long life, with ghee offerings to Śiva, the sun, the goddess and all gods – recited on birthdays and at the Āyuṣya homa.",
+      "L'hymne pour une longue vie, avec des offrandes de ghee à Śiva, au soleil, à la déesse et à tous les dieux – récité aux anniversaires et lors de l'Āyuṣya homa.",
+      "El himno por la larga vida, con ofrendas de ghee a Śiva, al sol, a la diosa y a todos los dioses, recitado en cumpleaños y en el Āyuṣya homa."), [])
