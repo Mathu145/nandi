@@ -590,7 +590,7 @@ C[54]["t"] = X("அவனுக்கு ஏழாவதாக அழைக்�
                "The one called seventh answered him; so he became “saptahūta”. " + C[54]["t"]["en"],
                "Celui appelé en septième lui répondit ; ainsi il devint « saptahūta ». " + C[54]["t"]["fr"],
                "El llamado en séptimo lugar le respondió; así se convirtió en «saptahūta». " + C[54]["t"]["es"])
-C[55] = _hota("ஆறு", "sechs", "six", "six", "seis", "ṣaḍ", 6)
+C[55] = _hota("ஆறு", "sechs", "six", "six", "seis", "ṣaḍḍ", 6)
 C[56] = _hota("ஐந்து", "fünf", "five", "cinq", "cinco", "pañca", 5)
 C[57] = _hota("நான்கு", "vier", "four", "quatre", "cuatro", "catur", 4)
 
@@ -644,3 +644,123 @@ w=W(("bṛhat sāma","பிருஹத் சாமம்","das Bṛhat-Sāman
     ("triṣṭubh","த்ரிஷ்டுப் சந்தஸ்","Triṣṭubh-Versmass","Triṣṭubh metre","mètre Triṣṭubh","metro Triṣṭubh"),
     ("pañcadaśena stomena","பதினைந்து பகுதித் துதியால்","mit dem fünfzehnteiligen Lob","with the fifteen-fold hymn","avec l'hymne à quinze parties","con el himno de quince partes"),
     ("rakṣa","காப்பாய்","schütze","guard","garde","guarda")))
+
+# ---- 61–70 ----
+import ps_content as _ps
+C[61] = dict(t=_ps.C["v14"]["t"], w=_ps.C["v14"]["w"],
+e=X("புருஷ சூக்தம், தைத்திரீய ஆரண்யகம் 3.12 (ரிக் வேதம் 10.90.13). பிரபஞ்ச புருஷனிடமிருந்து சந்திரன், சூரியன், இந்திரன், அக்னி, வாயு தோன்றினர். இந்தப் பூஜையில் மந்திரபுஷ்பப் பகுதியில் இது வருகிறது என்று தெரிகிறது.",
+    "Puruṣa Sūktam, Taittirīya Āraṇyaka 3.12 (Ṛgveda 10.90.13). Aus dem kosmischen Puruṣa gehen Mond, Sonne, Indra, Agni und Vāyu hervor. In dieser Puja steht es offenbar im Abschnitt des Mantrapuṣpa.",
+    "Puruṣa Sūktam, Taittirīya Āraṇyaka 3.12 (Ṛgveda 10.90.13). From the cosmic Puruṣa come moon, sun, Indra, Agni and Vāyu. In this puja it apparently belongs to the mantrapuṣpa section.",
+    "Puruṣa Sūktam, Taittirīya Āraṇyaka 3.12 (Ṛgveda 10.90.13). Du Puruṣa cosmique naissent la lune, le soleil, Indra, Agni et Vāyu. Dans cette puja, il semble appartenir à la partie du mantrapuṣpa.",
+    "Puruṣa Sūktam, Taittirīya Āraṇyaka 3.12 (Ṛgveda 10.90.13). Del Puruṣa cósmico nacen la luna, el sol, Indra, Agni y Vāyu. En esta puja parece pertenecer a la sección del mantrapuṣpa."))
+
+C[63] = dict(
+t=X("அரசர்க்கரசனும், எல்லாவற்றையும் வெல்பவனுமான வைஸ்ரவணனுக்கு நாங்கள் வணக்கம் செய்கிறோம். ஆசைகளின் தலைவனான அந்த வைஸ்ரவணன், ஆசைகொண்ட எனக்கு என் விருப்பங்களை அருளட்டும். வைஸ்ரவணனான குபேரனுக்கு, மகாராஜனுக்கு வணக்கம்.",
+    "Dem König der Könige, der mit Macht siegt, Vaiśravaṇa, bringen wir Verehrung dar. Er, der Herr der Wünsche, Vaiśravaṇa, gewähre mir, der ich wünsche, meine Wünsche. Kubera, dem Vaiśravaṇa, dem grossen König, Verehrung.",
+    "To the king of kings, who conquers with might, to Vaiśravaṇa we offer salutation. May he, the lord of wishes, Vaiśravaṇa, grant my wishes to me who desire. To Kubera Vaiśravaṇa, the great king, salutation.",
+    "Au roi des rois, qui vainc par la force, à Vaiśravaṇa nous rendons hommage. Que lui, le seigneur des désirs, Vaiśravaṇa, m'accorde mes désirs, à moi qui désire. À Kubera Vaiśravaṇa, le grand roi, salut.",
+    "Al rey de reyes, que vence con poder, a Vaiśravaṇa rendimos homenaje. Que él, señor de los deseos, Vaiśravaṇa, me conceda mis deseos a mí que deseo. A Kubera Vaiśravaṇa, el gran rey, saludo."),
+e=X("தைத்திரீய ஆரண்யகம் 1.31. செல்வத்தின் தேவனான குபேரனுக்கு வணக்கம்; பூஜையின் இறுதியில் மந்திரபுஷ்பத்தின் ஒரு பகுதியாக ஓதப்படுகிறது.",
+    "Taittirīya Āraṇyaka 1.31. Verehrung Kuberas, des Gottes des Reichtums; gegen Ende der Puja als Teil des Mantrapuṣpa rezitiert.",
+    "Taittirīya Āraṇyaka 1.31. A salutation to Kubera, god of wealth; recited near the end of the puja as part of the mantrapuṣpa.",
+    "Taittirīya Āraṇyaka 1.31. Hommage à Kubera, dieu de la richesse ; récité vers la fin de la puja dans le mantrapuṣpa.",
+    "Taittirīya Āraṇyaka 1.31. Saludo a Kubera, dios de la riqueza; se recita hacia el final de la puja como parte del mantrapuṣpa."),
+w=W(("rājādhirājāya","அரசர்க்கரசனுக்கு","dem König der Könige","to the king of kings","au roi des rois","al rey de reyes"),
+    ("prasahyasāhine","வலிமையால் வெல்பவனுக்கு","der mit Macht siegt","who conquers with might","qui vainc par la force","que vence con poder"),
+    ("vaiśravaṇāya","வைஸ்ரவணனுக்கு","Vaiśravaṇa","to Vaiśravaṇa","à Vaiśravaṇa","a Vaiśravaṇa"),
+    ("kāmeśvaraḥ","ஆசைகளின் தலைவன்","Herr der Wünsche","lord of wishes","seigneur des désirs","señor de los deseos"),
+    ("dadātu","அருளட்டும்","gewähre","may he grant","qu'il accorde","que conceda")))
+
+C[64] = dict(t=_ps.C["v18"]["t"], w=_ps.C["v18"]["w"],
+e=X("புருஷ சூக்தம், தைத்திரீய ஆரண்யகம் 3.12 (ரிக் வேதம் 10.90.16). மந்திரபுஷ்பத்தில் அடிக்கடி ஓதப்படும் மந்திரம்: தேவர்கள் யாகத்தால் யாகத்தை வழிபட்டனர்.",
+    "Puruṣa Sūktam, Taittirīya Āraṇyaka 3.12 (Ṛgveda 10.90.16). Ein häufiges Mantra im Mantrapuṣpa: Die Götter verehrten das Opfer durch das Opfer.",
+    "Puruṣa Sūktam, Taittirīya Āraṇyaka 3.12 (Ṛgveda 10.90.16). A frequent mantra in the mantrapuṣpa: the gods worshipped the sacrifice through the sacrifice.",
+    "Puruṣa Sūktam, Taittirīya Āraṇyaka 3.12 (Ṛgveda 10.90.16). Un mantra fréquent du mantrapuṣpa : les dieux ont honoré le sacrifice par le sacrifice.",
+    "Puruṣa Sūktam, Taittirīya Āraṇyaka 3.12 (Ṛgveda 10.90.16). Un mantra frecuente del mantrapuṣpa: los dioses honraron el sacrificio mediante el sacrificio."))
+
+C[65] = dict(
+t=X("மனிதர்களே, அறியாதவனுக்கு அறிவையும், வடிவமற்றதற்கு வடிவத்தையும் தந்து, விடியல்களுடன் நீ தோன்றினாய்.",
+    "Licht schaffend dem Lichtlosen, Gestalt dem Gestaltlosen, ihr Menschen, bist du mit den Morgenröten geboren worden.",
+    "Making light for the lightless, form for the formless, O mortals, you were born together with the dawns.",
+    "Faisant la lumière pour ce qui est sans lumière, la forme pour ce qui est sans forme, ô mortels, tu es né avec les aurores.",
+    "Dando luz a lo que no tiene luz, forma a lo que no tiene forma, oh mortales, naciste junto con las auroras."),
+e=X("ரிக் வேதம் 1.6.3; தைத்திரீய சம்ஹிதை 7.4.20. சூரியனின் உதயத்தைப் பற்றியது; பூஜையில் தீபம் காட்டும்போது அல்லது கொடி ஏற்றும்போது ஓதப்படலாம்.",
+    "Ṛgveda 1.6.3; Taittirīya Saṃhitā 7.4.20. Es spricht vom Aufgang des Lichts; in der Puja vermutlich beim Lichtopfer oder beim Hissen der Fahne.",
+    "Ṛgveda 1.6.3; Taittirīya Saṃhitā 7.4.20. It speaks of the rising of light; in the puja probably used with the light offering or when raising the flag.",
+    "Ṛgveda 1.6.3 ; Taittirīya Saṃhitā 7.4.20. Il parle du lever de la lumière ; dans la puja, sans doute lors de l'offrande de lumière ou du lever du drapeau.",
+    "Ṛgveda 1.6.3; Taittirīya Saṃhitā 7.4.20. Habla del surgir de la luz; en la puja probablemente con la ofrenda de luz o al izar la bandera."),
+w=W(("ketum","அறிவு, ஒளி","Licht, Erkenntnis","light, sign","lumière, signe","luz, señal"),
+    ("aketave","ஒளியற்றதற்கு","dem Lichtlosen","for the lightless","pour ce qui est sans lumière","para lo que no tiene luz"),
+    ("peśaḥ","வடிவம்","Gestalt","form","forme","forma"),
+    ("apeśase","வடிவமற்றதற்கு","dem Gestaltlosen","for the formless","pour ce qui est sans forme","para lo sin forma"),
+    ("uṣadbhiḥ","விடியல்களுடன்","mit den Morgenröten","with the dawns","avec les aurores","con las auroras")))
+
+C[66] = dict(
+t=X("வாயு தேவன் அவர்களை முதலில் விடுவிக்கட்டும்; பிரஜாபதி தன் படைப்புகளுடன் இணக்கமாக இருக்கட்டும். தேவர்களே, உலகத்தின் விதையை விடுவித்து, வழிபடுபவனுக்கு நல்ல வழியைத் தாருங்கள்.",
+    "Vāyu, der Gott, löse sie zuerst, Prajāpati im Einklang mit seinen Geschöpfen. Ihr Götter, die ihr den Samen der Welt freigebt, schenkt dem Opfernden einen guten Weg.",
+    "May the god Vāyu release them first, Prajāpati in harmony with his creatures. O gods, releasing the seed of the world, grant the worshipper a good path.",
+    "Que le dieu Vāyu les délivre en premier, Prajāpati en accord avec ses créatures. Ô dieux, libérant la semence du monde, donnez au sacrifiant un bon chemin.",
+    "Que el dios Vāyu los libere primero, Prajāpati en armonía con sus criaturas. Oh dioses, liberando la semilla del mundo, conceded al oferente un buen camino."),
+e=X("தைத்திரீய சம்ஹிதை 3.1.4. பசு பந்த யாகத்திலிருந்து வரும் மந்திரம்; ‘பசுபதி’ தொடர்புடையதால் சிவபூஜையில் சேர்க்கப்பட்டிருக்கலாம். வரைவு.",
+    "Taittirīya Saṃhitā 3.1.4. Ein Mantra aus dem Tieropfer-Ritual; wegen des Bezugs zu Paśupati, dem Herrn der Wesen, steht es vermutlich in der Śiva-Puja. Entwurf.",
+    "Taittirīya Saṃhitā 3.1.4. A mantra from the animal-offering rite; probably included in the Śiva puja because of its link to Paśupati, lord of beings. Draft.",
+    "Taittirīya Saṃhitā 3.1.4. Un mantra du rite de l'offrande animale ; sans doute repris dans la Śiva puja pour son lien avec Paśupati, seigneur des êtres. Brouillon.",
+    "Taittirīya Saṃhitā 3.1.4. Un mantra del rito de la ofrenda animal; probablemente incluido en la Śiva puja por su relación con Paśupati, señor de los seres. Borrador."),
+w=W(("vāyuḥ","வாயு","Vāyu, der Wind","Vāyu, the wind","Vāyu, le vent","Vāyu, el viento"),
+    ("pramumoktu","விடுவிக்கட்டும்","löse","may he release","qu'il délivre","que libere"),
+    ("prajāpatiḥ","பிரஜாபதி","Prajāpati","Prajāpati","Prajāpati","Prajāpati"),
+    ("bhuvanasya retaḥ","உலகத்தின் விதை","Same der Welt","seed of the world","semence du monde","semilla del mundo"),
+    ("gātum","வழி","Weg","path","chemin","camino")))
+
+C[67] = dict(
+t=X("அரசனாகவோ அரசுக்குத் தகுந்தவனாகவோ இருந்து சோம யாகம் செய்பவனின் அரசை சோமன் எடுத்துக்கொள்கிறான். இந்தக் காணிக்கைகள் ‘தேவசு’ (தேவர்களின் அபிஷேகம்) எனப்படும். தேவர்களின் அபிஷேகங்கள் இவ்வளவே. அவர்கள் அவனுக்கு இந்த அபிஷேகங்களை அளிக்கின்றனர்; அரசுக்காக அவனை மீண்டும் அபிஷேகம் செய்கின்றனர். தேவர்களால் அபிஷேகம் செய்யப்பட்ட அரசனாக அவன் ஆகிறான்.",
+    "Soma nimmt die Herrschaft dessen an sich, der als König oder Thronanwärter mit Soma opfert. Diese Gaben heissen „Devasū“ (Weihen der Götter). So viele Weihen haben die Götter. Diese Weihen gewähren sie ihm; sie weihen ihn erneut zur Herrschaft. Er wird ein von den Göttern geweihter König.",
+    "Soma takes to himself the rule of one who, being king or fit to be king, sacrifices with Soma. These offerings are called “Devasū” (consecrations of the gods). So many are the consecrations of the gods. They grant him these consecrations; they consecrate him again for rule. He becomes a king consecrated by the gods.",
+    "Soma prend pour lui le règne de celui qui, roi ou digne de l'être, sacrifie avec le Soma. Ces offrandes s'appellent « Devasū » (consécrations des dieux). Telles sont les consécrations des dieux. Ils les lui accordent ; ils le consacrent de nouveau pour le règne. Il devient un roi consacré par les dieux.",
+    "Soma toma para sí el reino de quien, siendo rey o digno de serlo, sacrifica con Soma. Estas ofrendas se llaman «Devasū» (consagraciones de los dioses). Tantas son las consagraciones de los dioses. Ellos se las conceden; lo consagran de nuevo para reinar. Se convierte en un rey consagrado por los dioses."),
+e=X("தைத்திரீய பிராமணம் 1.7.4 (ராஜசூயம்). ‘அபிஷேகம்’ – புனித நீராட்டல் – என்ற கருத்தால் சிவனின் அபிஷேகத்துடன் தொடர்புபடுத்தப்படுகிறது என்று தோன்றுகிறது. வரைவு.",
+    "Taittirīya Brāhmaṇa 1.7.4 (Königsweihe, Rājasūya). Über den Gedanken der Weihe, des heiligen Übergiessens, wird es wohl mit dem Abhiṣeka Śivas verbunden. Entwurf.",
+    "Taittirīya Brāhmaṇa 1.7.4 (royal consecration, rājasūya). Through the idea of consecration by sacred pouring it is probably linked with Śiva's abhiṣeka. Draft.",
+    "Taittirīya Brāhmaṇa 1.7.4 (consécration royale, rājasūya). Par l'idée de consécration par aspersion sacrée, il est sans doute lié à l'abhiṣeka de Śiva. Brouillon.",
+    "Taittirīya Brāhmaṇa 1.7.4 (consagración real, rājasūya). Por la idea de la consagración mediante el vertido sagrado, probablemente se vincula con el abhiṣeka de Śiva. Borrador."),
+w=W(("rājyam","அரசு","Herrschaft","rule","règne","reino"),
+    ("devasuvām","தேவர்களின் அபிஷேகங்கள்","Weihen der Götter","consecrations of the gods","consécrations des dieux","consagraciones de los dioses"),
+    ("savāḥ","அபிஷேகங்கள்","Weihen","consecrations","consécrations","consagraciones"),
+    ("suvante","அபிஷேகம் செய்கின்றனர்","sie weihen","they consecrate","ils consacrent","consagran"),
+    ("devasūḥ rājā","தேவர்களால் அபிஷேகம் செய்யப்பட்ட அரசன்","von Göttern geweihter König","god-consecrated king","roi consacré par les dieux","rey consagrado por los dioses")))
+
+C[68] = dict(
+t=X("பல பசுக்களும், பல குதிரைகளும், பல ஆடுகளும் செம்மறிகளும், பல நெல்லும் வாற்கோதுமையும், பல உளுந்தும் எள்ளும், பல பொன்னும், பல யானைகளும், பல பணியாளர்களும், செல்வமும் வளமும், பெருகும் செழிப்பும் உடையதாக (இந்தப் பூமி) அரசனுக்கு இருக்கட்டும்.",
+    "Reich an Rindern, reich an Pferden, reich an Ziegen und Schafen, reich an Reis und Gerste, reich an Bohnen und Sesam, reich an Gold, reich an Elefanten, reich an Dienern, voll Reichtum und Gedeihen, reich an wachsendem Wohlstand sei sie dem König.",
+    "Rich in cows, rich in horses, rich in goats and sheep, rich in rice and barley, rich in beans and sesame, rich in gold, rich in elephants, rich in helpers, full of wealth and prosperity, rich in growing abundance may it be for the king.",
+    "Riche en vaches, riche en chevaux, riche en chèvres et brebis, riche en riz et en orge, riche en haricots et en sésame, riche en or, riche en éléphants, riche en serviteurs, pleine de richesse et de prospérité, riche d'une abondance croissante, qu'elle soit au roi.",
+    "Rica en vacas, rica en caballos, rica en cabras y ovejas, rica en arroz y cebada, rica en frijoles y sésamo, rica en oro, rica en elefantes, rica en servidores, llena de riqueza y prosperidad, rica en abundancia creciente, que sea para el rey."),
+e=X("தைத்திரீய பிராமணம் 3.8 (அஸ்வமேதப் பகுதி). நாட்டின் செழிப்புக்கான வேண்டுதல்; பூஜையின் இறுதியில் ஆசீர்வாதமாக ஓதப்படலாம். வரைவு.",
+    "Taittirīya Brāhmaṇa 3.8 (Aśvamedha-Abschnitt). Eine Bitte um Wohlstand des Landes; gegen Ende der Puja vermutlich als Segen gesprochen. Entwurf.",
+    "Taittirīya Brāhmaṇa 3.8 (aśvamedha section). A prayer for the land's prosperity; probably spoken as a blessing near the end of the puja. Draft.",
+    "Taittirīya Brāhmaṇa 3.8 (section de l'aśvamedha). Une prière pour la prospérité du pays ; sans doute dite comme bénédiction vers la fin de la puja. Brouillon.",
+    "Taittirīya Brāhmaṇa 3.8 (sección del aśvamedha). Una plegaria por la prosperidad del país; probablemente dicha como bendición hacia el final de la puja. Borrador."),
+w=W(("bahugavai","பல பசுக்கள் உடையதற்கு","reich an Rindern","rich in cows","riche en vaches","rica en vacas"),
+    ("bahvaśvāyai","பல குதிரைகள் உடையதற்கு","reich an Pferden","rich in horses","riche en chevaux","rica en caballos"),
+    ("bahuvrīhiyavāyai","நெல்லும் வாற்கோதுமையும் நிறைந்ததற்கு","reich an Reis und Gerste","rich in rice and barley","riche en riz et orge","rica en arroz y cebada"),
+    ("puṣṭimatyai","வளம் உடையதற்கு","voll Gedeihen","full of prosperity","pleine de prospérité","llena de prosperidad"),
+    ("rājñe astu","அரசனுக்கு இருக்கட்டும்","sei dem König","may it be for the king","qu'elle soit au roi","que sea para el rey")))
+
+C[69] = C[29]
+
+C[70] = dict(
+t=X("சல்லடையால் மாவைத் தூய்மைப்படுத்துவது போல, அறிவாளிகள் மனதால் சொல்லைத் தூய்மைப்படுத்தி உருவாக்கினர். அங்கே நண்பர்கள் நட்பை அறிகின்றனர்; அவர்களுடைய சொல்லில் மங்களமான லட்சுமி வசிக்கிறாள்.",
+    "Wie man Mehl mit dem Sieb reinigt, so haben die Weisen mit dem Geist die Rede geschaffen. Da erkennen Freunde die Freundschaft; ihr glückverheissendes Zeichen wohnt in ihrer Rede.",
+    "As one cleans flour with a sieve, so the wise shaped speech with their mind. There friends recognise friendship; an auspicious mark dwells in their speech.",
+    "Comme on purifie la farine au tamis, les sages ont façonné la parole par l'esprit. Là, les amis reconnaissent l'amitié ; une marque propice habite leur parole.",
+    "Como se limpia la harina con el tamiz, los sabios dieron forma a la palabra con la mente. Allí los amigos reconocen la amistad; una señal propicia habita en su palabra."),
+e=X("ரிக் வேதம் 10.71.2 (ஞான சூக்தம்). தூய்மையான, சிந்தித்த சொல்லின் மேன்மையைச் சொல்கிறது; வேத ஓதலுக்கு முன் அல்லது பின் ஓதப்படலாம்.",
+    "Ṛgveda 10.71.2 (Jñāna-Sūkta). Es preist die geläuterte, durchdachte Rede; vermutlich vor oder nach der Veda-Rezitation gesprochen.",
+    "Ṛgveda 10.71.2 (Jñāna Sūkta). It praises purified, thoughtful speech; probably spoken before or after the Vedic recitation.",
+    "Ṛgveda 10.71.2 (Jñāna Sūkta). Il loue la parole purifiée et réfléchie ; sans doute dit avant ou après la récitation védique.",
+    "Ṛgveda 10.71.2 (Jñāna Sūkta). Alaba la palabra purificada y meditada; probablemente se dice antes o después de la recitación védica."),
+w=W(("saktum","மாவு","Mehl","flour","farine","harina"),
+    ("titaunā","சல்லடையால்","mit dem Sieb","with a sieve","au tamis","con el tamiz"),
+    ("dhīrāḥ","அறிவாளிகள்","die Weisen","the wise","les sages","los sabios"),
+    ("sakhyāni","நட்புகள்","Freundschaften","friendships","amitiés","amistades"),
+    ("lakṣmīḥ","மங்கள அடையாளம்","Glückszeichen","auspicious mark","marque propice","señal propicia")))
