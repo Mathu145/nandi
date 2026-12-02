@@ -122,6 +122,28 @@ for tx in TEXTS:
 for v in PNAMES["iast"].values():
     chars |= set("".join(v) if isinstance(v, list) else v)
 chars |= set("SaṃvatsaraAyanaṚtuMāsaPakṣaTithiVāraNakṣatra")
+
+# Saṅkalpam: Kontinent → Land → Staat
+import pycountry
+SUB = {}
+for _sd in pycountry.subdivisions:
+    if getattr(_sd, "parent_code", None): continue
+    SUB.setdefault(_sd.country_code, []).append(re.sub(r"\s*\[.*?\]", "", _sd.name).strip())
+SUB = {k: sorted(set(v)) for k, v in SUB.items()}
+SA = set("AR BO BR CL CO EC FK GF GY PE PY SR UY VE GS".split())
+OVR = {"MU":"af","RE":"af","SC":"af","KM":"af","YT":"af","MG":"af","MV":"as","IO":"as","IS":"eu","FO":"eu","PT":"eu","CV":"af","BM":"na","SH":"af"}
+REG = {"Europe":"eu","Asia":"as","Africa":"af","America":"na","Australia":"oc","Pacific":"oc","Indian":"as","Atlantic":"eu","Arctic":"eu"}
+CONT = {}
+for _z, (_a, _b, _cc) in ZONES.items():
+    if _cc in CONT or _z.startswith("Antarctica"): continue
+    CONT[_cc] = "sa" if _cc in SA else OVR.get(_cc) or REG[_z.split("/")[0]]
+CONT.pop("AQ", None)
+SKT = [["jambū-dvīpe","bhārata-varṣe","bhārata-khaṇḍe"],["krauñca-dvīpe","ramaṇaka-varṣe","aindra-khaṇḍe"],
+       ["śāka-dvīpe","ānanda-varṣe","ānanda-khaṇḍe"],["śālmala-dvīpe","śveta-varṣe","śveta-khaṇḍe"],
+       ["jambū-dvīpe","kimpuruṣa-varṣe","hari-khaṇḍe"]]
+SK = {s: [[x if s == "iast" else tr(x.replace("-", ""), s) for x in row] for row in SKT] for s in SCRIPTS}
+for row in SKT:
+    for x in row: chars |= set(x)
 serif_link = "https://fonts.googleapis.com/css2?family=Noto+Serif:ital@0;1&display=swap&text=" + urllib.parse.quote("".join(sorted(chars)), safe="")
 fav = "data:image/svg+xml," + urllib.parse.quote(open(os.path.join(HERE, "..", "favicon.svg"), encoding="utf-8").read())
 html = open(os.path.join(HERE, "..", "index.html"), encoding="utf-8").read()
@@ -130,6 +152,8 @@ html = (html.replace("__PANCHJS__", open(os.path.join(HERE, "panchanga.js"), enc
             .replace("__ZONES__", json.dumps(ZONES, separators=(",", ":")))
             .replace("__ZALIAS__", json.dumps(ALIAS, separators=(",", ":")))
             .replace("__FAVICON__", fav)
-            .replace("__SERIFLINK__", serif_link))
+            .replace("__SERIFLINK__", serif_link)
+            .replace("__SKDATA__", json.dumps({"sub": SUB, "cont": CONT, "sk": SK}, ensure_ascii=False, separators=(",", ":"))))
 open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(html)
 print("Pañcāṅgam:", len(ZONES), "Zeitzonen mit Koordinaten")
+print("Saṅkalpam:", len(CONT), "Länder,", sum(len(v) for v in SUB.values()), "Regionen")
