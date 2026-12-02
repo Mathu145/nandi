@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nandi – Ganapati Upanishad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&family=Noto+Serif+Tamil:wght@400&family=Noto+Serif+Telugu:wght@400&family=Noto+Serif+Kannada:wght@400&family=Noto+Serif+Malayalam:wght@400&family=Noto+Serif+Grantha&family=Noto+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* VOICE quiet, reverent, a native reading app rather than a web page
+   IDEA a scripture reader in the Apple Books / Notes mould: sidebar library, one passage at a time
+   PICTURE the stone Shiva Linga with tripundra, drawn flat, above the large title
+   COLOUR system dark: black ground, grey grouped surfaces, kumkum red as the single tint
+   TYPE system UI font (SF on Apple, Segoe on Windows, Roboto on Android); Noto Serif / Tiro per script for verses
+   LAYOUT sidebar + reader from 900px; below that a top bar, drawer and bottom toolbar */
+:root{color-scheme:dark;--bg:#000;--bg2:#1c1c1e;--bg3:#2c2c2e;--lab:#f5f5f7;--lab2:rgba(235,235,245,.62);--lab3:rgba(235,235,245,.32);--sep:rgba(84,84,88,.55);--tint:#e5383b;--tintbg:rgba(229,56,59,.16);--verse:#f2ebe7;--bar:rgba(22,22,24,.78);--sb:280px;
+--ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--uid:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--lab)}
+body{font:17px/1.47 var(--ui);-webkit-font-smoothing:antialiased;overflow-x:clip;letter-spacing:-.01em}
+button{font:inherit;color:inherit}
+a{color:var(--tint)}
+:focus-visible{outline:2px solid var(--tint);outline-offset:2px;border-radius:8px}
+.ib{width:44px;height:44px;border:0;background:none;display:grid;place-items:center;border-radius:22px;cursor:pointer;color:var(--tint);flex:none}
+.ib:hover{background:rgba(255,255,255,.06)}
+/* top bar */
+.top{position:sticky;top:0;z-index:20;height:calc(52px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) max(8px,env(safe-area-inset-right,0px)) 0 max(8px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:4px;background:var(--bar);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:.5px solid var(--sep)}
+.brand{display:flex;align-items:center;gap:8px;font:600 17px var(--uid);letter-spacing:-.02em;color:var(--lab);text-decoration:none;padding:0 6px}
+.top .sp{flex:1}
+.top .crumb{font-size:15px;color:var(--lab2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* shell */
+.shell{display:block}
+.side{position:fixed;z-index:40;top:0;bottom:0;left:0;width:min(86vw,var(--sb));background:var(--bg2);transform:translateX(-102%);transition:transform .28s cubic-bezier(.32,.72,0,1);overflow-y:auto;padding:calc(12px + env(safe-area-inset-top,0px)) 10px 24px max(10px,env(safe-area-inset-left,0px))}
+.side.open{transform:none}
+.scrim{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.on{opacity:1;pointer-events:auto}
+.side h2{font:700 28px/1.15 var(--uid);letter-spacing:-.02em;margin:6px 10px 14px}
+.grp{font:600 15px var(--ui);color:var(--lab2);display:flex;align-items:center;gap:6px;padding:10px 10px 6px;border:0;background:none;width:100%;cursor:pointer;text-align:left}
+.grp svg{transition:transform .2s}.grp[aria-expanded=false] svg{transform:rotate(-90deg)}
+.nav{list-style:none;margin:0;padding:0}
+.nav a{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 10px;border-radius:10px;color:var(--lab);text-decoration:none;font-size:17px}
+.nav a:hover{background:rgba(255,255,255,.05)}
+.nav a[aria-current=page]{background:var(--tintbg);color:#fff}
+.nav a .ico{color:var(--tint);flex:none}
+.toc{list-style:none;margin:2px 0 6px 0;padding:0 0 0 30px}
+.toc a{display:flex;align-items:center;min-height:36px;padding:0 10px;border-radius:8px;color:var(--lab2);text-decoration:none;font-size:15px}
+.toc a:hover{color:var(--lab)}
+.toc a[aria-current=true]{color:var(--tint);font-weight:600}
+.soon{font-size:13px;color:var(--lab3);padding:4px 10px 0}
+@media(min-width:900px){
+  .side{transform:none;transition:none;width:var(--sb);border-right:.5px solid var(--sep);padding-top:calc(64px + env(safe-area-inset-top,0px))}
+  .scrim,#menu{display:none}
+  .top{padding-left:calc(var(--sb) + 12px)}
+  .shell{margin-left:var(--sb)}
+  .brand.inbar{display:none}
+  .side .brand{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:16px}
+}
+@media(max-width:899px){.side .brand{display:none}}
+/* reader */
+.read{max-width:760px;margin:0 auto;padding:24px max(20px,env(safe-area-inset-right,0px)) 120px max(20px,env(safe-area-inset-left,0px))}
+.head{display:flex;align-items:center;gap:16px;margin-bottom:6px}
+.head svg{width:64px;height:56px;flex:none}
+.eyebrow{font-size:15px;color:var(--lab2);margin:0}
+h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:2px 0 0}
+.lede{color:var(--lab2);font-size:15px;margin:10px 0 0;max-width:60ch}
+.sec{font:600 13px var(--ui);color:var(--tint);margin:34px 0 10px;text-align:center}
+.verse{text-align:center;color:var(--verse);line-height:1.9}
+.lat{text-align:center;font-family:'Noto Serif',serif;font-style:italic;color:var(--lab2);line-height:1.7;margin-top:14px}
+.seg{white-space:nowrap;display:inline-block;margin:0 .32em}
+.seg.long{white-space:normal;display:inline}
+.sc-deva{font-family:'Tiro Devanagari Sanskrit',serif}.sc-taml{font-family:'Noto Serif Tamil','Tiro Devanagari Sanskrit',serif}.sc-telu{font-family:'Noto Serif Telugu','Tiro Devanagari Sanskrit',serif}.sc-knda{font-family:'Noto Serif Kannada','Tiro Devanagari Sanskrit',serif}.sc-mlym{font-family:'Noto Serif Malayalam','Tiro Devanagari Sanskrit',serif}.sc-gran{font-family:'Noto Serif Grantha','Tiro Devanagari Sanskrit',serif}.sc-iast{font-family:'Noto Serif',serif}
+.acts{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+.pill{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 14px;border-radius:18px;border:0;background:var(--bg3);color:var(--lab);font:500 15px var(--ui);cursor:pointer}
+.pill svg{color:var(--tint)}
+.pill:disabled{color:var(--lab3);cursor:default}.pill:disabled svg{color:var(--lab3)}
+.note{font-size:13px;color:var(--lab2);text-align:center;margin-top:8px;min-height:1em}
+.gh{font:600 13px var(--ui);color:var(--lab2);margin:30px 16px 7px}
+.group{background:var(--bg2);border-radius:12px;overflow:hidden}
+.cell{padding:13px 16px}
+.cell+.cell{border-top:.5px solid var(--sep)}
+.tr{font-size:17px;line-height:1.5;margin:0}
+.ex{margin:0;color:var(--lab);font-size:17px;line-height:1.55}
+.wd{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:0 16px;align-items:baseline}
+.wd dt{font:italic 400 16px 'Noto Serif',serif;color:var(--verse)}
+.wd dd{margin:0;color:var(--lab2);font-size:15px}
+.wd dt,.wd dd{padding:11px 0;border-top:.5px solid var(--sep)}
+.wd dt:first-of-type,.wd dd:first-of-type{border-top:0}
+.foot p{margin:0 0 8px;font-size:13px;color:var(--lab2)}
+.foot ul{margin:0;padding:0;list-style:none}
+.foot li a{display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center;padding:0 16px;color:var(--lab);text-decoration:none;font-size:15px;border-top:.5px solid var(--sep)}
+.foot li:first-child a{border-top:0}
+.foot li a span{color:var(--lab3)}
+/* bottom toolbar */
+.tb{position:fixed;z-index:15;left:0;right:0;bottom:0;padding:6px max(10px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px));background:var(--bar);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:.5px solid var(--sep)}
+@media(min-width:900px){.tb{left:var(--sb)}}
+.tbin{max-width:760px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px}
+.nb{display:flex;align-items:center;gap:4px;min-height:44px;padding:0 8px;border:0;background:none;color:var(--tint);font-size:17px;cursor:pointer;border-radius:10px;white-space:nowrap;overflow:hidden}
+.nb span{overflow:hidden;text-overflow:ellipsis}
+.nb.nx{justify-self:end}
+.nb:disabled{color:var(--lab3);cursor:default}
+.pos{font-size:13px;color:var(--lab2);font-variant-numeric:tabular-nums}
+@media(max-width:480px){.nb span{display:none}}
+/* sheet */
+.sheet{position:fixed;z-index:50;left:0;right:0;bottom:0;margin:0 auto;max-width:520px;background:var(--bg2);border-radius:14px 14px 0 0;padding:8px 16px calc(20px + env(safe-area-inset-bottom,0px));transform:translateY(105%);transition:transform .3s cubic-bezier(.32,.72,0,1);max-height:88vh;overflow-y:auto}
+.sheet.open{transform:none}
+@media(min-width:700px){.sheet{bottom:auto;top:64px;right:16px;left:auto;width:360px;border-radius:14px;transform:scale(.96);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;box-shadow:0 10px 40px rgba(0,0,0,.5)}.sheet.open{opacity:1;transform:none;pointer-events:auto}}
+.grab{width:36px;height:5px;border-radius:3px;background:var(--lab3);margin:0 auto 8px}
+@media(min-width:700px){.grab{display:none}}
+.shead{display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.shead h3{font:600 17px var(--ui);margin:0}
+.done{border:0;background:none;color:var(--tint);font-weight:600;font-size:17px;min-height:44px;padding:0 4px;cursor:pointer}
+.sg{font-size:13px;color:var(--lab2);margin:16px 4px 6px}
+.list{background:var(--bg3);border-radius:10px;overflow:hidden}
+.opt{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:44px;padding:0 14px;border:0;background:none;text-align:left;cursor:pointer;font-size:17px}
+.opt+.opt,.row+.row{border-top:.5px solid var(--sep)}
+.opt .ck{color:var(--tint);visibility:hidden}.opt[aria-checked=true] .ck{visibility:visible}
+.row{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 14px}
+.sw{position:relative;width:51px;height:31px;border-radius:16px;border:0;background:#39393d;cursor:pointer;transition:background .2s;flex:none}
+.sw::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;transition:transform .2s;box-shadow:0 2px 4px rgba(0,0,0,.3)}
+.sw[aria-checked=true]{background:#30d158}.sw[aria-checked=true]::after{transform:translateX(20px)}
+.step{display:flex;background:#39393d;border-radius:9px;overflow:hidden}
+.step button{width:46px;height:32px;border:0;background:none;cursor:pointer;font-size:15px}
+.step button+button{border-left:.5px solid var(--sep)}
+@media(prefers-reduced-motion:reduce){.side,.sheet,.scrim,.sw,.sw::after{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="ib" id="menu" aria-label="Menü" aria-controls="side" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand inbar" href="#shanti"><svg width="22" height="22" viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg>Nandi</a>
+  <span class="sp"></span>
+  <span class="crumb" id="crumb"></span>
+  <button class="ib" id="aa" aria-label="Darstellung" aria-controls="sheet" aria-expanded="false"><svg width="26" height="22" viewBox="0 0 28 22" fill="currentColor" aria-hidden="true"><text x="0" y="18" font-family="-apple-system,Segoe UI,Roboto,Arial" font-size="13" font-weight="600">A</text><text x="10" y="18" font-family="-apple-system,Segoe UI,Roboto,Arial" font-size="20" font-weight="600">A</text></svg></button>
+</header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="linga">
+  <path d="M47 76 V40 A23 23 0 0 1 93 40 V76 Z" fill="#45454d"/>
+  <path d="M47 76 V40 A23 23 0 0 1 58 20 A26 26 0 0 0 53 40 V76 Z" fill="#63636d"/>
+  <path d="M52 44 H88 M51 51 H89 M52 58 H88" stroke="#efe6dc" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="70" cy="51" r="4.5" fill="#e5383b"/>
+  <path d="M26 74 H114 Q120 74 120 80 V86 Q120 92 114 92 H26 Q20 92 20 86 V80 Q20 74 26 74 Z" fill="#55555e"/>
+  <path d="M118 78 L142 81 Q145 82 142 85 L118 88 Z" fill="#55555e"/>
+  <rect x="40" y="92" width="60" height="14" rx="3" fill="#3c3c44"/>
+  <rect x="30" y="106" width="80" height="10" rx="4" fill="#2f2f36"/>
+</g></defs></svg>
+<div class="scrim" id="scrim"></div>
+<aside class="side" id="side" aria-label="Bibliothek">
+  <a class="brand" href="#shanti"><svg width="24" height="24" viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg>Nandi</a>
+  <h2 id="libt">Bibliothek</h2>
+  <button class="grp" id="grpv" aria-expanded="true" aria-controls="navv"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>Veda</button>
+  <ul class="nav" id="navv">
+    <li><a href="#shanti" aria-current="page"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg>Gaṇapati Upaniṣad</a>
+      <ul class="toc" id="toc"></ul></li>
+  </ul>
+  <p class="soon" id="soon"></p>
+</aside>
+<div class="shell">
+<main class="read">
+  <div class="head">
+    <svg viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg>
+    <div><p class="eyebrow" id="eyebrow">Veda</p><h1>Gaṇapati Upaniṣad</h1></div>
+  </div>
+  <p class="lede" id="lede"></p>
+  <div id="main"></div>
+  <p class="gh" id="srch"></p>
+  <div class="group foot"><div class="cell" id="notes"></div><ul id="srcs"></ul></div>
+</main>
+</div>
+<nav class="tb" aria-label="Abschnitte"><div class="tbin">
+  <button class="nb" id="prev"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2L2 10l8 8"/></svg><span id="prevt"></span></button>
+  <span class="pos" id="pos"></span>
+  <button class="nb nx" id="next"><span id="nextt"></span><svg width="12" height="20" viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l8 8-8 8"/></svg></button>
+</div></nav>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sht">
+  <div class="grab"></div>
+  <div class="shead"><h3 id="sht">Darstellung</h3><button class="done" id="done">Fertig</button></div>
+  <p class="sg" id="sgs">Schrift</p><div class="list" id="lscr" role="radiogroup"></div>
+  <p class="sg" id="sgl">Sprache</p><div class="list" id="llng" role="radiogroup"></div>
+  <p class="sg" id="sgv">Anzeige</p>
+  <div class="list">
+    <div class="row"><span id="lsv">Svaras</span><button class="sw" id="tsv" role="switch" aria-checked="true" aria-labelledby="lsv"></button></div>
+    <div class="row"><span id="llat">Lautschrift</span><button class="sw" id="tlat" role="switch" aria-checked="true" aria-labelledby="llat"></button></div>
+    <div class="row"><span id="lsz">Textgrösse</span><div class="step"><button id="zm" aria-label="kleiner">A−</button><button id="zp" aria-label="grösser">A+</button></div></div>
+  </div>
+</div>
+<script>
+{
+const D=__DATA__;
+const SC=[["deva","देवनागरी","Devanagari"],["taml","தமிழ்","Tamil"],["telu","తెలుగు","Telugu"],["knda","ಕನ್ನಡ","Kannada"],["mlym","മലയാളം","Malayalam"],["gran","𑌗𑍍𑌰𑌨𑍍𑌥","Grantha"],["iast","IAST","Latin"]];
+const LG=[["de","Deutsch"],["en","English"],["fr","Français"],["es","Español"]];
+const UI={
+de:{lib:"Bibliothek",soon:"Weitere Texte folgen.",disp:"Darstellung",done:"Fertig",scr:"Schrift",lng:"Sprache",show:"Anzeige",sv:"Svaras",lat:"Lautschrift",size:"Textgrösse",menu:"Menü",tr:"Übersetzung",ex:"Erklärung",wd:"Wort für Wort",sec:"Abschnitt {n}",shanti:"Shanti-Mantra",end:"Schlussgebet",ph:"Phalaśruti",of:"von",read:"Vorlesen",stop:"Stopp",rec:"Rezitation",recSoon:"Rezitation: Aufnahme folgt",noVoice:"Keine Vorlese-Stimme für diese Sprache auf diesem Gerät.",src:"Quellen",lede:"Eine kurze Upanishad, die Ganapati als Brahman verehrt. Mit Svaras im Taittirīya-Stil des Krishna Yajur Veda.",
+n:["Die Ganapati Upanishad (Atharvaśīrṣa) wird dem Atharva Veda zugeordnet; hier steht sie mit den Svaras der Taittirīya-Tradition.","Übersetzungen und Erklärungen sind ein Entwurf und noch nicht von Gelehrten geprüft.","Text: sanskritdocuments.org, nur als Vorschau. Andere Schriften: Aksharamukha."]},
+en:{lib:"Library",soon:"More texts coming.",disp:"Display",done:"Done",scr:"Script",lng:"Language",show:"Show",sv:"Svaras",lat:"Transliteration",size:"Text size",menu:"Menu",tr:"Translation",ex:"Explanation",wd:"Word by word",sec:"Section {n}",shanti:"Shanti mantra",end:"Closing prayer",ph:"Phalaśruti",of:"of",read:"Read aloud",stop:"Stop",rec:"Recitation",recSoon:"Recitation: recording coming",noVoice:"No read-aloud voice for this language on this device.",src:"Sources",lede:"A short Upanishad that honours Ganapati as Brahman. With svaras in the Taittirīya style of the Krishna Yajur Veda.",
+n:["The Ganapati Upanishad (Atharvaśīrṣa) is assigned to the Atharva Veda; it is shown here with the svaras of the Taittirīya tradition.","Translations and explanations are a draft, not yet reviewed by scholars.","Text: sanskritdocuments.org, preview only. Other scripts: Aksharamukha."]},
+fr:{lib:"Bibliothèque",soon:"D'autres textes suivront.",disp:"Affichage",done:"OK",scr:"Écriture",lng:"Langue",show:"Afficher",sv:"Svaras",lat:"Translittération",size:"Taille du texte",menu:"Menu",tr:"Traduction",ex:"Explication",wd:"Mot à mot",sec:"Section {n}",shanti:"Mantra Shanti",end:"Prière finale",ph:"Phalaśruti",of:"sur",read:"Lire",stop:"Arrêter",rec:"Récitation",recSoon:"Récitation : enregistrement à venir",noVoice:"Aucune voix de lecture pour cette langue sur cet appareil.",src:"Sources",lede:"Une courte Upanishad qui honore Ganapati comme Brahman. Avec svaras dans le style Taittirīya du Krishna Yajur Veda.",
+n:["La Ganapati Upanishad (Atharvaśīrṣa) est rattachée à l'Atharva Veda ; elle est présentée ici avec les svaras de la tradition Taittirīya.","Traductions et explications : brouillon, pas encore vérifié par des érudits.","Texte : sanskritdocuments.org, aperçu uniquement. Autres écritures : Aksharamukha."]},
+es:{lib:"Biblioteca",soon:"Pronto habrá más textos.",disp:"Visualización",done:"OK",scr:"Escritura",lng:"Idioma",show:"Mostrar",sv:"Svaras",lat:"Transliteración",size:"Tamaño del texto",menu:"Menú",tr:"Traducción",ex:"Explicación",wd:"Palabra por palabra",sec:"Sección {n}",shanti:"Mantra Shanti",end:"Oración final",ph:"Phalaśruti",of:"de",read:"Leer",stop:"Detener",rec:"Recitación",recSoon:"Recitación: grabación próximamente",noVoice:"No hay voz de lectura para este idioma en este dispositivo.",src:"Fuentes",lede:"Un breve Upanishad que honra a Ganapati como Brahman. Con svaras al estilo Taittirīya del Krishna Yajur Veda.",
+n:["El Ganapati Upanishad (Atharvaśīrṣa) se atribuye al Atharva Veda; aquí aparece con los svaras de la tradición Taittirīya.","Traducciones y explicaciones: borrador, aún no revisado por eruditos.","Texto: sanskritdocuments.org, solo vista previa. Otras escrituras: Aksharamukha."]}};
+const SRC=[["https://sanskritdocuments.org/doc_veda/ganapatiaccent.html","sanskritdocuments.org · sasvara"],["https://sanskritdocuments.org/doc_upanishhat/ganapati.html","sanskritdocuments.org"],["https://ambuda.org/proofing/gnnptythrvshiirss/","Sukthankar 1981 · ambuda.org"],["https://en.wikipedia.org/wiki/Ganapati_Atharva%C5%9B%C4%ABr%E1%B9%A3a","Wikipedia"],["https://github.com/virtualvinodh/aksharamukha","Aksharamukha"]];
+const AUDIO={}; /* Aufnahmen: AUDIO.v1="audio/v1.mp3" */
+const SV=/[॒̱॑᳚᳴̍̎]/g;
+const BCP={de:"de-DE",en:"en-GB",fr:"fr-FR",es:"es-ES"};
+const st={s:"taml",l:"de",sv:true,lat:true,z:1};
+try{Object.assign(st,JSON.parse(localStorage.getItem("nandi-gu")||"{}"))}catch(e){}
+const $=id=>document.getElementById(id);
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=(n,s)=>String(n).split("").map(d=>D.nums[s][+d]).join("");
+const U=D.units;
+const idx=()=>{const i=U.findIndex(u=>u.id===location.hash.slice(1));return i<0?0:i};
+const sv=x=>st.sv?x:x.replace(SV,"");
+const lab=(x,u)=>typeof x.n==="number"?u.sec.replace("{n}",x.n):x.n==="E"?u.end:u.shanti;
+const short=(x,u)=>typeof x.n==="number"?(x.n>10?u.ph+" ":"")+u.sec.replace("{n}",x.n):x.n==="E"?u.end:u.shanti;
+const synth=window.speechSynthesis;let speaking=false,audioEl=null;
+const pickVoice=l=>{try{const vs=synth.getVoices();return vs.find(v=>v.lang===BCP[l])||vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(l))}catch(e){return null}};
+const PLAY='<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>',STOP='<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',SPK='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+function stopAll(){try{synth&&synth.cancel()}catch(e){}speaking=false;if(audioEl){audioEl.pause();audioEl=null}}
+function sayBtn(){const u=UI[st.l],b=$("say");if(!b)return;const ok=!!(synth&&pickVoice(st.l));b.disabled=!ok;b.innerHTML=(speaking?STOP:SPK)+esc(speaking?u.stop:u.read);$("vnote").textContent=ok?"":u.noVoice}
+function speak(){const v=U[idx()],L=st.l;if(speaking){stopAll();sayBtn();return}stopAll();
+  const ut=new SpeechSynthesisUtterance(v.t[L]+" \n "+v.e[L]);ut.lang=BCP[L];const vo=pickVoice(L);if(vo)ut.voice=vo;ut.rate=.95;
+  ut.onend=ut.onerror=()=>{speaking=false;sayBtn()};speaking=true;try{synth.speak(ut)}catch(e){speaking=false}sayBtn()}
+function recite(){const v=U[idx()],b=$("recb"),u=UI[st.l];if(!AUDIO[v.id])return;
+  if(audioEl){stopAll();b.innerHTML=PLAY+esc(u.rec);return}stopAll();audioEl=new Audio(AUDIO[v.id]);audioEl.play().catch(()=>{});
+  audioEl.onended=()=>{audioEl=null;b.innerHTML=PLAY+esc(u.rec)};b.innerHTML=STOP+esc(u.stop)}
+function fitBox(el,max,min){if(!el)return;el.style.fontSize=max+"px";const segs=[...el.querySelectorAll(".seg")];segs.forEach(x=>x.classList.remove("long"));const W=el.clientWidth;let m=0;segs.forEach(x=>{m=Math.max(m,x.offsetWidth)});let sz=max;if(m>W)sz=Math.max(min,Math.floor(max*W/m*.97*10)/10);sz=Math.round(sz*st.z*10)/10;el.style.fontSize=sz+"px";segs.forEach(x=>{if(x.offsetWidth>W)x.classList.add("long")})}
+function fit(){const n=innerWidth<500;fitBox(document.querySelector(".verse"),n?22:27,n?13:16);fitBox(document.querySelector(".lat"),n?15:17,12)}
+function chrome(){
+  const u=UI[st.l];document.documentElement.lang=st.l;
+  $("libt").textContent=u.lib;$("soon").textContent=u.soon;$("lede").textContent=u.lede;$("srch").textContent=u.src;
+  $("sht").textContent=u.disp;$("done").textContent=u.done;$("sgs").textContent=u.scr;$("sgl").textContent=u.lng;$("sgv").textContent=u.show;$("lsv").textContent=u.sv;$("llat").textContent=u.lat;$("lsz").textContent=u.size;
+  $("menu").setAttribute("aria-label",u.menu);$("aa").setAttribute("aria-label",u.disp);
+  const CK='<svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg>';
+  $("lscr").innerHTML=SC.map(([k,n,e])=>`<button class="opt" role="radio" data-s="${k}" aria-checked="${st.s===k}"><span><span class="sc-${k}">${n}</span> <span style="color:var(--lab2);font-size:15px;margin-left:6px">${e}</span></span>${CK}</button>`).join("");
+  $("llng").innerHTML=LG.map(([k,n])=>`<button class="opt" role="radio" data-l="${k}" aria-checked="${st.l===k}"><span>${n}</span>${CK}</button>`).join("");
+  $("tsv").setAttribute("aria-checked",st.sv);$("tlat").setAttribute("aria-checked",st.lat);
+  $("notes").innerHTML=u.n.map(x=>`<p>${esc(x)}</p>`).join("");
+  $("srcs").innerHTML=SRC.map(([h,t])=>`<li><a href="${h}" target="_blank" rel="noopener">${esc(t)}<span>↗</span></a></li>`).join("");
+}
+function render(){
+  const u=UI[st.l],i=idx(),v=U[i],s=st.s,L=st.l;
+  $("crumb").textContent=short(v,u);
+  const last=v.l[s].length-1,isN=typeof v.n==="number";
+  const lines=v.l[s].map((x,j)=>`<span class="seg">${esc(sv(x))}&nbsp;${v.term[j]}${j===last&&isN?"&nbsp;"+num(v.n,s)+"&nbsp;॥":""}</span>`).join(" ");
+  const lat=st.lat&&s!=="iast"?`<div class="lat">${v.l.iast.map((x,j)=>`<span class="seg">${esc(sv(x))}&nbsp;${v.term[j]==="॥"?"||":"|"}${j===last&&isN?"&nbsp;"+v.n+"&nbsp;||":""}</span>`).join(" ")}</div>`:"";
+  $("main").innerHTML=`<p class="sec">${esc((isN&&v.n>10?u.ph+" · ":"")+lab(v,u))}</p>
+   <div class="verse sc-${s}" lang="sa">${lines}</div>${lat}
+   <div class="acts"><button class="pill" id="recb" ${AUDIO[v.id]?"":"disabled"}>${PLAY}${esc(AUDIO[v.id]?u.rec:u.recSoon)}</button><button class="pill" id="say"></button></div>
+   <p class="note" id="vnote"></p>
+   <p class="gh">${esc(u.tr)}</p><div class="group"><div class="cell"><p class="tr">${esc(v.t[L])}</p></div></div>
+   <p class="gh">${esc(u.ex)}</p><div class="group"><div class="cell"><p class="ex">${esc(v.e[L])}</p></div></div>
+   <p class="gh">${esc(u.wd)}</p><div class="group"><dl class="cell wd">${v.w.map(([w,m])=>`<dt>${esc(w)}</dt><dd>${esc(m[L])}</dd>`).join("")}</dl></div>`;
+  sayBtn();fit();
+  $("toc").innerHTML=U.map((x,j)=>`<li><a href="#${x.id}" ${j===i?'aria-current="true"':""}>${esc(short(x,u))}</a></li>`).join("");
+  const p=U[i-1],n=U[i+1];
+  $("prev").disabled=!p;$("next").disabled=!n;$("prevt").textContent=p?short(p,u):"";$("nextt").textContent=n?short(n,u):"";
+  $("prev").setAttribute("aria-label",p?short(p,u):"");$("next").setAttribute("aria-label",n?short(n,u):"");
+  $("pos").textContent=`${i+1} ${u.of} ${U.length}`;
+}
+function save(){try{localStorage.setItem("nandi-gu",JSON.stringify(st))}catch(e){}}
+function go(j){if(j<0||j>=U.length)return;location.hash=U[j].id}
+function side(o){$("side").classList.toggle("open",o);$("scrim").classList.toggle("on",o||$("sheet").classList.contains("open"));$("menu").setAttribute("aria-expanded",o)}
+function sheet(o){$("sheet").classList.toggle("open",o);$("scrim").classList.toggle("on",o||$("side").classList.contains("open"));$("aa").setAttribute("aria-expanded",o);if(o)$("done").focus()}
+$("menu").addEventListener("click",()=>side(!$("side").classList.contains("open")));
+$("aa").addEventListener("click",()=>sheet(!$("sheet").classList.contains("open")));
+$("done").addEventListener("click",()=>{sheet(false);$("aa").focus()});
+$("scrim").addEventListener("click",()=>{side(false);sheet(false)});
+$("side").addEventListener("click",e=>{if(e.target.closest("a"))side(false)});
+$("grpv").addEventListener("click",e=>{const b=e.currentTarget,o=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",o);$("navv").hidden=!o});
+$("lscr").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;st.s=b.dataset.s;save();chrome();render()});
+$("llng").addEventListener("click",e=>{const b=e.target.closest("[data-l]");if(!b)return;stopAll();st.l=b.dataset.l;save();chrome();render()});
+$("tsv").addEventListener("click",()=>{st.sv=!st.sv;save();chrome();render()});
+$("tlat").addEventListener("click",()=>{st.lat=!st.lat;save();chrome();render()});
+$("zm").addEventListener("click",()=>{st.z=Math.max(.8,Math.round((st.z-.1)*10)/10);save();fit()});
+$("zp").addEventListener("click",()=>{st.z=Math.min(1.8,Math.round((st.z+.1)*10)/10);save();fit()});
+$("prev").addEventListener("click",()=>go(idx()-1));
+$("next").addEventListener("click",()=>go(idx()+1));
+document.addEventListener("click",e=>{if(e.target.closest("#say"))speak();else if(e.target.closest("#recb"))recite()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){side(false);sheet(false);return}if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||$("sheet").classList.contains("open"))return;if(e.key==="ArrowRight")go(idx()+1);if(e.key==="ArrowLeft")go(idx()-1)});
+window.addEventListener("hashchange",()=>{stopAll();render();window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
+try{synth&&synth.addEventListener("voiceschanged",sayBtn)}catch(e){}
+const ro=new ResizeObserver(()=>fit());ro.observe($("main"));
+try{document.fonts.ready.then(fit)}catch(e){}
+chrome();render();
+}
+</script>
+</body>
+</html>
