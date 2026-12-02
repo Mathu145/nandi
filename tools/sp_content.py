@@ -1090,3 +1090,123 @@ w=W(("vidvān","அறிந்தவன்","der Kundige","the knowing one","qu
     ("ava yāsisīṣṭhāḥ","நீக்குவாயாக","wende ab","turn away","détourne","aparta"),
     ("dveṣāṃsi","பகைமைகள்","Feindschaften","hostilities","hostilités","hostilidades"),
     ("pra mumugdhi","விடுவி","befreie","free","libère","libera")))
+
+# ---- 101–110 ----
+C[103] = dict(
+t=X("மந்திரத்தால் வணங்கி அதையே உன்னிடம் வேண்டுகிறேன்; வழிபடுபவன் காணிக்கைகளால் அதையே வேண்டுகிறான். வருணா, பரந்த புகழுடையவனே, கோபமின்றி இங்கே எங்களைக் கவனி; எங்கள் ஆயுளைப் பறிக்காதே.",
+    "Darum bitte ich dich, mit heiligem Wort dich preisend; darum bittet der Opfernde mit seinen Gaben. Ohne Zorn achte hier auf uns, Varuṇa, Weitgerühmter; raube uns nicht das Leben.",
+    "This I ask of you, praising you with sacred word; this the worshipper asks with his offerings. Without anger take heed of us here, Varuṇa, far-famed one; do not take away our life.",
+    "Voilà ce que je te demande en te louant par la parole sacrée ; voilà ce que demande le fidèle par ses offrandes. Sans colère, prête-nous attention ici, Varuṇa, toi au vaste renom ; ne nous ôte pas la vie.",
+    "Esto te pido, alabándote con la palabra sagrada; esto pide el devoto con sus ofrendas. Sin ira, atiéndenos aquí, Varuṇa, de vasta fama; no nos quites la vida."),
+e=X("ரிக் வேதம் 1.24.11; தைத்திரீய சம்ஹிதை 2.1.11. மந்திரம் 35-இன் இரண்டாம் பகுதி; வருணனிடம் நீண்ட ஆயுள் வேண்டுவது. கலசத்து நீருடன் தொடர்புடையதாகக் கருதப்படுகிறது.",
+    "Ṛgveda 1.24.11; Taittirīya Saṃhitā 2.1.11. Der zweite Teil von Mantra 35; Bitte an Varuṇa um langes Leben. Wohl mit dem Wasser des Kalaśa verbunden.",
+    "Ṛgveda 1.24.11; Taittirīya Saṃhitā 2.1.11. The second half of mantra 35; asking Varuṇa for long life. Probably linked with the kalaśa water.",
+    "Ṛgveda 1.24.11 ; Taittirīya Saṃhitā 2.1.11. La seconde moitié du mantra 35 ; on demande à Varuṇa une longue vie. Sans doute lié à l'eau du kalaśa.",
+    "Ṛgveda 1.24.11; Taittirīya Saṃhitā 2.1.11. La segunda mitad del mantra 35; se pide a Varuṇa larga vida. Probablemente ligado al agua del kalaśa."),
+w=W(("tat tvā yāmi","அதை உன்னிடம் வேண்டுகிறேன்","darum bitte ich dich","this I ask of you","je te demande cela","esto te pido"),
+    ("brahmaṇā vandamānaḥ","மந்திரத்தால் வணங்கி","mit heiligem Wort preisend","praising with sacred word","louant par la parole sacrée","alabando con la palabra sagrada"),
+    ("havirbhiḥ","காணிக்கைகளால்","mit Gaben","with offerings","par des offrandes","con ofrendas"),
+    ("uruśaṃsa","பரந்த புகழுடையவனே","Weitgerühmter","far-famed","au vaste renom","de vasta fama"),
+    ("āyuḥ","ஆயுள்","Leben","life","vie","vida")))
+
+C[104] = dict(
+t=X("வாயுவே, நூறு, ஆயிரம் குதிரைகளுடன் எங்கள் யாகத்துக்கு வா. இந்தக் காணிக்கையில் மகிழ்வாயாக. (தேவர்களே) நீங்கள் எப்போதும் நலன்களால் எங்களைக் காப்பீர்களாக.",
+    "Mit hundert, mit tausend Gespannen komm, Vāyu, zu unserem Opfer. Erfreue dich an dieser Gabe. Ihr Götter, schützt uns allezeit mit Segen.",
+    "With hundreds, with thousands of teams come, Vāyu, to our sacrifice. Delight in this offering. You gods, protect us always with blessings.",
+    "Avec des centaines, des milliers d'attelages, viens, Vāyu, à notre sacrifice. Réjouis-toi de cette offrande. Vous, dieux, protégez-nous toujours de vos bénédictions.",
+    "Con cientos, con miles de tiros, ven, Vāyu, a nuestro sacrificio. Deléitate en esta ofrenda. Vosotros, dioses, protegednos siempre con bendiciones."),
+e=X("ரிக் வேதம் 7.92.5. காற்றின் தேவனான வாயுவை அழைப்பது; பூஜையில் வடமேற்குத் திசைக் காவலர் வாயுவை வணங்கும்போது ஓதப்படலாம்.",
+    "Ṛgveda 7.92.5. Anrufung Vāyus, des Windgottes; in der Puja vermutlich bei der Verehrung des Hüters des Nordwestens (Vāyu).",
+    "Ṛgveda 7.92.5. An invocation of Vāyu, god of wind; in the puja probably when honouring the guardian of the north-west (Vāyu).",
+    "Ṛgveda 7.92.5. Invocation de Vāyu, dieu du vent ; dans la puja, sans doute lors de l'hommage au gardien du nord-ouest (Vāyu).",
+    "Ṛgveda 7.92.5. Invocación de Vāyu, dios del viento; en la puja probablemente al honrar al guardián del noroeste (Vāyu)."),
+w=W(("niyudbhiḥ","குதிரைக் கூட்டங்களுடன்","mit Gespannen","with teams","avec des attelages","con tiros"),
+    ("śatinībhiḥ sahasriṇībhiḥ","நூறு ஆயிரமாக","hundert- und tausendfach","by hundreds and thousands","par centaines et milliers","por cientos y miles"),
+    ("vāyo","வாயுவே","o Vāyu","O Vāyu","ô Vāyu","oh Vāyu"),
+    ("mādayasva","மகிழ்வாயாக","erfreue dich","delight","réjouis-toi","deléitate"),
+    ("svastibhiḥ","நலன்களால்","mit Segen","with blessings","de bénédictions","con bendiciones")))
+
+C[105] = dict(
+t=X("சோமா, உன் விரதத்தில் உள்ள நாங்கள், உடலில் மனதை நிலைநிறுத்தி, சந்ததி உடையவர்களாக (நலனை) அடைவோமாக.",
+    "Soma, in deinem Gelübde stehend, den Geist in unseren Leibern tragend, mögen wir, reich an Nachkommen, das Gute erlangen.",
+    "Soma, standing in your vow, bearing the mind in our bodies, may we, rich in offspring, attain the good.",
+    "Soma, demeurant dans ton vœu, portant l'esprit en nos corps, puissions-nous, riches de descendance, obtenir le bien.",
+    "Soma, permaneciendo en tu voto, llevando la mente en nuestros cuerpos, que, ricos en descendencia, alcancemos el bien."),
+e=X("ரிக் வேதம் 10.57.6; தைத்திரீய சம்ஹிதை. சோமனின் (சந்திரனின்) விரதத்தில் இருப்பது; சிவனின் முடியில் உள்ள சந்திரனுடன் தொடர்புபடுத்தலாம். பூஜையில் சரியான இடம் தெளிவாக இல்லை.",
+    "Ṛgveda 10.57.6; Taittirīya Saṃhitā. Im Gelübde Somas (des Mondes) stehen; man kann an den Mond auf Śivas Haupt denken. Der genaue Platz in der Puja ist nicht eindeutig.",
+    "Ṛgveda 10.57.6; Taittirīya Saṃhitā. Standing in Soma's (the moon's) vow; one may think of the moon on Śiva's head. Its exact place in the puja is not clear.",
+    "Ṛgveda 10.57.6 ; Taittirīya Saṃhitā. Demeurer dans le vœu de Soma (la lune) ; on peut penser à la lune sur la tête de Śiva. Sa place exacte dans la puja n'est pas claire.",
+    "Ṛgveda 10.57.6; Taittirīya Saṃhitā. Permanecer en el voto de Soma (la luna); se puede pensar en la luna sobre la cabeza de Śiva. Su lugar exacto en la puja no está claro."),
+w=W(("vayam","நாங்கள்","wir","we","nous","nosotros"),
+    ("vrate tava","உன் விரதத்தில்","in deinem Gelübde","in your vow","dans ton vœu","en tu voto"),
+    ("manaḥ","மனம்","Geist","mind","esprit","mente"),
+    ("tanūṣu","உடல்களில்","in den Leibern","in our bodies","en nos corps","en los cuerpos"),
+    ("prajāvantaḥ","சந்ததி உடையவர்கள்","reich an Nachkommen","rich in offspring","riches de descendance","ricos en descendencia")))
+
+C[106] = dict(
+t=X("அசைவனவற்றுக்கும் அசையாதவற்றுக்கும் தலைவனும், அறிவைத் தூண்டுபவனுமான ஈசானனை எங்கள் பாதுகாப்புக்காக அழைக்கிறோம். பூஷன் எங்கள் செல்வத்தை வளர்ப்பவனாகவும், தடையில்லாத காவலனாகவும், நலம் தருபவனாகவும் இருக்கட்டும்.",
+    "Den Herrscher (Īśāna) über das Bewegte und Unbewegte, der die Gedanken belebt, rufen wir zum Schutz. Pūṣan sei uns zur Mehrung des Gutes ein Hüter, ein Wächter, unverletzlich, zum Heil.",
+    "The ruler (Īśāna) of the moving and the unmoving, who quickens thought, we call for protection. May Pūṣan be for the increase of our wealth a guardian, a protector, unharmed, for well-being.",
+    "Le souverain (Īśāna) de ce qui bouge et de ce qui ne bouge pas, qui anime la pensée, nous l'appelons pour notre protection. Que Pūṣan soit, pour l'accroissement de nos biens, un gardien, un protecteur, invulnérable, pour notre bien.",
+    "Al soberano (Īśāna) de lo que se mueve y de lo inmóvil, que aviva el pensamiento, lo llamamos para protección. Que Pūṣan sea, para el aumento de nuestros bienes, un guardián, un protector, inviolable, para bienestar."),
+e=X("ரிக் வேதம் 1.89.5 (ஸ்வஸ்தி சூக்தம்). ‘ஈசானன்’ – சிவனின் பெயரும் கூட. பூஜையின் தொடக்கம் அல்லது இறுதியில் நலனுக்காக ஓதப்படுகிறது.",
+    "Ṛgveda 1.89.5 (aus dem Svasti-Sūkta). „Īśāna“ ist auch ein Name Śivas. Zu Beginn oder Ende der Puja als Segensbitte rezitiert.",
+    "Ṛgveda 1.89.5 (from the Svasti Sūkta). “Īśāna” is also a name of Śiva. Recited at the start or end of the puja as a prayer for blessing.",
+    "Ṛgveda 1.89.5 (du Svasti Sūkta). « Īśāna » est aussi un nom de Śiva. Récité au début ou à la fin de la puja comme prière de bénédiction.",
+    "Ṛgveda 1.89.5 (del Svasti Sūkta). «Īśāna» es también un nombre de Śiva. Se recita al comienzo o al final de la puja como plegaria de bendición."),
+w=W(("īśānam","ஈசானனை","den Herrscher","the ruler","le souverain","al soberano"),
+    ("jagataḥ tasthuṣaḥ","அசைவனவும் அசையாதவையும்","Bewegtes und Unbewegtes","moving and unmoving","ce qui bouge et ne bouge pas","lo móvil y lo inmóvil"),
+    ("dhiyaṃjinvam","அறிவைத் தூண்டுபவன்","der die Gedanken belebt","who quickens thought","qui anime la pensée","que aviva el pensamiento"),
+    ("adabdhaḥ","தடையில்லாத","unverletzlich","unharmed","invulnérable","inviolable"),
+    ("svastaye","நலனுக்காக","zum Heil","for well-being","pour notre bien","para bienestar")))
+
+C[108] = dict(
+t=X("பூமியே, முள்ளில்லாத, இனிய இருப்பிடமாக எங்களுக்கு இரு; பரந்த பாதுகாப்பைத் தா. நிலத்தின் தலைவனின் துணையால், நண்பனின் துணையால் போல நாங்கள் வெற்றி பெறுவோம்; பசுவையும் குதிரையையும் வளர்க்கும் அவன் இத்தகைய நிலையில் எங்களுக்கு அருள்புரிவானாக.",
+    "Sei freundlich, Erde, ohne Dornen, eine Ruhestätte; gewähre uns weiten Schutz. Mit dem Herrn des Feldes wollen wir siegen wie mit einem Verbündeten; er, der Rind und Ross gedeihen lässt, sei uns gnädig.",
+    "Be kind, O earth, free of thorns, a resting place; grant us wide shelter. With the lord of the field we shall win, as with a friend; may he who makes cow and horse thrive be gracious to us.",
+    "Sois douce, ô terre, sans épines, un lieu de repos ; accorde-nous un large abri. Avec le seigneur du champ nous vaincrons, comme avec un allié ; que lui qui fait prospérer vache et cheval nous soit clément.",
+    "Sé amable, oh tierra, sin espinas, lugar de reposo; concédenos amplio refugio. Con el señor del campo venceremos, como con un aliado; que él, que hace prosperar a la vaca y al caballo, nos sea propicio."),
+e=X("ரிக் வேதம் 1.22.15 மற்றும் 4.57.1. பூமியையும் இடத்தின் காவலரையும் வணங்குவது; பூஜைக்கு இடமும் ஆசனமும் தயாரிக்கும்போது ஓதப்படலாம்.",
+    "Ṛgveda 1.22.15 und 4.57.1. Verehrung der Erde und des Ortshüters; vermutlich beim Bereiten von Platz und Sitz für die Puja.",
+    "Ṛgveda 1.22.15 and 4.57.1. Honouring the earth and the guardian of the place; probably when preparing the place and seat for the puja.",
+    "Ṛgveda 1.22.15 et 4.57.1. Hommage à la terre et au gardien du lieu ; sans doute lors de la préparation du lieu et du siège de la puja.",
+    "Ṛgveda 1.22.15 y 4.57.1. Homenaje a la tierra y al guardián del lugar; probablemente al preparar el lugar y el asiento de la puja."),
+w=W(("syonā","இனியவள்","freundlich","kind","douce","amable"),
+    ("pṛthivi","பூமியே","o Erde","O earth","ô terre","oh tierra"),
+    ("anṛkṣarā","முள்ளில்லாத","ohne Dornen","free of thorns","sans épines","sin espinas"),
+    ("śarma","பாதுகாப்பு","Schutz","shelter","abri","refugio"),
+    ("kṣetrasya patinā","நிலத்தின் தலைவனுடன்","mit dem Herrn des Feldes","with the lord of the field","avec le seigneur du champ","con el señor del campo")))
+
+C[109] = dict(
+t=X("ஓம் – அதுவே பிரம்மம்; அதுவே வாயு; அதுவே ஆத்மா; அதுவே சத்தியம்; அதுவே எல்லாம்; அதுவே புரத்தின் (உடலின்) தலைவனுக்கு வணக்கம். அவன் உயிர்களுக்குள், இதயக் குகையில், உலகின் எல்லா வடிவங்களிலும் உலவுகிறான். நீயே யாகம், நீயே வஷட்காரம், நீயே இந்திரன், நீயே ருத்ரன், நீயே விஷ்ணு, நீயே பிரம்மா, நீயே பிரஜாபதி. நீயே அந்த நீர், ஒளி, சாரம், அமிர்தம், பிரம்மம், பூர் புவஸ் ஸுவ:, ஓம்.",
+    "Om – das ist Brahman, das ist Vāyu, das ist der Ātman, das ist die Wahrheit, das ist das All; Verehrung dem Herrn der Burg (des Leibes). Er wandelt in den Wesen, in der Höhle des Herzens, in allen Gestalten der Welt. Du bist das Opfer, du der Opferruf, du Indra, du Rudra, du Viṣṇu, du Brahman, du Prajāpati. Du bist jenes Wasser, Licht, Essenz, Unsterblichkeit, Brahman, bhūr bhuvas suvaḥ, Om.",
+    "Om – that is Brahman, that is Vāyu, that is the Self, that is truth, that is everything; salutation to the lord of the city (the body). He moves within beings, in the cave of the heart, in all the forms of the world. You are the sacrifice, you the sacred call, you Indra, you Rudra, you Viṣṇu, you Brahman, you Prajāpati. You are that water, light, essence, immortality, Brahman, bhūr bhuvas suvaḥ, Om.",
+    "Om – c'est Brahman, c'est Vāyu, c'est le Soi, c'est la vérité, c'est le tout ; salut au seigneur de la cité (le corps). Il se meut dans les êtres, dans la caverne du cœur, dans toutes les formes du monde. Tu es le sacrifice, tu es l'appel sacré, tu es Indra, tu es Rudra, tu es Viṣṇu, tu es Brahman, tu es Prajāpati. Tu es cette eau, lumière, essence, immortalité, Brahman, bhūr bhuvas suvaḥ, Om.",
+    "Om: eso es Brahman, eso es Vāyu, eso es el Ser, eso es la verdad, eso es todo; saludo al señor de la ciudad (el cuerpo). Él se mueve en los seres, en la cueva del corazón, en todas las formas del mundo. Tú eres el sacrificio, tú la llamada sagrada, tú Indra, tú Rudra, tú Viṣṇu, tú Brahman, tú Prajāpati. Tú eres esa agua, luz, esencia, inmortalidad, Brahman, bhūr bhuvas suvaḥ, Om."),
+e=X("தைத்திரீய ஆரண்யகம் 10.31 (மஹாநாராயண உபநிஷத்). ஓம் என்ற பரம்பொருளே எல்லா தேவர்களும் என்று சொல்கிறது; பூஜையின் இறுதிப் பகுதியில் தியானமாக ஓதப்படலாம். வரைவு; சில சொற்கள் நூலுடன் ஒப்பிட வேண்டும்.",
+    "Taittirīya Āraṇyaka 10.31 (Mahānārāyaṇa Upaniṣad). Es sagt, dass das Höchste, Om, alle Götter ist; vermutlich als Meditation gegen Ende der Puja. Entwurf; einzelne Wörter mit dem Buch abgleichen.",
+    "Taittirīya Āraṇyaka 10.31 (Mahānārāyaṇa Upaniṣad). It says that the Supreme, Om, is all the gods; probably as a meditation near the end of the puja. Draft; compare some words with the book.",
+    "Taittirīya Āraṇyaka 10.31 (Mahānārāyaṇa Upaniṣad). Il dit que le Suprême, Om, est tous les dieux ; sans doute comme méditation vers la fin de la puja. Brouillon ; comparer certains mots avec le livre.",
+    "Taittirīya Āraṇyaka 10.31 (Mahānārāyaṇa Upaniṣad). Dice que lo Supremo, Om, es todos los dioses; probablemente como meditación hacia el final de la puja. Borrador; comparar algunas palabras con el libro."),
+w=W(("tad brahma","அதுவே பிரம்மம்","das ist Brahman","that is Brahman","c'est Brahman","eso es Brahman"),
+    ("guhāyām","இதயக் குகையில்","in der Höhle (des Herzens)","in the cave (of the heart)","dans la caverne (du cœur)","en la cueva (del corazón)"),
+    ("viśvamūrtiṣu","உலக வடிவங்களில்","in allen Gestalten","in all forms","dans toutes les formes","en todas las formas"),
+    ("vaṣaṭkāraḥ","வஷட்காரம்","der Opferruf","the sacred call","l'appel sacré","la llamada sagrada"),
+    ("raso 'mṛtam","சாரம், அமிர்தம்","Essenz, Unsterblichkeit","essence, immortality","essence, immortalité","esencia, inmortalidad")))
+
+C[110] = dict(
+t=X("உலகமும், உயிர்களும், பல வகையாகப் பிறந்தவையும், பிறக்கப் போகிறவையுமான இந்த விசித்திரமான எல்லாம் – இவை அனைத்தும் ருத்ரனே. அந்த ருத்ரனுக்கு வணக்கம்.",
+    "Das All, das Gewordene, die bunte Welt, das vielfältig Geborene und was geboren wird – all das ist wahrlich Rudra. Diesem Rudra sei Verehrung.",
+    "The universe, what has come to be, the wondrous world, what is born in many ways and what is being born – all this is truly Rudra. To that Rudra be salutation.",
+    "L'univers, ce qui est advenu, le monde merveilleux, ce qui est né de mille façons et ce qui naît – tout cela est vraiment Rudra. À ce Rudra, salut.",
+    "El universo, lo que ha llegado a ser, el mundo maravilloso, lo nacido de muchas maneras y lo que está naciendo: todo esto es verdaderamente Rudra. A ese Rudra, saludo."),
+e=X("தைத்திரீய ஆரண்யகம் 10.24 (மஹாநாராயண உபநிஷத்). ‘ஸர்வோ வை ருத்ர:’ – எல்லாம் ருத்ரனே – என்ற புகழ்பெற்ற வரி; சிவபூஜையின் மைய மந்திரங்களில் ஒன்று.",
+    "Taittirīya Āraṇyaka 10.24 (Mahānārāyaṇa Upaniṣad). Die berühmte Zeile „sarvo vai rudraḥ“ – alles ist Rudra; eines der Kernmantras der Śiva-Puja.",
+    "Taittirīya Āraṇyaka 10.24 (Mahānārāyaṇa Upaniṣad). The famous line “sarvo vai rudraḥ” – all is Rudra; one of the core mantras of the Śiva puja.",
+    "Taittirīya Āraṇyaka 10.24 (Mahānārāyaṇa Upaniṣad). La célèbre ligne « sarvo vai rudraḥ » – tout est Rudra ; un des mantras centraux de la Śiva puja.",
+    "Taittirīya Āraṇyaka 10.24 (Mahānārāyaṇa Upaniṣad). La famosa línea «sarvo vai rudraḥ» – todo es Rudra; uno de los mantras centrales de la Śiva puja."),
+w=W(("viśvam","உலகம்","das All","the universe","l'univers","el universo"),
+    ("bhūtam","உயிர்கள், ஆனவை","das Gewordene","what has come to be","ce qui est advenu","lo que ha llegado a ser"),
+    ("citram","விசித்திரமான","bunt, wunderbar","wondrous","merveilleux","maravilloso"),
+    ("bahudhā jātam","பல வகையாகப் பிறந்தது","vielfältig geboren","born in many ways","né de mille façons","nacido de muchas maneras"),
+    ("sarvo hy eṣa rudraḥ","இவை அனைத்தும் ருத்ரனே","all das ist Rudra","all this is Rudra","tout cela est Rudra","todo esto es Rudra")))
