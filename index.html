@@ -49,6 +49,9 @@ a{color:var(--tint)}
 .item a[aria-current=page]{background:var(--tintbg)}
 .item .ico{color:var(--tint);flex:none}
 .ring{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:13px;color:var(--lab2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ring,.ring svg,.ccard .big,.mk,.ico{flex:none}
+.ring svg{width:18px;height:18px}
+.item a>span:not(.ring){min-width:0}
 .disc{flex:none;width:36px;height:44px;border:0;background:none;color:var(--lab2);border-radius:8px;cursor:pointer;display:grid;place-items:center}
 .disc:hover{background:var(--hover)}
 .toc{list-style:none;margin:2px 0 4px;padding:0 0 0 30px}
