@@ -971,3 +971,122 @@ w=W(("pūrṇāhutim","பூர்ணாஹுதி","Vollgabe","full oblation
     ("sarvam","எல்லாம்","das Ganze","the whole","le tout","el todo"),
     ("iyam","இந்த (பூமி)","diese (Erde)","this (earth)","celle-ci (la terre)","esta (tierra)"),
     ("pratitiṣṭhati","நிலைபெறுகிறான்","steht fest","stands firm","se tient ferme","se afirma")))
+
+# ---- 91–100 ----
+C[92] = dict(
+t=X("அவர்கள் உண்டு மகிழ்ந்தனர்; அன்புக்குரியவர்கள் தங்கள் உடலை அசைத்தனர். ஒளிவீசும் அறிஞர்கள் புதிய சிந்தனையால் போற்றினர். இந்திரா, இப்போது உன் இரு குதிரைகளைப் பூட்டு.",
+    "Sie haben gegessen und sich erfreut, die Lieben haben sich geschüttelt. Die selbstleuchtenden Sänger lobten mit neuestem Gedanken. Schirr nun, Indra, deine beiden Falben an.",
+    "They have eaten and rejoiced; the dear ones have shaken themselves. The self-luminous singers praised with newest thought. Now yoke your two bay horses, Indra.",
+    "Ils ont mangé et se sont réjouis ; les bien-aimés se sont secoués. Les chantres lumineux ont loué par la pensée la plus neuve. Attelle maintenant, Indra, tes deux chevaux bais.",
+    "Han comido y se han alegrado; los queridos se han sacudido. Los cantores luminosos alabaron con el pensamiento más nuevo. Unce ahora, Indra, tus dos caballos bayos."),
+e=X("ரிக் வேதம் 1.82.2. ‘அவர்கள் உண்டு மகிழ்ந்தனர்’ – அதனால் நைவேத்தியத்துக்குப் பின் ஓதப்படுகிறது: இறைவன் உணவை ஏற்று மகிழ்ந்தான் என்ற பொருளில்.",
+    "Ṛgveda 1.82.2. „Sie haben gegessen und sich erfreut“ – darum nach dem Naivedya rezitiert: Gott hat die Speise angenommen und sich gefreut.",
+    "Ṛgveda 1.82.2. “They have eaten and rejoiced” – so it is chanted after the naivedya: God has accepted the food and is pleased.",
+    "Ṛgveda 1.82.2. « Ils ont mangé et se sont réjouis » – on le récite donc après le naivedya : Dieu a accepté la nourriture et s'en réjouit.",
+    "Ṛgveda 1.82.2. «Han comido y se han alegrado»: por eso se recita después del naivedya; Dios ha aceptado el alimento y se alegra."),
+w=W(("akṣan","உண்டனர்","sie haben gegessen","they have eaten","ils ont mangé","han comido"),
+    ("amīmadanta","மகிழ்ந்தனர்","sie erfreuten sich","they rejoiced","ils se sont réjouis","se alegraron"),
+    ("viprāḥ","அறிஞர்கள்","die Sänger","the singers","les chantres","los cantores"),
+    ("naviṣṭhayā matī","புதிய சிந்தனையால்","mit neuestem Gedanken","with newest thought","par la pensée la plus neuve","con el pensamiento más nuevo"),
+    ("yojā harī","குதிரைகளைப் பூட்டு","schirr die Falben an","yoke the bays","attelle les bais","unce los bayos")))
+
+C[94] = dict(
+t=X("தேவனான சவிதாவின் தூண்டுதலில், அஸ்வினிகளின் கைகளாலும், பூஷனின் கைகளாலும் (உன்னை எடுக்கிறேன்).",
+    "Auf Antrieb des Gottes Savitṛ, mit den Armen der Aśvins, mit den Händen Pūṣans (nehme ich dich).",
+    "At the impulse of the god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan (I take you).",
+    "Sur l'impulsion du dieu Savitṛ, avec les bras des Aśvins, avec les mains de Pūṣan (je te prends).",
+    "Por impulso del dios Savitṛ, con los brazos de los Aśvins, con las manos de Pūṣan (te tomo)."),
+e=X("தைத்திரீய சம்ஹிதை 1.1.4 முதலியவை. யாகத்தில் எந்தப் பொருளையும் கையில் எடுக்கும்போது சொல்லப்படும் சூத்திரம்: ‘என் கை அல்ல, தேவர்களின் கைகள் செயல்படுகின்றன.’ பூஜையில் பொருட்களை எடுக்கும்போது.",
+    "Taittirīya Saṃhitā 1.1.4 u. ö. Die Formel beim Ergreifen jedes Gegenstandes im Opfer: „Nicht meine Hand – die Hände der Götter handeln.“ In der Puja beim Aufnehmen der Gaben.",
+    "Taittirīya Saṃhitā 1.1.4 and elsewhere. The formula for taking up any object in the sacrifice: “Not my hand – the hands of the gods act.” In the puja when picking up the offerings.",
+    "Taittirīya Saṃhitā 1.1.4 et ailleurs. La formule pour prendre tout objet dans le sacrifice : « Ce n'est pas ma main – ce sont les mains des dieux qui agissent. » Dans la puja, en prenant les offrandes.",
+    "Taittirīya Saṃhitā 1.1.4 y otros lugares. La fórmula para tomar cualquier objeto en el sacrificio: «No es mi mano: actúan las manos de los dioses». En la puja, al tomar las ofrendas."),
+w=W(("devasya savituḥ","தேவன் சவிதாவின்","des Gottes Savitṛ","of the god Savitṛ","du dieu Savitṛ","del dios Savitṛ"),
+    ("prasave","தூண்டுதலில்","auf Antrieb","at the impulse","sur l'impulsion","por impulso"),
+    ("aśvinoḥ bāhubhyām","அஸ்வினிகளின் கைகளால்","mit den Armen der Aśvins","with the arms of the Aśvins","avec les bras des Aśvins","con los brazos de los Aśvins"),
+    ("pūṣṇaḥ hastābhyām","பூஷனின் கைகளால்","mit Pūṣans Händen","with Pūṣan's hands","avec les mains de Pūṣan","con las manos de Pūṣan")))
+
+C[95] = dict(
+t=X("இருளுக்கு அப்பால் உயர்ந்த ஒளியைக் கண்டு, தேவர்களில் தேவனான சூரியனை, மிக உயர்ந்த ஒளியை நாங்கள் அடைந்தோம்.",
+    "Über die Finsternis hinaus das höhere Licht schauend, sind wir zur Sonne gelangt, dem Gott unter den Göttern, zum höchsten Licht.",
+    "Beholding the higher light beyond the darkness, we have come to the sun, god among gods, to the highest light.",
+    "Contemplant au-delà des ténèbres la lumière plus haute, nous sommes parvenus au soleil, dieu parmi les dieux, à la lumière suprême.",
+    "Contemplando más allá de la oscuridad la luz superior, hemos llegado al sol, dios entre los dioses, a la luz suprema."),
+e=X("ரிக் வேதம் 1.50.10; தைத்திரீய சம்ஹிதை. இருளிலிருந்து ஒளிக்கு; பூஜையில் கற்பூர ஆரத்தி அல்லது சூரியனை வணங்கும்போது ஓதப்படுகிறது.",
+    "Ṛgveda 1.50.10; Taittirīya Saṃhitā. Aus der Finsternis zum Licht; in der Puja beim Kampferlicht oder bei der Verehrung der Sonne.",
+    "Ṛgveda 1.50.10; Taittirīya Saṃhitā. From darkness to light; in the puja with the camphor light or when honouring the sun.",
+    "Ṛgveda 1.50.10 ; Taittirīya Saṃhitā. Des ténèbres à la lumière ; dans la puja, avec la lumière de camphre ou en honorant le soleil.",
+    "Ṛgveda 1.50.10; Taittirīya Saṃhitā. De la oscuridad a la luz; en la puja con la luz de alcanfor o al honrar al sol."),
+w=W(("tamasaḥ pari","இருளுக்கு அப்பால்","über die Finsternis hinaus","beyond the darkness","au-delà des ténèbres","más allá de la oscuridad"),
+    ("paśyantaḥ","காண்கின்றவர்களாய்","schauend","beholding","contemplant","contemplando"),
+    ("jyotir uttaram","உயர்ந்த ஒளி","höheres Licht","higher light","lumière plus haute","luz superior"),
+    ("aganma","அடைந்தோம்","wir sind gelangt","we have come","nous sommes parvenus","hemos llegado"),
+    ("uttamam","மிக உயர்ந்த","höchstes","highest","suprême","suprema")))
+
+C[96] = dict(
+t=X("நூலை நெய்பவனாக, உலகின் ஒளியைப் பின்தொடர்ந்து செல்; அறிவால் அமைக்கப்பட்ட ஒளிமயமான பாதைகளைக் காப்பாய். பாடுபவர்களின் வேலையை முடிச்சின்றி நெய்யுங்கள்; மனுவாக இரு, தெய்வீக மக்களை உருவாக்கு.",
+    "Den Faden spinnend, folge dem Licht des Raumes; schütze die lichten Pfade, die mit Weisheit gebahnt sind. Webt ohne Knoten das Werk der Sänger; sei Manu, bringe das göttliche Geschlecht hervor.",
+    "Spinning the thread, follow the light of the sky; guard the luminous paths made by wisdom. Weave without knots the work of the singers; be Manu, bring forth the divine race.",
+    "Filant le fil, suis la lumière de l'espace ; garde les chemins lumineux tracés par la sagesse. Tissez sans nœud l'œuvre des chantres ; sois Manu, fais naître la race divine.",
+    "Hilando el hilo, sigue la luz del espacio; guarda los caminos luminosos trazados por la sabiduría. Tejed sin nudos la obra de los cantores; sé Manu, haz nacer la raza divina."),
+e=X("ரிக் வேதம் 10.53.6. நெசவு என்ற உருவகம்; பூஜையில் யஜ்ஞோபவீதம் (பூணூல்) அல்லது வஸ்திரம் சமர்ப்பிக்கும்போது ஓதப்படலாம். ‘மனுர்பவ’ – மனிதனாக இரு – என்பது புகழ்பெற்ற வாக்கியம்.",
+    "Ṛgveda 10.53.6. Das Bild des Webens; in der Puja vermutlich beim Darbringen der heiligen Schnur (Yajñopavīta) oder des Gewandes. „Manur bhava“ – sei Mensch – ist ein berühmter Ausspruch.",
+    "Ṛgveda 10.53.6. The image of weaving; in the puja probably when the sacred thread (yajñopavīta) or cloth is offered. “Manur bhava” – be human – is a famous phrase.",
+    "Ṛgveda 10.53.6. L'image du tissage ; dans la puja, sans doute lors de l'offrande du cordon sacré (yajñopavīta) ou de l'étoffe. « Manur bhava » – sois humain – est une parole célèbre.",
+    "Ṛgveda 10.53.6. La imagen del tejido; en la puja probablemente al ofrecer el cordón sagrado (yajñopavīta) o la tela. «Manur bhava» – sé humano – es una frase célebre."),
+w=W(("tantum tanvan","நூலை நெய்து","den Faden spinnend","spinning the thread","filant le fil","hilando el hilo"),
+    ("rajasaḥ bhānum","உலகின் ஒளி","Licht des Raumes","light of the sky","lumière de l'espace","luz del espacio"),
+    ("anulbaṇam","முடிச்சின்றி","ohne Knoten","without knots","sans nœud","sin nudos"),
+    ("manur bhava","மனுவாக இரு","sei Manu, sei Mensch","be Manu, be human","sois Manu, sois humain","sé Manu, sé humano"),
+    ("daivyaṃ janam","தெய்வீக மக்கள்","göttliches Geschlecht","divine race","race divine","raza divina")))
+
+C[97] = dict(
+t=X("நெய்யை அவர்கள் விரும்பினர்; நெய் அவனுடைய பிறப்பிடம்; நெய்யில் அவன் வசிக்கிறான்; நெய் அவனுடைய இருப்பிடம். உன் இயல்பின்படி (தேவர்களை) அழைத்து வா, மகிழ்வி; காளையே, ‘ஸ்வாஹா’ சொல்லப்பட்ட காணிக்கையைக் கொண்டு செல்.",
+    "Ghee haben sie begehrt; Ghee ist sein Schoss; im Ghee ist er gegründet; Ghee ist seine Stätte. Nach deiner Art bring sie herbei, erfreue sie; trage, o Stier, die mit „svāhā“ geweihte Gabe.",
+    "Ghee they desired; ghee is his womb; in ghee he rests; ghee is his abode. According to your nature bring them here, delight them; carry, O bull, the offering consecrated with “svāhā”.",
+    "Le ghee, ils l'ont désiré ; le ghee est sa matrice ; dans le ghee il repose ; le ghee est sa demeure. Selon ta nature, amène-les, réjouis-les ; porte, ô taureau, l'offrande consacrée par « svāhā ».",
+    "El ghee lo desearon; el ghee es su matriz; en el ghee descansa; el ghee es su morada. Según tu naturaleza, tráelos, alégralos; lleva, oh toro, la ofrenda consagrada con «svāhā»."),
+e=X("ரிக் வேதம் 2.3.11. அக்னிக்கும் நெய்க்கும் உள்ள தொடர்பு; பூஜையில் நெய் அபிஷேகம், தீபம் அல்லது ஹோமத்துக்கு ஓதப்படலாம்.",
+    "Ṛgveda 2.3.11. Über Agni und das Ghee; in der Puja vermutlich beim Ghee-Abhiṣeka, beim Licht oder beim Homa.",
+    "Ṛgveda 2.3.11. About Agni and ghee; in the puja probably for the ghee abhiṣeka, the lamp or the homa.",
+    "Ṛgveda 2.3.11. Sur Agni et le ghee ; dans la puja, sans doute pour l'abhiṣeka au ghee, la lampe ou le homa.",
+    "Ṛgveda 2.3.11. Sobre Agni y el ghee; en la puja probablemente para el abhiṣeka con ghee, la lámpara o el homa."),
+w=W(("ghṛtam","நெய்","Ghee","ghee","ghee","ghee"),
+    ("mimikṣire","விரும்பினர்","sie begehrten","they desired","ils ont désiré","desearon"),
+    ("yoniḥ","பிறப்பிடம்","Schoss","womb","matrice","matriz"),
+    ("dhāma","இருப்பிடம்","Stätte","abode","demeure","morada"),
+    ("svāhākṛtam","ஸ்வாஹா சொல்லப்பட்ட","mit svāhā geweiht","consecrated with svāhā","consacré par svāhā","consagrado con svāhā")))
+
+C[99] = dict(
+t=X("காப்பவனான இந்திரனை, உதவுபவனான இந்திரனை, ஒவ்வொரு அழைப்பிலும் எளிதில் வருபவனான வீர இந்திரனை, வல்லமை மிக்கவனும் பலரால் அழைக்கப்படுபவனுமான இந்திரனை அழைக்கிறேன். வள்ளலான இந்திரன் எங்களுக்கு நலம் தரட்டும்.",
+    "Indra den Retter, Indra den Helfer, den bei jedem Ruf leicht Gerufenen, den Helden Indra, den Mächtigen, Vielgerufenen rufe ich an. Der freigebige Indra schenke uns Heil.",
+    "Indra the rescuer, Indra the helper, the hero easily called at every call, the mighty, much-invoked Indra I call. May bountiful Indra grant us well-being.",
+    "Indra le sauveur, Indra l'aide, le héros facile à appeler à chaque appel, le puissant Indra maintes fois invoqué, je l'appelle. Que le généreux Indra nous accorde le bien-être.",
+    "A Indra el salvador, a Indra el ayudante, al héroe fácil de llamar en cada llamada, al poderoso Indra muy invocado, lo llamo. Que el generoso Indra nos conceda bienestar."),
+e=X("ரிக் வேதம் 6.47.11; தைத்திரீய சம்ஹிதை 1.6.12. இந்திரனின் பாதுகாப்பை வேண்டுவது; பூஜையில் கிழக்குத் திசையின் காவலரை (இந்திரன்) வணங்கும்போது ஓதப்படலாம்.",
+    "Ṛgveda 6.47.11; Taittirīya Saṃhitā 1.6.12. Bitte um Indras Schutz; in der Puja vermutlich bei der Verehrung des Hüters des Ostens (Indra).",
+    "Ṛgveda 6.47.11; Taittirīya Saṃhitā 1.6.12. A prayer for Indra's protection; in the puja probably when honouring the guardian of the east (Indra).",
+    "Ṛgveda 6.47.11 ; Taittirīya Saṃhitā 1.6.12. Une prière pour la protection d'Indra ; dans la puja, sans doute lors de l'hommage au gardien de l'est (Indra).",
+    "Ṛgveda 6.47.11; Taittirīya Saṃhitā 1.6.12. Una plegaria por la protección de Indra; en la puja probablemente al honrar al guardián del este (Indra)."),
+w=W(("trātāram","காப்பவனை","den Retter","the rescuer","le sauveur","al salvador"),
+    ("avitāram","உதவுபவனை","den Helfer","the helper","l'aide","al ayudante"),
+    ("havehave","ஒவ்வொரு அழைப்பிலும்","bei jedem Ruf","at every call","à chaque appel","en cada llamada"),
+    ("puruhūtam","பலரால் அழைக்கப்படுபவனை","den Vielgerufenen","the much-invoked","le maintes fois invoqué","al muy invocado"),
+    ("svasti","நலம்","Heil","well-being","bien-être","bienestar")))
+
+C[100] = dict(
+t=X("அக்னியே, அறிந்தவனான நீ, வருண தேவனின் கோபத்தை எங்களிடமிருந்து நீக்குவாயாக. மிகச் சிறந்த வழிபாட்டாளனும், சிறந்த சுமப்பவனும், ஒளிவீசுபவனுமான நீ, எல்லாப் பகைமைகளிலிருந்தும் எங்களை விடுவிப்பாயாக.",
+    "Du, Agni, der Kundige, wende von uns den Zorn des Gottes Varuṇa ab. Als bester Opferer, bester Träger, Leuchtender, befreie uns von aller Feindschaft.",
+    "You, Agni, the knowing one, turn away from us the anger of the god Varuṇa. Best of sacrificers, best of bearers, shining one, free us from all hostility.",
+    "Toi, Agni, qui sais, détourne de nous la colère du dieu Varuṇa. Meilleur des sacrifiants, meilleur porteur, toi qui flamboies, libère-nous de toute hostilité.",
+    "Tú, Agni, el que sabe, aparta de nosotros la ira del dios Varuṇa. El mejor de los oferentes, el mejor portador, resplandeciente, líbranos de toda hostilidad."),
+e=X("ரிக் வேதம் 4.1.4; தைத்திரீய சம்ஹிதை 2.5.12. பிழைகளுக்கு மன்னிப்பு வேண்டும் மந்திரம்; பூஜையின் இறுதியில் குறைகளை நீக்க ஓதப்படலாம்.",
+    "Ṛgveda 4.1.4; Taittirīya Saṃhitā 2.5.12. Eine Bitte um Vergebung von Fehlern; vermutlich gegen Ende der Puja, um Mängel zu tilgen.",
+    "Ṛgveda 4.1.4; Taittirīya Saṃhitā 2.5.12. A prayer for forgiveness of faults; probably near the end of the puja to remove shortcomings.",
+    "Ṛgveda 4.1.4 ; Taittirīya Saṃhitā 2.5.12. Une prière pour le pardon des fautes ; sans doute vers la fin de la puja pour effacer les manques.",
+    "Ṛgveda 4.1.4; Taittirīya Saṃhitā 2.5.12. Una plegaria de perdón por las faltas; probablemente hacia el final de la puja para borrar las carencias."),
+w=W(("vidvān","அறிந்தவன்","der Kundige","the knowing one","qui sait","el que sabe"),
+    ("heḍaḥ","கோபம்","Zorn","anger","colère","ira"),
+    ("ava yāsisīṣṭhāḥ","நீக்குவாயாக","wende ab","turn away","détourne","aparta"),
+    ("dveṣāṃsi","பகைமைகள்","Feindschaften","hostilities","hostilités","hostilidades"),
+    ("pra mumugdhi","விடுவி","befreie","free","libère","libera")))
