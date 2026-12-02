@@ -6,7 +6,7 @@ warnings.filterwarnings("ignore")
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from aksharamukha import transliterate as t
-import gu_text, gu_content, gu_ta, ps_text, ps_content
+import gu_text, gu_content, gu_ta, ps_text, ps_content, ns_text, ns_content
 
 SCRIPTS = {"gran": "Grantha", "taml": "Tamil", "deva": "Devanagari", "iast": "IAST"}
 NUMS = {"gran": "௦௧௨௩௪௫௬௭௮௯", "taml": "௦௧௨௩௪௫௬௭௮௯", "deva": "०१२३४५६७८९", "iast": "0123456789"}
@@ -29,6 +29,7 @@ for uid, n, lines in gu_text.U:
          "w": [(w, dict(m, ta=ta["w"][i])) for i, (w, m) in enumerate(c["w"])]}
     g = "ph" if isinstance(n, int) and n > 10 else None
     gu_units.append((uid, n, g, lines, c))
+ns_units = [(uid, n, g, lines, ns_content.C[uid]) for uid, n, g, lines in ns_text.U]
 ps_units = [(uid, n, g, lines, ps_content.C[uid]) for uid, n, g, lines in ps_text.U]
 
 TEXTS = [
@@ -61,6 +62,20 @@ TEXTS = [
   "src": [["https://sanskritdocuments.org/doc_veda/puruSukta.html", "sanskritdocuments.org · sasvara (Rajagopal Iyer)"],
           ["https://en.wikipedia.org/wiki/Purusha_Sukta", "Wikipedia"]],
   "units": convert(ps_units)},
+ {"id": "ns", "title": "Nārāyaṇa Sūktam", "unit": "man",
+  "lede": {"ta": "இதயத்தில் வசிக்கும் பரம்பொருளைப் போற்றும் சூக்தம், கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய ஆரண்யகம் 10.13 இலிருந்து.",
+           "de": "Der Hymnus an das höchste Wesen, das im Herzen wohnt, aus dem Taittirīya Āraṇyaka 10.13 (Krishna Yajur Veda).",
+           "en": "The hymn to the Supreme who dwells in the heart, from the Taittirīya Āraṇyaka 10.13 (Krishna Yajur Veda).",
+           "fr": "L'hymne au Suprême qui demeure dans le cœur, tiré du Taittirīya Āraṇyaka 10.13 (Krishna Yajur Veda).",
+           "es": "El himno al Supremo que mora en el corazón, del Taittirīya Āraṇyaka 10.13 (Krishna Yajur Veda)."},
+  "note": {"ta": "ஸ்வரங்கள்: ராஜகோபால் ஐயர்; சரிபார்ப்பு: ராஜகோபால் ஐயர், ஸ்வாமி மஹாயோகானந்தா (sanskritdocuments.org). அனுமதியுடன் பயன்படுத்தப்பட்டது.",
+           "de": "Svaras gesetzt von Rajagopal Iyer, korrekturgelesen von Rajagopal Iyer und Swami Mahayogananda (sanskritdocuments.org). Mit Erlaubnis verwendet.",
+           "en": "Accents encoded by Rajagopal Iyer, proofread by Rajagopal Iyer and Swami Mahayogananda (sanskritdocuments.org). Used with permission.",
+           "fr": "Accents encodés par Rajagopal Iyer, relus par Rajagopal Iyer et Swami Mahayogananda (sanskritdocuments.org). Utilisé avec autorisation.",
+           "es": "Acentos codificados por Rajagopal Iyer, revisados por Rajagopal Iyer y Swami Mahayogananda (sanskritdocuments.org). Usado con permiso."},
+  "src": [["https://sanskritdocuments.org/doc_veda/narayanasukta.html", "sanskritdocuments.org · sasvara (Rajagopal Iyer)"],
+          ["https://en.wikipedia.org/wiki/Narayana_sukta", "Wikipedia"]],
+  "units": convert(ns_units)},
 ]
 
 data = json.dumps({"texts": TEXTS, "nums": NUMS}, ensure_ascii=False)
