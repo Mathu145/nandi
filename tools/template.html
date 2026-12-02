@@ -52,8 +52,6 @@ a{color:var(--tint)}
 .toc a:hover{color:var(--lab)}
 .toc a[aria-current=true]{color:var(--tint);font-weight:600}
 .mk{flex:none}.mk.ok{color:var(--tint)}.mk.no{color:var(--lab3)}
-.treset{display:flex;align-items:center;gap:8px;min-height:40px;margin:0 0 8px 30px;padding:0 10px;border:0;background:none;color:var(--lab2);font-size:15px;border-radius:8px;cursor:pointer}
-.treset:hover{color:var(--lab)}
 .arm{color:var(--tint)!important;background:var(--tintbg)!important}
 .soon{font-size:13px;color:var(--lab3);padding:4px 10px 0}
 @media(min-width:900px){
@@ -79,7 +77,33 @@ a{color:var(--tint)}
 .burst{position:absolute;left:47%;top:24%;width:0;height:0;pointer-events:none}
 .burst svg{position:absolute;left:-8px;top:-8px;width:16px;height:16px}
 .eyebrow{font-size:15px;color:var(--lab2);margin:0;transition:opacity .3s}.eyebrow.om{color:var(--tint);font-family:'Tiro Devanagari Sanskrit',serif}
-h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:2px 0 0}
+h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0}
+.tbtn{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:2px 6px 2px 0;margin:2px 0 0;border-radius:10px;cursor:pointer;text-align:left;color:var(--lab)}
+.tbtn:hover .tchev{background:var(--fill)}
+.tchev{flex:none;color:var(--tint);width:24px;height:24px;padding:5px;border-radius:12px;background:var(--bg3);transition:transform .2s,background .2s}
+.tbtn[aria-expanded=true] .tchev{transform:rotate(180deg)}
+.meta{margin:4px 0 0;font-size:13px;color:var(--lab2);font-variant-numeric:tabular-nums}
+.pop{position:fixed;z-index:50;left:0;right:0;bottom:0;margin:0 auto;max-width:520px;padding:8px 10px calc(12px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .3s cubic-bezier(.32,.72,0,1)}
+.pop.open{transform:none}
+.pop .list{background:var(--bg2);border-radius:14px;overflow:hidden}
+:root[data-theme=dark] .pop .list{background:var(--bg3)}
+.poph{background:var(--bg2);border-radius:14px 14px 0 0;padding:12px 16px 10px;text-align:center;border-bottom:.5px solid var(--sep)}
+:root[data-theme=dark] .poph{background:var(--bg3)}
+.poph b{display:block;font-size:13px;color:var(--lab2);font-weight:600}.poph span{display:block;font-size:13px;color:var(--lab3);margin-top:2px}
+.poph+.list{border-radius:0 0 14px 14px}
+.pi{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;padding:0 16px;border:0;background:none;color:var(--tint);font-size:18px;cursor:pointer}
+.pi+.pi{border-top:.5px solid var(--sep)}
+.pi{color:var(--lab)}.pi svg{color:var(--tint)}.pi.red,.pi.red svg{color:var(--tint)}.pi.red{font-weight:600}
+.pcancel{margin-top:8px}.pcancel .pi{font-weight:600;color:var(--lab)}
+@media(min-width:700px){
+ .pop{position:absolute;bottom:auto;left:auto;right:auto;margin:0;width:300px;padding:6px;border-radius:14px;background:var(--bg2);box-shadow:0 10px 40px rgba(0,0,0,.3);transform:scale(.96);opacity:0;pointer-events:none;transition:opacity .16s,transform .16s;transform-origin:top left}
+ :root[data-theme=dark] .pop{background:var(--bg3)}
+ .pop.open{transform:none;opacity:1;pointer-events:auto}
+ .pop .list,.poph{background:none!important;border-radius:0}
+ .poph{text-align:left;padding:8px 12px}
+ .pi{justify-content:flex-start;min-height:44px;font-size:16px;border-radius:9px}.pi:hover{background:var(--hover)}.pi+.pi{border-top:0}
+ .pcancel{display:none}
+}
 .lede{color:var(--lab2);font-size:15px;margin:10px 0 0;max-width:60ch}
 .sec{font:600 13px var(--ui);color:var(--tint);margin:34px 0 10px;text-align:center}
 .verse{text-align:center;color:var(--lab);line-height:1.9}
@@ -178,7 +202,9 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:2
 <main class="read">
   <div class="head">
     <button class="lb" id="lb" aria-label="Pushpanjali"><svg viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg><span class="burst" id="burst" aria-hidden="true"></span></button>
-    <div><p class="eyebrow" id="eyebrow">Veda</p><h1 id="title"></h1></div>
+    <div><p class="eyebrow" id="eyebrow">Veda</p>
+      <button class="tbtn" id="tmenu" aria-haspopup="menu" aria-expanded="false" aria-controls="pop"><h1 id="title"></h1><svg class="tchev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <p class="meta" id="meta"></p></div>
   </div>
   <p class="lede" id="lede"></p>
   <div id="main"></div>
@@ -191,6 +217,14 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:2
   <span class="pos" id="pos"></span>
   <button class="nb nx" id="next"><span id="nextt"></span><svg width="12" height="20" viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l8 8-8 8"/></svg></button>
 </div></nav>
+<div class="pop" id="pop" role="menu" aria-labelledby="poph">
+  <div class="poph"><b id="poph"></b><span id="popm"></span></div>
+  <div class="list">
+    <button class="pi" role="menuitem" id="pstart"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span></span></button>
+    <button class="pi red" role="menuitem" id="preset"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><span></span></button>
+  </div>
+  <div class="list pcancel"><button class="pi" id="pcancel"><span></span></button></div>
+</div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sht">
   <div class="grab"></div>
   <div class="shead"><h3 id="sht"></h3><button class="done" id="done"></button></div>
@@ -214,15 +248,15 @@ const T=D.texts;
 const SC=[["gran","𑌗𑍍𑌰𑌨𑍍𑌥","Grantha"],["taml","தமிழ்","Tamil"],["deva","देवनागरी","Devanagari"],["iast","IAST","Latin"]];
 const LG=[["ta","தமிழ்"],["de","Deutsch"],["en","English"],["fr","Français"],["es","Español"]];
 const UI={
-ta:{lib:"நூலகம்",soon:"மேலும் நூல்கள் விரைவில்.",disp:"காட்சி",done:"முடிந்தது",theme:"தோற்றம்",light:"வெளிர்",dark:"இருள்",scr:"எழுத்து",lng:"மொழி",show:"காட்டு",sv:"ஸ்வரங்கள்",lat:"ஒலிபெயர்ப்பு (IAST)",size:"எழுத்தளவு",menu:"பட்டியல்",hide:"நூலகத்தைக் காட்டு/மறை",tocT:"பகுதிகளைக் காட்டு/மறை",tr:"மொழிபெயர்ப்பு",ex:"விளக்கம்",wd:"சொல்லுக்குச் சொல்",sec:"பகுதி {n}",man:"மந்திரம் {n}",shanti:"சாந்தி மந்திரம்",end:"நிறைவு மந்திரம்",ph:"பலஸ்ருதி",un:"உத்தர நாராயணம்",pos:"{i} / {n}",read:"படித்துக் காட்டு",stop:"நிறுத்து",rec:"பாராயணம்",recSoon:"பாராயணம்: பதிவு விரைவில்",noVoice:"இந்தச் சாதனத்தில் இந்த மொழிக்குக் குரல் இல்லை.",src:"ஆதாரங்கள்",reset:"மீட்டமை",rst:"முன்னேற்றத்தை மீட்டமை",rall:"அமைப்புகளை மீட்டமை",sure:"உறுதிப்படுத்த மீண்டும் தொடவும்",rhint:"எழுத்து, மொழி, தோற்றம், காட்சி, எழுத்தளவு, நூலகம் மீட்டமைக்கப்படும். படித்த முன்னேற்றம் மாறாது; அதை நூலகத்தில் ஒவ்வொரு நூலுக்கும் தனியாக மீட்டமைக்கலாம்.",read2:"படித்தவை",
+ta:{start:"தொடக்கத்திற்குச் செல்",cancel:"ரத்து",readN:"{t} இல் {n} படித்தவை",tmen:"இந்த நூலுக்கான விருப்பங்கள்",lib:"நூலகம்",soon:"மேலும் நூல்கள் விரைவில்.",disp:"காட்சி",done:"முடிந்தது",theme:"தோற்றம்",light:"வெளிர்",dark:"இருள்",scr:"எழுத்து",lng:"மொழி",show:"காட்டு",sv:"ஸ்வரங்கள்",lat:"ஒலிபெயர்ப்பு (IAST)",size:"எழுத்தளவு",menu:"பட்டியல்",hide:"நூலகத்தைக் காட்டு/மறை",tocT:"பகுதிகளைக் காட்டு/மறை",tr:"மொழிபெயர்ப்பு",ex:"விளக்கம்",wd:"சொல்லுக்குச் சொல்",sec:"பகுதி {n}",man:"மந்திரம் {n}",shanti:"சாந்தி மந்திரம்",end:"நிறைவு மந்திரம்",ph:"பலஸ்ருதி",un:"உத்தர நாராயணம்",pos:"{i} / {n}",read:"படித்துக் காட்டு",stop:"நிறுத்து",rec:"பாராயணம்",recSoon:"பாராயணம்: பதிவு விரைவில்",noVoice:"இந்தச் சாதனத்தில் இந்த மொழிக்குக் குரல் இல்லை.",src:"ஆதாரங்கள்",reset:"மீட்டமை",rst:"முன்னேற்றத்தை மீட்டமை",rall:"அமைப்புகளை மீட்டமை",sure:"உறுதிப்படுத்த மீண்டும் தொடவும்",rhint:"எழுத்து, மொழி, தோற்றம், காட்சி, எழுத்தளவு, நூலகம் மீட்டமைக்கப்படும். படித்த முன்னேற்றம் மாறாது; அதை நூலின் தலைப்பைத் தொட்டு மீட்டமைக்கலாம்.",read2:"படித்தவை",
  n:["மொழிபெயர்ப்புகளும் விளக்கங்களும் வரைவு நிலையில் உள்ளன; அறிஞர்கள் இன்னும் சரிபார்க்கவில்லை.","மூல உரை: sanskritdocuments.org, முன்னோட்டத்திற்கு மட்டும். பிற எழுத்துகள்: Aksharamukha."]},
-de:{lib:"Bibliothek",soon:"Weitere Texte folgen.",disp:"Darstellung",done:"Fertig",theme:"Erscheinungsbild",light:"Hell",dark:"Dunkel",scr:"Schrift",lng:"Sprache",show:"Anzeige",sv:"Svaras",lat:"Lautschrift (IAST)",size:"Textgrösse",menu:"Menü",hide:"Bibliothek ein- oder ausblenden",tocT:"Abschnitte ein- oder ausblenden",tr:"Übersetzung",ex:"Erklärung",wd:"Wort für Wort",sec:"Abschnitt {n}",man:"Mantra {n}",shanti:"Shanti-Mantra",end:"Schlussgebet",ph:"Phalaśruti",un:"Uttaranārāyaṇa",pos:"{i} von {n}",read:"Vorlesen",stop:"Stopp",rec:"Rezitation",recSoon:"Rezitation: Aufnahme folgt",noVoice:"Keine Vorlese-Stimme für diese Sprache auf diesem Gerät.",src:"Quellen",reset:"Zurücksetzen",rst:"Fortschritt zurücksetzen",rall:"Einstellungen zurücksetzen",sure:"Nochmals tippen zum Bestätigen",rhint:"Setzt Schrift, Sprache, Erscheinungsbild, Anzeige, Textgrösse und Bibliothek zurück. Der Lesefortschritt bleibt; ihn setzt man in der Bibliothek pro Text zurück.",read2:"gelesen",
+de:{start:"Zum Anfang",cancel:"Abbrechen",readN:"{n} von {t} gelesen",tmen:"Optionen für diesen Text",lib:"Bibliothek",soon:"Weitere Texte folgen.",disp:"Darstellung",done:"Fertig",theme:"Erscheinungsbild",light:"Hell",dark:"Dunkel",scr:"Schrift",lng:"Sprache",show:"Anzeige",sv:"Svaras",lat:"Lautschrift (IAST)",size:"Textgrösse",menu:"Menü",hide:"Bibliothek ein- oder ausblenden",tocT:"Abschnitte ein- oder ausblenden",tr:"Übersetzung",ex:"Erklärung",wd:"Wort für Wort",sec:"Abschnitt {n}",man:"Mantra {n}",shanti:"Shanti-Mantra",end:"Schlussgebet",ph:"Phalaśruti",un:"Uttaranārāyaṇa",pos:"{i} von {n}",read:"Vorlesen",stop:"Stopp",rec:"Rezitation",recSoon:"Rezitation: Aufnahme folgt",noVoice:"Keine Vorlese-Stimme für diese Sprache auf diesem Gerät.",src:"Quellen",reset:"Zurücksetzen",rst:"Fortschritt zurücksetzen",rall:"Einstellungen zurücksetzen",sure:"Nochmals tippen zum Bestätigen",rhint:"Setzt Schrift, Sprache, Erscheinungsbild, Anzeige, Textgrösse und Bibliothek zurück. Der Lesefortschritt bleibt; ihn setzt man über den Titel des Textes zurück.",read2:"gelesen",
  n:["Übersetzungen und Erklärungen sind ein Entwurf und noch nicht von Gelehrten geprüft.","Text: sanskritdocuments.org, nur als Vorschau. Andere Schriften: Aksharamukha."]},
-en:{lib:"Library",soon:"More texts coming.",disp:"Display",done:"Done",theme:"Appearance",light:"Light",dark:"Dark",scr:"Script",lng:"Language",show:"Show",sv:"Svaras",lat:"Transliteration (IAST)",size:"Text size",menu:"Menu",hide:"Show or hide library",tocT:"Show or hide sections",tr:"Translation",ex:"Explanation",wd:"Word by word",sec:"Section {n}",man:"Mantra {n}",shanti:"Shanti mantra",end:"Closing prayer",ph:"Phalaśruti",un:"Uttaranārāyaṇa",pos:"{i} of {n}",read:"Read aloud",stop:"Stop",rec:"Recitation",recSoon:"Recitation: recording coming",noVoice:"No read-aloud voice for this language on this device.",src:"Sources",reset:"Reset",rst:"Reset progress",rall:"Reset settings",sure:"Tap again to confirm",rhint:"Resets script, language, appearance, display, text size and library. Reading progress stays; reset it per text in the library.",read2:"read",
+en:{start:"Go to beginning",cancel:"Cancel",readN:"{n} of {t} read",tmen:"Options for this text",lib:"Library",soon:"More texts coming.",disp:"Display",done:"Done",theme:"Appearance",light:"Light",dark:"Dark",scr:"Script",lng:"Language",show:"Show",sv:"Svaras",lat:"Transliteration (IAST)",size:"Text size",menu:"Menu",hide:"Show or hide library",tocT:"Show or hide sections",tr:"Translation",ex:"Explanation",wd:"Word by word",sec:"Section {n}",man:"Mantra {n}",shanti:"Shanti mantra",end:"Closing prayer",ph:"Phalaśruti",un:"Uttaranārāyaṇa",pos:"{i} of {n}",read:"Read aloud",stop:"Stop",rec:"Recitation",recSoon:"Recitation: recording coming",noVoice:"No read-aloud voice for this language on this device.",src:"Sources",reset:"Reset",rst:"Reset progress",rall:"Reset settings",sure:"Tap again to confirm",rhint:"Resets script, language, appearance, display, text size and library. Reading progress stays; reset it from the text's title.",read2:"read",
  n:["Translations and explanations are a draft, not yet reviewed by scholars.","Text: sanskritdocuments.org, preview only. Other scripts: Aksharamukha."]},
-fr:{lib:"Bibliothèque",soon:"D'autres textes suivront.",disp:"Affichage",done:"OK",theme:"Apparence",light:"Clair",dark:"Sombre",scr:"Écriture",lng:"Langue",show:"Afficher",sv:"Svaras",lat:"Translittération (IAST)",size:"Taille du texte",menu:"Menu",hide:"Afficher ou masquer la bibliothèque",tocT:"Afficher ou masquer les sections",tr:"Traduction",ex:"Explication",wd:"Mot à mot",sec:"Section {n}",man:"Mantra {n}",shanti:"Mantra Shanti",end:"Prière finale",ph:"Phalaśruti",un:"Uttaranārāyaṇa",pos:"{i} sur {n}",read:"Lire",stop:"Arrêter",rec:"Récitation",recSoon:"Récitation : enregistrement à venir",noVoice:"Aucune voix de lecture pour cette langue sur cet appareil.",src:"Sources",reset:"Réinitialiser",rst:"Réinitialiser la progression",rall:"Réinitialiser les réglages",sure:"Touchez encore pour confirmer",rhint:"Réinitialise écriture, langue, apparence, affichage, taille du texte et bibliothèque. La progression reste ; on la réinitialise par texte dans la bibliothèque.",read2:"lus",
+fr:{start:"Aller au début",cancel:"Annuler",readN:"{n} sur {t} lus",tmen:"Options pour ce texte",lib:"Bibliothèque",soon:"D'autres textes suivront.",disp:"Affichage",done:"OK",theme:"Apparence",light:"Clair",dark:"Sombre",scr:"Écriture",lng:"Langue",show:"Afficher",sv:"Svaras",lat:"Translittération (IAST)",size:"Taille du texte",menu:"Menu",hide:"Afficher ou masquer la bibliothèque",tocT:"Afficher ou masquer les sections",tr:"Traduction",ex:"Explication",wd:"Mot à mot",sec:"Section {n}",man:"Mantra {n}",shanti:"Mantra Shanti",end:"Prière finale",ph:"Phalaśruti",un:"Uttaranārāyaṇa",pos:"{i} sur {n}",read:"Lire",stop:"Arrêter",rec:"Récitation",recSoon:"Récitation : enregistrement à venir",noVoice:"Aucune voix de lecture pour cette langue sur cet appareil.",src:"Sources",reset:"Réinitialiser",rst:"Réinitialiser la progression",rall:"Réinitialiser les réglages",sure:"Touchez encore pour confirmer",rhint:"Réinitialise écriture, langue, apparence, affichage, taille du texte et bibliothèque. La progression reste ; on la réinitialise via le titre du texte.",read2:"lus",
  n:["Traductions et explications : brouillon, pas encore vérifié par des érudits.","Texte : sanskritdocuments.org, aperçu uniquement. Autres écritures : Aksharamukha."]},
-es:{lib:"Biblioteca",soon:"Pronto habrá más textos.",disp:"Visualización",done:"OK",theme:"Apariencia",light:"Claro",dark:"Oscuro",scr:"Escritura",lng:"Idioma",show:"Mostrar",sv:"Svaras",lat:"Transliteración (IAST)",size:"Tamaño del texto",menu:"Menú",hide:"Mostrar u ocultar la biblioteca",tocT:"Mostrar u ocultar secciones",tr:"Traducción",ex:"Explicación",wd:"Palabra por palabra",sec:"Sección {n}",man:"Mantra {n}",shanti:"Mantra Shanti",end:"Oración final",ph:"Phalaśruti",un:"Uttaranārāyaṇa",pos:"{i} de {n}",read:"Leer",stop:"Detener",rec:"Recitación",recSoon:"Recitación: grabación próximamente",noVoice:"No hay voz de lectura para este idioma en este dispositivo.",src:"Fuentes",reset:"Restablecer",rst:"Restablecer progreso",rall:"Restablecer ajustes",sure:"Toca de nuevo para confirmar",rhint:"Restablece escritura, idioma, apariencia, visualización, tamaño del texto y biblioteca. El progreso se mantiene; se restablece por texto en la biblioteca.",read2:"leídos",
+es:{start:"Ir al principio",cancel:"Cancelar",readN:"{n} de {t} leídos",tmen:"Opciones para este texto",lib:"Biblioteca",soon:"Pronto habrá más textos.",disp:"Visualización",done:"OK",theme:"Apariencia",light:"Claro",dark:"Oscuro",scr:"Escritura",lng:"Idioma",show:"Mostrar",sv:"Svaras",lat:"Transliteración (IAST)",size:"Tamaño del texto",menu:"Menú",hide:"Mostrar u ocultar la biblioteca",tocT:"Mostrar u ocultar secciones",tr:"Traducción",ex:"Explicación",wd:"Palabra por palabra",sec:"Sección {n}",man:"Mantra {n}",shanti:"Mantra Shanti",end:"Oración final",ph:"Phalaśruti",un:"Uttaranārāyaṇa",pos:"{i} de {n}",read:"Leer",stop:"Detener",rec:"Recitación",recSoon:"Recitación: grabación próximamente",noVoice:"No hay voz de lectura para este idioma en este dispositivo.",src:"Fuentes",reset:"Restablecer",rst:"Restablecer progreso",rall:"Restablecer ajustes",sure:"Toca de nuevo para confirmar",rhint:"Restablece escritura, idioma, apariencia, visualización, tamaño del texto y biblioteca. El progreso se mantiene; se restablece desde el título del texto.",read2:"leídos",
  n:["Traducciones y explicaciones: borrador, aún no revisado por eruditos.","Texto: sanskritdocuments.org, solo vista previa. Otras escrituras: Aksharamukha."]}};
 const AUDIO={}; /* Aufnahmen: AUDIO["gu-v1"]="audio/gu-v1.mp3" */
 const SV=/[॒̱॑᳚᳴̍̎]/g;
@@ -250,7 +284,6 @@ const DONE='<svg class="mk ok" width="16" height="16" viewBox="0 0 16 16" aria-h
       TODO='<svg class="mk no" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
 const BOOK='<svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg>';
 const CHEV='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
-const RST='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>';
 function stopAll(){try{synth&&synth.cancel()}catch(e){}speaking=false;if(audioEl){audioEl.pause();audioEl=null}}
 function sayBtn(){const u=UI[st.l],b=$("say");if(!b)return;const ok=!!(synth&&pickVoice(st.l));b.disabled=!ok;b.innerHTML=(speaking?STOP:SPK)+esc(speaking?u.stop:u.read);$("vnote").textContent=ok?"":u.noVoice}
 function speak(){const{t,i}=loc(),v=t.units[i],L=st.l;if(speaking){stopAll();sayBtn();return}stopAll();
@@ -280,13 +313,15 @@ function sidebar(cur,ci){
   $("navv").innerHTML=T.map(t=>{const r=rd(t.id),nr=t.units.filter(x=>r.includes(x.id)).length,open=!folded(t.id,cur.id),isc=t.id===cur.id;
     return `<li><div class="item"><a href="${href(t,t.units[0])}" ${isc?'aria-current="page"':""}>${BOOK}<span>${esc(t.title)}</span><span class="ring" aria-label="${nr} / ${t.units.length} ${esc(u.read2)}"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="${R}" fill="none" stroke="var(--fill)" stroke-width="2.4"/><circle cx="9" cy="9" r="${R}" fill="none" stroke="var(--tint)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="${(C*nr/t.units.length).toFixed(2)} ${C.toFixed(2)}" transform="rotate(-90 9 9)"/></svg>${nr}/${t.units.length}</span></a><button class="disc" data-fold="${t.id}" aria-expanded="${open}" aria-label="${esc(u.tocT)}">${CHEV}</button></div>
      <ul class="toc" ${open?"":"hidden"}>${t.units.map((x,j)=>`<li><a href="${href(t,x)}" ${isc&&j===ci?'aria-current="true"':""}>${r.includes(x.id)?DONE:TODO}<span>${esc(lab(t,x,u))}</span></a></li>`).join("")}</ul>
-     ${open&&nr?`<button class="treset" data-reset="${t.id}">${RST}<span>${esc(u.rst)}</span></button>`:""}</li>`}).join("");
+     </li>`}).join("");
 }
 function render(){
   const u=UI[st.l],{t,i}=loc(),v=t.units[i],s=st.s,L=st.l;
   if(!resetting&&!rd(t.id).includes(v.id)){rd(t.id).push(v.id);save()}
   document.title="Nandi – "+t.title;$("title").textContent=t.title;$("lede").textContent=t.lede[L];
   $("crumb").textContent=lab(t,v,u);
+  {const nr=t.units.filter(x=>rd(t.id).includes(x.id)).length,m=u.readN.replace("{n}",nr).replace("{t}",t.units.length);$("meta").textContent=m;$("popm").textContent=m;$("poph").textContent=t.title;$("tmenu").setAttribute("aria-label",t.title+" – "+u.tmen)}
+  $("pstart").querySelector("span").textContent=u.start;$("preset").querySelector("span").textContent=u.rst;$("pcancel").querySelector("span").textContent=u.cancel;
   const last=v.l[s].length-1,isN=typeof v.n==="number";
   const lines=v.l[s].map((x,j)=>`<span class="seg">${esc(sv(x))}&nbsp;${v.term[j]}${j===last&&isN?"&nbsp;"+num(v.n,s)+"&nbsp;॥":""}</span>`).join(" ");
   const lat=st.lat&&s!=="iast"?`<div class="lat">${v.l.iast.map((x,j)=>`<span class="seg">${esc(sv(x))}&nbsp;${v.term[j]==="॥"?"||":"|"}${j===last&&isN?"&nbsp;"+v.n+"&nbsp;||":""}</span>`).join(" ")}</div>`:"";
@@ -313,15 +348,21 @@ function sheet(o){$("sheet").classList.toggle("open",o);$("scrim").classList.tog
 function applySb(){const d=innerWidth>=900,u=UI[st.l];document.body.classList.toggle("sbhide",d&&!st.sb);$("menu").setAttribute("aria-expanded",d?String(st.sb):String($("side").classList.contains("open")));$("menu").setAttribute("aria-label",d?u.hide:u.menu)}
 function confirm2(btn,label,act){const span=btn.querySelector("span")||btn;if(btn.classList.contains("arm")){clearTimeout(btn._t);btn.classList.remove("arm");span.textContent=label();act();return}
   btn.classList.add("arm");span.textContent=UI[st.l].sure;btn._t=setTimeout(()=>{btn.classList.remove("arm");span.textContent=label()},3000)}
+function pop(o){const P=$("pop");if(o&&innerWidth>=700){const r=$("tmenu").getBoundingClientRect();P.style.left=Math.max(8,r.left+window.scrollX)+"px";P.style.top=(r.bottom+window.scrollY+8)+"px"}else{P.style.left="";P.style.top=""}
+  P.classList.toggle("open",o);$("tmenu").setAttribute("aria-expanded",o);$("scrim").classList.toggle("on",o&&innerWidth<700);if(o)$("pstart").focus()}
+$("tmenu").addEventListener("click",e=>{e.stopPropagation();pop(!$("pop").classList.contains("open"))});
+$("pcancel").addEventListener("click",()=>{pop(false);$("tmenu").focus()});
+$("pstart").addEventListener("click",()=>{pop(false);const{t}=loc();location.hash=href(t,t.units[0]).slice(1)});
+$("preset").addEventListener("click",()=>{pop(false);const{t}=loc();st.prog[t.id]=[];resetting=true;save();render();resetting=false});
+document.addEventListener("click",e=>{if($("pop").classList.contains("open")&&!e.target.closest("#pop,#tmenu"))pop(false)});
 $("menu").addEventListener("click",()=>{if(innerWidth>=900){st.sb=!st.sb;save();applySb();setTimeout(fit,320)}else side(!$("side").classList.contains("open"))});
 addEventListener("resize",applySb);
 $("aa").addEventListener("click",()=>sheet(!$("sheet").classList.contains("open")));
 $("done").addEventListener("click",()=>{sheet(false);$("aa").focus()});
-$("scrim").addEventListener("click",()=>{side(false);sheet(false)});
+$("scrim").addEventListener("click",()=>{side(false);sheet(false);pop(false)});
 $("grpv").addEventListener("click",()=>{st.fold.veda=!st.fold.veda;save();const{t,i}=loc();sidebar(t,i)});
 $("side").addEventListener("click",e=>{
   const f=e.target.closest("[data-fold]");if(f){const{t,i}=loc(),id=f.dataset.fold;st.fold[id]=!folded(id,t.id);save();sidebar(t,i);return}
-  const r=e.target.closest("[data-reset]");if(r){const id=r.dataset.reset;confirm2(r,()=>UI[st.l].rst,()=>{st.prog[id]=[];resetting=true;save();render();resetting=false});return}
   if(e.target.closest("a")&&innerWidth<900)side(false)});
 $("theme").addEventListener("click",e=>{const b=e.target.closest("[data-th]");if(!b)return;st.th=b.dataset.th;save();chrome()});
 $("lscr").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;st.s=b.dataset.s;save();chrome();render()});
@@ -334,20 +375,23 @@ $("rall").addEventListener("click",e=>confirm2(e.currentTarget,()=>UI[st.l].rall
 $("prev").addEventListener("click",()=>go(-1));
 $("next").addEventListener("click",()=>go(1));
 document.addEventListener("click",e=>{if(e.target.closest("#say"))speak();else if(e.target.closest("#recb"))recite()});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){side(false);sheet(false);return}if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||$("sheet").classList.contains("open"))return;if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){side(false);sheet(false);pop(false);return}if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||$("sheet").classList.contains("open"))return;if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)});
 window.addEventListener("hashchange",()=>{stopAll();render();window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
 try{synth&&synth.addEventListener("voiceschanged",sayBtn)}catch(e){}
-{const FL=['<svg viewBox="-8 -8 16 16"><g fill="var(--tint)"><ellipse rx="2.6" ry="4.6" cy="-3.6"/><ellipse rx="2.6" ry="4.6" cy="-3.6" transform="rotate(72)"/><ellipse rx="2.6" ry="4.6" cy="-3.6" transform="rotate(144)"/><ellipse rx="2.6" ry="4.6" cy="-3.6" transform="rotate(216)"/><ellipse rx="2.6" ry="4.6" cy="-3.6" transform="rotate(288)"/></g><circle r="1.8" fill="#f5f5f7"/></svg>',
- '<svg viewBox="-8 -8 16 16"><g fill="#f5f5f7" stroke="rgba(0,0,0,.12)" stroke-width=".4"><ellipse rx="1.9" ry="4.4" cy="-3.4"/><ellipse rx="1.9" ry="4.4" cy="-3.4" transform="rotate(72)"/><ellipse rx="1.9" ry="4.4" cy="-3.4" transform="rotate(144)"/><ellipse rx="1.9" ry="4.4" cy="-3.4" transform="rotate(216)"/><ellipse rx="1.9" ry="4.4" cy="-3.4" transform="rotate(288)"/></g><circle r="1.5" fill="var(--tint)"/></svg>'];
- let omT;
- $("lb").addEventListener("click",()=>{const box=$("burst"),still=matchMedia("(prefers-reduced-motion: reduce)").matches,n=still?6:16;
-  const eb=$("eyebrow");clearTimeout(omT);eb.classList.add("om");eb.textContent="ॐ नमः शिवाय";omT=setTimeout(()=>{eb.classList.remove("om");eb.textContent="Veda"},2800);
-  if(box.childElementCount>40)return;
-  for(let k=0;k<n;k++){const w=document.createElement("span");w.innerHTML=FL[k%2];const f=w.firstChild;box.appendChild(f);
-   const sx=(Math.random()*2-1)*150,sy=-120-Math.random()*90,ex=(Math.random()*2-1)*16,ey=Math.random()*10,r=(Math.random()*2-1)*300,sc=.8+Math.random()*.5;
-   const a=still?f.animate([{transform:`translate(${ex}px,${ey}px) scale(${sc})`,opacity:0},{opacity:1,offset:.3},{transform:`translate(${ex}px,${ey}px) scale(${sc})`,opacity:0}],{duration:1600}):
-     f.animate([{transform:`translate(${sx}px,${sy}px) rotate(0deg) scale(${sc})`,opacity:0},{opacity:1,offset:.12},{transform:`translate(${ex}px,${ey}px) rotate(${r}deg) scale(${sc})`,opacity:1,offset:.72},{transform:`translate(${ex}px,${ey+6}px) rotate(${r}deg) scale(${sc})`,opacity:0}],{duration:2300+Math.random()*700,delay:k*80,easing:"cubic-bezier(.25,.6,.35,1)",fill:"both"});
-   a.onfinish=()=>f.remove()}
+{const PET=c=>`<svg viewBox="-6 -9 12 18"><path d="M0 -8 C5 -4 4.5 4 0 8 C-4.5 4 -5 -4 0 -8Z" fill="${c}"/><path d="M0 -6 C1.2 -2 1.2 3 0 6" stroke="rgba(0,0,0,.12)" stroke-width=".6" fill="none"/></svg>`;
+ const COL=["var(--tint)","#f5f5f7","var(--tint)","#f7c948"];
+ let omT,busy=0;
+ $("lb").addEventListener("click",()=>{const box=$("burst"),still=matchMedia("(prefers-reduced-motion: reduce)").matches,n=still?4:9;
+  const eb=$("eyebrow");clearTimeout(omT);eb.style.opacity=0;setTimeout(()=>{eb.classList.add("om");eb.textContent="ॐ नमः शिवाय";eb.style.opacity=1},250);
+  omT=setTimeout(()=>{eb.style.opacity=0;setTimeout(()=>{eb.classList.remove("om");eb.textContent="Veda";eb.style.opacity=1},300)},3600);
+  if(busy>14)return;
+  for(let k=0;k<n;k++){const w=document.createElement("span");w.innerHTML=PET(COL[k%COL.length]);const f=w.firstChild;f.style.width="10px";f.style.height="15px";f.style.left="-5px";f.style.top="-7px";box.appendChild(f);busy++;
+   const x0=(Math.random()*2-1)*34,y0=-58-Math.random()*22,x1=(Math.random()*2-1)*14,y1=Math.random()*8,sw=10+Math.random()*10,r0=Math.random()*360,dr=(Math.random()<.5?-1:1)*(90+Math.random()*120),sc=.85+Math.random()*.35;
+   const P=(t,x,y,r,o)=>({transform:`translate(${x}px,${y}px) rotate(${r}deg) scale(${sc})`,opacity:o,offset:t});
+   const kf=still?[P(0,x1,y1,r0,0),P(.3,x1,y1,r0,1),P(1,x1,y1,r0,0)]:
+     [P(0,x0,y0,r0,0),P(.12,x0+sw*.4,y0+(y1-y0)*.12,r0+dr*.12,1),P(.3,x0-sw*.5,y0+(y1-y0)*.32,r0+dr*.3,1),P(.5,x0+sw*.5,y0+(y1-y0)*.55,r0+dr*.5,1),P(.7,(x0+x1)/2-sw*.3,y0+(y1-y0)*.8,r0+dr*.75,1),P(.82,x1,y1,r0+dr,1),P(1,x1,y1+2,r0+dr,0)];
+   const a=f.animate(kf,{duration:still?1800:3800+Math.random()*900,delay:k*220,easing:"cubic-bezier(.35,.1,.45,1)",fill:"both"});
+   a.onfinish=()=>{f.remove();busy--}}
  })}
 const ro=new ResizeObserver(()=>fit());ro.observe($("main"));
 try{document.fonts.ready.then(fit)}catch(e){}
