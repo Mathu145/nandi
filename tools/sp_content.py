@@ -510,3 +510,38 @@ w=W(("madhu","தேன், இனிமை","Honig, Süsse","honey, sweetness",
     ("sindhavaḥ","நதிகள்","Flüsse","rivers","fleuves","ríos"),
     ("oṣadhīḥ","மூலிகைகள்","Kräuter","herbs","plantes","hierbas"),
     ("vanaspatiḥ","மரம்","Baum","tree","arbre","árbol")))
+
+# ---- 41–50 ----
+C[48] = dict(
+t=X("சிங்கத்திலும், புலியிலும், பாம்பிலும், அக்னியிலும், பிராமணனிலும், சூரியனிலும் உள்ள ஒளி – இந்திரனைப் பெற்ற அந்த நல்லருள் தேவி தன் ஒளியுடன் எங்களிடம் வரட்டும். அரசனிலும், முழங்கும் முரசிலும், குதிரையின் கனைப்பிலும், மனிதனின் கர்ஜனையிலும் உள்ள ஒளி – இந்திரனைப் பெற்ற அந்தத் தேவி தன் ஒளியுடன் எங்களிடம் வரட்டும்.",
+    "Der Glanz, der im Löwen, im Tiger und in der Schlange ist, im Feuer, im Brāhmaṇa und in der Sonne – die glückbringende Göttin, die Indra gebar, komme zu uns, eins mit ihrem Glanz. Der im König, in der dröhnenden Trommel, im Wiehern des Pferdes und im Ruf des Mannes ist – die Göttin, die Indra gebar, komme zu uns, eins mit ihrem Glanz.",
+    "The radiance that is in the lion, the tiger and the serpent, in fire, in the brāhmaṇa and in the sun – may the fortunate goddess who gave birth to Indra come to us, united with her radiance. That which is in the king, in the booming drum, in the neighing of the horse and in the shout of man – may the goddess who gave birth to Indra come to us, united with her radiance.",
+    "L'éclat qui est dans le lion, le tigre et le serpent, dans le feu, dans le brāhmaṇa et dans le soleil – que la déesse bienheureuse qui enfanta Indra vienne à nous, unie à son éclat. Celui qui est dans le roi, dans le tambour qui gronde, dans le hennissement du cheval et dans le cri de l'homme – que la déesse qui enfanta Indra vienne à nous, unie à son éclat.",
+    "El resplandor que hay en el león, el tigre y la serpiente, en el fuego, en el brāhmaṇa y en el sol – que la diosa afortunada que dio a luz a Indra venga a nosotros, unida a su resplandor. El que hay en el rey, en el tambor que retumba, en el relincho del caballo y en el grito del hombre – que la diosa que dio a luz a Indra venga a nosotros, unida a su resplandor."),
+e=X("தைத்திரீய பிராமணம் 2.7.7 (அதர்வ வேதம் 6.38 இணை). ‘த்விஷி’ – எல்லா உயிர்களிலும் உள்ள தெய்வீக ஒளி – தேவியாகப் போற்றப்படுகிறது. இந்தப் பூஜையில் எந்த உபசாரத்துக்கு என்பது தெளிவாக இல்லை. வரைவு.",
+    "Taittirīya Brāhmaṇa 2.7.7 (parallel Atharvaveda 6.38). „Tviṣi“, der göttliche Glanz in allen Wesen, wird als Göttin verehrt. Zu welcher Handlung der Puja es gehört, ist nicht eindeutig. Entwurf.",
+    "Taittirīya Brāhmaṇa 2.7.7 (parallel Atharvaveda 6.38). “Tviṣi”, the divine radiance in all beings, is honoured as a goddess. Which step of the puja it belongs to is not clear. Draft.",
+    "Taittirīya Brāhmaṇa 2.7.7 (parallèle Atharvaveda 6.38). « Tviṣi », l'éclat divin en tous les êtres, est honoré comme une déesse. L'étape de la puja à laquelle il appartient n'est pas claire. Brouillon.",
+    "Taittirīya Brāhmaṇa 2.7.7 (paralelo Atharvaveda 6.38). «Tviṣi», el resplandor divino en todos los seres, es honrado como diosa. No está claro a qué paso de la puja pertenece. Borrador."),
+w=W(("siṃhe vyāghre","சிங்கத்திலும் புலியிலும்","im Löwen und Tiger","in lion and tiger","dans le lion et le tigre","en el león y el tigre"),
+    ("tviṣiḥ","ஒளி","Glanz","radiance","éclat","resplandor"),
+    ("subhagā","நல்லருள் உடையவள்","die Glückbringende","the fortunate","la bienheureuse","la afortunada"),
+    ("dundubhau","முரசில்","in der Trommel","in the drum","dans le tambour","en el tambor"),
+    ("varcasā saṃvidānā","ஒளியுடன் இணைந்து","eins mit dem Glanz","united with radiance","unie à l'éclat","unida al resplandor")))
+
+C[50] = dict(
+t=X("கிருத்திகை நட்சத்திரத்துடன் அக்னி எங்களைக் காக்கட்டும். நட்சத்திரம் தெய்வீக ஆற்றல்; இது அவற்றில் தெளிவானது; இவர்களுக்குக் காணிக்கை அளியுங்கள். யாருடைய கதிர்கள் பிரகாசிக்கின்றனவோ, யாருடைய கொடிகள் விளங்குகின்றனவோ, யாருக்குள் இந்த எல்லா உலகங்களும் உள்ளனவோ – கிருத்திகைகளுடன் வசிக்கும் அந்த அக்னி தேவன் எங்களை நலத்தில் நிலைநிறுத்தட்டும்.",
+    "Agni schütze uns mit den Kṛttikās. Das Gestirn ist göttliche Kraft; dies ist das klar Sichtbare unter ihnen; bringt ihnen die Gabe dar. Dessen Strahlen leuchten, dessen Banner scheinen, in dem alle diese Welten sind – der mit den Kṛttikās wohnende Gott Agni stelle uns ins Glück.",
+    "May Agni protect us with the Kṛttikās. The star is divine power; this is the bright one among them; offer them the oblation. He whose rays shine, whose banners gleam, in whom all these worlds are – may the god Agni, dwelling with the Kṛttikās, set us in well-being.",
+    "Qu'Agni nous protège avec les Kṛttikās. L'astre est force divine ; c'est le plus visible d'entre eux ; offrez-leur l'oblation. Lui dont les rayons brillent, dont les bannières resplendissent, en qui sont tous ces mondes – que le dieu Agni, demeurant avec les Kṛttikās, nous établisse dans le bonheur.",
+    "Que Agni nos proteja con las Kṛttikās. La estrella es fuerza divina; esta es la más visible de ellas; ofrecedles la oblación. Aquel cuyos rayos brillan, cuyos estandartes resplandecen, en quien están todos estos mundos – que el dios Agni, que mora con las Kṛttikās, nos asiente en el bienestar."),
+e=X("தைத்திரீய பிராமணம் 3.1.1 – நட்சத்திர சூக்தத்தின் முதல் மந்திரம் (கிருத்திகை, அதிபதி அக்னி). இந்தப் பூஜையில் நட்சத்திரங்களை வணங்கும் பகுதியாக இருக்கலாம். வரைவு.",
+    "Taittirīya Brāhmaṇa 3.1.1 – das erste Mantra des Nakṣatra-Sūkta (Kṛttikā, Gottheit Agni). In der Puja gehört es vermutlich zur Verehrung der Gestirne. Entwurf.",
+    "Taittirīya Brāhmaṇa 3.1.1 – the first mantra of the Nakṣatra Sūkta (Kṛttikā, deity Agni). In the puja it probably belongs to the honouring of the stars. Draft.",
+    "Taittirīya Brāhmaṇa 3.1.1 – le premier mantra du Nakṣatra Sūkta (Kṛttikā, divinité Agni). Dans la puja, il appartient sans doute à l'hommage aux astres. Brouillon.",
+    "Taittirīya Brāhmaṇa 3.1.1 – el primer mantra del Nakṣatra Sūkta (Kṛttikā, deidad Agni). En la puja probablemente forma parte del homenaje a las estrellas. Borrador."),
+w=W(("kṛttikāḥ","கிருத்திகை","die Kṛttikās (Plejaden)","the Kṛttikās (Pleiades)","les Kṛttikās (Pléiades)","las Kṛttikās (Pléyades)"),
+    ("nakṣatram","நட்சத்திரம்","Gestirn","star","astre","estrella"),
+    ("raśmayaḥ","கதிர்கள்","Strahlen","rays","rayons","rayos"),
+    ("bhuvanāni","உலகங்கள்","Welten","worlds","mondes","mundos"),
+    ("suvite dadhātu","நலத்தில் நிலைநிறுத்தட்டும்","stelle ins Glück","set in well-being","établisse dans le bonheur","asiente en el bienestar")))
