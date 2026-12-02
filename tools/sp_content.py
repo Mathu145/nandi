@@ -1520,3 +1520,88 @@ w=W(("annam","உணவு","Nahrung","food","nourriture","alimento"),
     ("jīvātum","வாழ்வு","Leben","life","vie","vida"),
     ("jarasam","முதுமை","Altern","old age","vieillesse","vejez"),
     ("prajananam","பிறப்பிடம்","Zeugung","begetting","génération","generación")))
+
+# ---- 141–150 ----
+C[141] = dict(
+t=X("உன் உயிர்நிலைகளைக் கவசத்தால் மூடுகிறேன்; அரசனான சோமன் அமிர்தத்தால் உன்னைப் போர்த்தட்டும். வருணன் உனக்குப் பரந்ததிலும் பரந்த இடத்தைத் தரட்டும்; வெல்லும் உன்னுடன் தேவர்கள் மகிழட்டும். குடுமியில்லாத சிறுவர்கள் போல அம்புகள் பறக்கும் இடத்தில், விருத்திரனைக் கொன்ற இந்திரன் எப்போதும் எங்களுக்குப் பாதுகாப்பு தரட்டும்.",
+    "Deine verwundbaren Stellen bedecke ich mit dem Panzer; König Soma umhülle dich mit Unsterblichkeit. Varuṇa schaffe dir Weite über Weite; die Götter mögen sich an dir, dem Siegenden, freuen. Wo die Pfeile zusammenfliegen wie Knaben ohne Haarschopf, dort gewähre uns Indra, der Vṛtra-Töter, allezeit Schutz.",
+    "Your vital points I cover with armour; may King Soma clothe you with immortality. May Varuṇa make you room wider than wide; may the gods rejoice in you as you win. Where the arrows fly together like boys without a top-knot, there may Indra, slayer of Vṛtra, grant us shelter always.",
+    "Tes points vitaux, je les couvre d'une armure ; que le roi Soma te revête d'immortalité. Que Varuṇa te fasse un espace plus vaste que vaste ; que les dieux se réjouissent de toi qui vaincs. Là où les flèches volent ensemble comme des garçons sans mèche, qu'Indra, tueur de Vṛtra, nous accorde toujours l'abri.",
+    "Tus puntos vitales los cubro con la armadura; que el rey Soma te vista de inmortalidad. Que Varuṇa te dé un espacio más amplio que amplio; que los dioses se alegren de ti mientras vences. Donde las flechas vuelan juntas como muchachos sin mechón, allí que Indra, matador de Vṛtra, nos conceda siempre refugio."),
+e=X("ரிக் வேதம் 6.75.18–17; தைத்திரீய சம்ஹிதை 4.6.4. போர்க் கவசத்தின் மந்திரம்; பாதுகாப்பு வேண்டுவது. இந்தப் பூஜையில் கவசம் அல்லது ரக்ஷையுடன் தொடர்புடையதாக இருக்கலாம். வரைவு.",
+    "Ṛgveda 6.75.18 und 17; Taittirīya Saṃhitā 4.6.4. Ein Mantra des Panzers, eine Schutzbitte; in dieser Puja vielleicht mit dem Schutzfaden (Rakṣā) verbunden. Entwurf.",
+    "Ṛgveda 6.75.18 and 17; Taittirīya Saṃhitā 4.6.4. A mantra of armour, a prayer for protection; in this puja perhaps linked to the protective thread (rakṣā). Draft.",
+    "Ṛgveda 6.75.18 et 17 ; Taittirīya Saṃhitā 4.6.4. Un mantra de l'armure, une prière de protection ; dans cette puja, peut-être lié au fil protecteur (rakṣā). Brouillon.",
+    "Ṛgveda 6.75.18 y 17; Taittirīya Saṃhitā 4.6.4. Un mantra de la armadura, una plegaria de protección; en esta puja quizá ligado al hilo protector (rakṣā). Borrador."),
+w=W(("marmāṇi","உயிர்நிலைகள்","verwundbare Stellen","vital points","points vitaux","puntos vitales"),
+    ("varmaṇā","கவசத்தால்","mit dem Panzer","with armour","d'une armure","con la armadura"),
+    ("amṛtena","அமிர்தத்தால்","mit Unsterblichkeit","with immortality","d'immortalité","de inmortalidad"),
+    ("bāṇāḥ","அம்புகள்","Pfeile","arrows","flèches","flechas"),
+    ("śarma yacchatu","பாதுகாப்பு தரட்டும்","gewähre Schutz","grant shelter","accorde l'abri","conceda refugio")))
+
+C[145] = dict(
+t=X("வலிமைகளால் வலிமை மிக்க சரஸ்வதி தேவி எங்களை ஊக்குவிக்கட்டும்; சிந்தனைகளைக் காப்பவள் எங்களைக் காக்கட்டும். வணங்கத்தக்க சரஸ்வதி உயர்ந்த வானிலிருந்து, மலையிலிருந்து எங்கள் யாகத்துக்கு வரட்டும்.",
+    "Die Göttin Sarasvatī, reich an Kräften, fördere uns; die Hüterin der Gedanken schütze uns. Vom hohen Himmel, vom Berg komme die verehrungswürdige Sarasvatī zu unserem Opfer.",
+    "May the goddess Sarasvatī, rich in strengths, further us; may the guardian of thoughts protect us. From high heaven, from the mountain, may the worshipful Sarasvatī come to our sacrifice.",
+    "Que la déesse Sarasvatī, riche en forces, nous fasse avancer ; que la gardienne des pensées nous protège. Du haut ciel, de la montagne, que la vénérable Sarasvatī vienne à notre sacrifice.",
+    "Que la diosa Sarasvatī, rica en fuerzas, nos impulse; que la guardiana de los pensamientos nos proteja. Desde el alto cielo, desde la montaña, que la venerable Sarasvatī venga a nuestro sacrificio."),
+e=X("ரிக் வேதம் 6.61.4 மற்றும் 5.43.11; தைத்திரீய சம்ஹிதை. அறிவின் தேவி சரஸ்வதியை அழைப்பது.",
+    "Ṛgveda 6.61.4 und 5.43.11; Taittirīya Saṃhitā. Anrufung Sarasvatīs, der Göttin des Wissens und der Rede.",
+    "Ṛgveda 6.61.4 and 5.43.11; Taittirīya Saṃhitā. An invocation of Sarasvatī, goddess of knowledge and speech.",
+    "Ṛgveda 6.61.4 et 5.43.11 ; Taittirīya Saṃhitā. Invocation de Sarasvatī, déesse du savoir et de la parole.",
+    "Ṛgveda 6.61.4 y 5.43.11; Taittirīya Saṃhitā. Invocación de Sarasvatī, diosa del saber y la palabra."),
+w=W(("sarasvatī","சரஸ்வதி","Sarasvatī","Sarasvatī","Sarasvatī","Sarasvatī"),
+    ("vājinīvatī","வலிமை மிக்கவள்","reich an Kräften","rich in strengths","riche en forces","rica en fuerzas"),
+    ("dhīnām avitrī","சிந்தனைகளைக் காப்பவள்","Hüterin der Gedanken","guardian of thoughts","gardienne des pensées","guardiana de los pensamientos"),
+    ("parvatāt","மலையிலிருந்து","vom Berg","from the mountain","de la montagne","desde la montaña"),
+    ("yajatā","வணங்கத்தக்கவள்","verehrungswürdig","worshipful","vénérable","venerable")))
+
+C[146] = dict(
+t=X("அக்னியே, இது பருவத்துக்கு ஏற்ற உன் பிறப்பிடம்; இதிலிருந்து பிறந்து நீ ஒளிர்ந்தாய். அதை அறிந்து, அக்னியே, இதில் ஏறு; எங்கள் செல்வத்தைப் பெருக்கு.",
+    "Dies ist dein zeitgerechter Schoss, aus dem geboren du erstrahltest. Ihn kennend, Agni, steig hinauf; dann mehre unseren Reichtum.",
+    "This is your timely womb, from which, born, you shone forth. Knowing it, Agni, ascend; then increase our wealth.",
+    "Voici ta matrice de saison, d'où, né, tu as brillé. La connaissant, Agni, monte ; puis accrois notre richesse.",
+    "Esta es tu matriz a su tiempo, de la que, nacido, resplandeciste. Conociéndola, Agni, asciende; luego aumenta nuestra riqueza."),
+e=X("தைத்திரீய சம்ஹிதை 1.5.5 (ரிக் வேதம் 3.29.10 இணை). அக்னியை அரணிக் கட்டையில் அல்லது விளக்கில் அழைப்பது; பூஜையில் தீபம் ஏற்றும்போது ஓதப்படலாம்.",
+    "Taittirīya Saṃhitā 1.5.5 (vgl. Ṛgveda 3.29.10). Agni wird in sein Holz oder in die Lampe gerufen; in der Puja vermutlich beim Entzünden der Lampe.",
+    "Taittirīya Saṃhitā 1.5.5 (cf. Ṛgveda 3.29.10). Agni is called into his wood or into the lamp; in the puja probably when the lamp is lit.",
+    "Taittirīya Saṃhitā 1.5.5 (cf. Ṛgveda 3.29.10). Agni est appelé dans son bois ou dans la lampe ; dans la puja, sans doute en allumant la lampe.",
+    "Taittirīya Saṃhitā 1.5.5 (cf. Ṛgveda 3.29.10). Agni es llamado a su madera o a la lámpara; en la puja probablemente al encender la lámpara."),
+w=W(("ayaṃ te yoniḥ","இது உன் பிறப்பிடம்","dies ist dein Schoss","this is your womb","voici ta matrice","esta es tu matriz"),
+    ("ṛtviyaḥ","பருவத்துக்கு ஏற்ற","zeitgerecht","timely","de saison","a su tiempo"),
+    ("arocathāḥ","ஒளிர்ந்தாய்","du erstrahltest","you shone","tu as brillé","resplandeciste"),
+    ("ārohā","ஏறு","steig hinauf","ascend","monte","asciende"),
+    ("vardhayā rayim","செல்வத்தைப் பெருக்கு","mehre den Reichtum","increase wealth","accrois la richesse","aumenta la riqueza")))
+
+C[149] = dict(
+t=X("ஒளியில் வசிக்கும் ஹம்ஸம்; அந்தரிக்ஷத்தில் வசிக்கும் வசு; வேதியில் வசிக்கும் ஹோதா; வீட்டில் வசிக்கும் விருந்தினன். மனிதர்களில், உயர்ந்த இடத்தில், சத்தியத்தில், ஆகாசத்தில் வசிப்பவன்; நீரில், பசுக்களில், சத்தியத்தில், மலைகளில் பிறந்தவன் – அவனே சத்தியம், பெரியது.",
+    "Der Schwan, der im Lichten wohnt; der Gute, der im Luftraum wohnt; der Priester, der am Altar wohnt; der Gast, der im Hause wohnt. Er wohnt in den Menschen, im Erhabenen, in der Ordnung, im Himmelsraum; geboren aus dem Wasser, aus den Kühen, aus der Ordnung, aus den Bergen – er ist die Ordnung, das Grosse.",
+    "The swan dwelling in the bright; the good one dwelling in the mid-air; the priest dwelling at the altar; the guest dwelling in the house. He dwells in humans, in the highest, in order, in the sky; born of the waters, of the cows, of order, of the mountains – he is order, the great.",
+    "Le cygne qui demeure dans le lumineux ; le bon qui demeure dans l'espace intermédiaire ; le prêtre qui demeure à l'autel ; l'hôte qui demeure dans la maison. Il demeure dans les hommes, dans le plus haut, dans l'ordre, dans le ciel ; né des eaux, des vaches, de l'ordre, des montagnes – il est l'ordre, le grand.",
+    "El cisne que mora en lo luminoso; el bueno que mora en el espacio intermedio; el sacerdote que mora en el altar; el huésped que mora en la casa. Mora en los humanos, en lo más alto, en el orden, en el cielo; nacido de las aguas, de las vacas, del orden, de las montañas: él es el orden, lo grande."),
+e=X("ரிக் வேதம் 4.40.5; தைத்திரீய சம்ஹிதை; கட உபநிஷத் 5.2. எங்கும் வசிக்கும் பரம்பொருளை ‘ஹம்ஸம்’ என்று போற்றுவது; சூரியனுக்கும் ஆத்மாவுக்கும் பொருந்தும். பூஜையில் ஆரத்தி அல்லது சூரிய வழிபாட்டில் ஓதப்படலாம்.",
+    "Ṛgveda 4.40.5; Taittirīya Saṃhitā; Kaṭha Upaniṣad 5.2. Das Höchste, das überall wohnt, als „Haṃsa“ (Schwan) gepriesen; gemeint sind Sonne und Selbst. In der Puja vermutlich beim Lichtschwenken oder der Sonnenverehrung.",
+    "Ṛgveda 4.40.5; Taittirīya Saṃhitā; Kaṭha Upaniṣad 5.2. The Supreme dwelling everywhere is praised as the “haṃsa” (swan); both sun and Self are meant. In the puja probably with the waving of light or honouring the sun.",
+    "Ṛgveda 4.40.5 ; Taittirīya Saṃhitā ; Kaṭha Upaniṣad 5.2. Le Suprême qui demeure partout est loué comme le « haṃsa » (cygne) ; soleil et Soi sont visés. Dans la puja, sans doute avec l'agitation de la lumière ou l'hommage au soleil.",
+    "Ṛgveda 4.40.5; Taittirīya Saṃhitā; Kaṭha Upaniṣad 5.2. Lo Supremo que mora en todas partes es alabado como «haṃsa» (cisne); se refiere al sol y al Ser. En la puja probablemente con el movimiento de la luz o el homenaje al sol."),
+w=W(("haṃsaḥ","ஹம்ஸம்","Schwan","swan","cygne","cisne"),
+    ("śuciṣat","ஒளியில் வசிப்பவன்","im Lichten wohnend","dwelling in the bright","demeurant dans le lumineux","que mora en lo luminoso"),
+    ("atithiḥ duroṇasat","வீட்டில் வசிக்கும் விருந்தினன்","Gast im Hause","guest in the house","hôte dans la maison","huésped en la casa"),
+    ("ṛtasat","சத்தியத்தில் வசிப்பவன்","in der Ordnung wohnend","dwelling in order","demeurant dans l'ordre","que mora en el orden"),
+    ("ṛtaṃ bṛhat","பெரிய சத்தியம்","die grosse Ordnung","the great order","le grand ordre","el gran orden")))
+
+C[150] = dict(
+t=X("நெய்யால் காணிக்கை அளிக்கிறான். நெய் அக்னியின் வடிவம். நெய்யால் காணிக்கை அளிக்கும்போது அக்னியையே மகிழ்விக்கிறான்.",
+    "Er opfert mit Ghee. Das Ghee ist die Gestalt Agnis. Wenn er mit Ghee opfert, erfreut er damit Agni selbst.",
+    "He offers with ghee. Ghee is the form of Agni. When he offers with ghee, he thereby pleases Agni himself.",
+    "Il offre avec le ghee. Le ghee est la forme d'Agni. Quand il offre avec le ghee, il réjouit ainsi Agni lui-même.",
+    "Ofrece con ghee. El ghee es la forma de Agni. Cuando ofrece con ghee, complace así a Agni mismo."),
+e=X("தைத்திரீய பிராமணப் பகுதி. நெய் காணிக்கையின் பொருள்; ஹோமம் அல்லது நெய் அபிஷேகத்துடன் தொடர்புடையது. நினைவிலிருந்து, ஸ்வரங்கள் இல்லை.",
+    "Taittirīya-Brāhmaṇa-Prosa. Sinn der Ghee-Gabe; verbunden mit Homa oder Ghee-Abhiṣeka. Aus dem Gedächtnis, ohne Svaras.",
+    "Taittirīya Brāhmaṇa prose. The meaning of the ghee offering; linked with homa or ghee abhiṣeka. From memory, without svaras.",
+    "Prose du Taittirīya Brāhmaṇa. Le sens de l'offrande de ghee ; liée au homa ou à l'abhiṣeka au ghee. De mémoire, sans svaras.",
+    "Prosa del Taittirīya Brāhmaṇa. El sentido de la ofrenda de ghee; ligada al homa o al abhiṣeka con ghee. De memoria, sin svaras."),
+w=W(("ājyena","நெய்யால்","mit Ghee","with ghee","avec le ghee","con ghee"),
+    ("juhoti","காணிக்கை அளிக்கிறான்","er opfert","he offers","il offre","ofrece"),
+    ("rūpam","வடிவம்","Gestalt","form","forme","forma"),
+    ("prīṇāti","மகிழ்விக்கிறான்","erfreut","pleases","réjouit","complace")))
