@@ -1818,3 +1818,72 @@ w=W(("agne naya","அக்னியே வழிநடத்து","Agni, füh
     ("vayunāni","வழிகள்","Wege","ways","voies","caminos"),
     ("juhurāṇam enaḥ","வளைந்த பாவம்","krumme Sünde","crooked sin","péché tortueux","pecado torcido"),
     ("nama uktim","வணக்கச் சொல்","Huldigung","words of homage","paroles d'hommage","palabras de homenaje")))
+
+# ---- 171–176 ----
+C[172] = dict(
+t=X("சத்தியமும், உண்மையும், பரபிரம்மமும், கருமையும் பொன்னிறமும் கலந்த புருஷனும், ஊர்த்வரேதஸும், விசித்திரக் கண்ணனுமான – பல வடிவங்கள் உடையவனுக்கு வணக்கம், வணக்கம்.",
+    "Die Ordnung, die Wahrheit, das höchste Brahman, der Puruṣa, dunkel und rötlich-golden, der seine Kraft nach oben lenkt, mit ungewöhnlichen Augen – dem Allgestaltigen sei Verehrung, Verehrung.",
+    "Cosmic order, truth, the supreme Brahman, the Puruṣa dark and tawny, whose energy flows upward, with unusual eyes – to the one of all forms be salutation, salutation.",
+    "L'ordre, la vérité, le Brahman suprême, le Puruṣa sombre et fauve, dont l'énergie monte vers le haut, aux yeux singuliers – à celui de toutes les formes, salut, salut.",
+    "El orden, la verdad, el Brahman supremo, el Puruṣa oscuro y leonado, cuya energía asciende, de ojos singulares: al de todas las formas, saludo, saludo."),
+e=X("தைத்திரீய ஆரண்யகம் 10.23 (மஹாநாராயண உபநிஷத்). சிவனை – முக்கண்ணனை, தவசியை – பரம்பொருளாக வர்ணிக்கும் புகழ்பெற்ற மந்திரம்; ‘விரூபாக்ஷன்’ என்பது சிவனின் மூன்றாம் கண்ணைக் குறிக்கிறது.",
+    "Taittirīya Āraṇyaka 10.23 (Mahānārāyaṇa Upaniṣad). Ein berühmtes Mantra, das Śiva, den Asketen, als das Höchste beschreibt; „Virūpākṣa“ deutet auf sein drittes Auge.",
+    "Taittirīya Āraṇyaka 10.23 (Mahānārāyaṇa Upaniṣad). A famous mantra describing Śiva, the ascetic, as the Supreme; “Virūpākṣa” points to his third eye.",
+    "Taittirīya Āraṇyaka 10.23 (Mahānārāyaṇa Upaniṣad). Un mantra célèbre qui décrit Śiva, l'ascète, comme le Suprême ; « Virūpākṣa » désigne son troisième œil.",
+    "Taittirīya Āraṇyaka 10.23 (Mahānārāyaṇa Upaniṣad). Un célebre mantra que describe a Śiva, el asceta, como lo Supremo; «Virūpākṣa» alude a su tercer ojo."),
+w=W(("ṛtam satyam","சத்தியம், உண்மை","Ordnung, Wahrheit","order, truth","ordre, vérité","orden, verdad"),
+    ("param brahma","பரபிரம்மம்","höchstes Brahman","supreme Brahman","Brahman suprême","Brahman supremo"),
+    ("kṛṣṇapiṅgalam","கருமையும் பொன்னிறமும்","dunkel und rötlich-golden","dark and tawny","sombre et fauve","oscuro y leonado"),
+    ("ūrdhvaretam","ஊர்த்வரேதஸ் (தவசி)","dessen Kraft nach oben steigt","whose energy flows upward","dont l'énergie monte","cuya energía asciende"),
+    ("virūpākṣam","விசித்திரக் கண்ணன்","mit ungewöhnlichen Augen","with unusual eyes","aux yeux singuliers","de ojos singulares")))
+
+C[173] = dict(
+t=X("பொன் கைகளுடையவனுக்கும், பொன் நிறத்தவனுக்கும், பொன் வடிவினனுக்கும், பொன்னின் தலைவனுக்கும், அம்பிகையின் கணவனுக்கும், உமையின் கணவனுக்கும், எல்லா உயிர்களின் தலைவனுக்கும் வணக்கம், வணக்கம்.",
+    "Verehrung dem Goldarmigen, dem Goldfarbenen, dem Goldgestaltigen, dem Herrn des Goldes, dem Gatten Ambikās, dem Gatten Umās, dem Herrn der Wesen – Verehrung, Verehrung.",
+    "Salutation to the golden-armed, the golden-hued, the golden-formed, the lord of gold, the husband of Ambikā, the husband of Umā, the lord of beings – salutation, salutation.",
+    "Salut à celui aux bras d'or, au teint d'or, à la forme d'or, au seigneur de l'or, à l'époux d'Ambikā, à l'époux d'Umā, au seigneur des êtres – salut, salut.",
+    "Saludo al de brazos de oro, de color de oro, de forma de oro, al señor del oro, al esposo de Ambikā, al esposo de Umā, al señor de los seres: saludo, saludo."),
+e=X("தைத்திரீய ஆரண்யகம் 10.22 (மஹாநாராயண உபநிஷத்). சிவனை உமையின் கணவனாகவும் பசுபதியாகவும் போற்றும் மந்திரம்; பூஜையின் இறுதியில் வணக்கத்துடன் ஓதப்படுகிறது.",
+    "Taittirīya Āraṇyaka 10.22 (Mahānārāyaṇa Upaniṣad). Es preist Śiva als Gatten Umās und als Paśupati; gegen Ende der Puja mit der Verneigung rezitiert.",
+    "Taittirīya Āraṇyaka 10.22 (Mahānārāyaṇa Upaniṣad). It praises Śiva as Umā's husband and as Paśupati; recited near the end of the puja with the prostration.",
+    "Taittirīya Āraṇyaka 10.22 (Mahānārāyaṇa Upaniṣad). Il loue Śiva comme époux d'Umā et comme Paśupati ; récité vers la fin de la puja avec la prosternation.",
+    "Taittirīya Āraṇyaka 10.22 (Mahānārāyaṇa Upaniṣad). Alaba a Śiva como esposo de Umā y como Paśupati; se recita hacia el final de la puja con la postración."),
+w=W(("hiraṇyabāhave","பொன் கைகளுடையவனுக்கு","dem Goldarmigen","to the golden-armed","à celui aux bras d'or","al de brazos de oro"),
+    ("hiraṇyavarṇāya","பொன் நிறத்தவனுக்கு","dem Goldfarbenen","to the golden-hued","au teint d'or","al de color de oro"),
+    ("ambikāpataye","அம்பிகையின் கணவனுக்கு","dem Gatten Ambikās","to Ambikā's husband","à l'époux d'Ambikā","al esposo de Ambikā"),
+    ("umāpataye","உமையின் கணவனுக்கு","dem Gatten Umās","to Umā's husband","à l'époux d'Umā","al esposo de Umā"),
+    ("paśupataye","உயிர்களின் தலைவனுக்கு","dem Herrn der Wesen","to the lord of beings","au seigneur des êtres","al señor de los seres")))
+
+C[174] = dict(
+t=X("அதர்வன் இவனுடைய தலையையும் இதயத்தையும் ஒன்றாகத் தைத்தான்; தூய்மைப்படுத்தும் (பவமானன்) மூளையிலிருந்து மேல்நோக்கி, தலையின் உச்சியிலிருந்து (உயிரை) வெளியே செலுத்தினான்.",
+    "Atharvan nähte seinen Kopf und sein Herz zusammen; der Läuternde trieb (den Atem) vom Gehirn nach oben, über den Scheitel hinaus.",
+    "Atharvan sewed together his head and his heart; the purifying one drove (the breath) upward from the brain, out over the crown of the head.",
+    "Atharvan cousit ensemble sa tête et son cœur ; le purificateur poussa (le souffle) du cerveau vers le haut, au-delà du sommet de la tête.",
+    "Atharvan cosió juntos su cabeza y su corazón; el purificador impulsó (el aliento) desde el cerebro hacia arriba, por encima de la coronilla."),
+e=X("அதர்வ வேதம் 10.2.26. தலையும் இதயமும் இணைவதும், உயிர் உச்சியின் வழியே உயர்வதும் – யோக, தியானக் கருத்து. இந்தப் பூஜையில் இதன் இடம் தெளிவாக இல்லை. வரைவு.",
+    "Atharvaveda 10.2.26. Kopf und Herz werden verbunden, der Atem steigt über den Scheitel – ein Bild aus Yoga und Meditation. Die Stelle in dieser Puja ist nicht eindeutig. Entwurf.",
+    "Atharvaveda 10.2.26. Head and heart are joined, the breath rises through the crown – an image from yoga and meditation. Its place in this puja is not clear. Draft.",
+    "Atharvaveda 10.2.26. La tête et le cœur sont unis, le souffle monte par le sommet – une image du yoga et de la méditation. Sa place dans cette puja n'est pas claire. Brouillon.",
+    "Atharvaveda 10.2.26. La cabeza y el corazón se unen, el aliento asciende por la coronilla: una imagen del yoga y la meditación. Su lugar en esta puja no está claro. Borrador."),
+w=W(("mūrdhānam","தலையை","den Kopf","the head","la tête","la cabeza"),
+    ("saṃsīvya","ஒன்றாகத் தைத்து","zusammennähend","sewing together","cousant ensemble","cosiendo juntos"),
+    ("hṛdayam","இதயம்","das Herz","the heart","le cœur","el corazón"),
+    ("mastiṣkāt","மூளையிலிருந்து","vom Gehirn","from the brain","du cerveau","desde el cerebro"),
+    ("pavamānaḥ","தூய்மைப்படுத்துபவன்","der Läuternde","the purifying one","le purificateur","el purificador")))
+
+C[175] = dict(
+t=X("எல்லா ஸ்தோமங்களும் கூடிய அதிராத்ரம் கடைசி நாளாக இருக்கிறது – எல்லாவற்றையும் அடைவதற்காக, எல்லாவற்றையும் வெல்வதற்காக. இதனால் அவன் எல்லாவற்றையும் அடைகிறான், எல்லாவற்றையும் வெல்கிறான்.",
+    "Der Atirātra mit allen Lobgesängen ist der letzte Tag – um alles zu erlangen, um alles zu gewinnen. Dadurch erlangt er alles und gewinnt alles.",
+    "The atirātra with all the praise-chants is the final day – for attaining everything, for winning everything. Through it he attains everything and wins everything.",
+    "L'atirātra avec tous les chants de louange est le dernier jour – pour tout obtenir, pour tout gagner. Par lui, il obtient tout et gagne tout.",
+    "El atirātra con todos los cantos de alabanza es el último día – para alcanzarlo todo, para ganarlo todo. Por él lo alcanza todo y lo gana todo."),
+e=X("தைத்திரீய பிராமணப் பகுதி (சோம யாகம், அதிராத்ரம்). மந்திரம் 58 போலவே ‘எல்லாவற்றையும் அடைதல்’ என்ற பலனுடன் முடிகிறது; தொகுப்பின் நிறைவுக்கு ஏற்றது. நினைவிலிருந்து, ஸ்வரங்கள் இல்லை; முதல் பகுதி நூலுடன் ஒப்பிட வேண்டும்.",
+    "Taittirīya-Brāhmaṇa-Prosa (Soma-Opfer, Atirātra). Wie Mantra 58 endet es mit der Frucht „alles erlangen“ – passend zum Abschluss der Sammlung. Aus dem Gedächtnis, ohne Svaras; den Anfang bitte mit dem Buch abgleichen.",
+    "Taittirīya Brāhmaṇa prose (Soma sacrifice, atirātra). Like mantra 58 it ends with the fruit “attaining everything” – fitting for the close of the collection. From memory, without svaras; please check the opening against the book.",
+    "Prose du Taittirīya Brāhmaṇa (sacrifice du Soma, atirātra). Comme le mantra 58, il se termine par le fruit « tout obtenir » – approprié pour la clôture du recueil. De mémoire, sans svaras ; vérifier le début avec le livre.",
+    "Prosa del Taittirīya Brāhmaṇa (sacrificio del Soma, atirātra). Como el mantra 58, termina con el fruto «alcanzarlo todo», apropiado para el cierre de la colección. De memoria, sin svaras; comprobar el comienzo con el libro."),
+w=W(("sarvastomaḥ","எல்லா ஸ்தோமங்களும் கூடியது","mit allen Lobgesängen","with all praise-chants","avec tous les chants","con todos los cantos"),
+    ("atirātraḥ","அதிராத்ரம்","Atirātra (Nachtfeier)","atirātra (overnight rite)","atirātra (rite nocturne)","atirātra (rito nocturno)"),
+    ("uttamam ahaḥ","கடைசி நாள்","der letzte Tag","the final day","le dernier jour","el último día"),
+    ("āptyai","அடைவதற்காக","zum Erlangen","for attaining","pour obtenir","para alcanzar"),
+    ("jayati","வெல்கிறான்","gewinnt","wins","gagne","gana")))
