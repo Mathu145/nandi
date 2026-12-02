@@ -1,0 +1,135 @@
+"""Baut index.html neu: Texte -> Schriften (Aksharamukha) -> Vorlage.
+Aufruf:  pip install aksharamukha  &&  python tools/build.py
+"""
+import json, os, sys, warnings
+warnings.filterwarnings("ignore")
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from aksharamukha import transliterate as t
+import gu_text, gu_content, gu_ta, ps_text, ps_content, ns_text, ns_content
+
+SCRIPTS = {"gran": "Grantha", "taml": "Tamil", "deva": "Devanagari", "iast": "IAST"}
+NUMS = {"gran": "௦௧௨௩௪௫௬௭௮௯", "taml": "௦௧௨௩௪௫௬௭௮௯", "deva": "०१२३४५६७८९", "iast": "0123456789"}
+
+def convert(units):
+    out = []
+    for uid, n, g, lines, c in units:
+        d = {"id": uid, "n": n, "g": g, "l": {}, "term": [x[1] for x in lines]}
+        for k, s in SCRIPTS.items():
+            d["l"][k] = [x[0] if s == "Devanagari" else t.process("Devanagari", s, x[0]).strip() for x in lines]
+        d.update(c)
+        out.append(d)
+    return out
+
+# Ganapati Upanishad: Tamil einfügen
+gu_units = []
+for uid, n, lines in gu_text.U:
+    c = gu_content.C[uid]; ta = gu_ta.TA[uid]
+    c = {"t": dict(c["t"], ta=ta["t"]), "e": dict(c["e"], ta=ta["e"]),
+         "w": [(w, dict(m, ta=ta["w"][i])) for i, (w, m) in enumerate(c["w"])]}
+    g = "ph" if isinstance(n, int) and n > 10 else None
+    gu_units.append((uid, n, g, lines, c))
+ns_units = [(uid, n, g, lines, ns_content.C[uid]) for uid, n, g, lines in ns_text.U]
+ps_units = [(uid, n, g, lines, ps_content.C[uid]) for uid, n, g, lines in ps_text.U]
+
+TEXTS = [
+ {"id": "gu", "title": "Gaṇapati Upaniṣad", "unit": "sec",
+  "lede": {"ta": "கணபதியை பிரம்மமாகப் போற்றும் சிறிய உபநிஷத். கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய முறைப்படி ஸ்வரங்களுடன்.",
+           "de": "Eine kurze Upanishad, die Ganapati als Brahman verehrt. Mit Svaras im Taittirīya-Stil des Krishna Yajur Veda.",
+           "en": "A short Upanishad that honours Ganapati as Brahman. With svaras in the Taittirīya style of the Krishna Yajur Veda.",
+           "fr": "Une courte Upanishad qui honore Ganapati comme Brahman. Avec svaras dans le style Taittirīya du Krishna Yajur Veda.",
+           "es": "Un breve Upanishad que honra a Ganapati como Brahman. Con svaras al estilo Taittirīya del Krishna Yajur Veda."},
+  "note": {"ta": "கணபதி உபநிஷத் (அதர்வசீர்ஷம்) அதர்வ வேதத்தைச் சேர்ந்தது; இங்கே தைத்திரீய மரபின் ஸ்வரங்களுடன் தரப்பட்டுள்ளது.",
+           "de": "Die Ganapati Upanishad (Atharvaśīrṣa) wird dem Atharva Veda zugeordnet; hier steht sie mit den Svaras der Taittirīya-Tradition.",
+           "en": "The Ganapati Upanishad (Atharvaśīrṣa) is assigned to the Atharva Veda; it is shown here with the svaras of the Taittirīya tradition.",
+           "fr": "La Ganapati Upanishad (Atharvaśīrṣa) est rattachée à l'Atharva Veda ; elle est présentée ici avec les svaras de la tradition Taittirīya.",
+           "es": "El Ganapati Upanishad (Atharvaśīrṣa) se atribuye al Atharva Veda; aquí aparece con los svaras de la tradición Taittirīya."},
+  "src": [["https://sanskritdocuments.org/doc_veda/ganapatiaccent.html", "sanskritdocuments.org · sasvara"],
+          ["https://ambuda.org/proofing/gnnptythrvshiirss/", "Sukthankar 1981 · ambuda.org"],
+          ["https://en.wikipedia.org/wiki/Ganapati_Atharva%C5%9B%C4%ABr%E1%B9%A3a", "Wikipedia"]],
+  "units": convert(gu_units)},
+ {"id": "ps", "title": "Puruṣa Sūktam", "unit": "man",
+  "lede": {"ta": "பிரபஞ்ச புருஷனைப் பற்றிய புகழ்பெற்ற சூக்தம், கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய ஆரண்யகப் பாடம், உத்தர நாராயணத்துடன்.",
+           "de": "Der berühmte Hymnus an den kosmischen Purusha, in der Fassung des Taittirīya Āraṇyaka (Krishna Yajur Veda), mit dem Uttaranārāyaṇa.",
+           "en": "The famous hymn to the cosmic Purusha, in the Taittirīya Āraṇyaka version (Krishna Yajur Veda), with the Uttaranārāyaṇa.",
+           "fr": "Le célèbre hymne au Purusha cosmique, dans la version du Taittirīya Āraṇyaka (Krishna Yajur Veda), avec l'Uttaranārāyaṇa.",
+           "es": "El célebre himno al Purusha cósmico, en la versión del Taittirīya Āraṇyaka (Krishna Yajur Veda), con el Uttaranārāyaṇa."},
+  "note": {"ta": "புருஷ சூக்தம் ரிக் வேதத்திலும் (10.90) மற்ற வேதங்களிலும் சிறு வேறுபாடுகளுடன் உள்ளது; இங்கே தைத்திரீய ஆரண்யகப் பாடம் ஸ்வரங்களுடன்.",
+           "de": "Das Purusha Suktam steht auch im Rig Veda (10.90) und, leicht abgewandelt, in den anderen Veden; hier die Fassung des Taittirīya Āraṇyaka mit Svaras.",
+           "en": "The Purusha Suktam also appears in the Rig Veda (10.90) and, slightly varied, in the other Vedas; this is the Taittirīya Āraṇyaka version with svaras.",
+           "fr": "Le Purusha Suktam figure aussi dans le Rig Veda (10.90) et, légèrement modifié, dans les autres Védas ; voici la version du Taittirīya Āraṇyaka avec svaras.",
+           "es": "El Purusha Suktam aparece también en el Rig Veda (10.90) y, con ligeras variantes, en los demás Vedas; esta es la versión del Taittirīya Āraṇyaka con svaras."},
+  "src": [["https://sanskritdocuments.org/doc_veda/puruSukta.html", "sanskritdocuments.org · sasvara (Rajagopal Iyer)"],
+          ["https://en.wikipedia.org/wiki/Purusha_Sukta", "Wikipedia"]],
+  "units": convert(ps_units)},
+ {"id": "ns", "title": "Nārāyaṇa Sūktam", "unit": "man",
+  "lede": {"ta": "இதயத்தில் வசிக்கும் பரம்பொருளைப் போற்றும் சூக்தம், கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய ஆரண்யகம் 10.13 இலிருந்து.",
+           "de": "Der Hymnus an das höchste Wesen, das im Herzen wohnt, aus dem Taittirīya Āraṇyaka 10.13 (Krishna Yajur Veda).",
+           "en": "The hymn to the Supreme who dwells in the heart, from the Taittirīya Āraṇyaka 10.13 (Krishna Yajur Veda).",
+           "fr": "L'hymne au Suprême qui demeure dans le cœur, tiré du Taittirīya Āraṇyaka 10.13 (Krishna Yajur Veda).",
+           "es": "El himno al Supremo que mora en el corazón, del Taittirīya Āraṇyaka 10.13 (Krishna Yajur Veda)."},
+  "note": {"ta": "ஸ்வரங்கள்: ராஜகோபால் ஐயர்; சரிபார்ப்பு: ராஜகோபால் ஐயர், ஸ்வாமி மஹாயோகானந்தா (sanskritdocuments.org). அனுமதியுடன் பயன்படுத்தப்பட்டது.",
+           "de": "Svaras gesetzt von Rajagopal Iyer, korrekturgelesen von Rajagopal Iyer und Swami Mahayogananda (sanskritdocuments.org). Mit Erlaubnis verwendet.",
+           "en": "Accents encoded by Rajagopal Iyer, proofread by Rajagopal Iyer and Swami Mahayogananda (sanskritdocuments.org). Used with permission.",
+           "fr": "Accents encodés par Rajagopal Iyer, relus par Rajagopal Iyer et Swami Mahayogananda (sanskritdocuments.org). Utilisé avec autorisation.",
+           "es": "Acentos codificados por Rajagopal Iyer, revisados por Rajagopal Iyer y Swami Mahayogananda (sanskritdocuments.org). Usado con permiso."},
+  "src": [["https://sanskritdocuments.org/doc_veda/narayanasukta.html", "sanskritdocuments.org · sasvara (Rajagopal Iyer)"],
+          ["https://en.wikipedia.org/wiki/Narayana_sukta", "Wikipedia"]],
+  "units": convert(ns_units)},
+]
+
+data = json.dumps({"texts": TEXTS, "nums": NUMS}, ensure_ascii=False)
+tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
+open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(tpl.replace("__DATA__", data))
+print("index.html gebaut:", ", ".join(f"{x['id']}={len(x['units'])}" for x in TEXTS))
+
+# ---- Pañcāṅgam, Zeitzonen, Favicon
+import re, urllib.parse
+P = {
+ "yr": "prabhava vibhava śukla pramoda prajotpatti āṅgīrasa śrīmukha bhava yuva dhātṛ īśvara bahudhānya pramāthi vikrama vṛṣa citrabhānu svabhānu tāraṇa pārthiva vyaya sarvajit sarvadhāri virodhi vikṛti khara nandana vijaya jaya manmatha durmukhi hevilambi vilambi vikāri śārvari plava śubhakṛt śobhakṛt krodhi viśvāvasu parābhava plavaṅga kīlaka saumya sādhāraṇa virodhikṛt paridhāvi pramādīca ānanda rākṣasa nala piṅgala kālayukti siddhārthi raudri durmati dundubhi rudhirodgāri raktākṣi krodhana akṣaya".split(),
+ "ay": ["uttarāyaṇe", "dakṣiṇāyane"],
+ "rtu": "vasanta grīṣma varṣa śarad hemanta śiśira".split(),
+ "masa": "meṣa vṛṣabha mithuna karkaṭaka siṃha kanyā tulā vṛścika dhanus makara kumbha mīna".split(),
+ "pk": ["śukla", "kṛṣṇa"],
+ "ti": "prathamāyām dvitīyāyām tṛtīyāyām caturthyām pañcamyām ṣaṣṭhyām saptamyām aṣṭamyām navamyām daśamyām ekādaśyām dvādaśyām trayodaśyām caturdaśyām".split(),
+ "vara": "bhānu indu bhauma saumya guru bhṛgu sthira".split(),
+ "nk": ["aśvinī","bharaṇī","kṛttikā","rohiṇī","mṛgaśīrṣa","ārdrā","punarvasu","puṣya","āśleṣā","maghā","pūrva phalgunī","uttara phalgunī","hasta","citrā","svātī","viśākhā","anurādhā","jyeṣṭhā","mūla","pūrva āṣāḍhā","uttara āṣāḍhā","śravaṇa","dhaniṣṭhā","śatabhiṣaj","pūrva bhādrapadā","uttara bhādrapadā","revatī"],
+ "purn": "paurṇamāsyām", "ama": "amāvāsyāyām",
+}
+assert len(P["yr"]) == 60 and len(P["nk"]) == 27
+def tr(x, s): return x if s == "iast" else (t.process("IAST", SCRIPTS[s], x).strip() if isinstance(x, str) else [tr(y, s) for y in x])
+PNAMES = {s: {k: tr(v, s) for k, v in P.items()} for s in SCRIPTS}
+for _s in SCRIPTS: PNAMES[_s]["om"] = "oṃ namaḥ śivāya" if _s == "iast" else t.process("Devanagari", SCRIPTS[_s], "ॐ नमः शिवाय").strip()
+def dm(c):
+    sign = -1 if c[0] == "-" else 1; c = c[1:]
+    return sign * (int(c[:2 if len(c) in (4, 6) else 3]) + int(c[(2 if len(c) in (4, 6) else 3):][:2]) / 60)
+ZONES = {}
+for line in open("/usr/share/zoneinfo/zone.tab", encoding="utf-8"):
+    if line.startswith("#"): continue
+    f = line.rstrip("\n").split("\t")
+    m = re.match(r"([+-]\d+)([+-]\d+)", f[1])
+    ZONES[f[2]] = [round(dm(m.group(1)), 2), round(dm(m.group(2)), 2), f[0]]
+ALIAS = {}
+for line in open("/usr/share/zoneinfo/tzdata.zi", encoding="utf-8"):
+    if line.startswith("L "):
+        _, target, alias = line.split()
+        if target in ZONES and alias not in ZONES: ALIAS[alias] = target
+chars = set(chr(c) for c in range(32, 127)) | set("ʼ꞉⁴²³‘’“”–—·…›↗ " + "ṃḥśṣṛṝḷṅñṭḍṇāīūēōĀĪŪŚṢṚṬḌṆṄṈ̃̍̎ͫ\u200b")
+for tx in TEXTS:
+    for u in tx["units"]:
+        for x in u["l"]["iast"]: chars |= set(x)
+        for w, m in u["w"]: chars |= set(w)
+for v in PNAMES["iast"].values():
+    chars |= set("".join(v) if isinstance(v, list) else v)
+chars |= set("SaṃvatsaraAyanaṚtuMāsaPakṣaTithiVāraNakṣatra")
+serif_link = "https://fonts.googleapis.com/css2?family=Noto+Serif:ital@0;1&display=swap&text=" + urllib.parse.quote("".join(sorted(chars)), safe="")
+fav = "data:image/svg+xml," + urllib.parse.quote(open(os.path.join(HERE, "..", "favicon.svg"), encoding="utf-8").read())
+html = open(os.path.join(HERE, "..", "index.html"), encoding="utf-8").read()
+html = (html.replace("__PANCHJS__", open(os.path.join(HERE, "panchanga.js"), encoding="utf-8").read())
+            .replace("__PANCHNAMES__", json.dumps(PNAMES, ensure_ascii=False))
+            .replace("__ZONES__", json.dumps(ZONES, separators=(",", ":")))
+            .replace("__ZALIAS__", json.dumps(ALIAS, separators=(",", ":")))
+            .replace("__FAVICON__", fav)
+            .replace("__SERIFLINK__", serif_link))
+open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(html)
+print("Pañcāṅgam:", len(ZONES), "Zeitzonen mit Koordinaten")

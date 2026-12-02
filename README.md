@@ -1,0 +1,42 @@
+# Nandi
+
+Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher Erklärung.
+
+**Website:** https://mathu145.github.io/nandi/
+
+## Was die Seite kann
+- Originaltext in Grantha (Standard), Tamil, Devanagari und IAST
+- Übersetzung, Erklärung und „Wort für Wort“ auf Tamil (Standard), Deutsch, Englisch, Französisch und Spanisch
+- Helles (weiss/rot) oder dunkles (schwarz/rot) Erscheinungsbild
+- Startseite mit Weiterlesen, Pañcāṅgam des Tages (alle Zeitzonen) und Bibliothek
+- Einstellungen und Fortschritt werden pro Gerät gespeichert; Übertragung per Link
+- Lesefortschritt pro Text, Bibliothek ein- und ausblendbar
+- Svaras im Taittirīya-Stil (Krishna Yajur Veda), ein- und ausblendbar
+- Vorlesen der Erklärungen mit der Stimme des Geräts; Platz für echte Rezitationen (`audio/`)
+
+## Inhalt
+- **Veda**
+  - Gaṇapati Upaniṣad (Shanti, Abschnitte 1–14, Schlussgebet)
+  - Puruṣa Sūktam, Taittirīya Āraṇyaka (Shanti, Mantras 1–18, Uttaranārāyaṇa 1–6, Shanti)
+  - Nārāyaṇa Sūktam, Taittirīya Āraṇyaka 10.13 (Shanti, Mantras 1–14)
+
+## Aufbau
+| Datei | Zweck |
+|---|---|
+| `index.html` | die fertige Seite (wird erzeugt) |
+| `tools/gu_text.py`, `tools/ps_text.py`, `tools/ns_text.py` | Sanskrit-Text mit Svaras |
+| `tools/gu_content.py`, `tools/gu_ta.py`, `tools/ps_content.py`, `tools/ns_content.py` | Übersetzungen, Erklärungen, Wörter |
+| `tools/template.html` | Design und Logik der Seite |
+| `tools/build.py` | baut `index.html` neu |
+| `audio/` | Rezitationen (MP3) |
+
+Neu bauen:
+```
+pip install aksharamukha
+python tools/build.py
+```
+
+## Quellen und Hinweise
+- Sanskrit-Text: sanskritdocuments.org ([Ganapati Upanishad](https://sanskritdocuments.org/doc_veda/ganapatiaccent.html), [Purusha Suktam](https://sanskritdocuments.org/doc_veda/puruSukta.html), [Narayana Suktam](https://sanskritdocuments.org/doc_veda/narayanasukta.html)). Verwendet mit Erlaubnis; Svaras u. a. von Rajagopal Iyer, Korrektur u. a. Swami Mahayogananda.
+- Umschrift: [Aksharamukha](https://github.com/virtualvinodh/aksharamukha)
+- Übersetzungen und Erklärungen sind ein Entwurf und noch nicht von Gelehrten geprüft.
