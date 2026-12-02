@@ -19,3 +19,16 @@ META.append({"id": "durga", "title": "Durgā Sūktam", "unit": "man",
            "Encodé par P. P. Narayanaswami, accents par Ganesan Iyer (sanskritdocuments.org). Utilisé avec autorisation. Vérifié avec l'édition StotraSamhita.",
            "Codificado por P. P. Narayanaswami, acentos de Ganesan Iyer (sanskritdocuments.org). Usado con permiso. Cotejado con la edición de StotraSamhita."),
  "src": [["https://sanskritdocuments.org/doc_veda/durgAsUkta.html", SD], SS]})
+
+META.append({"id": "sri", "title": "Śrī Sūktam", "unit": "man",
+ "lede": X("செல்வத்தின் தேவியான லக்ஷ்மியைப் போற்றும் ஸ்ரீ சூக்தம், தைத்திரீய முறையில் ஸ்வரங்களுடன், சேஷ ஸ்லோகங்களுடன்.",
+           "Das Śrī Sūktam an Lakṣmī, die Göttin des Glücks, mit Svaras in Taittirīya-Weise und mit dem Śeṣam.",
+           "The Śrī Sūktam to Lakṣmī, goddess of fortune, with svaras in the Taittirīya manner and with the Śeṣam.",
+           "Le Śrī Sūktam à Lakṣmī, déesse de la fortune, avec svaras à la manière Taittirīya et avec le Śeṣam.",
+           "El Śrī Sūktam a Lakṣmī, diosa de la fortuna, con svaras al modo Taittirīya y con el Śeṣam."),
+ "note": X("மந்திரங்கள் 1–16: StotraSamhita (vedamantra-book) பதிப்பின்படி ஸ்வரங்களுடன். சேஷம்: தென்னிந்தியாவில் வழக்கமான ஸ்லோகங்கள், ஸ்வரமின்றி; வரிசை மரபுக்கு மரபு மாறுபடும். வரைவு.",
+           "Mantras 1–16 mit Svaras nach der Ausgabe von StotraSamhita (vedamantra-book). Śeṣam: die in Südindien übliche Fassung, ohne Svaras; Reihenfolge je nach Tradition verschieden. Entwurf.",
+           "Mantras 1–16 with svaras after the StotraSamhita edition (vedamantra-book). Śeṣam: the version usual in South India, without svaras; the order varies by tradition. Draft.",
+           "Mantras 1–16 avec svaras d'après l'édition StotraSamhita (vedamantra-book). Śeṣam : version habituelle en Inde du Sud, sans svaras ; l'ordre varie selon la tradition. Brouillon.",
+           "Mantras 1–16 con svaras según la edición de StotraSamhita (vedamantra-book). Śeṣam: la versión habitual en el sur de la India, sin svaras; el orden varía según la tradición. Borrador."),
+ "src": [["https://sanskritdocuments.org/doc_veda/s-sukta-accent.html", SD], SS]})
