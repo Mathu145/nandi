@@ -77,3 +77,11 @@ add("vishnu", "Viṣṇu Sūktam", "man",
       "L'hymne aux trois pas de Viṣṇu, tiré de la Taittirīya Saṃhitā (apparenté au Ṛgveda 1.154).",
       "El himno a los tres pasos de Viṣṇu, de la Taittirīya Saṃhitā (relacionado con el Ṛgveda 1.154)."),
     [["https://sanskritdocuments.org/doc_veda/vishnusukta.html", SD]])
+
+add("rudras", "Rudra Sūktam", "man",
+    X("ருத்ரனின் கடுமையையும் கருணையையும் போற்றும் சூக்தம், தைத்திரீய சம்ஹிதை மற்றும் ஆரண்யகத்திலிருந்து.",
+      "Der Hymnus an Rudra in seiner Strenge und Gnade, aus Taittirīya Saṃhitā und Āraṇyaka.",
+      "The hymn to Rudra in his fierceness and grace, from the Taittirīya Saṃhitā and Āraṇyaka.",
+      "L'hymne à Rudra dans sa rigueur et sa grâce, tiré de la Taittirīya Saṃhitā et de l'Āraṇyaka.",
+      "El himno a Rudra en su fiereza y su gracia, de la Taittirīya Saṃhitā y el Āraṇyaka."),
+    [["https://sanskritdocuments.org/doc_veda/rudrasUktam.html", SD]])
