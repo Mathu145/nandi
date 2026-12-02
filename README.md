@@ -8,6 +8,7 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
 - Originaltext in Grantha (Standard), Tamil, Devanagari und IAST
 - Übersetzung, Erklärung und „Wort für Wort“ auf Tamil (Standard), Deutsch, Englisch, Französisch und Spanisch
 - Helles (weiss/rot) oder dunkles (schwarz/rot) Erscheinungsbild
+- Startseite mit Weiterlesen, Vers des Tages und Bibliothek
 - Lesefortschritt pro Text, Bibliothek ein- und ausblendbar
 - Svaras im Taittirīya-Stil (Krishna Yajur Veda), ein- und ausblendbar
 - Vorlesen der Erklärungen mit der Stimme des Geräts; Platz für echte Rezitationen (`audio/`)
