@@ -122,6 +122,7 @@ for tx in TEXTS:
 for v in PNAMES["iast"].values():
     chars |= set("".join(v) if isinstance(v, list) else v)
 chars |= set("SaṃvatsaraAyanaṚtuMāsaPakṣaTithiVāraNakṣatra")
+chars |= set(chr(c) for c in range(0xC0, 0x180)) | set("„“«»¡¿’'")
 
 # Saṅkalpam: Kontinent → Land → Staat
 import pycountry
