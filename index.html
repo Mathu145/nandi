@@ -288,7 +288,6 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
     <div class="pbox"><b id="phead"></b><p class="psys" id="psys"></p><div class="sun" id="psun"></div><dl id="ptab"></dl><p id="pnote"></p></div>
   </div></div>
   <p class="gh" id="hlibh"></p><div id="hlib"></div>
-  <p class="gh" id="hsoonh"></p><div class="group" id="hsoon"></div>
 </main>
 <main class="read" id="reader">
   <div class="head">
@@ -524,7 +523,7 @@ $("tz").addEventListener("change",e=>{st.tz=e.target.value;save();fillTz();rende
 $("tzauto").addEventListener("click",()=>{st.tz=st.tz==="auto"?((WIN.find(w=>w[2]===devTz)||WIN.find(w=>w[2]==="Europe/Zurich"))[2]):"auto";save();fillTz();renderPanch()});
 function renderHome(){
   const u=UI[st.l],L=st.l,s=st.s;document.title="Nandi";$("crumb").textContent=u.home;
-  $("htag").textContent=u.tag;$("hpanh").textContent=u.pan;$("habouth").textContent=u.aboutH;$("habout").innerHTML=u.about.map(x=>`<p lang="${st.l}">${esc(x)}</p>`).join("");$("hlibh").textContent=u.libh;$("hsoonh").textContent=u.soonh;
+  $("htag").textContent=u.tag;$("hpanh").textContent=u.pan;$("habouth").textContent=u.aboutH;$("habout").innerHTML=u.about.map(x=>`<p lang="${st.l}">${esc(x)}</p>`).join("");$("hlibh").textContent=u.libh;
   const cnt=t=>t.units.filter(x=>rd(t.id).includes(x.id)).length;
   let lt=st.last&&T.find(t=>t.id===st.last.t),li=lt?lt.units.findIndex(x=>x.id===st.last.u):-1;
   if(!lt||li<0){lt=T[0];li=0}
@@ -532,7 +531,6 @@ function renderHome(){
   $("hcont").innerHTML=`<div class="group" style="margin-top:22px"><a class="ccard" href="${href(lt,lu)}">${ringSvg(cnt(lt),lt.units.length,44)}<span class="tx"><b>${esc(lt.title)}</b><small>${esc(lab(lt,lu,u))} · ${esc(u.readN.replace("{n}",cnt(lt)).replace("{t}",lt.units.length))}</small></span><span class="cta">${esc(started?u.cont:u.begin)}</span><span class="gom">${GO}</span></a></div>`;
   renderPanch();
   $("hlib").innerHTML=`<div class="group">${T.map(t=>`<a class="ccard" href="${href(t,t.units[0])}">${ringSvg(cnt(t),t.units.length,36)}<span class="tx"><b>${esc(t.title)}</b><small>Veda · ${esc(u.readN.replace("{n}",cnt(t)).replace("{t}",t.units.length))}</small></span>${GO}</a>`).join("")}</div>`;
-  $("hsoon").innerHTML=SOON.map(([n,dsc])=>`<div class="soonrow"><span><b>${esc(n)}</b><small lang="${L}">${esc(dsc[L])}</small></span><span class="badge">${esc(u.soonb)}</span></div>`).join("");
   sidebar({id:""},-1);
 }
 function go(d){if(isHome())return;const{t,i}=loc(),j=i+d;if(j<0||j>=t.units.length)return;location.hash=href(t,t.units[j]).slice(1)}
