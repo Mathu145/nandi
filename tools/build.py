@@ -98,12 +98,22 @@ for line in open("/usr/share/zoneinfo/tzdata.zi", encoding="utf-8"):
     if line.startswith("L "):
         _, target, alias = line.split()
         if target in ZONES and alias not in ZONES: ALIAS[alias] = target
+chars = set(chr(c) for c in range(32, 127)) | set("ʼ꞉⁴²³‘’“”–—·…›↗ " + "ṃḥśṣṛṝḷṅñṭḍṇāīūēōĀĪŪŚṢṚṬḌṆṄṈ̃̍̎ͫ\u200b")
+for tx in TEXTS:
+    for u in tx["units"]:
+        for x in u["l"]["iast"]: chars |= set(x)
+        for w, m in u["w"]: chars |= set(w)
+for v in PNAMES["iast"].values():
+    chars |= set("".join(v) if isinstance(v, list) else v)
+chars |= set("SaṃvatsaraAyanaṚtuMāsaPakṣaTithiVāraNakṣatra")
+serif_link = "https://fonts.googleapis.com/css2?family=Noto+Serif:ital@0;1&display=swap&text=" + urllib.parse.quote("".join(sorted(chars)), safe="")
 fav = "data:image/svg+xml," + urllib.parse.quote(open(os.path.join(HERE, "..", "favicon.svg"), encoding="utf-8").read())
 html = open(os.path.join(HERE, "..", "index.html"), encoding="utf-8").read()
 html = (html.replace("__PANCHJS__", open(os.path.join(HERE, "panchanga.js"), encoding="utf-8").read())
             .replace("__PANCHNAMES__", json.dumps(PNAMES, ensure_ascii=False))
             .replace("__ZONES__", json.dumps(ZONES, separators=(",", ":")))
             .replace("__ZALIAS__", json.dumps(ALIAS, separators=(",", ":")))
-            .replace("__FAVICON__", fav))
+            .replace("__FAVICON__", fav)
+            .replace("__SERIFLINK__", serif_link))
 open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(html)
 print("Pañcāṅgam:", len(ZONES), "Zeitzonen mit Koordinaten")
