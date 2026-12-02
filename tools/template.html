@@ -52,6 +52,8 @@ a{color:var(--tint)}
 .ring,.ring svg,.ccard .big,.mk,.ico{flex:none}
 .ring svg{width:18px;height:18px}
 .item a>span:not(.ring){min-width:0}
+.item .tt{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:3px 0;overflow-wrap:anywhere}
+.item .tt .ring{margin-left:0;font-size:12px;gap:5px}.item .tt .ring svg{width:14px;height:14px}
 .disc{flex:none;width:36px;height:44px;border:0;background:none;color:var(--lab2);border-radius:8px;cursor:pointer;display:grid;place-items:center}
 .disc:hover{background:var(--hover)}
 .toc{list-style:none;margin:2px 0 4px;padding:0 0 0 30px}
@@ -498,7 +500,7 @@ function sidebar(cur,ci){
   $("grpv").setAttribute("aria-expanded",!st.fold.veda);$("navv").hidden=!!st.fold.veda;
   $("navv").innerHTML=T.map(t=>{const r=rd(t.id),nr=t.units.filter(x=>r.includes(x.id)).length,open=!folded(t.id,cur.id),isc=t.id===cur.id;
     const fv=st.fav.includes(t.id);
-    return `<li><div class="item"><button class="fav" data-fav="${t.id}" aria-pressed="${fv}" aria-label="${esc(fv?u.favRem:u.favAdd)}" title="${esc(fv?u.favRem:u.favAdd)}">${BOOK}</button><a href="${href(t,t.units[0])}" ${isc?'aria-current="page"':""}><span>${esc(t.title)}</span><span class="ring" aria-label="${nr} / ${t.units.length} ${esc(u.read2)}"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="${R}" fill="none" stroke="var(--fill)" stroke-width="2.4"/><circle cx="9" cy="9" r="${R}" fill="none" stroke="var(--tint)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="${(C*nr/t.units.length).toFixed(2)} ${C.toFixed(2)}" transform="rotate(-90 9 9)"/></svg>${nr}/${t.units.length}</span></a><button class="disc" data-fold="${t.id}" aria-expanded="${open}" aria-label="${esc(u.tocT)}">${CHEV}</button><span class="omr">${fv?OMK():""}</span></div>
+    return `<li><div class="item"><button class="fav" data-fav="${t.id}" aria-pressed="${fv}" aria-label="${esc(fv?u.favRem:u.favAdd)}" title="${esc(fv?u.favRem:u.favAdd)}">${BOOK}</button><a href="${href(t,t.units[0])}" ${isc?'aria-current="page"':""}><span class="tt"><span>${esc(t.title)}</span><span class="ring" aria-label="${nr} / ${t.units.length} ${esc(u.read2)}"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="${R}" fill="none" stroke="var(--fill)" stroke-width="2.4"/><circle cx="9" cy="9" r="${R}" fill="none" stroke="var(--tint)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="${(C*nr/t.units.length).toFixed(2)} ${C.toFixed(2)}" transform="rotate(-90 9 9)"/></svg>${nr}/${t.units.length}</span></span></a><button class="disc" data-fold="${t.id}" aria-expanded="${open}" aria-label="${esc(u.tocT)}">${CHEV}</button><span class="omr">${fv?OMK():""}</span></div>
      <ul class="toc" ${open?"":"hidden"}>${t.units.map((x,j)=>`<li><a href="${href(t,x)}" ${isc&&j===ci?'aria-current="true"':""}>${r.includes(x.id)?DONE:TODO}<span>${esc(lab(t,x,u))}</span></a></li>`).join("")}</ul>
      </li>`}).join("");
 }
