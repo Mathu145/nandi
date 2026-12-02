@@ -1,4 +1,4 @@
-"""Baut index.html neu: Text -> alle Schriften (Aksharamukha) -> Vorlage.
+"""Baut index.html neu: Texte -> Schriften (Aksharamukha) -> Vorlage.
 Aufruf:  pip install aksharamukha  &&  python tools/build.py
 """
 import json, os, sys, warnings
@@ -6,23 +6,64 @@ warnings.filterwarnings("ignore")
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from aksharamukha import transliterate as t
-from gu_text import U
-from gu_content import C
+import gu_text, gu_content, gu_ta, ps_text, ps_content
 
-SCRIPTS = {"deva": "Devanagari", "taml": "Tamil", "telu": "Telugu", "knda": "Kannada",
-           "mlym": "Malayalam", "gran": "Grantha", "iast": "IAST"}
-NUMS = {"deva": "०१२३४५६७८९", "taml": "௦௧௨௩௪௫௬௭௮௯", "telu": "౦౧౨౩౪౫౬౭౮౯", "knda": "೦೧೨೩೪೫೬೭೮೯",
-        "mlym": "൦൧൨൩൪൫൬൭൮൯", "gran": "௦௧௨௩௪௫௬௭௮௯", "iast": "0123456789"}
+SCRIPTS = {"gran": "Grantha", "taml": "Tamil", "deva": "Devanagari", "iast": "IAST"}
+NUMS = {"gran": "௦௧௨௩௪௫௬௭௮௯", "taml": "௦௧௨௩௪௫௬௭௮௯", "deva": "०१२३४५६७८९", "iast": "0123456789"}
 
-units = []
-for uid, label, lines in U:
-    d = {"id": uid, "n": label, "l": {}, "term": [x[1] for x in lines]}
-    for k, s in SCRIPTS.items():
-        d["l"][k] = [x[0] if s == "Devanagari" else t.process("Devanagari", s, x[0]).strip() for x in lines]
-    d.update(C[uid])
-    units.append(d)
+def convert(units):
+    out = []
+    for uid, n, g, lines, c in units:
+        d = {"id": uid, "n": n, "g": g, "l": {}, "term": [x[1] for x in lines]}
+        for k, s in SCRIPTS.items():
+            d["l"][k] = [x[0] if s == "Devanagari" else t.process("Devanagari", s, x[0]).strip() for x in lines]
+        d.update(c)
+        out.append(d)
+    return out
 
-data = json.dumps({"units": units, "nums": NUMS}, ensure_ascii=False)
+# Ganapati Upanishad: Tamil einfügen
+gu_units = []
+for uid, n, lines in gu_text.U:
+    c = gu_content.C[uid]; ta = gu_ta.TA[uid]
+    c = {"t": dict(c["t"], ta=ta["t"]), "e": dict(c["e"], ta=ta["e"]),
+         "w": [(w, dict(m, ta=ta["w"][i])) for i, (w, m) in enumerate(c["w"])]}
+    g = "ph" if isinstance(n, int) and n > 10 else None
+    gu_units.append((uid, n, g, lines, c))
+ps_units = [(uid, n, g, lines, ps_content.C[uid]) for uid, n, g, lines in ps_text.U]
+
+TEXTS = [
+ {"id": "gu", "title": "Gaṇapati Upaniṣad", "unit": "sec",
+  "lede": {"ta": "கணபதியை பிரம்மமாகப் போற்றும் சிறிய உபநிஷத். கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய முறைப்படி ஸ்வரங்களுடன்.",
+           "de": "Eine kurze Upanishad, die Ganapati als Brahman verehrt. Mit Svaras im Taittirīya-Stil des Krishna Yajur Veda.",
+           "en": "A short Upanishad that honours Ganapati as Brahman. With svaras in the Taittirīya style of the Krishna Yajur Veda.",
+           "fr": "Une courte Upanishad qui honore Ganapati comme Brahman. Avec svaras dans le style Taittirīya du Krishna Yajur Veda.",
+           "es": "Un breve Upanishad que honra a Ganapati como Brahman. Con svaras al estilo Taittirīya del Krishna Yajur Veda."},
+  "note": {"ta": "கணபதி உபநிஷத் (அதர்வசீர்ஷம்) அதர்வ வேதத்தைச் சேர்ந்தது; இங்கே தைத்திரீய மரபின் ஸ்வரங்களுடன் தரப்பட்டுள்ளது.",
+           "de": "Die Ganapati Upanishad (Atharvaśīrṣa) wird dem Atharva Veda zugeordnet; hier steht sie mit den Svaras der Taittirīya-Tradition.",
+           "en": "The Ganapati Upanishad (Atharvaśīrṣa) is assigned to the Atharva Veda; it is shown here with the svaras of the Taittirīya tradition.",
+           "fr": "La Ganapati Upanishad (Atharvaśīrṣa) est rattachée à l'Atharva Veda ; elle est présentée ici avec les svaras de la tradition Taittirīya.",
+           "es": "El Ganapati Upanishad (Atharvaśīrṣa) se atribuye al Atharva Veda; aquí aparece con los svaras de la tradición Taittirīya."},
+  "src": [["https://sanskritdocuments.org/doc_veda/ganapatiaccent.html", "sanskritdocuments.org · sasvara"],
+          ["https://ambuda.org/proofing/gnnptythrvshiirss/", "Sukthankar 1981 · ambuda.org"],
+          ["https://en.wikipedia.org/wiki/Ganapati_Atharva%C5%9B%C4%ABr%E1%B9%A3a", "Wikipedia"]],
+  "units": convert(gu_units)},
+ {"id": "ps", "title": "Puruṣa Sūktam", "unit": "man",
+  "lede": {"ta": "பிரபஞ்ச புருஷனைப் பற்றிய புகழ்பெற்ற சூக்தம், கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய ஆரண்யகப் பாடம், உத்தர நாராயணத்துடன்.",
+           "de": "Der berühmte Hymnus an den kosmischen Purusha, in der Fassung des Taittirīya Āraṇyaka (Krishna Yajur Veda), mit dem Uttaranārāyaṇa.",
+           "en": "The famous hymn to the cosmic Purusha, in the Taittirīya Āraṇyaka version (Krishna Yajur Veda), with the Uttaranārāyaṇa.",
+           "fr": "Le célèbre hymne au Purusha cosmique, dans la version du Taittirīya Āraṇyaka (Krishna Yajur Veda), avec l'Uttaranārāyaṇa.",
+           "es": "El célebre himno al Purusha cósmico, en la versión del Taittirīya Āraṇyaka (Krishna Yajur Veda), con el Uttaranārāyaṇa."},
+  "note": {"ta": "புருஷ சூக்தம் ரிக் வேதத்திலும் (10.90) மற்ற வேதங்களிலும் சிறு வேறுபாடுகளுடன் உள்ளது; இங்கே தைத்திரீய ஆரண்யகப் பாடம் ஸ்வரங்களுடன்.",
+           "de": "Das Purusha Suktam steht auch im Rig Veda (10.90) und, leicht abgewandelt, in den anderen Veden; hier die Fassung des Taittirīya Āraṇyaka mit Svaras.",
+           "en": "The Purusha Suktam also appears in the Rig Veda (10.90) and, slightly varied, in the other Vedas; this is the Taittirīya Āraṇyaka version with svaras.",
+           "fr": "Le Purusha Suktam figure aussi dans le Rig Veda (10.90) et, légèrement modifié, dans les autres Védas ; voici la version du Taittirīya Āraṇyaka avec svaras.",
+           "es": "El Purusha Suktam aparece también en el Rig Veda (10.90) y, con ligeras variantes, en los demás Vedas; esta es la versión del Taittirīya Āraṇyaka con svaras."},
+  "src": [["https://sanskritdocuments.org/doc_veda/puruSukta.html", "sanskritdocuments.org · sasvara (Rajagopal Iyer)"],
+          ["https://en.wikipedia.org/wiki/Purusha_Sukta", "Wikipedia"]],
+  "units": convert(ps_units)},
+]
+
+data = json.dumps({"texts": TEXTS, "nums": NUMS}, ensure_ascii=False)
 tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
 open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(tpl.replace("__DATA__", data))
-print("index.html gebaut:", len(units), "Teile")
+print("index.html gebaut:", ", ".join(f"{x['id']}={len(x['units'])}" for x in TEXTS))
