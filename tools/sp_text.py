@@ -170,8 +170,15 @@ M[174] = (L("मू॒र्धान॑मस्य स॒ꣳ॒सीव्य
 M[175] = (L("यत्प्राङ्ग्नादिभ्यः सर्वस्तोमोऽतिरात्र उत्तममहर्भवति", "सर्वस्याप्त्यै सर्वस्य जित्यै", "सर्वमेव तेनाप्नोति सर्वं जयति"), True)
 
 def units():
+    try:
+        from sp_content import C
+    except ImportError:
+        C = {}
     out = []
     for n in range(1, TOTAL + 1):
         lines, unsure = M.get(n, ([], False))
-        out.append(("v%d" % n, n, None, lines, {"unsure": True} if unsure else {}))
+        c = {"unsure": True} if unsure else {}
+        if lines and n in C:
+            c.update(C[n])
+        out.append(("v%d" % n, n, None, lines, c))
     return out
