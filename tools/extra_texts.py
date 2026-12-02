@@ -97,3 +97,19 @@ add("namakam", "Namakam", "anu",
 ORDER = ["durga", "sri", "brahma", "shanti", "ayushya", "proksha", "vishnu", "rudras", "srirudram", "bhu", "bhagya",
          "namakam", "camakam", "punyaha", "mpushpa", "ghosha", "navagraha", "mrittika", "medha"]
 def ordered(): return sorted(META, key=lambda m: ORDER.index(m["id"]))
+
+add("camakam", "Camakam", "anu",
+    X("ஸ்ரீ ருத்ரத்தின் இரண்டாம் பகுதி (தைத்திரீய சம்ஹிதை 4.7): ‘ச மே’ என்று வாழ்க்கைக்குத் தேவையான எல்லாவற்றையும் வேண்டும் பதினொரு அனுவாகங்கள்.",
+      "Der zweite Teil des Śrī Rudram (Taittirīya Saṃhitā 4.7): elf Anuvākas, die mit »ca me« alles erbitten, was das Leben braucht.",
+      "The second part of the Śrī Rudram (Taittirīya Saṃhitā 4.7): eleven anuvākas asking with 'ca me' for everything life needs.",
+      "La seconde partie du Śrī Rudram (Taittirīya Saṃhitā 4.7) : onze anuvāka qui demandent par « ca me » tout ce dont la vie a besoin.",
+      "La segunda parte del Śrī Rudram (Taittirīya Saṃhitā 4.7): once anuvākas que piden con «ca me» todo lo que la vida necesita."),
+    [["https://sanskritdocuments.org/doc_veda/chamaka.html", SD]])
+
+add("srirudram", "Śrī Rudram", "anu",
+    X("முழு ஸ்ரீ ருத்ரம்: நமகம் (11 அனுவாகங்கள்) மற்றும் சமகம் (11 அனுவாகங்கள்), கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய சம்ஹிதையிலிருந்து.",
+      "Das vollständige Śrī Rudram: Namakam (11 Anuvākas) und Camakam (11 Anuvākas) aus der Taittirīya Saṃhitā des Krishna Yajur Veda.",
+      "The complete Śrī Rudram: Namakam (11 anuvākas) and Camakam (11 anuvākas) from the Taittirīya Saṃhitā of the Krishna Yajur Veda.",
+      "Le Śrī Rudram complet : Namakam (11 anuvāka) et Camakam (11 anuvāka) de la Taittirīya Saṃhitā du Krishna Yajur Veda.",
+      "El Śrī Rudram completo: Namakam (11 anuvākas) y Camakam (11 anuvākas) de la Taittirīya Saṃhitā del Krishna Yajur Veda."),
+    [["https://sanskritdocuments.org/doc_veda/rudra.html", SD], ["https://sanskritdocuments.org/doc_veda/chamaka.html", SD]])
