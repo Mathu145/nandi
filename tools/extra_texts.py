@@ -47,3 +47,11 @@ add("brahma", "Brahma Sūktam", "man",
       "The hymn to Brahman as the origin of all, from the Taittirīya Brāhmaṇa 2.8.8.",
       "L'hymne au Brahman, origine de tout, tiré du Taittirīya Brāhmaṇa 2.8.8.",
       "El himno al Brahman como origen de todo, del Taittirīya Brāhmaṇa 2.8.8."), [])
+
+add("shanti", "Pañca Śānti", "man",
+    X("ஐந்து சாந்தி மந்திரங்கள்: தைத்திரீய உபநிஷத்திலிருந்தும் ஆரண்யகத்திலிருந்தும், வேதம் கற்பதற்கு முன்னும் பின்னும் ஓதப்படுபவை.",
+      "Die fünf Friedensmantras aus der Taittirīya Upaniṣad und dem Āraṇyaka, gesprochen vor und nach dem Vedastudium.",
+      "The five peace mantras from the Taittirīya Upaniṣad and Āraṇyaka, recited before and after Vedic study.",
+      "Les cinq mantras de paix de la Taittirīya Upaniṣad et de l'Āraṇyaka, récités avant et après l'étude du Veda.",
+      "Los cinco mantras de paz del Taittirīya Upaniṣad y del Āraṇyaka, recitados antes y después del estudio védico."),
+    [["https://sanskritdocuments.org/doc_veda/shaantipaatha.html", SD]])
