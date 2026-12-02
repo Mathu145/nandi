@@ -83,7 +83,15 @@ a{color:var(--tint)}
 .lb svg{width:64px;height:56px;display:block;transition:transform .15s}.lb:active svg{transform:scale(.96)}
 .burst{position:absolute;left:47%;top:24%;width:0;height:0;pointer-events:none}
 .burst svg{position:absolute;left:-8px;top:-8px;width:16px;height:16px}
-.eyebrow{font-size:15px;color:var(--lab2);margin:0;transition:opacity .3s}.eyebrow.om{color:var(--tint)}
+.eyebrow{font-size:15px;color:var(--lab2);margin:0}
+.omwrap{position:relative}
+.omwrap>.htag,.omwrap>.eyebrow{transition:opacity .8s cubic-bezier(.4,0,.2,1)}
+.omtx{position:absolute;left:0;right:0;top:0;margin:0;color:var(--tint);opacity:0;transform:translateY(6px);filter:blur(2px);transition:opacity .8s cubic-bezier(.4,0,.2,1),transform .8s cubic-bezier(.4,0,.2,1),filter .8s cubic-bezier(.4,0,.2,1);pointer-events:none;white-space:nowrap}
+.omwrap.on>.htag,.omwrap.on>.eyebrow{opacity:0}
+.omwrap.on>.omtx{opacity:1;transform:none;filter:none}
+.rd .omtx{font-size:15px;line-height:1.5}
+#homw .omtx{top:50%;text-align:center;font-size:24px;transform:translateY(calc(-50% + 8px))}
+#homw.on .omtx{transform:translateY(-50%)}
 h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0}
 .tbtn{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:2px 6px 2px 0;margin:2px 0 0;border-radius:10px;cursor:pointer;text-align:left;color:var(--lab)}
 .tbtn:hover .tchev{background:var(--fill)}
@@ -260,7 +268,7 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
   <section class="hero">
     <button class="hlb" id="hlb" aria-label="Pushpanjali"><svg viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg><span class="burst" id="hburst" aria-hidden="true"></span><span class="water" id="hwater" aria-hidden="true"></span></button>
     <h1 class="htitle">Nandi</h1>
-    <p class="htag" id="htag"></p>
+    <div class="omwrap" id="homw"><p class="htag" id="htag"></p><p class="omtx" id="homom" aria-hidden="true"></p></div>
   </section>
   <div id="hcont"></div>
   <p class="gh" id="hpanh"></p>
@@ -274,7 +282,7 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
 <main class="read" id="reader">
   <div class="head">
     <button class="lb" id="lb" aria-label="Pushpanjali"><svg viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg><span class="burst" id="burst" aria-hidden="true"></span><span class="water" id="water" aria-hidden="true"></span></button>
-    <div><p class="eyebrow" id="eyebrow">Veda</p>
+    <div><div class="omwrap rd" id="rdw"><p class="eyebrow" id="eyebrow">Veda</p><p class="omtx" id="rdom" aria-hidden="true"></p></div>
       <button class="tbtn" id="tmenu" aria-haspopup="menu" aria-expanded="false" aria-controls="pop"><h1 id="title"></h1><svg class="tchev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <p class="meta" id="meta"></p></div>
   </div>
@@ -549,8 +557,9 @@ try{synth&&synth.addEventListener("voiceschanged",sayBtn)}catch(e){}
     const a=d.animate([{transform:`translate(0,0) scale(${sc})`,opacity:0},{transform:`translate(${dx*.45}px,${dy*.12}px) scale(${sc})`,opacity:.95,offset:.18},{transform:`translate(${dx*.8}px,${dy*.5}px) scale(${sc})`,opacity:.9,offset:.55},{transform:`translate(${dx}px,${dy}px) scale(${sc*.8})`,opacity:0}],{duration:900+Math.random()*250,delay:500+k*70,easing:"cubic-bezier(.45,0,.9,.6)",fill:"both"});
     a.onfinish=()=>d.remove()}};
  const egg=(box)=>{if(box.parentNode.querySelector(".water"))water(box.parentNode.querySelector(".water"));const still=matchMedia("(prefers-reduced-motion: reduce)").matches,n=still?4:9;
-  const eb=isHome()?$("htag"):$("eyebrow"),ebOld=eb.textContent;clearTimeout(omT);eb.style.opacity=0;setTimeout(()=>{eb.classList.add("om","sc-"+st.s);eb.textContent=PNM[st.s].om;eb.style.opacity=1},250);
-  omT=setTimeout(()=>{eb.style.opacity=0;setTimeout(()=>{eb.classList.remove("om","sc-gran","sc-taml","sc-deva","sc-iast");eb.textContent=isHome()?UI[st.l].tag:"Veda";eb.style.opacity=1},300)},3600);
+  const w=isHome()?$("homw"):$("rdw"),ot=w.querySelector(".omtx");clearTimeout(omT);
+  ot.className="omtx sc-"+st.s;ot.textContent=PNM[st.s].om;requestAnimationFrame(()=>w.classList.add("on"));
+  omT=setTimeout(()=>{$("homw").classList.remove("on");$("rdw").classList.remove("on")},3400);
   if(busy>14)return;
   for(let k=0;k<n;k++){const w=document.createElement("span");w.innerHTML=PET(COL[k%COL.length]);const f=w.firstChild;f.style.width="10px";f.style.height="15px";f.style.left="-5px";f.style.top="-7px";box.appendChild(f);busy++;
    const x0=(Math.random()*2-1)*34,y0=-58-Math.random()*22,x1=(Math.random()*2-1)*14,y1=Math.random()*8,sw=10+Math.random()*10,r0=Math.random()*360,dr=(Math.random()<.5?-1:1)*(90+Math.random()*120),sc=.85+Math.random()*.35;
