@@ -32,6 +32,17 @@ for uid, n, lines in gu_text.U:
 ns_units = [(uid, n, g, lines, ns_content.C[uid]) for uid, n, g, lines in ns_text.U]
 ps_units = [(uid, n, g, lines, ps_content.C[uid]) for uid, n, g, lines in ps_text.U]
 
+import importlib, extra_texts
+def _extra():
+    out = []
+    for m in extra_texts.META:
+        tm = importlib.import_module(m["id"] + "_text"); cm = importlib.import_module(m["id"] + "_content")
+        units = [(uid, n, g, lines, dict(cm.C.get(uid, {}))) for uid, n, g, lines in tm.U]
+        out.append({"id": m["id"], "title": m["title"], "unit": m["unit"], "lede": m["lede"], "note": m["note"],
+                    "src": m["src"], "units": convert(units)})
+    return out
+EXTRA = _extra()
+
 TEXTS = [
  {"id": "gu", "title": "Gaṇapati Upaniṣad", "unit": "sec",
   "lede": {"ta": "கணபதியை பிரம்மமாகப் போற்றும் சிறிய உபநிஷத். கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய முறைப்படி ஸ்வரங்களுடன்.",
@@ -76,6 +87,7 @@ TEXTS = [
   "src": [["https://sanskritdocuments.org/doc_veda/narayanasukta.html", "sanskritdocuments.org · sasvara (Rajagopal Iyer)"],
           ["https://en.wikipedia.org/wiki/Narayana_sukta", "Wikipedia"]],
   "units": convert(ns_units)},
+ *EXTRA,
  {"id": "sp", "title": "Śivapūjā Vedamantrāḥ", "unit": "man",
   "lede": {"ta": "சிவபூஜையில் ஓதப்படும் 176 வேத மந்திரங்கள், நூலில் உள்ள எண்ணிக்கைப்படி.",
            "de": "Die 176 Vedamantras der Shiva-Puja, nummeriert wie in der Vorlage.",
