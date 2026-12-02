@@ -32,3 +32,18 @@ META.append({"id": "sri", "title": "Śrī Sūktam", "unit": "man",
            "Mantras 1–16 avec svaras d'après l'édition StotraSamhita (vedamantra-book). Śeṣam : version habituelle en Inde du Sud, sans svaras ; l'ordre varie selon la tradition. Brouillon.",
            "Mantras 1–16 con svaras según la edición de StotraSamhita (vedamantra-book). Śeṣam: la versión habitual en el sur de la India, sin svaras; el orden varía según la tradición. Borrador."),
  "src": [["https://sanskritdocuments.org/doc_veda/s-sukta-accent.html", SD], SS]})
+
+NS = X("ஸ்வரங்களுடன் உரை: StotraSamhita (vedamantra-book) பதிப்பின்படி; sanskritdocuments.org இல் உள்ள அதே தைத்திரீய பாடம். மொழிபெயர்ப்பும் விளக்கமும் வரைவு.",
+       "Text mit Svaras nach der Ausgabe von StotraSamhita (vedamantra-book); derselbe Taittirīya-Text wie auf sanskritdocuments.org. Übersetzung und Erklärung sind ein Entwurf.",
+       "Text with svaras after the StotraSamhita edition (vedamantra-book); the same Taittirīya text as on sanskritdocuments.org. Translation and explanation are a draft.",
+       "Texte avec svaras d'après l'édition StotraSamhita (vedamantra-book) ; même texte Taittirīya que sur sanskritdocuments.org. Traduction et explication sont un brouillon.",
+       "Texto con svaras según la edición de StotraSamhita (vedamantra-book); el mismo texto Taittirīya que en sanskritdocuments.org. Traducción y explicación son un borrador.")
+def add(id, title, unit, lede, src, note=None):
+    META.append({"id": id, "title": title, "unit": unit, "lede": lede, "note": note or NS, "src": src + [SS]})
+
+add("brahma", "Brahma Sūktam", "man",
+    X("எல்லாவற்றின் மூலமான பிரம்மத்தைப் போற்றும் சூக்தம், தைத்திரீய பிராமணம் 2.8.8 இலிருந்து.",
+      "Der Hymnus an das Brahman als Ursprung von allem, aus dem Taittirīya Brāhmaṇa 2.8.8.",
+      "The hymn to Brahman as the origin of all, from the Taittirīya Brāhmaṇa 2.8.8.",
+      "L'hymne au Brahman, origine de tout, tiré du Taittirīya Brāhmaṇa 2.8.8.",
+      "El himno al Brahman como origen de todo, del Taittirīya Brāhmaṇa 2.8.8."), [])
