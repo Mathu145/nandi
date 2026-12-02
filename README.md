@@ -8,7 +8,9 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
 - Originaltext in Grantha (Standard), Tamil, Devanagari und IAST
 - Übersetzung, Erklärung und „Wort für Wort“ auf Tamil (Standard), Deutsch, Englisch, Französisch und Spanisch
 - Helles (weiss/rot) oder dunkles (schwarz/rot) Erscheinungsbild
-- Startseite: Über Nandi, Bibliothek, Pañcāṅgam des Tages und Saṅkalpam (Dvīpa, Varṣa, Khaṇḍa nach Stotrasagar, dazu Land, Staat, Ort, Strasse). Der Ort folgt automatisch der Zeitzone und lässt sich in den Einstellungen ändern.
+- Startseite: Über Nandi, Meine Bibliothek, Pañcāṅgam des Tages und Saṅkalpam (Dvīpa, Varṣa, Khaṇḍa nach Stotrasagar, dazu Land, Staat, Ort, Strasse). Der Ort folgt automatisch der Zeitzone und lässt sich in den Einstellungen ändern.
+- Meine Bibliothek: Tippt man in der Bibliothek auf das Buch neben einem Text, wird er zum Favoriten (ॐ in der gewählten Schrift) und erscheint auf der Startseite
+- Einführung beim ersten Besuch: Sprache, Schrift, Erscheinungsbild, Zeitzone und Ort, Anzeige, Favoriten (in den Einstellungen erneut aufrufbar)
 - Einstellungen und Fortschritt werden pro Gerät gespeichert; Übertragung per Link
 - Lesefortschritt pro Text, Bibliothek ein- und ausblendbar
 - Svaras im Taittirīya-Stil (Krishna Yajur Veda), ein- und ausblendbar
