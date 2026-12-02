@@ -34,6 +34,11 @@ a{color:var(--tint)}
 .prog i{display:block;height:100%;width:0;background:var(--tint);transition:width .35s ease}
 .ring{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:13px;color:var(--lab2);font-variant-numeric:tabular-nums}
 .toc a{gap:10px}
+.item{display:flex;align-items:center;gap:2px}
+.item a{flex:1}
+.disc{flex:none;width:36px;height:44px;border:0;background:none;color:var(--lab2);border-radius:8px;cursor:pointer;display:grid;place-items:center}
+.disc:hover{background:rgba(255,255,255,.05)}
+.disc svg{transition:transform .2s}.disc[aria-expanded=false] svg{transform:rotate(-90deg)}
 .mk{flex:none;width:16px;height:16px}
 .mk.ok{color:var(--tint)}.mk.no{color:var(--lab3)}
 .reset{border:0;background:none;color:var(--tint);font-size:17px;min-height:44px;padding:0 14px;width:100%;text-align:left;cursor:pointer}
@@ -164,7 +169,7 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:2
   <h2 id="libt">Bibliothek</h2>
   <button class="grp" id="grpv" aria-expanded="true" aria-controls="navv"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>Veda</button>
   <ul class="nav" id="navv">
-    <li><a href="#shanti" aria-current="page"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg>Gaṇapati Upaniṣad<span class="ring" id="ring"></span></a>
+    <li><div class="item"><a href="#shanti" aria-current="page"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg>Gaṇapati Upaniṣad<span class="ring" id="ring"></span></a><button class="disc" id="disc" aria-expanded="true" aria-controls="toc"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
       <ul class="toc" id="toc"></ul></li>
   </ul>
   <p class="soon" id="soon"></p>
@@ -206,19 +211,19 @@ const D={"units": [{"id": "shanti", "n": "S", "l": {"deva": ["ॐ भ॒द्�
 const SC=[["deva","देवनागरी","Devanagari"],["taml","தமிழ்","Tamil"],["telu","తెలుగు","Telugu"],["knda","ಕನ್ನಡ","Kannada"],["mlym","മലയാളം","Malayalam"],["gran","𑌗𑍍𑌰𑌨𑍍𑌥","Grantha"],["iast","IAST","Latin"]];
 const LG=[["de","Deutsch"],["en","English"],["fr","Français"],["es","Español"]];
 const UI={
-de:{prog:"Fortschritt",rst:"Fortschritt zurücksetzen",read2:"gelesen",hide:"Bibliothek aus- oder einblenden",lib:"Bibliothek",soon:"Weitere Texte folgen.",disp:"Darstellung",done:"Fertig",scr:"Schrift",lng:"Sprache",show:"Anzeige",sv:"Svaras",lat:"Lautschrift",size:"Textgrösse",menu:"Menü",tr:"Übersetzung",ex:"Erklärung",wd:"Wort für Wort",sec:"Abschnitt {n}",shanti:"Shanti-Mantra",end:"Schlussgebet",ph:"Phalaśruti",of:"von",read:"Vorlesen",stop:"Stopp",rec:"Rezitation",recSoon:"Rezitation: Aufnahme folgt",noVoice:"Keine Vorlese-Stimme für diese Sprache auf diesem Gerät.",src:"Quellen",lede:"Eine kurze Upanishad, die Ganapati als Brahman verehrt. Mit Svaras im Taittirīya-Stil des Krishna Yajur Veda.",
+de:{tocT:"Abschnitte ein- oder ausblenden",prog:"Fortschritt",rst:"Fortschritt zurücksetzen",read2:"gelesen",hide:"Bibliothek aus- oder einblenden",lib:"Bibliothek",soon:"Weitere Texte folgen.",disp:"Darstellung",done:"Fertig",scr:"Schrift",lng:"Sprache",show:"Anzeige",sv:"Svaras",lat:"Lautschrift",size:"Textgrösse",menu:"Menü",tr:"Übersetzung",ex:"Erklärung",wd:"Wort für Wort",sec:"Abschnitt {n}",shanti:"Shanti-Mantra",end:"Schlussgebet",ph:"Phalaśruti",of:"von",read:"Vorlesen",stop:"Stopp",rec:"Rezitation",recSoon:"Rezitation: Aufnahme folgt",noVoice:"Keine Vorlese-Stimme für diese Sprache auf diesem Gerät.",src:"Quellen",lede:"Eine kurze Upanishad, die Ganapati als Brahman verehrt. Mit Svaras im Taittirīya-Stil des Krishna Yajur Veda.",
 n:["Die Ganapati Upanishad (Atharvaśīrṣa) wird dem Atharva Veda zugeordnet; hier steht sie mit den Svaras der Taittirīya-Tradition.","Übersetzungen und Erklärungen sind ein Entwurf und noch nicht von Gelehrten geprüft.","Text: sanskritdocuments.org, nur als Vorschau. Andere Schriften: Aksharamukha."]},
-en:{prog:"Progress",rst:"Reset progress",read2:"read",hide:"Show or hide library",lib:"Library",soon:"More texts coming.",disp:"Display",done:"Done",scr:"Script",lng:"Language",show:"Show",sv:"Svaras",lat:"Transliteration",size:"Text size",menu:"Menu",tr:"Translation",ex:"Explanation",wd:"Word by word",sec:"Section {n}",shanti:"Shanti mantra",end:"Closing prayer",ph:"Phalaśruti",of:"of",read:"Read aloud",stop:"Stop",rec:"Recitation",recSoon:"Recitation: recording coming",noVoice:"No read-aloud voice for this language on this device.",src:"Sources",lede:"A short Upanishad that honours Ganapati as Brahman. With svaras in the Taittirīya style of the Krishna Yajur Veda.",
+en:{tocT:"Show or hide sections",prog:"Progress",rst:"Reset progress",read2:"read",hide:"Show or hide library",lib:"Library",soon:"More texts coming.",disp:"Display",done:"Done",scr:"Script",lng:"Language",show:"Show",sv:"Svaras",lat:"Transliteration",size:"Text size",menu:"Menu",tr:"Translation",ex:"Explanation",wd:"Word by word",sec:"Section {n}",shanti:"Shanti mantra",end:"Closing prayer",ph:"Phalaśruti",of:"of",read:"Read aloud",stop:"Stop",rec:"Recitation",recSoon:"Recitation: recording coming",noVoice:"No read-aloud voice for this language on this device.",src:"Sources",lede:"A short Upanishad that honours Ganapati as Brahman. With svaras in the Taittirīya style of the Krishna Yajur Veda.",
 n:["The Ganapati Upanishad (Atharvaśīrṣa) is assigned to the Atharva Veda; it is shown here with the svaras of the Taittirīya tradition.","Translations and explanations are a draft, not yet reviewed by scholars.","Text: sanskritdocuments.org, preview only. Other scripts: Aksharamukha."]},
-fr:{prog:"Progression",rst:"Réinitialiser la progression",read2:"lus",hide:"Afficher ou masquer la bibliothèque",lib:"Bibliothèque",soon:"D'autres textes suivront.",disp:"Affichage",done:"OK",scr:"Écriture",lng:"Langue",show:"Afficher",sv:"Svaras",lat:"Translittération",size:"Taille du texte",menu:"Menu",tr:"Traduction",ex:"Explication",wd:"Mot à mot",sec:"Section {n}",shanti:"Mantra Shanti",end:"Prière finale",ph:"Phalaśruti",of:"sur",read:"Lire",stop:"Arrêter",rec:"Récitation",recSoon:"Récitation : enregistrement à venir",noVoice:"Aucune voix de lecture pour cette langue sur cet appareil.",src:"Sources",lede:"Une courte Upanishad qui honore Ganapati comme Brahman. Avec svaras dans le style Taittirīya du Krishna Yajur Veda.",
+fr:{tocT:"Afficher ou masquer les sections",prog:"Progression",rst:"Réinitialiser la progression",read2:"lus",hide:"Afficher ou masquer la bibliothèque",lib:"Bibliothèque",soon:"D'autres textes suivront.",disp:"Affichage",done:"OK",scr:"Écriture",lng:"Langue",show:"Afficher",sv:"Svaras",lat:"Translittération",size:"Taille du texte",menu:"Menu",tr:"Traduction",ex:"Explication",wd:"Mot à mot",sec:"Section {n}",shanti:"Mantra Shanti",end:"Prière finale",ph:"Phalaśruti",of:"sur",read:"Lire",stop:"Arrêter",rec:"Récitation",recSoon:"Récitation : enregistrement à venir",noVoice:"Aucune voix de lecture pour cette langue sur cet appareil.",src:"Sources",lede:"Une courte Upanishad qui honore Ganapati comme Brahman. Avec svaras dans le style Taittirīya du Krishna Yajur Veda.",
 n:["La Ganapati Upanishad (Atharvaśīrṣa) est rattachée à l'Atharva Veda ; elle est présentée ici avec les svaras de la tradition Taittirīya.","Traductions et explications : brouillon, pas encore vérifié par des érudits.","Texte : sanskritdocuments.org, aperçu uniquement. Autres écritures : Aksharamukha."]},
-es:{prog:"Progreso",rst:"Restablecer progreso",read2:"leídos",hide:"Mostrar u ocultar la biblioteca",lib:"Biblioteca",soon:"Pronto habrá más textos.",disp:"Visualización",done:"OK",scr:"Escritura",lng:"Idioma",show:"Mostrar",sv:"Svaras",lat:"Transliteración",size:"Tamaño del texto",menu:"Menú",tr:"Traducción",ex:"Explicación",wd:"Palabra por palabra",sec:"Sección {n}",shanti:"Mantra Shanti",end:"Oración final",ph:"Phalaśruti",of:"de",read:"Leer",stop:"Detener",rec:"Recitación",recSoon:"Recitación: grabación próximamente",noVoice:"No hay voz de lectura para este idioma en este dispositivo.",src:"Fuentes",lede:"Un breve Upanishad que honra a Ganapati como Brahman. Con svaras al estilo Taittirīya del Krishna Yajur Veda.",
+es:{tocT:"Mostrar u ocultar secciones",prog:"Progreso",rst:"Restablecer progreso",read2:"leídos",hide:"Mostrar u ocultar la biblioteca",lib:"Biblioteca",soon:"Pronto habrá más textos.",disp:"Visualización",done:"OK",scr:"Escritura",lng:"Idioma",show:"Mostrar",sv:"Svaras",lat:"Transliteración",size:"Tamaño del texto",menu:"Menú",tr:"Traducción",ex:"Explicación",wd:"Palabra por palabra",sec:"Sección {n}",shanti:"Mantra Shanti",end:"Oración final",ph:"Phalaśruti",of:"de",read:"Leer",stop:"Detener",rec:"Recitación",recSoon:"Recitación: grabación próximamente",noVoice:"No hay voz de lectura para este idioma en este dispositivo.",src:"Fuentes",lede:"Un breve Upanishad que honra a Ganapati como Brahman. Con svaras al estilo Taittirīya del Krishna Yajur Veda.",
 n:["El Ganapati Upanishad (Atharvaśīrṣa) se atribuye al Atharva Veda; aquí aparece con los svaras de la tradición Taittirīya.","Traducciones y explicaciones: borrador, aún no revisado por eruditos.","Texto: sanskritdocuments.org, solo vista previa. Otras escrituras: Aksharamukha."]}};
 const SRC=[["https://sanskritdocuments.org/doc_veda/ganapatiaccent.html","sanskritdocuments.org · sasvara"],["https://sanskritdocuments.org/doc_upanishhat/ganapati.html","sanskritdocuments.org"],["https://ambuda.org/proofing/gnnptythrvshiirss/","Sukthankar 1981 · ambuda.org"],["https://en.wikipedia.org/wiki/Ganapati_Atharva%C5%9B%C4%ABr%E1%B9%A3a","Wikipedia"],["https://github.com/virtualvinodh/aksharamukha","Aksharamukha"]];
 const AUDIO={}; /* Aufnahmen: AUDIO.v1="audio/v1.mp3" */
 const SV=/[॒̱॑᳚᳴̍̎]/g;
 const BCP={de:"de-DE",en:"en-GB",fr:"fr-FR",es:"es-ES"};
-const st={s:"taml",l:"de",sv:true,lat:true,z:1,read:[],sb:true};
+const st={s:"taml",l:"de",sv:true,lat:true,z:1,read:[],sb:true,fold:{}};
 try{Object.assign(st,JSON.parse(localStorage.getItem("nandi-gu")||"{}"))}catch(e){}
 const $=id=>document.getElementById(id);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -245,7 +250,7 @@ function chrome(){
   const u=UI[st.l];document.documentElement.lang=st.l;
   $("libt").textContent=u.lib;$("soon").textContent=u.soon;$("lede").textContent=u.lede;$("srch").textContent=u.src;
   $("sht").textContent=u.disp;$("done").textContent=u.done;$("sgs").textContent=u.scr;$("sgl").textContent=u.lng;$("sgv").textContent=u.show;$("lsv").textContent=u.sv;$("llat").textContent=u.lat;$("lsz").textContent=u.size;
-  $("menu").setAttribute("aria-label",innerWidth>=900?u.hide:u.menu);$("sgp").textContent=u.prog;$("rst").textContent=u.rst;$("aa").setAttribute("aria-label",u.disp);
+  $("menu").setAttribute("aria-label",innerWidth>=900?u.hide:u.menu);$("sgp").textContent=u.prog;$("disc").setAttribute("aria-label",u.tocT);applyFold();$("rst").textContent=u.rst;$("aa").setAttribute("aria-label",u.disp);
   const CK='<svg class="ck" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg>';
   $("lscr").innerHTML=SC.map(([k,n,e])=>`<button class="opt" role="radio" data-s="${k}" aria-checked="${st.s===k}"><span><span class="sc-${k}">${n}</span> <span style="color:var(--lab2);font-size:15px;margin-left:6px">${e}</span></span>${CK}</button>`).join("");
   $("llng").innerHTML=LG.map(([k,n])=>`<button class="opt" role="radio" data-l="${k}" aria-checked="${st.l===k}"><span>${n}</span>${CK}</button>`).join("");
@@ -287,12 +292,14 @@ function sheet(o){$("sheet").classList.toggle("open",o);$("scrim").classList.tog
 $("menu").addEventListener("click",()=>{if(innerWidth>=900){st.sb=!st.sb;save();applySb()}else side(!$("side").classList.contains("open"))});
 function applySb(){const d=innerWidth>=900;document.body.classList.toggle("sbhide",d&&!st.sb);$("menu").setAttribute("aria-expanded",d?String(st.sb):String($("side").classList.contains("open")));$("menu").setAttribute("aria-label",d?UI[st.l].hide:UI[st.l].menu);setTimeout(fit,320)}
 addEventListener("resize",applySb);
+function applyFold(){const veda=!st.fold.veda,gu=!st.fold.gu;$("grpv").setAttribute("aria-expanded",veda);$("navv").hidden=!veda;$("disc").setAttribute("aria-expanded",gu);$("toc").hidden=!gu}
+$("disc").addEventListener("click",()=>{st.fold.gu=!st.fold.gu;save();applyFold()});
 $("rst").addEventListener("click",()=>{st.read=[];save();render()});
 $("aa").addEventListener("click",()=>sheet(!$("sheet").classList.contains("open")));
 $("done").addEventListener("click",()=>{sheet(false);$("aa").focus()});
 $("scrim").addEventListener("click",()=>{side(false);sheet(false)});
 $("side").addEventListener("click",e=>{if(e.target.closest("a")&&innerWidth<900)side(false)});
-$("grpv").addEventListener("click",e=>{const b=e.currentTarget,o=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",o);$("navv").hidden=!o});
+$("grpv").addEventListener("click",()=>{st.fold.veda=!st.fold.veda;save();applyFold()});
 $("lscr").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;st.s=b.dataset.s;save();chrome();render()});
 $("llng").addEventListener("click",e=>{const b=e.target.closest("[data-l]");if(!b)return;stopAll();st.l=b.dataset.l;save();chrome();render()});
 $("tsv").addEventListener("click",()=>{st.sv=!st.sv;save();chrome();render()});
