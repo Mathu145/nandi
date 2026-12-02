@@ -85,3 +85,15 @@ add("rudras", "Rudra Sūktam", "man",
       "L'hymne à Rudra dans sa rigueur et sa grâce, tiré de la Taittirīya Saṃhitā et de l'Āraṇyaka.",
       "El himno a Rudra en su fiereza y su gracia, de la Taittirīya Saṃhitā y el Āraṇyaka."),
     [["https://sanskritdocuments.org/doc_veda/rudrasUktam.html", SD]])
+
+add("namakam", "Namakam", "anu",
+    X("ஸ்ரீ ருத்ரத்தின் முதல் பகுதி (தைத்திரீய சம்ஹிதை 4.5): ‘நமோ நமः’ என்று ருத்ரனை எல்லாவற்றிலும் போற்றும் பதினொரு அனுவாகங்கள்.",
+      "Der erste Teil des Śrī Rudram (Taittirīya Saṃhitā 4.5): elf Anuvākas, die Rudra mit »namo namaḥ« in allem verehren.",
+      "The first part of the Śrī Rudram (Taittirīya Saṃhitā 4.5): eleven anuvākas honouring Rudra in everything with 'namo namaḥ'.",
+      "La première partie du Śrī Rudram (Taittirīya Saṃhitā 4.5) : onze anuvāka qui honorent Rudra en toute chose par « namo namaḥ ».",
+      "La primera parte del Śrī Rudram (Taittirīya Saṃhitā 4.5): once anuvākas que honran a Rudra en todo con «namo namaḥ»."),
+    [["https://sanskritdocuments.org/doc_veda/rudra.html", SD]])
+
+ORDER = ["durga", "sri", "brahma", "shanti", "ayushya", "proksha", "vishnu", "rudras", "srirudram", "bhu", "bhagya",
+         "namakam", "camakam", "punyaha", "mpushpa", "ghosha", "navagraha", "mrittika", "medha"]
+def ordered(): return sorted(META, key=lambda m: ORDER.index(m["id"]))

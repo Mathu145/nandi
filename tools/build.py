@@ -35,7 +35,7 @@ ps_units = [(uid, n, g, lines, ps_content.C[uid]) for uid, n, g, lines in ps_tex
 import importlib, extra_texts
 def _extra():
     out = []
-    for m in extra_texts.META:
+    for m in extra_texts.ordered():
         tm = importlib.import_module(m["id"] + "_text"); cm = importlib.import_module(m["id"] + "_content")
         units = [(uid, n, g, lines, dict(cm.C.get(uid, {}))) for uid, n, g, lines in tm.U]
         out.append({"id": m["id"], "title": m["title"], "unit": m["unit"], "lede": m["lede"], "note": m["note"],

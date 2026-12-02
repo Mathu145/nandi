@@ -29,6 +29,7 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
   - Prokṣaṇa Mantra (Āpo hi ṣṭhā, 3 Mantras)
   - Viṣṇu Sūktam (3 Teile)
   - Rudra Sūktam (5 Teile)
+  - Namakam (Anuvākas 1–11, Schluss)
   - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
 
 ## Pendent
