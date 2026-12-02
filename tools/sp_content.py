@@ -545,3 +545,102 @@ w=W(("kṛttikāḥ","கிருத்திகை","die Kṛttikās (Plejaden
     ("raśmayaḥ","கதிர்கள்","Strahlen","rays","rayons","rayos"),
     ("bhuvanāni","உலகங்கள்","Welten","worlds","mondes","mundos"),
     ("suvite dadhātu","நலத்தில் நிலைநிறுத்தட்டும்","stelle ins Glück","set in well-being","établisse dans le bonheur","asiente en el bienestar")))
+
+# ---- 51–60 ----
+C[52] = dict(
+t=X("தேனால் நிறைந்த பொன் பாத்திரத்தை அளிக்கிறான், ‘நான் இனிமை உடையவனாகட்டும்’ என்று. அதை ஒரே முறையில் பிராமணனுக்கு அளிக்கிறான்; அதனால் வழிபடுபவனில் ஆயுளையும் ஒளியையும் ஒருசேர நிலைநிறுத்துகிறான்.",
+    "Er gibt ein goldenes Gefäss voll Honig, mit dem Gedanken: „Möge ich voll Süsse sein.“ In einem Zug reicht er es dem Brāhmaṇa; so legt er in den Opferherrn in einem Zug Leben und Glanz.",
+    "He gives a golden vessel full of honey, thinking: “May I be full of sweetness.” In one go he hands it to the brāhmaṇa; thus he places life and radiance in the worshipper in one go.",
+    "Il donne un vase d'or plein de miel, en pensant : « Puissé-je être plein de douceur. » D'un seul geste il le remet au brāhmaṇa ; ainsi il dépose d'un seul geste vie et éclat dans le sacrifiant.",
+    "Da un vaso de oro lleno de miel, pensando: «Que yo sea pleno de dulzura». De una sola vez lo entrega al brāhmaṇa; así deposita de una sola vez vida y resplandor en el oferente."),
+e=X("தைத்திரீய பிராமணப் பகுதி (பிராமண உரைநடை). தேன் நைவேத்தியம் அல்லது தானம் தொடர்பானதாகத் தெரிகிறது. நினைவிலிருந்து எழுதப்பட்டது, ஸ்வரங்கள் இல்லை; நூலுடன் ஒப்பிட வேண்டும்.",
+    "Brāhmaṇa-Prosa (Taittirīya-Tradition). Sie scheint zur Darbringung oder Gabe von Honig zu gehören. Aus dem Gedächtnis gesetzt, ohne Svaras; bitte mit dem Buch abgleichen.",
+    "Brāhmaṇa prose (Taittirīya tradition). It seems to belong to the offering or gift of honey. Set from memory, without svaras; please compare with the book.",
+    "Prose de brāhmaṇa (tradition Taittirīya). Elle semble liée à l'offrande ou au don de miel. Écrit de mémoire, sans svaras ; à comparer avec le livre.",
+    "Prosa de brāhmaṇa (tradición Taittirīya). Parece pertenecer a la ofrenda o el don de miel. Escrito de memoria, sin svaras; compáralo con el libro."),
+w=W(("hiraṇyapātram","பொன் பாத்திரம்","goldenes Gefäss","golden vessel","vase d'or","vaso de oro"),
+    ("madhoḥ pūrṇam","தேனால் நிறைந்த","voll Honig","full of honey","plein de miel","lleno de miel"),
+    ("ekadhā","ஒரே முறையில்","in einem Zug","in one go","d'un seul geste","de una sola vez"),
+    ("āyus tejaḥ","ஆயுளும் ஒளியும்","Leben und Glanz","life and radiance","vie et éclat","vida y resplandor")))
+
+def _hota(n_ta, n_de, n_en, n_fr, n_es, iast, num):
+    return dict(
+    t=X(f"அவன் உண்மையில் ‘{n_ta}-ஹூதன்’ ({n_ta} முறை அழைக்கப்பட்டவன்) என்ற பெயருடையவன். அவ்வாறு இருப்பவனையே மறைமுகமாக ‘{n_ta}-ஹோதா’ என்று அழைக்கின்றனர்; ஏனெனில் தேவர்கள் மறைமுகமானதை விரும்புகின்றனர்.",
+        f"Er heisst in Wahrheit „{iast}hūta“, der {n_de}fach Gerufene. Ihn, der so ist, nennt man verhüllt „{iast}hotṛ“; denn die Götter lieben gleichsam das Verhüllte.",
+        f"His name is in truth “{iast}hūta”, the one called {n_en} times. Him who is so, people call indirectly “{iast}hotṛ”; for the gods, as it were, love the indirect.",
+        f"Son nom est en vérité « {iast}hūta », celui appelé {n_fr} fois. Celui qui est tel, on l'appelle de façon voilée « {iast}hotṛ » ; car les dieux aiment pour ainsi dire ce qui est voilé.",
+        f"Su nombre es en verdad «{iast}hūta», el llamado {n_es} veces. A quien es así se le llama de forma velada «{iast}hotṛ»; pues los dioses aman, por así decir, lo velado."),
+    e=X(f"தைத்திரீய பிராமணம் 2.2 (ஹோதா மந்திரங்கள் பற்றிய பகுதி). ‘பரோக்ஷப்ரியா இவ ஹி தேவா:’ – தேவர்கள் நேரடியானதை விட மறைமுகமான பெயர்களை விரும்புகின்றனர் என்பது வேதத்தில் அடிக்கடி வரும் கருத்து. நினைவிலிருந்து, ஸ்வரங்கள் இல்லை.",
+        f"Taittirīya Brāhmaṇa 2.2 (Abschnitt über die Hotṛ-Mantras). „Parokṣapriyā iva hi devāḥ“ – die Götter lieben verhüllte Namen mehr als direkte – ist ein häufiger Gedanke im Veda. Aus dem Gedächtnis, ohne Svaras.",
+        f"Taittirīya Brāhmaṇa 2.2 (section on the Hotṛ mantras). “Parokṣapriyā iva hi devāḥ” – the gods prefer veiled names to direct ones – is a frequent idea in the Veda. From memory, without svaras.",
+        f"Taittirīya Brāhmaṇa 2.2 (section sur les mantras Hotṛ). « Parokṣapriyā iva hi devāḥ » – les dieux préfèrent les noms voilés aux noms directs – est une idée fréquente dans le Véda. De mémoire, sans svaras.",
+        f"Taittirīya Brāhmaṇa 2.2 (sección sobre los mantras Hotṛ). «Parokṣapriyā iva hi devāḥ» – los dioses prefieren los nombres velados a los directos – es una idea frecuente en el Veda. De memoria, sin svaras."),
+    w=W((f"{iast}hūtaḥ",f"{n_ta} முறை அழைக்கப்பட்டவன்",f"der {n_de}fach Gerufene",f"called {n_en} times",f"appelé {n_fr} fois",f"llamado {n_es} veces"),
+        ("nāmaiṣaḥ","இது அவன் பெயர்","das ist sein Name","this is his name","c'est son nom","este es su nombre"),
+        ("parokṣeṇa","மறைமுகமாக","verhüllt","indirectly","de façon voilée","de forma velada"),
+        ("parokṣapriyāḥ","மறைமுகத்தை விரும்புபவர்கள்","das Verhüllte liebend","fond of the veiled","aimant le voilé","amantes de lo velado"),
+        ("devāḥ","தேவர்கள்","die Götter","the gods","les dieux","los dioses")))
+
+C[53] = _hota("பத்து", "zehn", "ten", "dix", "diez", "daśa", 10)
+C[54] = _hota("ஏழு", "sieben", "seven", "sept", "siete", "sapta", 7)
+for _k in ("t", "e"):
+    C[54][_k] = {l: v for l, v in C[54][_k].items()}
+C[54]["t"] = X("அவனுக்கு ஏழாவதாக அழைக்கப்பட்டவன் பதில் சொன்னான்; அவன் ‘சப்த-ஹூதன்’ ஆனான். " + C[54]["t"]["ta"],
+               "Ihm antwortete der als Siebter Gerufene; so wurde er „saptahūta“. " + C[54]["t"]["de"],
+               "The one called seventh answered him; so he became “saptahūta”. " + C[54]["t"]["en"],
+               "Celui appelé en septième lui répondit ; ainsi il devint « saptahūta ». " + C[54]["t"]["fr"],
+               "El llamado en séptimo lugar le respondió; así se convirtió en «saptahūta». " + C[54]["t"]["es"])
+C[55] = _hota("ஆறு", "sechs", "six", "six", "seis", "ṣaḍ", 6)
+C[56] = _hota("ஐந்து", "fünf", "five", "cinq", "cinco", "pañca", 5)
+C[57] = _hota("நான்கு", "vier", "four", "quatre", "cuatro", "catur", 4)
+
+C[58] = dict(
+t=X("எல்லாவற்றையும் அடைவதற்காக, எல்லாவற்றையும் வெல்வதற்காக. இதனால் அவன் எல்லாவற்றையும் அடைகிறான், எல்லாவற்றையும் வெல்கிறான்.",
+    "Um alles zu erlangen, um alles zu gewinnen. Dadurch erlangt er alles und gewinnt alles.",
+    "For the attaining of everything, for the winning of everything. Through this he attains everything and wins everything.",
+    "Pour tout obtenir, pour tout gagner. Par cela il obtient tout et gagne tout.",
+    "Para alcanzarlo todo, para ganarlo todo. Por ello lo alcanza todo y lo gana todo."),
+e=X("தைத்திரீய பிராமணத்தில் அடிக்கடி வரும் முடிவு வாக்கியம். ஒரு சடங்கின் பலனை – முழுமையை – சொல்கிறது. நினைவிலிருந்து, ஸ்வரங்கள் இல்லை.",
+    "Eine im Taittirīya Brāhmaṇa häufige Schlussformel. Sie nennt die Frucht einer Handlung: Ganzheit. Aus dem Gedächtnis, ohne Svaras.",
+    "A closing formula frequent in the Taittirīya Brāhmaṇa. It states the fruit of a rite: completeness. From memory, without svaras.",
+    "Une formule finale fréquente dans le Taittirīya Brāhmaṇa. Elle énonce le fruit d'un rite : la plénitude. De mémoire, sans svaras.",
+    "Una fórmula final frecuente en el Taittirīya Brāhmaṇa. Expresa el fruto de un rito: la plenitud. De memoria, sin svaras."),
+w=W(("sarvasya","எல்லாவற்றின்","von allem","of everything","de tout","de todo"),
+    ("āptyai","அடைவதற்காக","zum Erlangen","for attaining","pour obtenir","para alcanzar"),
+    ("jityai","வெல்வதற்காக","zum Gewinnen","for winning","pour gagner","para ganar"),
+    ("āpnoti","அடைகிறான்","erlangt","attains","obtient","alcanza"),
+    ("jayati","வெல்கிறான்","gewinnt","wins","gagne","gana")))
+
+C[59] = dict(
+t=X("அங்கே சூரியன் பிரகாசிப்பதில்லை, சந்திரனும் நட்சத்திரங்களும் இல்லை, இந்த மின்னல்களும் பிரகாசிப்பதில்லை; இந்த நெருப்பு எப்படி? அவன் பிரகாசிப்பதாலேயே எல்லாம் பிரகாசிக்கிறது; அவனுடைய ஒளியால் இவை அனைத்தும் விளங்குகின்றன.",
+    "Dort leuchtet nicht die Sonne, nicht Mond und Sterne, nicht diese Blitze – wie dann dieses Feuer? Ihm, dem Leuchtenden, leuchtet alles nach; durch sein Licht erstrahlt dies alles.",
+    "There the sun does not shine, nor moon and stars, nor these lightnings – how then this fire? All shines after him who shines; by his light all this is lit.",
+    "Là ne brillent ni le soleil, ni la lune et les étoiles, ni ces éclairs – comment donc ce feu ? Tout brille à sa suite, lui qui brille ; par sa lumière tout cela resplendit.",
+    "Allí no brilla el sol, ni la luna y las estrellas, ni estos relámpagos: ¿cómo entonces este fuego? Todo brilla tras él, que brilla; por su luz todo esto resplandece."),
+e=X("கட உபநிஷத் 2.2.15 (முண்டக, ஸ்வேதாஸ்வதர உபநிஷத்துகளிலும் உண்டு). பூஜையில் கற்பூர ஆரத்தி (நீராஜனம்) காட்டும்போது ஓதப்படுகிறது: விளக்கின் ஒளியும் இறைவனின் ஒளியால்தான். ஸ்வரங்கள் இல்லாமல் ஓதப்படும்.",
+    "Kaṭha Upaniṣad 2.2.15 (auch Muṇḍaka und Śvetāśvatara). In der Puja beim Schwenken des Kampferlichts (Nīrājana): Auch das Licht der Flamme leuchtet nur durch das Licht Gottes. Wird ohne Svaras rezitiert.",
+    "Kaṭha Upaniṣad 2.2.15 (also Muṇḍaka and Śvetāśvatara). In the puja it accompanies the waving of the camphor light (nīrājana): even the flame's light shines only by God's light. Recited without svaras.",
+    "Kaṭha Upaniṣad 2.2.15 (aussi Muṇḍaka et Śvetāśvatara). Dans la puja, il accompagne l'agitation de la lumière de camphre (nīrājana) : même la flamme ne brille que par la lumière de Dieu. Récité sans svaras.",
+    "Kaṭha Upaniṣad 2.2.15 (también Muṇḍaka y Śvetāśvatara). En la puja acompaña el movimiento de la luz de alcanfor (nīrājana): incluso la llama brilla solo por la luz de Dios. Se recita sin svaras."),
+w=W(("na tatra","அங்கே இல்லை","dort nicht","not there","là ne … pas","allí no"),
+    ("candratārakam","சந்திரனும் நட்சத்திரங்களும்","Mond und Sterne","moon and stars","lune et étoiles","luna y estrellas"),
+    ("vidyutaḥ","மின்னல்கள்","Blitze","lightnings","éclairs","relámpagos"),
+    ("anubhāti","பின்தொடர்ந்து பிரகாசிக்கிறது","leuchtet nach","shines after","brille à sa suite","brilla tras"),
+    ("bhāsā","ஒளியால்","durch das Licht","by the light","par la lumière","por la luz")))
+
+C[60] = dict(
+t=X("க்ஷத்திரியத்தைத் தாங்கும், வலிமை பெருகிய பிருஹத் சாமம்; த்ரிஷ்டுப் சந்தஸுடன் கூடிய ஒளிவீசும், வீரம் மிக்க சக்தி. இந்திரா, பதினைந்து பகுதித் துதியாலும் கடலுடன் கூடிய காற்றாலும் இந்த நடுப்பகுதியைக் காப்பாய்.",
+    "Das Bṛhat-Sāman, Träger der Herrschaft, voll gewachsener Kraft; die Stärke mit der Triṣṭubh, strahlend, mit gewaltigen Helden. Indra, mit dem fünfzehnteiligen Lobgesang, mit dem Wind und dem Meer schütze diese Mitte.",
+    "The Bṛhat Sāman, bearer of rulership, of grown might; the strength with the Triṣṭubh, shining, with mighty heroes. Indra, with the fifteen-fold hymn, with the wind and the ocean, guard this middle.",
+    "Le Bṛhat Sāman, porteur de la souveraineté, à la force accrue ; la vigueur avec la Triṣṭubh, éclatante, aux puissants héros. Indra, avec l'hymne à quinze parties, avec le vent et l'océan, garde ce milieu.",
+    "El Bṛhat Sāman, portador de la soberanía, de fuerza crecida; el vigor con la Triṣṭubh, resplandeciente, de poderosos héroes. Indra, con el himno de quince partes, con el viento y el océano, guarda este centro."),
+e=X("தைத்திரீய சம்ஹிதை 4.4.12 பகுதி; திசைகளைக் காக்கும் மந்திரத் தொடரில் தெற்கு அல்லது நடுப்பகுதிக்கானது. பூஜையில் திசைகளைக் காப்பதற்கு அல்லது ஆரத்திக்கு ஓதப்படலாம். வரைவு.",
+    "Aus Taittirīya Saṃhitā 4.4.12, aus einer Reihe von Schutzmantras für die Himmelsrichtungen (hier die Mitte bzw. der Süden). In der Puja vermutlich zum Schutz der Richtungen oder beim Lichterschwenken. Entwurf.",
+    "From Taittirīya Saṃhitā 4.4.12, part of a series of protective mantras for the directions (here the middle or south). In the puja probably for protecting the directions or during the light waving. Draft.",
+    "Extrait de Taittirīya Saṃhitā 4.4.12, d'une série de mantras de protection des directions (ici le milieu ou le sud). Dans la puja, sans doute pour protéger les directions ou lors de l'agitation de la lumière. Brouillon.",
+    "De Taittirīya Saṃhitā 4.4.12, parte de una serie de mantras de protección de las direcciones (aquí el centro o el sur). En la puja probablemente para proteger las direcciones o durante el movimiento de la luz. Borrador."),
+w=W(("bṛhat sāma","பிருஹத் சாமம்","das Bṛhat-Sāman","the Bṛhat Sāman","le Bṛhat Sāman","el Bṛhat Sāman"),
+    ("kṣatrabhṛt","அரசைத் தாங்குவது","Träger der Herrschaft","bearer of rule","porteur de souveraineté","portador de soberanía"),
+    ("triṣṭubh","த்ரிஷ்டுப் சந்தஸ்","Triṣṭubh-Versmass","Triṣṭubh metre","mètre Triṣṭubh","metro Triṣṭubh"),
+    ("pañcadaśena stomena","பதினைந்து பகுதித் துதியால்","mit dem fünfzehnteiligen Lob","with the fifteen-fold hymn","avec l'hymne à quinze parties","con el himno de quince partes"),
+    ("rakṣa","காப்பாய்","schütze","guard","garde","guarda")))
