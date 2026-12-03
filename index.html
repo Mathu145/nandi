@@ -32,7 +32,7 @@ a{color:var(--tint)}
 .top{position:sticky;top:0;z-index:20;height:calc(52px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) max(8px,env(safe-area-inset-right,0px)) 0 max(8px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:4px;background:var(--bar);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:.5px solid var(--sep)}
 .brand{display:flex;align-items:center;gap:8px;font:600 17px var(--uid);letter-spacing:-.02em;color:var(--lab);text-decoration:none;padding:0 6px}
 .top .sp{flex:1}
-.top .crumb{font-size:15px;color:var(--lab2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ztop{margin-right:4px}.ztop button{min-width:44px;min-height:34px;font-size:14px}.ztop[hidden]{display:none}
 .prog{position:absolute;left:0;right:0;bottom:-.5px;height:3px;pointer-events:none}
 .prog i{display:block;height:100%;width:0;background:var(--tint);transition:width .35s ease}
 .side{position:fixed;z-index:40;top:0;bottom:0;left:0;width:min(86vw,var(--sb));background:var(--bg2);transform:translateX(-102%);transition:transform .28s cubic-bezier(.32,.72,0,1);overflow-y:auto;padding:calc(12px + env(safe-area-inset-top,0px)) 10px 24px max(10px,env(safe-area-inset-left,0px))}
@@ -321,7 +321,7 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
   <button class="ib" id="menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <a class="brand inbar" href="#start"><svg width="22" height="22" viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg>Nandi</a>
   <span class="sp"></span>
-  <span class="crumb" id="crumb"></span>
+  <div class="zoom ztop" id="ztop" role="group"><button data-zoom="-1" id="zt1">A−</button><button data-zoom="1" id="zt2">A+</button></div>
   <span class="prog" aria-hidden="true"><i id="progbar"></i></span>
   <button class="ib" id="aa" aria-expanded="false"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.55V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 8.9 19.35a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.55-1.03H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.65 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34H9a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.55 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.55 1z M12 8.4a3.6 3.6 0 1 0 0 7.2 3.6 3.6 0 0 0 0-7.2z"/></svg></button>
 </header>
@@ -506,7 +506,7 @@ function fitBox(el,max,min){if(!el)return;el.style.fontSize=max+"px";const segs=
 function fit(){if(isHome())return;const n=innerWidth<500;fitBox(document.querySelector(".verse"),n?22:27,n?13:16);fitBox(document.querySelector(".lat"),n?15:17,12)}
 function save(){try{localStorage.setItem("nandi",JSON.stringify(st))}catch(e){}}
 function chrome(){
-  const u=UI[st.l];document.documentElement.lang=st.l;document.documentElement.dataset.theme=st.th;applyZ();{const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=st.th==="dark"?"#110c0a":"#f8f1e5"}
+  const u=UI[st.l];document.documentElement.lang=st.l;document.documentElement.dataset.theme=st.th;applyZ();$("zt1").setAttribute("aria-label",u.size+" −");$("zt2").setAttribute("aria-label",u.size+" +");$("ztop").setAttribute("aria-label",u.size);{const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=st.th==="dark"?"#110c0a":"#f8f1e5"}
   const set=(id,x)=>{$(id).textContent=x};
   set("tzl",u.tzL);set("ltza",u.tzA);fillTz();set("sgy",u.sync);set("synch",u.syncHint);$("sync").querySelector("span").textContent=u.syncB;
   set("libt",u.lib);set("navstartt",u.home);set("soon",u.soon);set("srch",u.src);set("sht",u.disp);set("done",u.done);set("sgt",u.theme);set("sgs",u.scr);set("sgl",u.lng);set("sgv",u.show);set("lsv",u.sv);set("llat",u.lat);set("lsz",u.size);set("sgp",u.reset);set("rhint",u.rhint);
@@ -535,7 +535,7 @@ function render(){
   st.last={t:t.id,u:v.id};save();
   if(!resetting&&!rd(t.id).includes(v.id)){rd(t.id).push(v.id);save()}
   document.title="Nandi – "+t.title;$("title").textContent=t.title;$("lede").textContent=t.lede[L];
-  $("crumb").textContent=lab(t,v,u);
+  $("ztop").hidden=false;
   {const nr=t.units.filter(x=>rd(t.id).includes(x.id)).length,m=u.readN.replace("{n}",nr).replace("{t}",t.units.length);$("meta").textContent=m;$("popm").textContent=m;$("poph").textContent=t.title;$("tmenu").setAttribute("aria-label",t.title+" – "+u.tmen)}
   $("pstart").querySelector("span").textContent=u.start;$("preset").querySelector("span").textContent=u.rst;$("pcancel").querySelector("span").textContent=u.cancel;
   const pend=!v.l[s].length,last=v.l[s].length-1,isN=typeof v.n==="number";
@@ -544,7 +544,7 @@ function render(){
   const key=t.id+"-"+v.id;
   $("main").innerHTML=`<p class="sec">${esc(lab(t,v,u))}</p>
    ${pend?`<div class="group"><div class="cell"><p class="ex">${esc(u.pend)}</p></div></div>`:`<div class="verse sc-${s}" lang="sa">${lines}</div>${lat}`}${v.unsure&&!pend?`<p class="unsure">${esc(u.unsure)}</p>`:""}
-   <div class="acts"><div class="zoom" role="group" aria-label="${esc(u.size)}"><button data-zoom="-1" aria-label="${esc(u.size)} −">A−</button><button data-zoom="1" aria-label="${esc(u.size)} +">A+</button></div><button class="pill" id="recb" ${AUDIO[key]?"":"disabled"}>${PLAY}${esc(AUDIO[key]?u.rec:u.recSoon)}</button></div>
+   <div class="acts"><button class="pill" id="recb" ${AUDIO[key]?"":"disabled"}>${PLAY}${esc(AUDIO[key]?u.rec:u.recSoon)}</button></div>
    <p class="note" id="vnote"></p>
    ${v.t?`<p class="gh">${esc(u.tr)}<button class="spk" data-say="t" aria-label="${esc(u.read)}"></button></p><div class="group"><div class="cell"><p class="tr" lang="${L}">${esc(v.t[L])}</p></div></div>
    <p class="gh">${esc(u.ex)}<button class="spk" data-say="e" aria-label="${esc(u.read)}"></button></p><div class="group"><div class="cell"><p class="ex" lang="${L}">${esc(v.e[L])}</p></div></div>
@@ -718,7 +718,7 @@ $("oback").addEventListener("click",()=>{if(obStep>0){obStep--;obRender()}});
 $("oskip").addEventListener("click",obDone);
 $("obagain").addEventListener("click",obOpen);
 function renderHome(){
-  const u=UI[st.l],L=st.l,s=st.s;document.title="Nandi";$("crumb").textContent=u.home;
+  const u=UI[st.l],L=st.l,s=st.s;document.title="Nandi";$("ztop").hidden=true;
   $("htag").textContent=u.tag;$("hpanh").textContent=u.pan;$("habouth").textContent=u.aboutH;$("habout").innerHTML=u.about.map(x=>`<p lang="${st.l}">${esc(x)}</p>`).join("");$("hlibh").textContent=u.mylib;
   const cnt=t=>t.units.filter(x=>rd(t.id).includes(x.id)).length;
   renderPanch();renderSk();
@@ -760,7 +760,7 @@ applyZ();
 $("zm").addEventListener("click",()=>zoomBy(-1));
 $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
-const VER="a42408ba8c9e";let updShown=false;
+const VER="23f8b02a4be4";let updShown=false;
 function checkUpd(){if(updShown||!/^https?:$/.test(location.protocol))return;
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.v&&j.v!==VER){updShown=true;const u=UI[st.l];$("updt").textContent=u.upd;$("updn").textContent=u.updN;$("updb").textContent=u.updB;$("upd").hidden=false}}).catch(()=>{})}
 $("updb").addEventListener("click",()=>{save();location.reload()});
