@@ -30,6 +30,8 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
   - Viṣṇu Sūktam (3 Teile)
   - Rudra Sūktam (5 Teile)
   - Śrī Rudram (Namakam und Camakam vollständig)
+  - Bhū Sūktam, Taittirīya Saṃhitā 1.5.3 (3 Teile)
+  - Bhāgya Sūktam (Mantras 1–8)
   - Namakam (Anuvākas 1–11, Schluss)
   - Camakam (Anuvākas 1–11, Schluss)
   - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
