@@ -6,7 +6,7 @@
 <title>Nandi</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23000%22/%3E%3Cg%20transform%3D%22translate%283.5%207%29%20scale%28.39%29%22%3E%3Cpath%20d%3D%22M47%2076%20V40%20A23%2023%200%200%201%2093%2040%20V76%20Z%22%20fill%3D%22%238e8e96%22/%3E%3Cpath%20d%3D%22M47%2076%20V40%20A23%2023%200%200%201%2058%2020%20A26%2026%200%200%200%2053%2040%20V76%20Z%22%20fill%3D%22%23b0b0b8%22/%3E%3Cpath%20d%3D%22M52%2044%20H88%20M51%2051%20H89%20M52%2058%20H88%22%20stroke%3D%22%23fff%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2270%22%20cy%3D%2251%22%20r%3D%226%22%20fill%3D%22%23e5383b%22/%3E%3Cpath%20d%3D%22M26%2074%20H114%20Q120%2074%20120%2080%20V86%20Q120%2092%20114%2092%20H26%20Q20%2092%2020%2086%20V80%20Q20%2074%2026%2074%20Z%22%20fill%3D%22%239a9aa2%22/%3E%3Cpath%20d%3D%22M118%2078%20L142%2081%20Q145%2082%20142%2085%20L118%2088%20Z%22%20fill%3D%22%239a9aa2%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2292%22%20width%3D%2260%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%2377777f%22/%3E%3Crect%20x%3D%2230%22%20y%3D%22106%22%20width%3D%2280%22%20height%3D%2210%22%20rx%3D%224%22%20fill%3D%22%2366666e%22/%3E%3C/g%3E%3C/svg%3E%0A">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#110c0a">
+<meta name="theme-color" content="#f8f1e5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&family=Noto+Serif+Tamil:wght@400&family=Noto+Sans+Tamil:wght@400;600&family=Noto+Serif+Grantha&family=Yatra+One&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -236,15 +236,16 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
 .ccard .cin{flex:1;min-width:0;display:flex;align-items:center;gap:14px;padding:14px 0;color:var(--lab);text-decoration:none}
 .favempty{display:flex;gap:14px;align-items:flex-start}.favempty .omk{opacity:.5;margin-top:2px}
 .favempty p{margin:0;font-size:15px;color:var(--lab2)}.favempty button{margin-top:10px;border:0;background:none;padding:0;font:600 15px var(--ui);color:var(--tint);cursor:pointer}
-.onb{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.onb{position:fixed;inset:0;height:100vh;height:100dvh;z-index:70;display:flex;align-items:center;justify-content:center;padding:max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom));background:rgba(0,0,0,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .onb[hidden]{display:none}
-.obox{width:100%;max-width:440px;max-height:calc(100vh - 32px);overflow-y:auto;background:var(--bg2);border-radius:18px;padding:22px 20px 18px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.obox{width:100%;max-width:440px;max-height:100%;display:flex;flex-direction:column;overflow:hidden;background:var(--bg2);border-radius:18px;padding:20px 20px 0;box-shadow:0 20px 60px rgba(0,0,0,.4)}
 .obox h2{font:700 24px/1.2 var(--uid);letter-spacing:-.01em;margin:6px 0 8px}
 .obox>div>p{font-size:15px;line-height:1.5;color:var(--lab2);margin:0 0 14px}
 .obox .list{margin-bottom:12px}
 .obox .logo{width:64px;height:54px;color:var(--tint);display:block;margin:0 0 4px}
-.odots{display:flex;gap:6px;justify-content:center;margin-bottom:10px}.odots i{width:7px;height:7px;border-radius:50%;background:var(--fill)}.odots i.on{background:var(--tint)}
-.obar{display:flex;align-items:center;gap:8px;margin-top:16px}
+.odots{flex:none;display:flex;gap:6px;justify-content:center;margin-bottom:10px}.odots i{width:7px;height:7px;border-radius:50%;background:var(--fill)}.odots i.on{background:var(--tint)}
+#obody{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;margin:0 -20px;padding:0 20px 8px}
+.obar{flex:none;display:flex;align-items:center;gap:8px;margin:0 -20px;padding:12px 20px 14px;border-top:1px solid var(--sep);background:var(--bg2)}
 .obar button{border:0;background:none;font:500 16px var(--ui);color:var(--tint);padding:10px 6px;cursor:pointer}
 .obar .prim{margin-left:auto;background:var(--tint);color:#fff;border-radius:12px;padding:12px 20px;font-weight:600}
 .obar button[hidden]{display:none}
@@ -451,7 +452,7 @@ const SOON=[["Purāṇa",{ta:"புராணங்கள் – சிவ ப�
 const AUDIO={}; /* Aufnahmen: AUDIO["gu-v1"]="audio/gu-v1.mp3" */
 const SV=/[॒̱॑᳚᳴̍̎]/g;
 const BCP={ta:"ta-IN",de:"de-DE",en:"en-GB",fr:"fr-FR",es:"es-ES"};
-const DEF={v:2,s:"gran",l:"en",th:"dark",sv:true,lat:true,z:1,sb:true,fold:{},tz:"auto"};
+const DEF={v:2,s:"gran",l:"en",th:"light",sv:true,lat:true,z:1,sb:true,fold:{},tz:"auto"};
 const st=Object.assign(JSON.parse(JSON.stringify(DEF)),{prog:{}});
 try{Object.assign(st,JSON.parse(localStorage.getItem("nandi")||"{}"))}catch(e){}
 try{const o=JSON.parse(localStorage.getItem("nandi-gu")||"null");if(o&&!localStorage.getItem("nandi")){if(o.prog&&o.prog.gu)st.prog.gu=o.prog.gu;else if(Array.isArray(o.read))st.prog.gu=o.read}}catch(e){}
@@ -504,7 +505,7 @@ function fitBox(el,max,min){if(!el)return;el.style.fontSize=max+"px";const segs=
 function fit(){if(isHome())return;const n=innerWidth<500;fitBox(document.querySelector(".verse"),n?22:27,n?13:16);fitBox(document.querySelector(".lat"),n?15:17,12)}
 function save(){try{localStorage.setItem("nandi",JSON.stringify(st))}catch(e){}}
 function chrome(){
-  const u=UI[st.l];document.documentElement.lang=st.l;document.documentElement.dataset.theme=st.th;
+  const u=UI[st.l];document.documentElement.lang=st.l;document.documentElement.dataset.theme=st.th;{const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=st.th==="dark"?"#110c0a":"#f8f1e5"}
   const set=(id,x)=>{$(id).textContent=x};
   set("tzl",u.tzL);set("ltza",u.tzA);fillTz();set("sgy",u.sync);set("synch",u.syncHint);$("sync").querySelector("span").textContent=u.syncB;
   set("libt",u.lib);set("navstartt",u.home);set("soon",u.soon);set("srch",u.src);set("sht",u.disp);set("done",u.done);set("sgt",u.theme);set("sgs",u.scr);set("sgl",u.lng);set("sgv",u.show);set("lsv",u.sv);set("llat",u.lat);set("lsz",u.size);set("sgp",u.reset);set("rhint",u.rhint);
@@ -754,7 +755,7 @@ $("tsv").addEventListener("click",()=>{st.sv=!st.sv;save();chrome();render()});
 $("tlat").addEventListener("click",()=>{st.lat=!st.lat;save();chrome();render()});
 $("zm").addEventListener("click",()=>{st.z=Math.max(.8,Math.round((st.z-.1)*10)/10);save();fit()});
 $("zp").addEventListener("click",()=>{st.z=Math.min(1.8,Math.round((st.z+.1)*10)/10);save();fit()});
-const VER="b214a1151152";let updShown=false;
+const VER="698013454182";let updShown=false;
 function checkUpd(){if(updShown||!/^https?:$/.test(location.protocol))return;
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.v&&j.v!==VER){updShown=true;const u=UI[st.l];$("updt").textContent=u.upd;$("updn").textContent=u.updN;$("updb").textContent=u.updB;$("upd").hidden=false}}).catch(()=>{})}
 $("updb").addEventListener("click",()=>{save();location.reload()});
