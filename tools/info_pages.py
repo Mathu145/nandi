@@ -30,7 +30,7 @@ INFO = {
  "F": [
   ["Wie ändere ich Schrift, Sprache oder Textgrösse?", "Über das Zahnrad oben rechts. Die Textgrösse auch direkt mit A− und A+ oben auf jeder Textseite."],
   ["Wie markiere ich einen Text als Favorit?", "Öffne die Bibliothek über das Menü und tippe auf das Buch neben dem Text. Rechts erscheint ein ॐ, und der Text steht auf der Startseite unter „Meine Bibliothek“."],
-  ["Wie setze ich den Fortschritt zurück?", "Für einen Text über das Menü am Titel, für alles in den Einstellungen unter „Gesamten Fortschritt zurücksetzen“."],
+  ["Wie setze ich den Fortschritt zurück?", "Für einen Text über das Menü am Titel, für alles in den Einstellungen unter „Gesamten Lesefortschritt zurücksetzen“."],
   ["Wie nehme ich meine Einstellungen auf ein anderes Gerät mit?", "In den Einstellungen unter „Auf anderes Gerät übertragen“ den Link kopieren und auf dem anderen Gerät öffnen."],
   ["Was bedeutet „Neue Version verfügbar“?", "Die Seite wurde aktualisiert. Tippe auf „Aktualisieren“; deine Einstellungen und dein Fortschritt bleiben erhalten."]],
  "fq": "Häufige Fragen", "gh": "Auf GitHub melden", "ghN": "(GitHub-Konto nötig, öffentlich)", "mail": "E-Mail schreiben", "src": "Quelltext"},
@@ -58,7 +58,7 @@ INFO = {
  "F": [
   ["How do I change script, language or text size?", "With the gear at the top right. Text size also directly with A− and A+ at the top of every text page."],
   ["How do I mark a text as a favourite?", "Open the library from the menu and tap the book next to the text. An ॐ appears on the right and the text shows up on the home page under “My library”."],
-  ["How do I reset my progress?", "For one text via the menu at its title; for everything in Settings under “Reset all progress”."],
+  ["How do I reset my progress?", "For one text via the menu at its title; for everything in Settings under “Reset all reading progress”."],
   ["How do I take my settings to another device?", "In Settings under “Move to another device”, copy the link and open it on the other device."],
   ["What does “A new version is available” mean?", "The site was updated. Tap “Update”; your settings and progress are kept."]],
  "fq": "Common questions", "gh": "Report on GitHub", "ghN": "(GitHub account needed, public)", "mail": "Send an email", "src": "Source code"},
@@ -86,7 +86,7 @@ INFO = {
  "F": [
   ["Comment changer l'écriture, la langue ou la taille du texte ?", "Avec la roue dentée en haut à droite. La taille aussi directement avec A− et A+ en haut de chaque page de texte."],
   ["Comment marquer un texte comme favori ?", "Ouvrez la bibliothèque par le menu et touchez le livre à côté du texte. Un ॐ apparaît à droite et le texte s'affiche sur l'accueil sous « Ma bibliothèque »."],
-  ["Comment réinitialiser ma progression ?", "Pour un texte via le menu de son titre ; pour tout dans les réglages sous « Réinitialiser toute la progression »."],
+  ["Comment réinitialiser ma progression ?", "Pour un texte via le menu de son titre ; pour tout dans les réglages sous « Réinitialiser toute la progression de lecture »."],
   ["Comment emporter mes réglages sur un autre appareil ?", "Dans les réglages, sous « Transférer vers un autre appareil », copiez le lien et ouvrez-le sur l'autre appareil."],
   ["Que signifie « Une nouvelle version est disponible » ?", "Le site a été mis à jour. Touchez « Mettre à jour » ; vos réglages et votre progression sont conservés."]],
  "fq": "Questions fréquentes", "gh": "Signaler sur GitHub", "ghN": "(compte GitHub requis, public)", "mail": "Envoyer un e-mail", "src": "Code source"},
@@ -114,7 +114,7 @@ INFO = {
  "F": [
   ["¿Cómo cambio la escritura, el idioma o el tamaño del texto?", "Con el engranaje arriba a la derecha. El tamaño también directamente con A− y A+ arriba en cada página de texto."],
   ["¿Cómo marco un texto como favorito?", "Abre la biblioteca desde el menú y toca el libro junto al texto. Aparece un ॐ a la derecha y el texto se muestra en el inicio bajo «Mi biblioteca»."],
-  ["¿Cómo restablezco mi progreso?", "Para un texto desde el menú de su título; para todo en Ajustes, en «Restablecer todo el progreso»."],
+  ["¿Cómo restablezco mi progreso?", "Para un texto desde el menú de su título; para todo en Ajustes, en «Restablecer todo el progreso de lectura»."],
   ["¿Cómo llevo mis ajustes a otro dispositivo?", "En Ajustes, en «Pasar a otro dispositivo», copia el enlace y ábrelo en el otro dispositivo."],
   ["¿Qué significa «Hay una nueva versión»?", "El sitio se actualizó. Toca «Actualizar»; tus ajustes y tu progreso se conservan."]],
  "fq": "Preguntas frecuentes", "gh": "Avisar en GitHub", "ghN": "(requiere cuenta de GitHub, público)", "mail": "Enviar un correo", "src": "Código fuente"},
@@ -142,7 +142,7 @@ INFO = {
  "F": [
   ["எழுத்து, மொழி அல்லது எழுத்தளவை எப்படி மாற்றுவது?", "மேலே வலதுபுறம் உள்ள பல்சக்கரக் குறி மூலம். எழுத்தளவை ஒவ்வொரு நூல் பக்கத்தின் மேலும் A−, A+ மூலம் மாற்றலாம்."],
   ["ஒரு நூலைப் பிடித்தவையாக எப்படிக் குறிப்பது?", "பட்டியல் மூலம் நூலகத்தைத் திறந்து நூலின் அருகிலுள்ள புத்தகக் குறியைத் தொடவும். வலதுபுறம் ॐ தோன்றும்; நூல் முகப்பில் „என் நூலகம்“ கீழ் வரும்."],
-  ["முன்னேற்றத்தை எப்படி மீட்டமைப்பது?", "ஒரு நூலுக்கு அதன் தலைப்பின் பட்டியல் மூலம்; எல்லாவற்றுக்கும் அமைப்புகளில் „எல்லா முன்னேற்றத்தையும் மீட்டமை“."],
+  ["முன்னேற்றத்தை எப்படி மீட்டமைப்பது?", "ஒரு நூலுக்கு அதன் தலைப்பின் பட்டியல் மூலம்; எல்லாவற்றுக்கும் அமைப்புகளில் „எல்லா வாசிப்பு முன்னேற்றத்தையும் மீட்டமை“."],
   ["அமைப்புகளை மற்றொரு சாதனத்திற்கு எப்படி எடுத்துச் செல்வது?", "அமைப்புகளில் „மற்றொரு சாதனத்திற்கு மாற்று“ இணைப்பை நகலெடுத்து மற்ற சாதனத்தில் திறக்கவும்."],
   ["„புதிய பதிப்பு கிடைக்கிறது“ என்றால் என்ன?", "தளம் புதுப்பிக்கப்பட்டது. „புதுப்பி“ ஐத் தொடவும்; உங்கள் அமைப்புகளும் முன்னேற்றமும் மாறாது."]],
  "fq": "அடிக்கடி கேட்கப்படும் கேள்விகள்", "gh": "GitHub இல் தெரிவி", "ghN": "(GitHub கணக்கு தேவை, பொது)", "mail": "மின்னஞ்சல் அனுப்பு", "src": "மூலக் குறியீடு"},
