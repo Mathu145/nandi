@@ -164,8 +164,12 @@ add("medha", "Medhā Sūktam", "man",
       "El sūktam de la inteligencia, la memoria y la sabiduría (Taittirīya Āraṇyaka 10.41–44), a la diosa Medhā."),
     [["https://sanskritdocuments.org/doc_veda/medhasukta.html", SD]])
 
-ORDER = ["durga", "sri", "brahma", "shanti", "ayushya", "proksha", "vishnu", "rudras", "srirudram", "bhu", "bhagya",
-         "namakam", "camakam", "punyaha", "mpushpa", "ghosha", "navagraha", "mrittika", "medha"]
+ORDER = ["vishnu", "brahma",                                  # weitere Gottheiten nach Puruṣa/Nārāyaṇa
+         "rudras", "srirudram", "namakam", "camakam",       # Śiva
+         "durga", "sri", "bhu", "medha", "bhagya",          # Devī
+         "navagraha", "ayushya",                            # Grahas, langes Leben
+         "shanti", "ghosha", "proksha", "punyaha", "mrittika",  # Śānti und Reinigung
+         "mpushpa"]                                         # Mantrapuṣpam zum Abschluss
 def ordered(): return sorted(META, key=lambda m: ORDER.index(m["id"]))
 
 add("camakam", "Camakam", "anu",
