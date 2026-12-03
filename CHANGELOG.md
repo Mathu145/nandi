@@ -39,6 +39,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 - `CLAUDE.md`: Regeln für die thematische Reihenfolge neuer Texte.
 
 ### Geändert
+- Saṅkalpam: jetzt jeder Kontinent belegt – übriges Asien Jambū/Kimpuruṣa/Hari, Südamerika Puṣkara/Mahānasa/Mahānasa, Afrika Śālmali/Sukodaya/Sukodaya (Südamerika und Afrika nach Pure Sankalpa, vom Betreiber so gewählt); Hinweistext nennt die Quellen (`tools/build.py`, `tools/template.html`).
 - Saṅkalpam: Zuordnung nach Kontinent – ganz Nordamerika (inkl. Mexiko, Mittelamerika, Karibik) Krauñca/Ramaṇaka/Aindra, ganz Ozeanien Śālmala/Śveta/Śveta (`skRow` in `tools/template.html`).
 - Pañcāṅgam: Endzeiten im Format TT.MM.YY - HH:MM:SS (sekundengenau). Auf dem Handy eigene Darstellung: pro Eintrag Bezeichnung und Endzeit oben, Wert mit IAST darunter, Trennlinien (`tools/template.html`).
 - Saṅkalpam-Ort: Wird das Land von Hand gewählt, wird nicht mehr die Stadt der Zeitzone (z. B. „Zurich“) als Ort übernommen (`skLoc` in `tools/template.html`).
