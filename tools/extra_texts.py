@@ -156,6 +156,14 @@ add("mrittika", "Mṛttikā Sūktam", "man",
       "Los versos a la tierra sagrada (Mahānārāyaṇa Upaniṣad, Taittirīya Āraṇyaka 10.1), recitados en el mṛttikā snāna, el baño con tierra sagrada."),
     [["https://sanskritdocuments.org/doc_upanishhat/mahanarayana.html", "sanskritdocuments.org · Mahānārāyaṇa"]])
 
+add("medha", "Medhā Sūktam", "man",
+    X("அறிவு, நினைவாற்றல், ஞானத்திற்கான சூக்தம் (தைத்திரீய ஆரண்யகம் 10.41–44) – மேதா தேவியைப் போற்றுவது.",
+      "Das Sūktam für Einsicht, Gedächtnis und Weisheit (Taittirīya Āraṇyaka 10.41–44) – an die Göttin Medhā.",
+      "The sūktam for insight, memory and wisdom (Taittirīya Āraṇyaka 10.41–44) – to the goddess Medhā.",
+      "Le sūktam de l'intelligence, de la mémoire et de la sagesse (Taittirīya Āraṇyaka 10.41–44) – à la déesse Medhā.",
+      "El sūktam de la inteligencia, la memoria y la sabiduría (Taittirīya Āraṇyaka 10.41–44), a la diosa Medhā."),
+    [["https://sanskritdocuments.org/doc_veda/medhasukta.html", SD]])
+
 ORDER = ["durga", "sri", "brahma", "shanti", "ayushya", "proksha", "vishnu", "rudras", "srirudram", "bhu", "bhagya",
          "namakam", "camakam", "punyaha", "mpushpa", "ghosha", "navagraha", "mrittika", "medha"]
 def ordered(): return sorted(META, key=lambda m: ORDER.index(m["id"]))
