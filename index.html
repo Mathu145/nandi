@@ -277,7 +277,8 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
 .pbox dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 20px;margin:0}
 .pbox dt{font:15px/1.4 'Noto Serif',serif;color:var(--lab2);padding:12px 0 0}
 .pbox dd{margin:0;font-size:19px;line-height:1.9;padding:4px 0 6px;color:var(--lab)}
-.pbox dd{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.pbox dd .pv{min-width:0}
+.pbox dd{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+@media(max-width:600px){.pbox dd{flex-direction:column;gap:0}.pbox .pend{margin:4px 0 2px}}.pbox dd .pv{min-width:0}
 .pbox .pend{flex:none;font:500 13px/1.3 var(--ui);color:var(--lab2);background:var(--bg3);border-radius:8px;padding:4px 8px;margin-top:6px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .pbox dd small{display:block;font:italic 13px/1.4 'Noto Serif',serif;color:var(--lab3);margin-top:2px}
 .pbox p{font-size:13px;color:var(--lab2);margin:10px 0 0}
@@ -638,7 +639,7 @@ function compute(z,lat,lon,now=new Date(),sys="drk"){
   // nächster Wechsel: Grösse fn (0–360°, wachsend) erreicht die nächste Grenze im Abstand w
   const nextB=(fn,w,t0,stepH,maxD)=>{const q0=fn(t0),tg=(Math.floor(q0/w+1e-9)+1)*w;let a=t0.getTime(),acc=q0,qa=q0;const lim=a+maxD*864e5;
     while(a<lim){const b=a+stepH*36e5,qb=fn(new Date(b)),acb=acc+n360(qb-qa);
-      if(acb>=tg){let lo=a,hi=b,alo=acc;for(let i=0;i<24&&hi-lo>3e4;i++){const mid=(lo+hi)/2,am=alo+n360(fn(new Date(mid))-fn(new Date(lo)));if(am>=tg)hi=mid;else{lo=mid;alo=am}}return new Date(hi)}
+      if(acb>=tg){let lo=a,hi=b,alo=acc;for(let i=0;i<40&&hi-lo>500;i++){const mid=(lo+hi)/2,am=alo+n360(fn(new Date(mid))-fn(new Date(lo)));if(am>=tg)hi=mid;else{lo=mid;alo=am}}return new Date(hi)}
       a=b;qa=qb;acc=acb}return null};
   const S=t=>pos(t)[0],Mo=t=>pos(t)[1],E=t=>{const[p,q]=pos(t);return n360(q-p)},Y=t=>{const[p,q]=pos(t);return n360(p+q)};
   let nxt=null;try{nxt=new Date(Date.UTC(y,m-1,d)+36*36e5);const[ny,nm,nd]=ymd(z,nxt);const u2=lat==null?null:sunrise(ny,nm,nd,lat,lon);nxt=u2==null?new Date(inst.getTime()+864e5):(()=>{let x=new Date(Date.UTC(ny,nm-1,nd)+u2*36e5);for(const k of[-1,1]){if(ymd(z,x)[2]!==nd){const c=new Date(x.getTime()+k*864e5);if(ymd(z,c)[2]===nd)x=c}}return x})()}catch(e){}
@@ -679,8 +680,7 @@ function renderPanch(){const u=UI[st.l],P=place(),z=P.z,cname=P.name,s=st.s;let 
   $("psun").innerHTML=[[SI('<path d="M3 16h20"/><path d="M7.5 16a5.5 5.5 0 0 1 11 0"/><path d="M13 3v3M13 3l-2 2M13 3l2 2M5 9l1.4 1.4M21 9l-1.4 1.4"/>'),fT(r.rise),u.sRise],[SI('<circle cx="13" cy="10" r="4"/><path d="M13 1.5v2M13 16.5v2M4.5 10h-2M23.5 10h-2M7 4l1.4 1.4M19 4l-1.4 1.4M7 16l1.4-1.4M19 16l-1.4-1.4"/>'),fT(r.noon),u.sNoon],[SI('<path d="M3 16h20"/><path d="M7.5 16a5.5 5.5 0 0 1 11 0"/><path d="M13 7V4M13 7l-2-2M13 7l2-2M5 9l1.4 1.4M21 9l-1.4 1.4"/>'),fT(r.sset),u.sSet]].map(([i,t,l])=>`<div>${i}<b>${esc(t)}</b><span>${esc(l)}</span></div>`).join("");
   $("phead").textContent=u.today.replace("{c}",cname);$("psys").textContent=(st.pm==="vakya"?u.psysV:u.psys);
   const loc2=st.l==="ta"?"ta-IN":st.l,dayK=d=>new Intl.DateTimeFormat("en-CA",{timeZone:z}).format(d),today=dayK(r.inst),
-    fE=d=>{if(!d)return"";const dd=(new Date(dayK(d))-new Date(today))/864e5,hm=new Intl.DateTimeFormat(loc2,{timeZone:z,hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(d);
-      return dd<1?hm:dd<7?new Intl.DateTimeFormat(loc2,{timeZone:z,weekday:"short"}).format(d)+" "+hm:new Intl.DateTimeFormat(loc2,{timeZone:z,day:"numeric",month:"short",year:dd>300?"numeric":undefined}).format(d)};
+    fE=d=>{if(!d)return"";const q=new Intl.DateTimeFormat("en-GB",{timeZone:z,day:"2-digit",month:"2-digit",year:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(d),g=k=>q.find(x=>x.type===k).value;return `${g("day")}.${g("month")}.${g("year")} - ${g("hour")}:${g("minute")}:${g("second")}`};
   $("ptab").innerHTML=rows.map(([k,[v,vi],e])=>`<dt>${k}</dt><dd><span class="pv"><span class="sc-${s}">${esc(v)}</span>${s!=="iast"&&st.lat?`<small>${esc(vi)}</small>`:""}</span>${e?`<span class="pend">${esc(st.l==="ta"?fE(e)+" "+u.until:u.until+" "+fE(e))}</span>`:""}</dd>`).join("");
   $("pnote").textContent=(r.approx?u.pnoSun:(st.pm==="vakya"?u.pnoteV:u.pnote).replace("{t}",tm).replace("{c}",cname))}
 $("tz").addEventListener("change",e=>{st.tz=e.target.value;save();fillTz();renderPanch();renderSk()});
@@ -857,7 +857,7 @@ applyZ();
 $("zm").addEventListener("click",()=>zoomBy(-1));
 $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
-const VER="417978e9b387";let updShown=false;
+const VER="27ef6f47cb2f";let updShown=false;
 function checkUpd(){if(updShown||!/^https?:$/.test(location.protocol))return;
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.v&&j.v!==VER){updShown=true;const u=UI[st.l];$("updt").textContent=u.upd;$("updn").textContent=u.updN;$("updb").textContent=u.updB;$("upd").hidden=false}}).catch(()=>{})}
 $("updb").addEventListener("click",()=>{save();location.reload()});

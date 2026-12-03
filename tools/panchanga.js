@@ -54,7 +54,7 @@ function compute(z,lat,lon,now=new Date(),sys="drk"){
   // nächster Wechsel: Grösse fn (0–360°, wachsend) erreicht die nächste Grenze im Abstand w
   const nextB=(fn,w,t0,stepH,maxD)=>{const q0=fn(t0),tg=(Math.floor(q0/w+1e-9)+1)*w;let a=t0.getTime(),acc=q0,qa=q0;const lim=a+maxD*864e5;
     while(a<lim){const b=a+stepH*36e5,qb=fn(new Date(b)),acb=acc+n360(qb-qa);
-      if(acb>=tg){let lo=a,hi=b,alo=acc;for(let i=0;i<24&&hi-lo>3e4;i++){const mid=(lo+hi)/2,am=alo+n360(fn(new Date(mid))-fn(new Date(lo)));if(am>=tg)hi=mid;else{lo=mid;alo=am}}return new Date(hi)}
+      if(acb>=tg){let lo=a,hi=b,alo=acc;for(let i=0;i<40&&hi-lo>500;i++){const mid=(lo+hi)/2,am=alo+n360(fn(new Date(mid))-fn(new Date(lo)));if(am>=tg)hi=mid;else{lo=mid;alo=am}}return new Date(hi)}
       a=b;qa=qb;acc=acb}return null};
   const S=t=>pos(t)[0],Mo=t=>pos(t)[1],E=t=>{const[p,q]=pos(t);return n360(q-p)},Y=t=>{const[p,q]=pos(t);return n360(p+q)};
   let nxt=null;try{nxt=new Date(Date.UTC(y,m-1,d)+36*36e5);const[ny,nm,nd]=ymd(z,nxt);const u2=lat==null?null:sunrise(ny,nm,nd,lat,lon);nxt=u2==null?new Date(inst.getTime()+864e5):(()=>{let x=new Date(Date.UTC(ny,nm-1,nd)+u2*36e5);for(const k of[-1,1]){if(ymd(z,x)[2]!==nd){const c=new Date(x.getTime()+k*864e5);if(ymd(z,c)[2]===nd)x=c}}return x})()}catch(e){}

@@ -277,7 +277,8 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
 .pbox dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 20px;margin:0}
 .pbox dt{font:15px/1.4 'Noto Serif',serif;color:var(--lab2);padding:12px 0 0}
 .pbox dd{margin:0;font-size:19px;line-height:1.9;padding:4px 0 6px;color:var(--lab)}
-.pbox dd{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.pbox dd .pv{min-width:0}
+.pbox dd{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+@media(max-width:600px){.pbox dd{flex-direction:column;gap:0}.pbox .pend{margin:4px 0 2px}}.pbox dd .pv{min-width:0}
 .pbox .pend{flex:none;font:500 13px/1.3 var(--ui);color:var(--lab2);background:var(--bg3);border-radius:8px;padding:4px 8px;margin-top:6px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .pbox dd small{display:block;font:italic 13px/1.4 'Noto Serif',serif;color:var(--lab3);margin-top:2px}
 .pbox p{font-size:13px;color:var(--lab2);margin:10px 0 0}
@@ -613,8 +614,7 @@ function renderPanch(){const u=UI[st.l],P=place(),z=P.z,cname=P.name,s=st.s;let 
   $("psun").innerHTML=[[SI('<path d="M3 16h20"/><path d="M7.5 16a5.5 5.5 0 0 1 11 0"/><path d="M13 3v3M13 3l-2 2M13 3l2 2M5 9l1.4 1.4M21 9l-1.4 1.4"/>'),fT(r.rise),u.sRise],[SI('<circle cx="13" cy="10" r="4"/><path d="M13 1.5v2M13 16.5v2M4.5 10h-2M23.5 10h-2M7 4l1.4 1.4M19 4l-1.4 1.4M7 16l1.4-1.4M19 16l-1.4-1.4"/>'),fT(r.noon),u.sNoon],[SI('<path d="M3 16h20"/><path d="M7.5 16a5.5 5.5 0 0 1 11 0"/><path d="M13 7V4M13 7l-2-2M13 7l2-2M5 9l1.4 1.4M21 9l-1.4 1.4"/>'),fT(r.sset),u.sSet]].map(([i,t,l])=>`<div>${i}<b>${esc(t)}</b><span>${esc(l)}</span></div>`).join("");
   $("phead").textContent=u.today.replace("{c}",cname);$("psys").textContent=(st.pm==="vakya"?u.psysV:u.psys);
   const loc2=st.l==="ta"?"ta-IN":st.l,dayK=d=>new Intl.DateTimeFormat("en-CA",{timeZone:z}).format(d),today=dayK(r.inst),
-    fE=d=>{if(!d)return"";const dd=(new Date(dayK(d))-new Date(today))/864e5,hm=new Intl.DateTimeFormat(loc2,{timeZone:z,hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(d);
-      return dd<1?hm:dd<7?new Intl.DateTimeFormat(loc2,{timeZone:z,weekday:"short"}).format(d)+" "+hm:new Intl.DateTimeFormat(loc2,{timeZone:z,day:"numeric",month:"short",year:dd>300?"numeric":undefined}).format(d)};
+    fE=d=>{if(!d)return"";const q=new Intl.DateTimeFormat("en-GB",{timeZone:z,day:"2-digit",month:"2-digit",year:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(d),g=k=>q.find(x=>x.type===k).value;return `${g("day")}.${g("month")}.${g("year")} - ${g("hour")}:${g("minute")}:${g("second")}`};
   $("ptab").innerHTML=rows.map(([k,[v,vi],e])=>`<dt>${k}</dt><dd><span class="pv"><span class="sc-${s}">${esc(v)}</span>${s!=="iast"&&st.lat?`<small>${esc(vi)}</small>`:""}</span>${e?`<span class="pend">${esc(st.l==="ta"?fE(e)+" "+u.until:u.until+" "+fE(e))}</span>`:""}</dd>`).join("");
   $("pnote").textContent=(r.approx?u.pnoSun:(st.pm==="vakya"?u.pnoteV:u.pnote).replace("{t}",tm).replace("{c}",cname))}
 $("tz").addEventListener("change",e=>{st.tz=e.target.value;save();fillTz();renderPanch();renderSk()});
