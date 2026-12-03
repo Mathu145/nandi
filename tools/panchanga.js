@@ -44,8 +44,23 @@ function compute(z,lat,lon,now=new Date(),sys="drk"){
   const ti=Math.floor(el/12),rasi=Math.floor(ss/30),wd=new Date(Date.UTC(y,m-1,d)).getUTCDay();
   const yr=y-((m<=4&&rasi>=9)?1:0);
   const yg=Math.floor(n360(ss+ms)/(360/27)),kn=Math.floor(el/6),kar=kn===0?10:kn>=57?kn-50:(kn-1)%7,cr=Math.floor(ms/30);
-  let lg=null;if(lat!=null){const jn=now.getTime()/864e5+2440587.5,ra=n360(280.46061837+360.98564736629*(jn-2451545)+lon)*Math.PI/180,ep=23.4393*Math.PI/180,ph=lat*Math.PI/180;
-    const asc=n360(Math.atan2(Math.cos(ra),-(Math.sin(ra)*Math.cos(ep)+Math.tan(ph)*Math.sin(ep)))*180/Math.PI);lg=Math.floor(n360(asc-ayan(jn))/30)}
-  return{inst,approx,rise,noon,sset,yi:((yr-1987)%60+60)%60,ay:(rasi>=9||rasi<=2)?0:1,rtu:Math.floor(((rasi+12)%12)/2),masa:rasi,pk:ti<15?0:1,ti,wd,nk:Math.floor(ms/(360/27)),yg,kar,cr,lg,now,sun:ss,moon:ms}}
+  const ascAt=t=>{const jn=t.getTime()/864e5+2440587.5,ra=n360(280.46061837+360.98564736629*(jn-2451545)+lon)*Math.PI/180,ep=23.4393*Math.PI/180,ph=lat*Math.PI/180;
+    return n360(n360(Math.atan2(Math.cos(ra),-(Math.sin(ra)*Math.cos(ep)+Math.tan(ph)*Math.sin(ep)))*180/Math.PI)-ayan(jn))};
+  const lg=lat!=null?Math.floor(ascAt(now)/30):null;
+  // Positionen zu beliebiger Zeit im gewählten System
+  const A0=Math.round(Date.UTC(y,m-1,d)/864e5+2440588)-588466;
+  const pos=t=>{if(sys==="vakya"){const A=A0+(t-inst)/864e5;return[vSun(A),vMoon(A)]}
+    const j=t.getTime()/864e5+2440587.5,TT=(j-2451545)/36525,aa=ayan(j);return[n360(sunLon(TT)-aa),n360(moonLon(TT)-aa)]};
+  // nächster Wechsel: Grösse fn (0–360°, wachsend) erreicht die nächste Grenze im Abstand w
+  const nextB=(fn,w,t0,stepH,maxD)=>{const q0=fn(t0),tg=(Math.floor(q0/w+1e-9)+1)*w;let a=t0.getTime(),acc=q0,qa=q0;const lim=a+maxD*864e5;
+    while(a<lim){const b=a+stepH*36e5,qb=fn(new Date(b)),acb=acc+n360(qb-qa);
+      if(acb>=tg){let lo=a,hi=b,alo=acc;for(let i=0;i<24&&hi-lo>3e4;i++){const mid=(lo+hi)/2,am=alo+n360(fn(new Date(mid))-fn(new Date(lo)));if(am>=tg)hi=mid;else{lo=mid;alo=am}}return new Date(hi)}
+      a=b;qa=qb;acc=acb}return null};
+  const S=t=>pos(t)[0],Mo=t=>pos(t)[1],E=t=>{const[p,q]=pos(t);return n360(q-p)},Y=t=>{const[p,q]=pos(t);return n360(p+q)};
+  let nxt=null;try{nxt=new Date(Date.UTC(y,m-1,d)+36*36e5);const[ny,nm,nd]=ymd(z,nxt);const u2=lat==null?null:sunrise(ny,nm,nd,lat,lon);nxt=u2==null?new Date(inst.getTime()+864e5):(()=>{let x=new Date(Date.UTC(ny,nm-1,nd)+u2*36e5);for(const k of[-1,1]){if(ymd(z,x)[2]!==nd){const c=new Date(x.getTime()+k*864e5);if(ymd(z,c)[2]===nd)x=c}}return x})()}catch(e){}
+  const end={yi:nextB(S,360,inst,24,370),ay:nextB(t=>n360(S(t)-270),180,inst,24,190),rtu:nextB(S,60,inst,24,70),masa:nextB(S,30,inst,6,33),
+    pk:nextB(E,180,inst,2,17),ti:nextB(E,12,inst,1,3),wd:nxt,nk:nextB(Mo,360/27,inst,1,3),yg:nextB(Y,360/27,inst,1,3),kar:nextB(E,6,inst,0.5,2),cr:nextB(Mo,30,inst,2,4),
+    lg:lat!=null?nextB(ascAt,30,now,1/6,1):null};
+  return{inst,approx,rise,noon,sset,yi:((yr-1987)%60+60)%60,ay:(rasi>=9||rasi<=2)?0:1,rtu:Math.floor(((rasi+12)%12)/2),masa:rasi,pk:ti<15?0:1,ti,wd,nk:Math.floor(ms/(360/27)),yg,kar,cr,lg,now,end,sun:ss,moon:ms}}
 return{compute,sunrise,sunLon,moonLon,vSun,vMoon};
 })();
