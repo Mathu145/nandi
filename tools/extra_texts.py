@@ -132,6 +132,14 @@ add("mpushpa", "Mantrapuṣpam", "man",
       "Los versos del Taittirīya Āraṇyaka (1.22) sobre «la flor de las aguas», con mantra de paz y verso a Kubera, recitados al final de la pūjā al ofrecer flores."),
     [["https://sanskritdocuments.org/doc_veda/mantrapushpa.html", SD]])
 
+add("ghosha", "Ghoṣa Śānti", "man",
+    X("பெரிய சடங்குகளின் தொடக்கத்திலும் நிறைவிலும் ஓதப்படும் சாந்தி மந்திரங்கள்: காற்று, நீர், மூன்று உலகங்கள், எல்லா உயிர்களுக்கும் அமைதி வேண்டுதல்.",
+      "Friedensmantras, gesprochen zu Beginn und am Ende großer Rituale: Bitte um Frieden für Wind, Wasser, die drei Welten und alle Wesen.",
+      "Peace mantras recited at the beginning and end of major rites: a prayer for peace for wind, waters, the three worlds and all beings.",
+      "Mantras de paix récités au début et à la fin des grands rites : prière pour la paix du vent, des eaux, des trois mondes et de tous les êtres.",
+      "Mantras de paz recitados al comienzo y al final de grandes ritos: petición de paz para el viento, las aguas, los tres mundos y todos los seres."),
+    [])
+
 ORDER = ["durga", "sri", "brahma", "shanti", "ayushya", "proksha", "vishnu", "rudras", "srirudram", "bhu", "bhagya",
          "namakam", "camakam", "punyaha", "mpushpa", "ghosha", "navagraha", "mrittika", "medha"]
 def ordered(): return sorted(META, key=lambda m: ORDER.index(m["id"]))
