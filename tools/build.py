@@ -18,6 +18,13 @@ def convert(units):
         for k, s in SCRIPTS.items():
             d["l"][k] = [x[0] if s == "Devanagari" else t.process("Devanagari", s, x[0]).strip() for x in lines]
         d.update(c)
+        if d.get("w"):
+            ww = []
+            for w, m in d["w"]:
+                isdev = any("\u0900" <= ch <= "\u097F" for ch in w)
+                src = "Devanagari" if isdev else "IAST"
+                ww.append([{k: (w if s == src else t.process(src, s, w).strip()) for k, s in SCRIPTS.items()}, m])
+            d["w"] = ww
         out.append(d)
     return out
 
@@ -142,7 +149,7 @@ chars = set(chr(c) for c in range(32, 127)) | set("ʼ꞉⁴²³‘’“”–�
 for tx in TEXTS:
     for u in tx["units"]:
         for x in u["l"]["iast"]: chars |= set(x)
-        for w, m in u.get("w", []): chars |= set(w)
+        for w, m in u.get("w", []): chars |= set(w["iast"] if isinstance(w, dict) else w)
 for v in PNAMES["iast"].values():
     chars |= set("".join(v) if isinstance(v, list) else v)
 chars |= set("SaṃvatsaraAyanaṚtuMāsaPakṣaTithiVāraNakṣatra")
