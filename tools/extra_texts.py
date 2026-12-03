@@ -124,6 +124,14 @@ add("punyaha", "Puṇyāhavācanam", "man",
       "Texte d'après l'Āpastamba Śrāddha Prayoga (Muddu Śroutigal, Rāja Veda Kāvya Pāṭhaśālā, Kumbakonam), via aupasana.com, avec svaras. Les parties dialoguées (3, 4) sont aussi sans svaras dans la source. L'ordre varie selon la tradition. Traduction et explication sont un brouillon.",
       "Texto según el Āpastamba Śrāddha Prayoga (Muddu Śroutigal, Rāja Veda Kāvya Pāṭhaśālā, Kumbakonam), vía aupasana.com, con svaras. Las partes de diálogo (3, 4) tampoco llevan svaras en la fuente. La secuencia varía según la tradición. Traducción y explicación son un borrador."), ss=False)
 
+add("mpushpa", "Mantrapuṣpam", "man",
+    X("‘நீரின் மலர்’ பற்றிய தைத்திரீய ஆரண்யக மந்திரங்கள் (1.22), சாந்தி மந்திரத்துடனும் குபேர மந்திரத்துடனும் – பூஜையின் நிறைவில் மலர் அர்ப்பணிக்கும்போது ஓதப்படுவது.",
+      "Die Verse des Taittirīya Āraṇyaka (1.22) über »die Blume der Wasser«, mit Śānti-Mantra und Kubera-Vers – gesprochen am Ende der Pūjā beim Darbringen der Blumen.",
+      "The Taittirīya Āraṇyaka verses (1.22) on 'the flower of the waters', with peace mantra and Kubera verse – recited at the end of the pūjā when flowers are offered.",
+      "Les versets du Taittirīya Āraṇyaka (1.22) sur « la fleur des eaux », avec mantra de paix et verset à Kubera – récités à la fin de la pūjā lors de l'offrande des fleurs.",
+      "Los versos del Taittirīya Āraṇyaka (1.22) sobre «la flor de las aguas», con mantra de paz y verso a Kubera, recitados al final de la pūjā al ofrecer flores."),
+    [["https://sanskritdocuments.org/doc_veda/mantrapushpa.html", SD]])
+
 ORDER = ["durga", "sri", "brahma", "shanti", "ayushya", "proksha", "vishnu", "rudras", "srirudram", "bhu", "bhagya",
          "namakam", "camakam", "punyaha", "mpushpa", "ghosha", "navagraha", "mrittika", "medha"]
 def ordered(): return sorted(META, key=lambda m: ORDER.index(m["id"]))

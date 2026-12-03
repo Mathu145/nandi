@@ -35,6 +35,7 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
   - Namakam (Anuvākas 1–11, Schluss)
   - Camakam (Anuvākas 1–11, Schluss)
   - Puṇyāhavācanam (Āpastamba-Prayoga: Varuṇa-Āvāhana, Vācanam, Hiraṇyavarṇīya, Pavamāna, Prokṣaṇa, Prāśana; 27 Teile)
+  - Mantrapuṣpam, Taittirīya Āraṇyaka 1.22 (Śānti, 7 Āyatana-Teile, Rājādhirājāya)
   - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
 
 ## Pendent
