@@ -15,5 +15,5 @@ Die Reihenfolge steht in `tools/extra_texts.py` (ORDER) bzw. in `tools/build.py`
 
 ## Allgemein
 - Jeder Text: sasvara-Text, Übersetzung, Erklärung und Wort für Wort in ta, de, en, fr, es.
-- Nach jeder fertigen Änderung selbstständig `python tools/build.py`, testen, committen und auf main pushen.
+- Nach jeder fertigen Änderung selbstständig `python tools/build.py`, testen, committen (inkl. `index.html` und `version.json`) und auf main pushen. `version.json` löst bei den Nutzern den Hinweis „Neue Version verfügbar“ aus.
 - Offene Punkte stehen im README unter "Pendent".

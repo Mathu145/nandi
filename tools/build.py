@@ -189,6 +189,11 @@ html = (html.replace("__PANCHJS__", open(os.path.join(HERE, "panchanga.js"), enc
             .replace("__FAVICON__", fav)
             .replace("__SERIFLINK__", serif_link)
             .replace("__SKDATA__", json.dumps({"sub": SUB, "cont": CONT, "sk": SK, "w": SKWS}, ensure_ascii=False, separators=(",", ":"))))
+import hashlib
+VER = hashlib.sha1(html.encode("utf-8")).hexdigest()[:12]
+html = html.replace("__VERSION__", VER)
+open(os.path.join(HERE, "..", "version.json"), "w", encoding="utf-8").write(json.dumps({"v": VER}) + "\n")
 open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(html)
+print("Version:", VER)
 print("Pañcāṅgam:", len(ZONES), "Zeitzonen mit Koordinaten")
 print("Saṅkalpam:", len(CONT), "Länder,", sum(len(v) for v in SUB.values()), "Regionen")
