@@ -22,6 +22,9 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-03
 
+### Entfernt (später am Tag)
+- Bibliothek (`tools/extra_texts.py`): Namakam und Camakam als eigene Einträge entfernt, weil Śrī Rudram beide vollständig enthält. Die Daten (`namakam_*.py`, `camakam_*.py`) bleiben, Śrī Rudram baut darauf auf.
+
 ### Geändert (später am Tag)
 - Einführung (`tools/template.html`): neuer Schritt „Aktualisierungen“ mit dem Schalter „Hinweis bei neuer Version“ (jetzt 8 Schritte).
 - Neue Version (`tools/template.html`): Die Hinweis-Meldung zählt jetzt 15 Sekunden herunter und aktualisiert die Seite danach von selbst, wenn man nicht vorher auf „Aktualisieren“ tippt.
