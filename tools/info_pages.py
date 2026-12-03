@@ -2,7 +2,7 @@
 # Nur Aussagen, die auf die Seite zutreffen (geprüft am Code). Kontakt-E-Mail: EMAIL setzen, sobald bekannt.
 EMAIL = ""
 # Formular: Web3Forms-Zugangsschlüssel (Alias, nicht geheim; die Empfänger-Adresse steht nicht auf der Seite)
-FORM_KEY = ""
+FORM_KEY = "81e5f039-3e48-4d10-9422-5c2072c2be99"
 REPO = "https://github.com/Mathu145/nandi"
 ISSUES = REPO + "/issues/new"
 NAME = "Mathusan Sharma Aiyadurai Iyer"
