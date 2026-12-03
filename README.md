@@ -46,7 +46,7 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
   - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
 
 ## Pendent
-- Vākya-Pañcāṅgam mit einem gedruckten Vākya-Pañcāṅgam (z. B. Pāmbu) für einige Tage abgleichen.
+- Vākya-Pañcāṅgam: mit gedrucktem tamilischem Vākya-Kalender (Dez. 2026) abgeglichen, Abweichung ≤ ~20 Min. Restabweichung (wächst gegen Neumond) eventuell später feinjustieren.
 - Śivapūjā Vedamantrāḥ, noch nicht übertragen (Grantha-Druck nicht sicher lesbar, keine Vedastelle zugeordnet): 9–18, 41–47, 49, 51, 62, 71, 79, 83, 85, 87, 89–91, 93, 98, 101, 102, 107, 116, 118, 122–129, 140, 142–144, 147, 148, 151, 152, 156, 162, 165, 166, 168, 171, 176. Hilfe: pro Nummer die ersten Worte angeben.
 - Śivapūjā Vedamantrāḥ, als unsicher markiert und mit dem Buch zu prüfen: 8, 30, 36, 38, 39, 48, 50, 52–58, 60, 66–68, 73, 76, 77, 84, 88, 109, 115, 119–121, 132–134, 136, 139, 141, 150, 153, 154, 160, 163, 164, 169, 174, 175.
 

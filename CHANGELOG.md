@@ -22,6 +22,10 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-03
 
+### Geändert (später am Tag)
+- Vākya-Pañcāṅgam (`tools/panchanga.js`): Der Vākya-Tag zählt jetzt ab Sonnenaufgang in Laṅkā (≈ 5:30 IST = 0:00 UT) statt ab dem örtlichen Sonnenaufgang. Mit einem gedruckten tamilischen Vākya-Kalender (Dez. 2026, Zürcher Zeit) verglichen: Tithi- und Nakṣatra-Enden liegen jetzt höchstens etwa 20 Minuten daneben (vorher etwa 7 Stunden). Hinweistext dazu in 5 Sprachen angepasst (`tools/template.html`).
+- Saṅkalpam (`tools/template.html`): Ort sowie Strasse und Nummer sind freiwillig. Bleiben sie leer, erscheinen sie auch nicht im Saṅkalpam; der Ort wird nicht mehr automatisch aus der Zeitzone eingesetzt. Sobald etwas eingetragen ist, wird der Saṅkalpam sofort aktualisiert.
+
 ### Hinzugefügt
 - Einführung: eigener Schritt „Welches Pañcāṅgam?“ (Tirukkaṇita oder Vākya, mit kurzer Erklärung).
 - Saṅkalpam-Ort: bei „automatisch“ kann Staat/Region selbst gewählt werden (Einstellungen und Einführung).
