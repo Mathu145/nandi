@@ -152,6 +152,7 @@ INFO = {
 
 FS = {
 "de": {
+"fLink": "Formular, kein Konto nötig",
 "fT": "Rückmeldung senden",
 "fI": "Ein Fehler, eine Korrektur an einem Mantra oder ein Wunsch. Deine Nachricht kommt direkt bei mir an; du brauchst kein Konto.",
 "fA": "Worum geht es?",
@@ -172,6 +173,7 @@ FS = {
 "fCtx": "Mitgeschickt werden nur: die Seite, von der du kommst, Sprache und Schrift. Dein Ort wird nicht mitgeschickt."
 },
 "en": {
+"fLink": "Form, no account needed",
 "fT": "Send feedback",
 "fI": "A bug, a correction to a mantra, or something you would like added. Your message comes straight to me; no account is needed.",
 "fA": "What is it about?",
@@ -192,6 +194,7 @@ FS = {
 "fCtx": "Only this is sent along: the page you came from, language and script. Your place is not sent."
 },
 "fr": {
+"fLink": "Formulaire, sans compte",
 "fT": "Envoyer un retour",
 "fI": "Un bug, une correction d'un mantra ou une suggestion. Votre message m'arrive directement ; aucun compte n'est nécessaire.",
 "fA": "De quoi s'agit-il ?",
@@ -212,6 +215,7 @@ FS = {
 "fCtx": "Seuls sont joints : la page d'où vous venez, la langue et l'écriture. Votre lieu n'est pas envoyé."
 },
 "es": {
+"fLink": "Formulario, sin cuenta",
 "fT": "Enviar comentarios",
 "fI": "Un error, una corrección de un mantra o algo que te gustaría añadir. Tu mensaje me llega directamente; no hace falta cuenta.",
 "fA": "¿De qué se trata?",
@@ -232,6 +236,7 @@ FS = {
 "fCtx": "Solo se envía además: la página de la que vienes, idioma y escritura. Tu lugar no se envía."
 },
 "ta": {
+"fLink": "படிவம், கணக்கு தேவையில்லை",
 "fT": "கருத்தை அனுப்பு",
 "fI": "ஒரு பிழை, ஒரு மந்திரத் திருத்தம், அல்லது நீங்கள் விரும்பும் ஒன்று. உங்கள் செய்தி நேரடியாக எனக்கு வரும்; கணக்கு தேவையில்லை.",
 "fA": "எதைப் பற்றியது?",
