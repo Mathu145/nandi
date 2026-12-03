@@ -38,6 +38,7 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
   - Mantrapuṣpam, Taittirīya Āraṇyaka 1.22 (Śānti, 7 Āyatana-Teile, Rājādhirājāya)
   - Ghoṣa Śānti (5 Teile)
   - Navagraha Sūktam (9 Grahas mit Adhi- und Pratyadhidevatā, Schluss)
+  - Mṛttikā Sūktam, Mahānārāyaṇa Upaniṣad (4 Mantras)
   - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
 
 ## Pendent
