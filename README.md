@@ -37,6 +37,7 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
   - Puṇyāhavācanam (Āpastamba-Prayoga: Varuṇa-Āvāhana, Vācanam, Hiraṇyavarṇīya, Pavamāna, Prokṣaṇa, Prāśana; 27 Teile)
   - Mantrapuṣpam, Taittirīya Āraṇyaka 1.22 (Śānti, 7 Āyatana-Teile, Rājādhirājāya)
   - Ghoṣa Śānti (5 Teile)
+  - Navagraha Sūktam (9 Grahas mit Adhi- und Pratyadhidevatā, Schluss)
   - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
 
 ## Pendent

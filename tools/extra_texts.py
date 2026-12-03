@@ -140,6 +140,14 @@ add("ghosha", "Ghoṣa Śānti", "man",
       "Mantras de paz recitados al comienzo y al final de grandes ritos: petición de paz para el viento, las aguas, los tres mundos y todos los seres."),
     [])
 
+add("navagraha", "Navagraha Sūktam", "man",
+    X("ஒன்பது கிரகங்களுக்கான வேத மந்திரங்கள் – ஒவ்வொன்றுக்கும் கிரகம், அதிதேவதை, ப்ரத்யதிதேவதை மந்திரங்களுடன்.",
+      "Die Vedaverse an die neun Grahas – für jeden ein Vers an den Planeten, an die Adhidevatā und an die Pratyadhidevatā.",
+      "The Vedic verses to the nine grahas – for each one a verse to the planet, to the adhidevatā and to the pratyadhidevatā.",
+      "Les versets védiques aux neuf graha – pour chacun un verset à la planète, à l'adhidevatā et à la pratyadhidevatā.",
+      "Los versos védicos a los nueve graha: para cada uno un verso al planeta, a la adhidevatā y a la pratyadhidevatā."),
+    [["https://sanskritdocuments.org/doc_veda/navagraha.html", SD]])
+
 ORDER = ["durga", "sri", "brahma", "shanti", "ayushya", "proksha", "vishnu", "rudras", "srirudram", "bhu", "bhagya",
          "namakam", "camakam", "punyaha", "mpushpa", "ghosha", "navagraha", "mrittika", "medha"]
 def ordered(): return sorted(META, key=lambda m: ORDER.index(m["id"]))
