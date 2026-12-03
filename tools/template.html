@@ -703,7 +703,7 @@ function renderInfo(){const I=INF.i[st.l],pv=location.hash==="#datenschutz";
   let h=`<button class="ib2" id="infoback">‹ ${esc(I.back)}</button><h1>${esc(pv?I.privT:I.helpT)}</h1><p class="stand">${esc(I.upd)} ${esc(I.date)}</p>`;
   if(pv)h+=I.P.map(([a,b])=>`<h2>${esc(a)}</h2><p>${esc(b)}</p>`).join("");
   else{const [q,...rest]=I.H;
-    h+=`<h2>${esc(q[0])}</h2><p>${esc(q[1])}</p><div class="cbtn"><a href="mailto:${esc(INF.email)}?subject=Nandi">${esc(I.mail)}<small>${esc(INF.email)}</small></a><a href="${esc(INF.issues)}" target="_blank" rel="noopener">${esc(I.gh)}<small>${esc(I.ghN)}</small></a></div>`;
+    h+=`<h2>${esc(q[0])}</h2><p>${esc(q[1])}</p><div class="cbtn">${INF.email?`<a href="mailto:${esc(INF.email)}?subject=Nandi">${esc(I.mail)}<small>${esc(INF.email)}</small></a>`:""}<a href="${esc(INF.issues)}" target="_blank" rel="noopener">${esc(I.gh)}<small>${esc(I.ghN)}</small></a></div>`;
     h+=rest.map(([a,b])=>`<h2>${esc(a)}</h2><p>${esc(b)}</p>`).join("");
     h+=`<h2>${esc(I.fq)}</h2><dl>${I.F.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${omTxt(b)}</dd>`).join("")}</dl>`;
     h+=`<p style="margin-top:22px">${esc(I.src)}: <a href="${esc(INF.repo)}" target="_blank" rel="noopener">github.com/Mathu145/nandi</a> · <a href="#datenschutz">${esc(I.priv)}</a></p>`}

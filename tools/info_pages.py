@@ -1,6 +1,6 @@
 # Fusszeile, Datenschutz und Hilfe & Kontakt in 5 Sprachen.
 # Nur Aussagen, die auf die Seite zutreffen (geprüft am Code). Kontakt-E-Mail: EMAIL setzen, sobald bekannt.
-EMAIL = "mathusan.aiyaduraiiyer@gmail.com"
+EMAIL = ""
 REPO = "https://github.com/Mathu145/nandi"
 ISSUES = REPO + "/issues/new"
 NAME = "Mathusan Sharma Aiyadurai Iyer"
