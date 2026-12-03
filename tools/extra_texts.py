@@ -86,13 +86,6 @@ add("rudras", "Rudra Sūktam", "man",
       "El himno a Rudra en su fiereza y su gracia, de la Taittirīya Saṃhitā y el Āraṇyaka."),
     [["https://sanskritdocuments.org/doc_veda/rudrasUktam.html", SD]])
 
-add("namakam", "Namakam", "anu",
-    X("ஸ்ரீ ருத்ரத்தின் முதல் பகுதி (தைத்திரீய சம்ஹிதை 4.5): ‘நமோ நமः’ என்று ருத்ரனை எல்லாவற்றிலும் போற்றும் பதினொரு அனுவாகங்கள்.",
-      "Der erste Teil des Śrī Rudram (Taittirīya Saṃhitā 4.5): elf Anuvākas, die Rudra mit »namo namaḥ« in allem verehren.",
-      "The first part of the Śrī Rudram (Taittirīya Saṃhitā 4.5): eleven anuvākas honouring Rudra in everything with 'namo namaḥ'.",
-      "La première partie du Śrī Rudram (Taittirīya Saṃhitā 4.5) : onze anuvāka qui honorent Rudra en toute chose par « namo namaḥ ».",
-      "La primera parte del Śrī Rudram (Taittirīya Saṃhitā 4.5): once anuvākas que honran a Rudra en todo con «namo namaḥ»."),
-    [["https://sanskritdocuments.org/doc_veda/rudra.html", SD]])
 
 add("bhu", "Bhū Sūktam", "man",
     X("பூமித் தாயையும் அக்னியையும் போற்றும் பூ சூக்தம், தைத்திரீய சம்ஹிதை 1.5.3 இலிருந்து.",
@@ -166,20 +159,13 @@ add("medha", "Medhā Sūktam", "man",
 
 # Reihenfolge: siehe CLAUDE.md (thematisch). Neue Texte hier passend einordnen.
 ORDER = ["vishnu", "brahma",                                  # weitere Gottheiten nach Puruṣa/Nārāyaṇa
-         "rudras", "srirudram", "namakam", "camakam",       # Śiva
+         "rudras", "srirudram",                             # Śiva (Śrī Rudram = Namakam + Camakam)
          "durga", "sri", "bhu", "medha", "bhagya",          # Devī
          "navagraha", "ayushya",                            # Grahas, langes Leben
          "shanti", "ghosha", "proksha", "punyaha", "mrittika",  # Śānti und Reinigung
          "mpushpa"]                                         # Mantrapuṣpam zum Abschluss
 def ordered(): return sorted(META, key=lambda m: ORDER.index(m["id"]))
 
-add("camakam", "Camakam", "anu",
-    X("ஸ்ரீ ருத்ரத்தின் இரண்டாம் பகுதி (தைத்திரீய சம்ஹிதை 4.7): ‘ச மே’ என்று வாழ்க்கைக்குத் தேவையான எல்லாவற்றையும் வேண்டும் பதினொரு அனுவாகங்கள்.",
-      "Der zweite Teil des Śrī Rudram (Taittirīya Saṃhitā 4.7): elf Anuvākas, die mit »ca me« alles erbitten, was das Leben braucht.",
-      "The second part of the Śrī Rudram (Taittirīya Saṃhitā 4.7): eleven anuvākas asking with 'ca me' for everything life needs.",
-      "La seconde partie du Śrī Rudram (Taittirīya Saṃhitā 4.7) : onze anuvāka qui demandent par « ca me » tout ce dont la vie a besoin.",
-      "La segunda parte del Śrī Rudram (Taittirīya Saṃhitā 4.7): once anuvākas que piden con «ca me» todo lo que la vida necesita."),
-    [["https://sanskritdocuments.org/doc_veda/chamaka.html", SD]])
 
 add("srirudram", "Śrī Rudram", "anu",
     X("முழு ஸ்ரீ ருத்ரம்: நமகம் (11 அனுவாகங்கள்) மற்றும் சமகம் (11 அனுவாகங்கள்), கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய சம்ஹிதையிலிருந்து.",
