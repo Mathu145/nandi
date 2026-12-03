@@ -40,6 +40,8 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
   - Pañca Śānti (5 Śānti-Mantras)
   - Ghoṣa Śānti (5 Teile)
   - Prokṣaṇa Mantrāḥ (Āpo hi ṣṭhā, 5× Devasya tvā, Drupadād iva, Āpo vā idaṃ sarvam; 10 Teile)
+  - Pavamāna Sūktam (Tac chaṃ yor, Dadhikrāvṇo, Āpo hi ṣṭhā, 4 Hiraṇyavarṇīya-Verse, Pavamānaḥ suvarjanaḥ in 6 Teilen, Śānti; 14 Teile)
+  - Varuṇa Sūktam (5 Mantras aus der Taittirīya Saṃhitā)
   - Puṇyāhavācanam (Āpastamba-Prayoga: Varuṇa-Āvāhana, Vācanam, Hiraṇyavarṇīya, Pavamāna, Prokṣaṇa, Prāśana; 27 Teile)
   - Mṛttikā Sūktam, Mahānārāyaṇa Upaniṣad (4 Mantras)
   - Mantrapuṣpam, Taittirīya Āraṇyaka 1.22 (Śānti, 7 Āyatana-Teile, Rājādhirājāya)
