@@ -23,6 +23,8 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ## 2026-12-03
 
 ### Hinzugefügt
+- Einführung: eigener Schritt „Welches Pañcāṅgam?“ (Tirukkaṇita oder Vākya, mit kurzer Erklärung).
+- Saṅkalpam-Ort: bei „automatisch“ kann Staat/Region selbst gewählt werden (Einstellungen und Einführung).
 - Pañcāṅgam: rechts bei jedem Wert, bis wann er gilt (Uhrzeit, Wochentag oder Datum); für Tirukkaṇita und Vākya; Tirukkaṇita-Zeiten gegen Swiss Ephemeris geprüft (`tools/panchanga.js`, `tools/template.html`).
 - Pañcāṅgam wählbar: **Tirukkaṇita** (Standard) oder **Vākya** – in den Einstellungen und in der Einführung; die Startseite zeigt, welches gewählt ist. Vākya nach dem klassischen Tabellenverfahren (Candravākyas, Sonnen-Vākyas), noch nicht mit gedrucktem Vākya-Pañcāṅgam geprüft (`tools/panchanga.js`, `tools/template.html`).
 - Pañcāṅgam: Rāśi (Mond), Yoga und Karaṇa zum Sonnenaufgang sowie Lagna für die aktuelle Uhrzeit; geprüft gegen Swiss Ephemeris (`tools/panchanga.js`, `tools/build.py`, `tools/template.html`).
@@ -37,6 +39,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 - `CLAUDE.md`: Regeln für die thematische Reihenfolge neuer Texte.
 
 ### Geändert
+- Saṅkalpam-Ort: Wird das Land von Hand gewählt, wird nicht mehr die Stadt der Zeitzone (z. B. „Zurich“) als Ort übernommen (`skLoc` in `tools/template.html`).
 - Kopfzeile: Nandi-Logo auf allen Bildschirmgrössen wie auf dem Handy (Menü, dann Logo); auf dem Computer nicht mehr in der Seitenleiste (`tools/template.html`).
 - Bibliothek: Ordner „Veda“ grösser und hervorgehoben, mit Anzahl der Texte.
 - Bibliothek thematisch geordnet: Anfang (Gaṇapati, Puruṣa, Nārāyaṇa) → weitere Gottheiten → Śiva → Devī → Grahas/Āyuṣya → Śānti und Reinigung → Mantrapuṣpam → Śivapūjā Vedamantrāḥ zuletzt (`tools/extra_texts.py`).
