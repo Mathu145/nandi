@@ -254,7 +254,7 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
 .spk{margin-left:4px;display:inline-grid;place-items:center;width:32px;height:32px;border:0;border-radius:50%;background:var(--tint);color:#fff;cursor:pointer;flex:none;padding:0;box-shadow:0 1px 3px rgba(0,0,0,.18)}
 .spk.on{background:var(--gold)}.spk:disabled{opacity:.35;cursor:default}.spk svg{width:13px;height:13px}.spk:not(.on) svg{margin-left:2px}
 .upd{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(74px + env(safe-area-inset-bottom));z-index:65;width:min(440px,calc(100% - 24px));display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--bg2);border:1px solid var(--sep);border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-.upd[hidden]{display:none}.upd>div{flex:1;min-width:0}.upd b{display:block;font:600 15px var(--ui)}.upd small{display:block;font-size:13px;color:var(--lab2)}
+.updbg{position:fixed;inset:0;z-index:64;background:rgba(0,0,0,.18);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.updbg[hidden]{display:none}.upd[hidden]{display:none}.upd>div{flex:1;min-width:0}.upd b{display:block;font:600 15px var(--ui)}.upd small{display:block;font-size:13px;color:var(--lab2)}
 .upd button{flex:none;border:0;border-radius:12px;background:var(--tint);color:#fff;font:600 15px var(--ui);padding:10px 14px;cursor:pointer}
 .zoom{display:inline-flex;border-radius:18px;background:var(--bg3);overflow:hidden}.zoom button{min-width:48px;min-height:36px;border:0;background:none;color:var(--lab);font:600 15px var(--ui);cursor:pointer}.zoom button+button{border-left:1px solid var(--sep)}.zoom button:active{background:var(--hover)}
 .hfoot{margin:48px 0 24px;padding-top:22px;border-top:1px solid var(--sep);color:var(--lab2);font-size:14px;line-height:1.6;text-align:center}
@@ -420,7 +420,7 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
   </div>
   <div class="list pcancel"><button class="pi" id="pcancel"><span></span></button></div>
 </div>
-<div class="upd" id="upd" role="status" hidden><div><b id="updt"></b><small id="updn"></small></div><button id="updb"></button></div>
+<div class="updbg" id="updbg" hidden></div><div class="upd" id="upd" role="status" hidden><div><b id="updt"></b><small id="updn"></small></div><button id="updb"></button></div>
 <div class="onb" id="onb" role="dialog" aria-modal="true" aria-labelledby="obh" hidden><div class="obox"><div class="odots" id="odots"></div><div id="obody"></div><div class="obar"><button id="oback"></button><button id="oskip"></button><button class="prim" id="onext"></button></div></div></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sht">
   <div class="grab"></div>
@@ -804,7 +804,7 @@ $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
 const VER="__VERSION__";let updShown=false;
 function checkUpd(){if(updShown||!/^https?:$/.test(location.protocol))return;
-  fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.v&&j.v!==VER){updShown=true;const u=UI[st.l];$("updt").textContent=u.upd;$("updn").textContent=u.updN;$("updb").textContent=u.updB;$("upd").hidden=false}}).catch(()=>{})}
+  fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.v&&j.v!==VER){updShown=true;const u=UI[st.l];$("updt").textContent=u.upd;$("updn").textContent=u.updN;$("updb").textContent=u.updB;$("upd").hidden=false;$("updbg").hidden=false}}).catch(()=>{})}
 $("updb").addEventListener("click",()=>{save();location.reload()});
 setTimeout(checkUpd,4000);setInterval(checkUpd,15*60*1000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)checkUpd()});
 $("rprog").addEventListener("click",e=>confirm2(e.currentTarget,()=>UI[st.l].rprog,()=>{stopAll();st.prog={};delete st.last;save();render()}));
