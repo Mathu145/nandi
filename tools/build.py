@@ -174,7 +174,9 @@ for _z, (_a, _b, _cc) in ZONES.items():
 CONT.pop("AQ", None)
 SKT = [["jambū-dvīpe","bhārata-varṣe","bhārata-khaṇḍe"],["krauñca-dvīpe","ramaṇaka-varṣe","aindra-khaṇḍe"],
        ["śāka-dvīpe","ānanda-varṣe","ānanda-khaṇḍe"],["śālmala-dvīpe","śveta-varṣe","śveta-khaṇḍe"],
-       ["jambū-dvīpe","kimpuruṣa-varṣe","hari-khaṇḍe"]]
+       ["jambū-dvīpe","kimpuruṣa-varṣe","hari-khaṇḍe"],
+       ["puṣkara-dvīpe","mahānasa-varṣe","mahānasa-khaṇḍe"],
+       ["śālmali-dvīpe","sukodaya-varṣe","sukodaya-khaṇḍe"]]
 SKW = ["deśe", "prānte", "nagare", "gṛhe"]
 chars |= set("".join(SKW))
 SKWS = {s: [x if s == "iast" else tr(x, s) for x in SKW] for s in SCRIPTS}
