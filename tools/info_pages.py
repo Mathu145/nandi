@@ -1,0 +1,154 @@
+# Fusszeile, Datenschutz und Hilfe & Kontakt in 5 Sprachen.
+# Nur Aussagen, die auf die Seite zutreffen (geprüft am Code). Kontakt-E-Mail: EMAIL setzen, sobald bekannt.
+EMAIL = "mathusan.aiyaduraiiyer@gmail.com"
+REPO = "https://github.com/Mathu145/nandi"
+ISSUES = REPO + "/issues/new"
+NAME = "Mathusan Sharma Aiyadurai Iyer"
+DATE = {"de": "3. Dezember 2026", "en": "3 December 2026", "fr": "3 décembre 2026", "es": "3 de diciembre de 2026", "ta": "3 டிசம்பர் 2026"}
+
+INFO = {
+"de": {
+ "foot": ["Nandi verfolgt keine kommerziellen Ziele. Ich baue diese Seite auf, um Wissen weiterzugeben: damit man die Texte leichter lernen kann und versteht, was sie bedeuten.",
+          "Die Seite wurde mit Hilfe von KI erstellt und kann Fehler enthalten. Wo dein Lehrer oder deine Familientradition abweicht, folge ihnen."],
+ "by": "Erstellt von", "priv": "Datenschutz", "help": "Hilfe & Kontakt", "back": "Zurück",
+ "privT": "Datenschutz", "helpT": "Hilfe & Kontakt", "upd": "Stand",
+ "P": [
+  ["Kurz gesagt", "Kein Konto, keine Werbung, keine Cookies, keine Analyse- oder Tracking-Werkzeuge. Was du eingibst, bleibt auf deinem Gerät."],
+  ["Was auf deinem Gerät bleibt", "Einstellungen, Lesefortschritt, Favoriten, Zeitzone und dein Saṅkalpam-Ort (auch Strasse und Nummer) werden nur im Speicher deines Browsers abgelegt und nie an mich oder andere gesendet. Wenn du die Website-Daten im Browser löschst, sind sie weg."],
+  ["Link für ein anderes Gerät", "Der Link unter „Auf anderes Gerät übertragen“ enthält alle deine Einstellungen, auch deinen Saṅkalpam-Ort. Teile ihn nur mit deinen eigenen Geräten."],
+  ["Standort", "Die Seite fragt nie nach deinem Standort. Pañcāṅgam, Sonnenzeiten und Saṅkalpam-Ort werden auf deinem Gerät aus der Zeitzone berechnet oder aus dem, was du selbst einstellst."],
+  ["Hosting und Schriften", "Die Seite liegt auf GitHub Pages (GitHub). Die Schriften werden von Google Fonts geladen. Dabei erhalten GitHub bzw. Google technisch bedingt deine IP-Adresse; es gelten deren Datenschutzerklärungen. Die Prüfung auf eine neue Version lädt nur eine kleine Datei von dieser Seite."],
+  ["Vorlesen", "Das Vorlesen nutzt die Sprachausgabe deines Geräts bzw. Browsers. Je nach Gerät kann diese einen Online-Dienst des Herstellers verwenden."],
+  ["Wenn du mir schreibst", "Eine Meldung über GitHub ist öffentlich sichtbar. Eine E-Mail verwende ich nur, um dir zu antworten."],
+  ["Kinder", "Die Seite ist für alle Altersgruppen geeignet und sammelt von niemandem persönliche Daten."],
+  ["Verantwortlich", NAME + ". Bei Änderungen dieser Hinweise steht hier das neue Datum."]],
+ "H": [
+  ["Fragen und Korrekturen", "Wenn ein Mantra, eine Übersetzung oder eine Erklärung falsch ist, etwas nicht funktioniert oder du dir etwas wünschst, melde dich bitte. Nenne den Text und den Vers."],
+  ["Über die Texte", "Die Texte folgen dem Krishna Yajur Veda im Taittirīya-Stil. Quellen: sanskritdocuments.org (mit Erlaubnis), StotraSamhita, aupasana.com und eine gedruckte Vorlage für die Śivapūjā-Mantras; die Umschrift in die anderen Schriften macht Aksharamukha. Die Angaben zum Saṅkalpam-Ort folgen Stotrasagar. Bei jedem Text stehen die Quellen."],
+  ["Über das Pañcāṅgam", "Das Pañcāṅgam wird auf deinem Gerät berechnet (Dṛk-Gaṇita, Lahiri-Ayanāṃśa). Vergleiche es einmal mit deinem eigenen Pañcāṅgam."],
+  ["Über das Vorlesen", "Vorgelesen wird mit der Stimme deines Geräts. Natürlichere Stimmen kannst du selbst installieren, auf dem iPhone unter Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen (eine „Premium“- oder „Erweitert“-Stimme laden)."]],
+ "F": [
+  ["Wie ändere ich Schrift, Sprache oder Textgrösse?", "Über das Zahnrad oben rechts. Die Textgrösse auch direkt mit A− und A+ oben auf jeder Textseite."],
+  ["Wie markiere ich einen Text als Favorit?", "Öffne die Bibliothek über das Menü und tippe auf das Buch neben dem Text. Rechts erscheint ein ॐ, und der Text steht auf der Startseite unter „Meine Bibliothek“."],
+  ["Wie setze ich den Fortschritt zurück?", "Für einen Text über das Menü am Titel, für alles in den Einstellungen unter „Gesamten Fortschritt zurücksetzen“."],
+  ["Wie nehme ich meine Einstellungen auf ein anderes Gerät mit?", "In den Einstellungen unter „Auf anderes Gerät übertragen“ den Link kopieren und auf dem anderen Gerät öffnen."],
+  ["Was bedeutet „Neue Version verfügbar“?", "Die Seite wurde aktualisiert. Tippe auf „Aktualisieren“; deine Einstellungen und dein Fortschritt bleiben erhalten."]],
+ "fq": "Häufige Fragen", "gh": "Auf GitHub melden", "ghN": "(GitHub-Konto nötig, öffentlich)", "mail": "E-Mail schreiben", "src": "Quelltext"},
+
+"en": {
+ "foot": ["Nandi has no commercial aims. I am building this site to pass on knowledge: so that the texts are easier to learn, together with an understanding of what they mean.",
+          "This site was made with the help of AI and may contain mistakes. Where your teacher or family tradition differs, follow them."],
+ "by": "Made by", "priv": "Privacy", "help": "Help & contact", "back": "Back",
+ "privT": "Privacy", "helpT": "Help & contact", "upd": "Last updated",
+ "P": [
+  ["In short", "No account, no advertising, no cookies, no analytics or tracking tools. What you enter stays on your device."],
+  ["What stays on your device", "Settings, reading progress, favourites, time zone and your saṅkalpam place (including street and number) are kept only in your browser's storage and are never sent to me or anyone else. Clearing the site's data in your browser removes them."],
+  ["Link for another device", "The link under “Move to another device” contains all your settings, including your saṅkalpam place. Only share it with your own devices."],
+  ["Location", "The site never asks for your location. The pañcāṅgam, sun times and saṅkalpam place are worked out on your device from the time zone, or from what you set yourself."],
+  ["Hosting and fonts", "The site is hosted on GitHub Pages (GitHub). Fonts are loaded from Google Fonts. For technical reasons GitHub and Google receive your IP address; their privacy policies apply. The check for a new version only loads a small file from this site."],
+  ["Read aloud", "Reading aloud uses your device's or browser's speech engine. Depending on the device, it may use an online service of the manufacturer."],
+  ["If you write to me", "A report on GitHub is public. An email is used only to reply to you."],
+  ["Children", "The site is suitable for all ages and collects no personal data from anyone."],
+  ["Responsible", NAME + ". If these notes change, the new date appears here."]],
+ "H": [
+  ["Questions and corrections", "If a mantra, a translation or an explanation is wrong, something does not work, or you would like something added, please get in touch. Say which text and verse it is."],
+  ["About the texts", "The texts follow the Krishna Yajur Veda in Taittirīya style. Sources: sanskritdocuments.org (with permission), StotraSamhita, aupasana.com and a printed source for the Śivapūjā mantras; Aksharamukha converts them into the other scripts. The saṅkalpam place follows Stotrasagar. Each text lists its sources."],
+  ["About the pañcāṅgam", "The pañcāṅgam is calculated on your device (Dṛk-gaṇita, Lahiri ayanāṃśa). Please compare it once with your own pañcāṅgam."],
+  ["About reading aloud", "Reading aloud uses your device's voice. You can install more natural voices yourself; on iPhone under Settings → Accessibility → Spoken Content → Voices (download a “Premium” or “Enhanced” voice)."]],
+ "F": [
+  ["How do I change script, language or text size?", "With the gear at the top right. Text size also directly with A− and A+ at the top of every text page."],
+  ["How do I mark a text as a favourite?", "Open the library from the menu and tap the book next to the text. An ॐ appears on the right and the text shows up on the home page under “My library”."],
+  ["How do I reset my progress?", "For one text via the menu at its title; for everything in Settings under “Reset all progress”."],
+  ["How do I take my settings to another device?", "In Settings under “Move to another device”, copy the link and open it on the other device."],
+  ["What does “A new version is available” mean?", "The site was updated. Tap “Update”; your settings and progress are kept."]],
+ "fq": "Common questions", "gh": "Report on GitHub", "ghN": "(GitHub account needed, public)", "mail": "Send an email", "src": "Source code"},
+
+"fr": {
+ "foot": ["Nandi ne poursuit aucun but commercial. Je construis ce site pour transmettre un savoir : pour que l'on apprenne les textes plus facilement, en comprenant ce qu'ils signifient.",
+          "Ce site a été réalisé avec l'aide de l'IA et peut contenir des erreurs. Là où votre maître ou votre tradition familiale diffère, suivez-les."],
+ "by": "Réalisé par", "priv": "Confidentialité", "help": "Aide et contact", "back": "Retour",
+ "privT": "Confidentialité", "helpT": "Aide et contact", "upd": "Mis à jour le",
+ "P": [
+  ["En bref", "Pas de compte, pas de publicité, pas de cookies, aucun outil d'analyse ou de suivi. Ce que vous saisissez reste sur votre appareil."],
+  ["Ce qui reste sur votre appareil", "Réglages, progression, favoris, fuseau horaire et votre lieu pour le saṅkalpam (rue et numéro compris) sont enregistrés uniquement dans la mémoire de votre navigateur et ne sont jamais envoyés à moi ni à personne. Effacer les données du site dans le navigateur les supprime."],
+  ["Lien pour un autre appareil", "Le lien sous « Transférer vers un autre appareil » contient tous vos réglages, y compris votre lieu pour le saṅkalpam. Ne le partagez qu'avec vos propres appareils."],
+  ["Localisation", "Le site ne demande jamais votre position. Le pañcāṅgam, les heures du soleil et le lieu du saṅkalpam sont calculés sur votre appareil à partir du fuseau horaire ou de ce que vous réglez vous-même."],
+  ["Hébergement et polices", "Le site est hébergé sur GitHub Pages (GitHub). Les polices sont chargées depuis Google Fonts. Pour des raisons techniques, GitHub et Google reçoivent votre adresse IP ; leurs politiques de confidentialité s'appliquent. La vérification d'une nouvelle version ne charge qu'un petit fichier de ce site."],
+  ["Lecture à voix haute", "La lecture utilise la synthèse vocale de votre appareil ou navigateur. Selon l'appareil, elle peut passer par un service en ligne du fabricant."],
+  ["Si vous m'écrivez", "Un signalement sur GitHub est public. Un e-mail sert uniquement à vous répondre."],
+  ["Enfants", "Le site convient à tous les âges et ne collecte aucune donnée personnelle."],
+  ["Responsable", NAME + ". Si ces informations changent, la nouvelle date figure ici."]],
+ "H": [
+  ["Questions et corrections", "Si un mantra, une traduction ou une explication est erroné, si quelque chose ne fonctionne pas ou si vous souhaitez un ajout, écrivez-moi. Indiquez le texte et le verset."],
+  ["À propos des textes", "Les textes suivent le Krishna Yajur Veda dans le style Taittirīya. Sources : sanskritdocuments.org (avec autorisation), StotraSamhita, aupasana.com et une source imprimée pour les mantras de la Śivapūjā ; Aksharamukha les convertit dans les autres écritures. Le lieu du saṅkalpam suit Stotrasagar. Chaque texte indique ses sources."],
+  ["À propos du pañcāṅgam", "Le pañcāṅgam est calculé sur votre appareil (Dṛk-gaṇita, ayanāṃśa de Lahiri). Comparez-le une fois avec votre propre pañcāṅgam."],
+  ["À propos de la lecture", "La lecture utilise la voix de votre appareil. Vous pouvez installer des voix plus naturelles ; sur iPhone dans Réglages → Accessibilité → Contenu énoncé → Voix (voix « Premium » ou « Améliorée »)."]],
+ "F": [
+  ["Comment changer l'écriture, la langue ou la taille du texte ?", "Avec la roue dentée en haut à droite. La taille aussi directement avec A− et A+ en haut de chaque page de texte."],
+  ["Comment marquer un texte comme favori ?", "Ouvrez la bibliothèque par le menu et touchez le livre à côté du texte. Un ॐ apparaît à droite et le texte s'affiche sur l'accueil sous « Ma bibliothèque »."],
+  ["Comment réinitialiser ma progression ?", "Pour un texte via le menu de son titre ; pour tout dans les réglages sous « Réinitialiser toute la progression »."],
+  ["Comment emporter mes réglages sur un autre appareil ?", "Dans les réglages, sous « Transférer vers un autre appareil », copiez le lien et ouvrez-le sur l'autre appareil."],
+  ["Que signifie « Une nouvelle version est disponible » ?", "Le site a été mis à jour. Touchez « Mettre à jour » ; vos réglages et votre progression sont conservés."]],
+ "fq": "Questions fréquentes", "gh": "Signaler sur GitHub", "ghN": "(compte GitHub requis, public)", "mail": "Envoyer un e-mail", "src": "Code source"},
+
+"es": {
+ "foot": ["Nandi no tiene fines comerciales. Construyo este sitio para transmitir conocimiento: para que los textos se aprendan con más facilidad, entendiendo lo que significan.",
+          "Este sitio se hizo con ayuda de IA y puede contener errores. Donde tu maestro o tu tradición familiar difiera, síguelos."],
+ "by": "Creado por", "priv": "Privacidad", "help": "Ayuda y contacto", "back": "Volver",
+ "privT": "Privacidad", "helpT": "Ayuda y contacto", "upd": "Actualizado el",
+ "P": [
+  ["En resumen", "Sin cuenta, sin publicidad, sin cookies, sin herramientas de análisis ni seguimiento. Lo que introduces se queda en tu dispositivo."],
+  ["Lo que se queda en tu dispositivo", "Ajustes, progreso, favoritos, zona horaria y tu lugar para el saṅkalpam (calle y número incluidos) se guardan solo en el almacenamiento de tu navegador y nunca se envían a mí ni a nadie. Al borrar los datos del sitio en el navegador desaparecen."],
+  ["Enlace para otro dispositivo", "El enlace de «Pasar a otro dispositivo» contiene todos tus ajustes, también tu lugar para el saṅkalpam. Compártelo solo con tus propios dispositivos."],
+  ["Ubicación", "El sitio nunca pide tu ubicación. El pañcāṅgam, las horas del sol y el lugar del saṅkalpam se calculan en tu dispositivo a partir de la zona horaria o de lo que configures tú."],
+  ["Alojamiento y fuentes", "El sitio está alojado en GitHub Pages (GitHub). Las fuentes se cargan desde Google Fonts. Por motivos técnicos, GitHub y Google reciben tu dirección IP; se aplican sus políticas de privacidad. La comprobación de una nueva versión solo carga un pequeño archivo de este sitio."],
+  ["Lectura en voz alta", "La lectura usa la síntesis de voz de tu dispositivo o navegador. Según el dispositivo, puede usar un servicio en línea del fabricante."],
+  ["Si me escribes", "Un aviso en GitHub es público. Un correo solo se usa para responderte."],
+  ["Niños", "El sitio es apto para todas las edades y no recoge datos personales de nadie."],
+  ["Responsable", NAME + ". Si estas indicaciones cambian, aquí aparece la nueva fecha."]],
+ "H": [
+  ["Preguntas y correcciones", "Si un mantra, una traducción o una explicación es incorrecta, algo no funciona o quieres que se añada algo, escríbeme. Indica el texto y el verso."],
+  ["Sobre los textos", "Los textos siguen el Krishna Yajur Veda al estilo Taittirīya. Fuentes: sanskritdocuments.org (con permiso), StotraSamhita, aupasana.com y una fuente impresa para los mantras de la Śivapūjā; Aksharamukha los convierte a las demás escrituras. El lugar del saṅkalpam sigue a Stotrasagar. Cada texto indica sus fuentes."],
+  ["Sobre el pañcāṅgam", "El pañcāṅgam se calcula en tu dispositivo (Dṛk-gaṇita, ayanāṃśa de Lahiri). Compáralo una vez con tu propio pañcāṅgam."],
+  ["Sobre la lectura en voz alta", "Se lee con la voz de tu dispositivo. Puedes instalar voces más naturales; en el iPhone en Ajustes → Accesibilidad → Contenido leído → Voces (voz «Premium» o «Mejorada»)."]],
+ "F": [
+  ["¿Cómo cambio la escritura, el idioma o el tamaño del texto?", "Con el engranaje arriba a la derecha. El tamaño también directamente con A− y A+ arriba en cada página de texto."],
+  ["¿Cómo marco un texto como favorito?", "Abre la biblioteca desde el menú y toca el libro junto al texto. Aparece un ॐ a la derecha y el texto se muestra en el inicio bajo «Mi biblioteca»."],
+  ["¿Cómo restablezco mi progreso?", "Para un texto desde el menú de su título; para todo en Ajustes, en «Restablecer todo el progreso»."],
+  ["¿Cómo llevo mis ajustes a otro dispositivo?", "En Ajustes, en «Pasar a otro dispositivo», copia el enlace y ábrelo en el otro dispositivo."],
+  ["¿Qué significa «Hay una nueva versión»?", "El sitio se actualizó. Toca «Actualizar»; tus ajustes y tu progreso se conservan."]],
+ "fq": "Preguntas frecuentes", "gh": "Avisar en GitHub", "ghN": "(requiere cuenta de GitHub, público)", "mail": "Enviar un correo", "src": "Código fuente"},
+
+"ta": {
+ "foot": ["நந்திக்கு எந்த வணிக நோக்கமும் இல்லை. அறிவைப் பகிர்வதற்காகவே இந்தத் தளத்தை உருவாக்குகிறேன்: நூல்களை எளிதாகக் கற்கவும், அவற்றின் பொருளைப் புரிந்துகொள்ளவும்.",
+          "இந்தத் தளம் செயற்கை நுண்ணறிவின் (AI) உதவியுடன் உருவாக்கப்பட்டது; பிழைகள் இருக்கலாம். உங்கள் குருவின் அல்லது குடும்ப வழக்கம் வேறுபட்டால், அதையே பின்பற்றுங்கள்."],
+ "by": "உருவாக்கியவர்", "priv": "தனியுரிமை", "help": "உதவி & தொடர்பு", "back": "பின்",
+ "privT": "தனியுரிமை", "helpT": "உதவி & தொடர்பு", "upd": "புதுப்பிக்கப்பட்டது",
+ "P": [
+  ["சுருக்கமாக", "கணக்கு இல்லை, விளம்பரம் இல்லை, குக்கீகள் இல்லை, பகுப்பாய்வு அல்லது கண்காணிப்புக் கருவிகள் இல்லை. நீங்கள் உள்ளிடுவது உங்கள் சாதனத்திலேயே இருக்கும்."],
+  ["உங்கள் சாதனத்தில் இருப்பவை", "அமைப்புகள், படித்த முன்னேற்றம், பிடித்தவை, நேர மண்டலம், சங்கல்ப இடம் (தெரு, எண் உட்பட) உங்கள் உலாவியின் சேமிப்பில் மட்டுமே இருக்கும்; எனக்கோ வேறு யாருக்கோ அனுப்பப்படாது. உலாவியில் தளத் தரவை அழித்தால் அவை நீங்கும்."],
+  ["மற்றொரு சாதனத்திற்கான இணைப்பு", "„மற்றொரு சாதனத்திற்கு மாற்று“ இணைப்பில் உங்கள் சங்கல்ப இடம் உட்பட எல்லா அமைப்புகளும் உள்ளன. அதை உங்கள் சொந்தச் சாதனங்களுடன் மட்டும் பகிருங்கள்."],
+  ["இருப்பிடம்", "இந்தத் தளம் உங்கள் இருப்பிடத்தைக் கேட்பதில்லை. பஞ்சாங்கம், சூரிய நேரங்கள், சங்கல்ப இடம் ஆகியவை நேர மண்டலத்திலிருந்தோ நீங்கள் அமைத்ததிலிருந்தோ உங்கள் சாதனத்திலேயே கணக்கிடப்படுகின்றன."],
+  ["ஹோஸ்டிங் மற்றும் எழுத்துருக்கள்", "தளம் GitHub Pages (GitHub) இல் உள்ளது. எழுத்துருக்கள் Google Fonts இலிருந்து ஏற்றப்படுகின்றன. தொழில்நுட்பக் காரணங்களால் GitHub, Google உங்கள் IP முகவரியைப் பெறுகின்றன; அவற்றின் தனியுரிமைக் கொள்கைகள் பொருந்தும். புதிய பதிப்புச் சோதனை இந்தத் தளத்திலிருந்து ஒரு சிறிய கோப்பை மட்டுமே ஏற்றுகிறது."],
+  ["படித்துக் காட்டுதல்", "உங்கள் சாதனத்தின் அல்லது உலாவியின் குரல் பயன்படுத்தப்படுகிறது. சாதனத்தைப் பொறுத்து அது உற்பத்தியாளரின் இணையச் சேவையைப் பயன்படுத்தலாம்."],
+  ["நீங்கள் எனக்கு எழுதினால்", "GitHub இல் செய்யும் புகார் பொதுவில் தெரியும். மின்னஞ்சல் உங்களுக்குப் பதிலளிக்க மட்டுமே பயன்படுத்தப்படும்."],
+  ["குழந்தைகள்", "இந்தத் தளம் எல்லா வயதினருக்கும் ஏற்றது; யாரிடமிருந்தும் தனிப்பட்ட தரவைச் சேகரிப்பதில்லை."],
+  ["பொறுப்பாளர்", NAME + ". இந்தக் குறிப்புகள் மாறினால், புதிய தேதி இங்கே இருக்கும்."]],
+ "H": [
+  ["கேள்விகளும் திருத்தங்களும்", "ஒரு மந்திரம், மொழிபெயர்ப்பு அல்லது விளக்கம் தவறாக இருந்தால், ஏதாவது வேலை செய்யவில்லை என்றால், அல்லது ஏதாவது சேர்க்க விரும்பினால், எனக்குத் தெரிவியுங்கள். நூலையும் வரியையும் குறிப்பிடுங்கள்."],
+  ["நூல்கள் பற்றி", "நூல்கள் கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய முறையைப் பின்பற்றுகின்றன. ஆதாரங்கள்: sanskritdocuments.org (அனுமதியுடன்), StotraSamhita, aupasana.com, சிவபூஜா மந்திரங்களுக்கு ஒரு அச்சிட்ட நூல்; பிற எழுத்துகளுக்கு Aksharamukha. சங்கல்ப இடம் Stotrasagar ஐப் பின்பற்றுகிறது. ஒவ்வொரு நூலிலும் ஆதாரங்கள் உள்ளன."],
+  ["பஞ்சாங்கம் பற்றி", "பஞ்சாங்கம் உங்கள் சாதனத்தில் கணக்கிடப்படுகிறது (த்ருக் கணிதம், லாஹிரி அயனாம்சம்). உங்கள் பஞ்சாங்கத்துடன் ஒருமுறை ஒப்பிட்டுப் பாருங்கள்."],
+  ["படித்துக் காட்டுதல் பற்றி", "உங்கள் சாதனத்தின் குரலில் வாசிக்கப்படுகிறது. இயல்பான குரல்களை நீங்களே நிறுவலாம்; iPhone இல் Settings → Accessibility → Spoken Content → Voices („Premium“ அல்லது „Enhanced“ குரல்)."]],
+ "F": [
+  ["எழுத்து, மொழி அல்லது எழுத்தளவை எப்படி மாற்றுவது?", "மேலே வலதுபுறம் உள்ள பல்சக்கரக் குறி மூலம். எழுத்தளவை ஒவ்வொரு நூல் பக்கத்தின் மேலும் A−, A+ மூலம் மாற்றலாம்."],
+  ["ஒரு நூலைப் பிடித்தவையாக எப்படிக் குறிப்பது?", "பட்டியல் மூலம் நூலகத்தைத் திறந்து நூலின் அருகிலுள்ள புத்தகக் குறியைத் தொடவும். வலதுபுறம் ॐ தோன்றும்; நூல் முகப்பில் „என் நூலகம்“ கீழ் வரும்."],
+  ["முன்னேற்றத்தை எப்படி மீட்டமைப்பது?", "ஒரு நூலுக்கு அதன் தலைப்பின் பட்டியல் மூலம்; எல்லாவற்றுக்கும் அமைப்புகளில் „எல்லா முன்னேற்றத்தையும் மீட்டமை“."],
+  ["அமைப்புகளை மற்றொரு சாதனத்திற்கு எப்படி எடுத்துச் செல்வது?", "அமைப்புகளில் „மற்றொரு சாதனத்திற்கு மாற்று“ இணைப்பை நகலெடுத்து மற்ற சாதனத்தில் திறக்கவும்."],
+  ["„புதிய பதிப்பு கிடைக்கிறது“ என்றால் என்ன?", "தளம் புதுப்பிக்கப்பட்டது. „புதுப்பி“ ஐத் தொடவும்; உங்கள் அமைப்புகளும் முன்னேற்றமும் மாறாது."]],
+ "fq": "அடிக்கடி கேட்கப்படும் கேள்விகள்", "gh": "GitHub இல் தெரிவி", "ghN": "(GitHub கணக்கு தேவை, பொது)", "mail": "மின்னஞ்சல் அனுப்பு", "src": "மூலக் குறியீடு"},
+}
+for l in INFO:
+    INFO[l]["date"] = DATE[l]
+
+def data():
+    return {"i": INFO, "email": EMAIL, "repo": REPO, "issues": ISSUES, "name": NAME}
