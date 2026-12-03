@@ -68,20 +68,17 @@ a{color:var(--tint)}
 .soon{font-size:13px;color:var(--lab3);padding:4px 10px 0}
 @media(min-width:900px){
   .scrim{display:none}
-  .side{transform:none;width:var(--sb);border-right:.5px solid var(--sep);padding-top:calc(64px + env(safe-area-inset-top,0px))}
+  .side{transform:none;width:var(--sb);border-right:.5px solid var(--sep);padding-top:calc(18px + env(safe-area-inset-top,0px))}
   .side,.shell,.top,.tb,.prog{transition:transform .3s cubic-bezier(.32,.72,0,1),margin-left .3s cubic-bezier(.32,.72,0,1),padding-left .3s cubic-bezier(.32,.72,0,1),left .3s cubic-bezier(.32,.72,0,1)}
   .top{padding-left:calc(var(--sb) + 12px)}
   .shell{margin-left:var(--sb)}
   .prog{left:var(--sb)}
-  .brand.inbar{display:none}
-  .side .brand{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:16px}
   body.sbhide .side{transform:translateX(-102%)}
   body.sbhide .shell{margin-left:0}
   body.sbhide .top{padding-left:max(8px,env(safe-area-inset-left,0px))}
   body.sbhide .prog{left:0}
-  body.sbhide .brand.inbar{display:flex}
 }
-@media(max-width:899px){.side .brand{display:none}}
+.side .brand{display:none}
 .read{max-width:760px;margin:0 auto;padding:24px max(20px,env(safe-area-inset-right,0px)) 120px max(20px,env(safe-area-inset-left,0px))}
 .head{display:flex;align-items:center;gap:16px;margin-bottom:6px}
 .lb{position:relative;flex:none;border:0;background:none;padding:0;cursor:pointer;border-radius:12px;-webkit-tap-highlight-color:transparent}
@@ -335,7 +332,7 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
 <body>
 <header class="top">
   <button class="ib" id="menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <a class="brand inbar" href="#start"><svg width="22" height="22" viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg>Nandi</a>
+  <a class="brand inbar" href="#start"><svg width="24" height="24" viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg>Nandi</a>
   <span class="sp"></span>
   <div class="zoom ztop" id="ztop" role="group"><button data-zoom="-1" id="zt1">A−</button><button data-zoom="1" id="zt2">A+</button></div>
   <span class="prog" aria-hidden="true"><i id="progbar"></i></span>
@@ -815,7 +812,7 @@ applyZ();
 $("zm").addEventListener("click",()=>zoomBy(-1));
 $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
-const VER="192d20a6272f";let updShown=false;
+const VER="6e59bb0fcf6f";let updShown=false;
 function checkUpd(){if(updShown||!/^https?:$/.test(location.protocol))return;
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.v&&j.v!==VER){updShown=true;const u=UI[st.l];$("updt").textContent=u.upd;$("updn").textContent=u.updN;$("updb").textContent=u.updB;$("upd").hidden=false}}).catch(()=>{})}
 $("updb").addEventListener("click",()=>{save();location.reload()});

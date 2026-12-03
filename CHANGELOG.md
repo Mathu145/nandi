@@ -34,6 +34,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 - `CLAUDE.md`: Regeln für die thematische Reihenfolge neuer Texte.
 
 ### Geändert
+- Kopfzeile: Nandi-Logo auf allen Bildschirmgrössen wie auf dem Handy (Menü, dann Logo); auf dem Computer nicht mehr in der Seitenleiste (`tools/template.html`).
 - Bibliothek: Ordner „Veda“ grösser und hervorgehoben, mit Anzahl der Texte.
 - Bibliothek thematisch geordnet: Anfang (Gaṇapati, Puruṣa, Nārāyaṇa) → weitere Gottheiten → Śiva → Devī → Grahas/Āyuṣya → Śānti und Reinigung → Mantrapuṣpam → Śivapūjā Vedamantrāḥ zuletzt (`tools/extra_texts.py`).
 - Prokṣaṇa Mantrāḥ: vollständige Sammlung mit 10 Teilen statt nur „Āpo hi ṣṭhā“.
