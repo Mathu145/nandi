@@ -164,6 +164,7 @@ add("medha", "Medhā Sūktam", "man",
       "El sūktam de la inteligencia, la memoria y la sabiduría (Taittirīya Āraṇyaka 10.41–44), a la diosa Medhā."),
     [["https://sanskritdocuments.org/doc_veda/medhasukta.html", SD]])
 
+# Reihenfolge: siehe CLAUDE.md (thematisch). Neue Texte hier passend einordnen.
 ORDER = ["vishnu", "brahma",                                  # weitere Gottheiten nach Puruṣa/Nārāyaṇa
          "rudras", "srirudram", "namakam", "camakam",       # Śiva
          "durga", "sri", "bhu", "medha", "bhagya",          # Devī
