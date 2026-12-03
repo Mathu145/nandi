@@ -158,11 +158,35 @@ add("medha", "Medhā Sūktam", "man",
     [["https://sanskritdocuments.org/doc_veda/medhasukta.html", SD]])
 
 # Reihenfolge: siehe CLAUDE.md (thematisch). Neue Texte hier passend einordnen.
+add("pavamana", "Pavamāna Sūktam", "man",
+    X("தூய்மைப்படுத்தும் மந்திரங்கள் (தைத்திரீய பிராமணம் 1.4.8): ஆபோ ஹி ஷ்டா, ஹிரண்யவர்ணீய, ‘பவமான: ஸுவர்ஜன:’ – சாந்தி மந்திரத்துடன் தொடங்கி முடிவது; புண்யாஹவாசனம், அபிஷேகத்தில் ஓதப்படுவது.",
+      "Die Läuterungsverse (Taittirīya Brāhmaṇa 1.4.8): Āpo hi ṣṭhā, die Hiraṇyavarṇīya-Verse und »Pavamānaḥ suvarjanaḥ« – gerahmt vom Friedensmantra; gesprochen beim Puṇyāhavācanam und Abhiṣekam.",
+      "The purifying verses (Taittirīya Brāhmaṇa 1.4.8): Āpo hi ṣṭhā, the Hiraṇyavarṇīya verses and 'Pavamānaḥ suvarjanaḥ' – framed by the peace mantra; recited at the Puṇyāhavācanam and abhiṣekam.",
+      "Les versets de purification (Taittirīya Brāhmaṇa 1.4.8) : Āpo hi ṣṭhā, les versets Hiraṇyavarṇīya et « Pavamānaḥ suvarjanaḥ » – encadrés par le mantra de paix ; récités au Puṇyāhavācanam et à l'abhiṣekam.",
+      "Los versos de purificación (Taittirīya Brāhmaṇa 1.4.8): Āpo hi ṣṭhā, los versos Hiraṇyavarṇīya y «Pavamānaḥ suvarjanaḥ», enmarcados por el mantra de paz; recitados en el Puṇyāhavācanam y el abhiṣekam."),
+    [], X("ஸ்வரங்களுடன் உரை: StotraSamhita (vedamantra-book) பதிப்பின்படி. மொழிபெயர்ப்பும் விளக்கமும் வரைவு.",
+      "Text mit Svaras nach der Ausgabe von StotraSamhita (vedamantra-book). Übersetzung und Erklärung sind ein Entwurf.",
+      "Text with svaras after the StotraSamhita edition (vedamantra-book). Translation and explanation are a draft.",
+      "Texte avec svaras d'après l'édition StotraSamhita (vedamantra-book). Traduction et explication sont un brouillon.",
+      "Texto con svaras según la edición de StotraSamhita (vedamantra-book). Traducción y explicación son un borrador."))
+
+add("varuna", "Varuṇa Sūktam", "man",
+    X("நீரின் அதிபதியும் பிரபஞ்ச ஒழுங்கின் காவலனுமான வருணனுக்கு ஐந்து மந்திரங்கள் (தைத்திரீய சம்ஹிதை): பாவக் கயிறுகளை அவிழ்க்கவும் நீண்ட ஆயுளுக்கும் வேண்டுதல்.",
+      "Fünf Mantras an Varuṇa, den Herrn der Wasser und Hüter der Weltordnung (Taittirīya Saṃhitā): Bitte, die Fesseln der Schuld zu lösen, und um langes Leben.",
+      "Five mantras to Varuṇa, lord of the waters and guardian of cosmic order (Taittirīya Saṃhitā): asking him to loosen the fetters of guilt, and for long life.",
+      "Cinq mantras à Varuṇa, seigneur des eaux et gardien de l'ordre cosmique (Taittirīya Saṃhitā) : prière pour défaire les liens de la faute et pour une longue vie.",
+      "Cinco mantras a Varuṇa, señor de las aguas y guardián del orden cósmico (Taittirīya Saṃhitā): ruego para desatar las ataduras de la culpa y por una larga vida."),
+    [], X("ஸ்வரங்களுடன் உரை: StotraSamhita (vedamantra-book) பதிப்பின்படி. மொழிபெயர்ப்பும் விளக்கமும் வரைவு.",
+      "Text mit Svaras nach der Ausgabe von StotraSamhita (vedamantra-book). Übersetzung und Erklärung sind ein Entwurf.",
+      "Text with svaras after the StotraSamhita edition (vedamantra-book). Translation and explanation are a draft.",
+      "Texte avec svaras d'après l'édition StotraSamhita (vedamantra-book). Traduction et explication sont un brouillon.",
+      "Texto con svaras según la edición de StotraSamhita (vedamantra-book). Traducción y explicación son un borrador."))
+
 ORDER = ["vishnu", "brahma",                                  # weitere Gottheiten nach Puruṣa/Nārāyaṇa
          "rudras", "srirudram",                             # Śiva (Śrī Rudram = Namakam + Camakam)
          "durga", "sri", "bhu", "medha", "bhagya",          # Devī
          "navagraha", "ayushya",                            # Grahas, langes Leben
-         "shanti", "ghosha", "proksha", "punyaha", "mrittika",  # Śānti und Reinigung
+         "shanti", "ghosha", "proksha", "pavamana", "varuna", "punyaha", "mrittika",  # Śānti und Reinigung
          "mpushpa"]                                         # Mantrapuṣpam zum Abschluss
 def ordered(): return sorted(META, key=lambda m: ORDER.index(m["id"]))
 

@@ -22,6 +22,11 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-03
 
+### Hinzugefügt (später am Tag)
+- Neuer Text **Pavamāna Sūktam** (`tools/pavamana_text.py`, `tools/pavamana_content.py`): 14 Teile nach StotraSamhita, mit Svaras, Übersetzung, Erklärung und Wort für Wort in 5 Sprachen (Entwurf; Übersetzungen der gleichen Verse aus Puṇyāhavācanam und Pañca Śānti übernommen, Erklärungen eigens).
+- Neuer Text **Varuṇa Sūktam** (`tools/varuna_text.py`, `tools/varuna_content.py`): 5 Mantras (TS 1.5.11, 1.2.8, 3.4.11, 1.5.11, 2.1.11) nach StotraSamhita, vollständig in 5 Sprachen (Entwurf).
+- Reihenfolge (`tools/extra_texts.py` ORDER): beide unter „Śānti und Reinigung“ nach Prokṣaṇa und vor Puṇyāhavācanam; README „Inhalt“ ergänzt.
+
 ### Entfernt (später am Tag)
 - Bibliothek (`tools/extra_texts.py`): Namakam und Camakam als eigene Einträge entfernt, weil Śrī Rudram beide vollständig enthält. Die Daten (`namakam_*.py`, `camakam_*.py`) bleiben, Śrī Rudram baut darauf auf.
 
