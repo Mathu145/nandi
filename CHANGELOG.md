@@ -23,6 +23,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ## 2026-12-03
 
 ### Hinzugefügt
+- Pañcāṅgam: rechts bei jedem Wert, bis wann er gilt (Uhrzeit, Wochentag oder Datum); für Tirukkaṇita und Vākya; Tirukkaṇita-Zeiten gegen Swiss Ephemeris geprüft (`tools/panchanga.js`, `tools/template.html`).
 - Pañcāṅgam wählbar: **Tirukkaṇita** (Standard) oder **Vākya** – in den Einstellungen und in der Einführung; die Startseite zeigt, welches gewählt ist. Vākya nach dem klassischen Tabellenverfahren (Candravākyas, Sonnen-Vākyas), noch nicht mit gedrucktem Vākya-Pañcāṅgam geprüft (`tools/panchanga.js`, `tools/template.html`).
 - Pañcāṅgam: Rāśi (Mond), Yoga und Karaṇa zum Sonnenaufgang sowie Lagna für die aktuelle Uhrzeit; geprüft gegen Swiss Ephemeris (`tools/panchanga.js`, `tools/build.py`, `tools/template.html`).
 - `CHANGELOG.md` (diese Datei) und `AGENTS.md`: Pflicht, jede Änderung hier festzuhalten.
