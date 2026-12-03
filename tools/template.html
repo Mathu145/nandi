@@ -272,6 +272,7 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
 .fb .chips{display:flex;flex-wrap:wrap;gap:8px}.fb .chips button{border:1px solid var(--sep);background:var(--bg2);color:var(--lab);border-radius:12px;padding:10px 14px;font:500 15px var(--ui);cursor:pointer}
 .fb .chips button[aria-checked=true]{border-color:var(--tint);background:var(--tintbg);color:var(--tint)}
 .fb textarea,.fb input[type=email]{width:100%;box-sizing:border-box;border:1px solid var(--sep);border-radius:12px;background:var(--bg2);color:var(--lab);font:16px/1.5 var(--ui);padding:12px 14px}
+.fb .hcap{margin:14px 0 4px;min-height:78px}
 .fb .fn{font-size:13px;color:var(--lab2);margin:8px 0}.fb .prim{margin-top:10px;border:0;border-radius:12px;background:var(--tint);color:#fff;font:600 16px var(--ui);padding:13px 22px;cursor:pointer}.fb .prim:disabled{opacity:.45;cursor:default}
 .pbox{margin-top:0}
 .pbox b{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
@@ -707,17 +708,22 @@ function formHtml(I){return `<p>${esc(I.fI)}</p><form class="fb" id="fbf" novali
   <label class="fl" for="fbm">${esc(I.fM)}</label><textarea id="fbm" rows="6" placeholder="${esc(I.fMp)}" required></textarea>
   <label class="fl" for="fbe">${esc(I.fE)} <span>${esc(I.fEo)}</span></label><input id="fbe" type="email" autocomplete="email">
   <p class="fn">${esc(I.fEn)} ${esc(I.fCtx)}</p><input type="checkbox" name="botcheck" id="fbb" hidden tabindex="-1">
-  <button type="submit" class="prim" id="fbs" disabled>${esc(I.fS)}</button><p class="fn" id="fbr" role="status"></p></form>`}
+  <div class="hcap" id="fbc"></div><p class="fn" id="fbcn" hidden></p><button type="submit" class="prim" id="fbs" disabled>${esc(I.fS)}</button><p class="fn" id="fbr" role="status"></p></form>`}
+const HCK="50b2fe65-b00b-4b9e-ad62-3ba471098be2";let hcW=null,hcLoad=null;
+function loadHc(){if(window.hcaptcha)return Promise.resolve();if(hcLoad)return hcLoad;hcLoad=new Promise((ok,no)=>{window.__hcOk=()=>ok();const sc=document.createElement("script");sc.src="https://js.hcaptcha.com/1/api.js?render=explicit&recaptchacompat=off&onload=__hcOk&hl="+(st.l==="ta"?"ta":st.l);sc.async=true;sc.onerror=()=>{hcLoad=null;no()};document.head.appendChild(sc)});return hcLoad}
+function mountHc(){const el=$("fbc");if(!el)return;hcW=null;loadHc().then(()=>{if(!document.body.contains(el))return;hcW=hcaptcha.render(el,{sitekey:HCK,theme:st.th==="dark"?"dark":"light",callback:()=>{const m=$("fbm");if(m)m.oninput()},"expired-callback":()=>{const m=$("fbm");if(m)m.oninput()}})}).catch(()=>{const n=$("fbcn");if(n){n.textContent=INF.i[st.l].fCapErr;n.hidden=false}})}
+const hcTok=()=>{try{return hcW!==null&&window.hcaptcha?hcaptcha.getResponse(hcW):""}catch(e){return""}};
 let fbFrom="";
 function wireForm(){const f=$("fbf");if(!f)return;const I=INF.i[st.l],m=$("fbm"),bt=$("fbs");
   f.querySelectorAll(".chips button").forEach(b=>b.onclick=()=>{f.querySelectorAll(".chips button").forEach(x=>x.setAttribute("aria-checked",x===b))});
-  m.oninput=()=>{bt.disabled=m.value.trim().length<3};
+  m.oninput=()=>{bt.disabled=m.value.trim().length<3||!hcTok()};
   f.onsubmit=e=>{e.preventDefault();if(bt.disabled)return;bt.disabled=true;const k=+f.querySelector('.chips [aria-checked="true"]').dataset.k;
     const fd=new FormData();fd.append("access_key",INF.key);fd.append("subject","Nandi: "+INF.i.de.fK[k]);fd.append("from_name","Nandi");
     fd.append("message",m.value.trim()+"\n\n---\nSeite: "+(fbFrom||"-")+"\nSprache: "+st.l+" · Schrift: "+st.s);
-    const em=$("fbe").value.trim();if(em)fd.append("email",em);fd.append("botcheck",$("fbb").checked?"1":"");
-    fetch("https://api.web3forms.com/submit",{method:"POST",body:fd}).then(r=>r.json()).then(j=>{if(!j.success)throw 0;f.reset();m.value="";$("fbr").textContent=I.fOk;bt.disabled=true})
-      .catch(()=>{$("fbr").textContent=I.fErr;bt.disabled=false})}}
+    const em=$("fbe").value.trim();if(em)fd.append("email",em);fd.append("botcheck",$("fbb").checked?"1":"");fd.append("h-captcha-response",hcTok());
+    fetch("https://api.web3forms.com/submit",{method:"POST",body:fd}).then(r=>r.json()).then(j=>{if(!j.success)throw 0;f.reset();m.value="";$("fbr").textContent=I.fOk;bt.disabled=true;try{hcaptcha.reset(hcW)}catch(e){}})
+      .catch(()=>{$("fbr").textContent=I.fErr;try{hcaptcha.reset(hcW)}catch(e){}bt.disabled=true})}
+  mountHc()}
 window.addEventListener("hashchange",e=>{if(/#rueckmeldung$/.test(e.newURL)&&!/#(hilfe|datenschutz|rueckmeldung)$/.test(e.oldURL))fbFrom=(e.oldURL.split("#")[1]||"start")});
 function renderInfo(){const I=INF.i[st.l],pv=location.hash==="#datenschutz",fbp=location.hash==="#rueckmeldung";
   $("home").hidden=true;$("reader").hidden=true;document.querySelector(".tb").hidden=true;$("progbar").parentNode.hidden=true;$("ztop").hidden=true;$("info").hidden=false;
