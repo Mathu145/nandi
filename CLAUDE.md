@@ -14,6 +14,7 @@ Neue Texte werden thematisch eingeordnet, nicht einfach hinten angehängt.
 Die Reihenfolge steht in `tools/extra_texts.py` (ORDER) bzw. in `tools/build.py`; das README "Inhalt" in derselben Reihenfolge halten.
 
 ## Allgemein
+- **Pflicht:** Jede Änderung bekommt im selben Commit einen Eintrag in `CHANGELOG.md` (neueste oben, pro Tag, Hinzugefügt/Geändert/Entfernt, was und wo). Gilt für jede Person und jedes KI-Werkzeug. Siehe `AGENTS.md`.
 - Jeder Text: sasvara-Text, Übersetzung, Erklärung und Wort für Wort in ta, de, en, fr, es.
 - Nach jeder fertigen Änderung selbstständig `python tools/build.py`, testen, committen (inkl. `index.html` und `version.json`) und auf main pushen. `version.json` löst bei den Nutzern den Hinweis „Neue Version verfügbar“ aus.
 - Offene Punkte stehen im README unter "Pendent".

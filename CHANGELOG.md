@@ -1,0 +1,73 @@
+# Änderungsprotokoll – Nandi
+
+Dieses Protokoll hält fest, was an Nandi **hinzugefügt**, **geändert** oder **entfernt** wurde und wo.
+Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, damit nachvollziehbar bleibt, was wann und wo gemacht wurde.
+
+> **Pflicht für alle, die hier arbeiten (Mensch oder KI):**
+> Jede Änderung, die auf `main` gepusht wird, bekommt im selben Commit einen Eintrag in dieser Datei.
+> Neueste Einträge stehen oben. Pro Tag ein Abschnitt; darin die Gruppen *Hinzugefügt*, *Geändert*, *Entfernt*.
+> Jeder Punkt nennt kurz, **was** und **wo** (Datei oder Bereich der Seite). Siehe auch `AGENTS.md` und `CLAUDE.md`.
+
+## Aufbau des Projekts (Kurzüberblick)
+- `index.html` – die fertige Seite (wird gebaut, nicht von Hand bearbeiten).
+- `version.json` – Versionsnummer; löst bei den Nutzern „Neue Version verfügbar“ aus.
+- `tools/template.html` – Oberfläche (HTML, CSS, JavaScript, Texte der Oberfläche in 5 Sprachen).
+- `tools/build.py` – baut `index.html` (`python tools/build.py`).
+- `tools/*_text.py` / `tools/*_content.py` – Vedatexte mit Svaras bzw. Übersetzung, Erklärung, Wort für Wort.
+- `tools/extra_texts.py` – Liste und Reihenfolge der weiteren Texte (`ORDER`).
+- `tools/info_pages.py` – Fusszeile, Datenschutz, Hilfe & Kontakt, Rückmeldung.
+- `tools/panchanga.js` – Pañcāṅgam-Berechnung.
+
+---
+
+## 2026-12-03
+
+### Hinzugefügt
+- `CHANGELOG.md` (diese Datei) und `AGENTS.md`: Pflicht, jede Änderung hier festzuhalten.
+- Seite **Rückmeldung senden** (`#rueckmeldung`): Formular über Web3Forms mit hCaptcha, Link zu GitHub-Issues (`tools/info_pages.py`, `tools/template.html`).
+- Seiten **Datenschutz** (`#datenschutz`) und **Hilfe & Kontakt** (`#hilfe`) in 5 Sprachen; Fusszeile auf der Startseite mit Zweck (nicht kommerziell), KI-Hinweis und „Erstellt von Mathusan Sharma Aiyadurai Iyer“.
+- Hinweis „Neue Version verfügbar“ mit Knopf „Aktualisieren“; Einstellungen und Fortschritt bleiben erhalten (`version.json`, `tools/build.py`).
+- Einstellungen: „Gesamten Lesefortschritt zurücksetzen“.
+- Kopfzeile: A−/A+ für die Textgrösse auf jeder Textseite; wirkt auch auf Übersetzung, Erklärung, Wort für Wort.
+- Vorlesen: runde Play/Pause-Knöpfe getrennt für Übersetzung und Erklärung.
+- Neue Texte: Bhū Sūktam, Bhāgya Sūktam, Puṇyāhavācanam, Mantrapuṣpam, Ghoṣa Śānti, Navagraha Sūktam, Mṛttikā Sūktam, Medhā Sūktam.
+- `CLAUDE.md`: Regeln für die thematische Reihenfolge neuer Texte.
+
+### Geändert
+- Bibliothek: Ordner „Veda“ grösser und hervorgehoben, mit Anzahl der Texte.
+- Bibliothek thematisch geordnet: Anfang (Gaṇapati, Puruṣa, Nārāyaṇa) → weitere Gottheiten → Śiva → Devī → Grahas/Āyuṣya → Śānti und Reinigung → Mantrapuṣpam → Śivapūjā Vedamantrāḥ zuletzt (`tools/extra_texts.py`).
+- Prokṣaṇa Mantrāḥ: vollständige Sammlung mit 10 Teilen statt nur „Āpo hi ṣṭhā“.
+- Wort für Wort erscheint jetzt in der gewählten Schrift (vorher immer Devanagari) (`tools/build.py`).
+- Vorlesen bevorzugt natürlichere Gerätestimmen.
+- Einführung passt in den sichtbaren Bildschirm, Knöpfe immer sichtbar; Standard-Theme ist **Hell**.
+- Einstellungen: Kopfzeile mit „Fertig“ bleibt beim Scrollen stehen.
+- Śivapūjā-Mantra 84: Svaras nach Mahānārāyaṇa-Quelle.
+
+### Entfernt
+- Kopfzeile: Abschnittstitel (z. B. „Shanti-Mantra“) – ersetzt durch A−/A+.
+- Knopf „Vers vorlesen“.
+- Öffentliche E-Mail-Adresse auf „Hilfe & Kontakt“ (ersetzt durch Formular).
+
+## 2026-12-02
+
+### Hinzugefügt
+- Neue Texte: Durgā Sūktam, Śrī Sūktam mit Śeṣam, Brahma Sūktam, Pañca Śānti, Āyuṣya Sūktam, Prokṣaṇa Mantra, Viṣṇu Sūktam, Rudra Sūktam, Namakam, Camakam, Śrī Rudram (vollständig).
+- **Śivapūjā Vedamantrāḥ** (176 Nummern nach gedruckter Vorlage): 118 übertragen, mit Übersetzung, Erklärung, Wort für Wort; 58 noch offen (Liste im README unter „Pendent“).
+- Startseite: Shiva-Yantra (Bindu, Ṣaṭkoṇa, 8-blättriger Lotus, Bhūpura mit 4 Toren).
+- Design „Tempel“: warme Töne, Gold-Akzente, Serifen-Überschriften; Schriftzug „Nandi“ in Yatra One, Oberfläche in Mukta.
+- „Meine Bibliothek“ mit Favoriten (Buch links antippen, ॐ erscheint rechts).
+- Einführung für neue Besucher (Sprache, Schrift, Theme, Zeitzone/Ort, Anzeige, Favoriten).
+- Saṅkalpam auf der Startseite: Dvīpa/Varṣa/Khaṇḍa nach Stotrasagar, dazu Land, Staat, Ort, Strasse; Ort automatisch aus der Zeitzone oder in den Einstellungen wählbar.
+- README: Pendenzenliste.
+
+### Geändert
+- Fortschritt als Linie statt Ring; in der Bibliothek unter dem Titel.
+- Startseite neu geordnet: Über Nandi → Meine Bibliothek → Pañcāṅgam → Saṅkalpam.
+
+### Entfernt
+- Karte „Weiterlesen“, Abschnitt „Bald verfügbar“ (als Plan ins README), Kolam-Ornament, Wörter „im Ausland“.
+- `__pycache__` aus dem Repository.
+
+## Vor dem 2026-12-02 (frühere Arbeit, zusammengefasst)
+- Grundgerüst der Seite: Gaṇapati Upaniṣad, Puruṣa Sūktam, Nārāyaṇa Sūktam mit Svaras; Schriften Grantha, Tamil, Devanagari, IAST; Sprachen English, Tamil, Deutsch, Français, Español.
+- Pañcāṅgam (Dṛk, Lahiri), Zeitzonen im Windows-Stil, Einstellungen pro Gerät mit Übertragungslink, Easter Egg am Liṅga, Favicon.

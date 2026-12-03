@@ -16,6 +16,9 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
 - Svaras im Taittirīya-Stil (Krishna Yajur Veda), ein- und ausblendbar
 - Vorlesen der Erklärungen mit der Stimme des Geräts; Platz für echte Rezitationen (`audio/`)
 
+## Änderungen
+Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (Mensch oder KI), trägt jede Änderung dort ein – siehe [AGENTS.md](AGENTS.md).
+
 ## Inhalt
 - **Veda** (geordnet: Gaṇapati, Puruṣa/Nārāyaṇa und weitere Gottheiten, Śiva, Devī, Grahas und Āyuṣya, Śānti und Reinigung, Mantrapuṣpam, zuletzt Śivapūjā)
   - Gaṇapati Upaniṣad (Shanti, Abschnitte 1–14, Schlussgebet)
