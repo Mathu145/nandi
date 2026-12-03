@@ -39,7 +39,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 - `CLAUDE.md`: Regeln für die thematische Reihenfolge neuer Texte.
 
 ### Geändert
-- Pañcāṅgam: Endzeiten im Format TT.MM.YY - HH:MM:SS (sekundengenau); auf dem Handy unter dem Wert statt daneben.
+- Pañcāṅgam: Endzeiten im Format TT.MM.YY - HH:MM:SS (sekundengenau). Auf dem Handy eigene Darstellung: pro Eintrag Bezeichnung und Endzeit oben, Wert mit IAST darunter, Trennlinien (`tools/template.html`).
 - Saṅkalpam-Ort: Wird das Land von Hand gewählt, wird nicht mehr die Stadt der Zeitzone (z. B. „Zurich“) als Ort übernommen (`skLoc` in `tools/template.html`).
 - Kopfzeile: Nandi-Logo auf allen Bildschirmgrössen wie auf dem Handy (Menü, dann Logo); auf dem Computer nicht mehr in der Seitenleiste (`tools/template.html`).
 - Bibliothek: Ordner „Veda“ grösser und hervorgehoben, mit Anzahl der Texte.
