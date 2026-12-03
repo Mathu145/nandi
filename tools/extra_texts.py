@@ -38,8 +38,8 @@ NS = X("ஸ்வரங்களுடன் உரை: StotraSamhita (vedamantr
        "Text with svaras after the StotraSamhita edition (vedamantra-book); the same Taittirīya text as on sanskritdocuments.org. Translation and explanation are a draft.",
        "Texte avec svaras d'après l'édition StotraSamhita (vedamantra-book) ; même texte Taittirīya que sur sanskritdocuments.org. Traduction et explication sont un brouillon.",
        "Texto con svaras según la edición de StotraSamhita (vedamantra-book); el mismo texto Taittirīya que en sanskritdocuments.org. Traducción y explicación son un borrador.")
-def add(id, title, unit, lede, src, note=None):
-    META.append({"id": id, "title": title, "unit": unit, "lede": lede, "note": note or NS, "src": src + [SS]})
+def add(id, title, unit, lede, src, note=None, ss=True):
+    META.append({"id": id, "title": title, "unit": unit, "lede": lede, "note": note or NS, "src": src + ([SS] if ss else [])})
 
 add("brahma", "Brahma Sūktam", "man",
     X("எல்லாவற்றின் மூலமான பிரம்மத்தைப் போற்றும் சூக்தம், தைத்திரீய பிராமணம் 2.8.8 இலிருந்து.",
@@ -109,6 +109,20 @@ add("bhagya", "Bhāgya Sūktam", "man",
       "Le Bhāgya Sūktam : le matin, on invoque les dieux et Bhaga pour la fortune et le bien-être (Ṛgveda 7.41, Taittirīya Brāhmaṇa 2.8.9).",
       "El Bhāgya Sūktam: por la mañana se invoca a los dioses y a Bhaga para pedir fortuna y bienestar (Ṛgveda 7.41, Taittirīya Brāhmaṇa 2.8.9)."),
     [["https://sanskritdocuments.org/doc_veda/bhaagyasuukta.html", SD]])
+
+AU = ["https://github.com/aupasana/prayoga", "aupasana · prayoga (Āpastamba)"]
+add("punyaha", "Puṇyāhavācanam", "man",
+    X("புனித நீரைத் தயாரித்துத் தூய்மைப்படுத்தும் சடங்கு: வருண ஆவாஹனம், புண்யாஹ உரையாடல், ஹிரண்யவர்ணீய, பவமான மந்திரங்கள், ப்ரோக்ஷணம்.",
+      "Das Ritual der Reinigung mit geweihtem Wasser: Einladung Varuṇas, das Puṇyāha-Wechselgespräch, die Hiraṇyavarṇīya- und Pavamāna-Verse, Besprengung.",
+      "The rite of purification with consecrated water: inviting Varuṇa, the puṇyāha dialogue, the Hiraṇyavarṇīya and Pavamāna verses, sprinkling.",
+      "Le rite de purification par l'eau consacrée : invitation de Varuṇa, dialogue du puṇyāha, versets Hiraṇyavarṇīya et Pavamāna, aspersion.",
+      "El rito de purificación con agua consagrada: invitación a Varuṇa, diálogo del puṇyāha, versos Hiraṇyavarṇīya y Pavamāna, aspersión."),
+    [AU],
+    X("உரை: ஆபஸ்தம்ப ச்ராத்த ப்ரயோகம் (முத்து ச்ரௌதிகள், ராஜ வேத காவ்ய பாடசாலை, கும்பகோணம்), aupasana.com வழியாக, ஸ்வரங்களுடன். உரையாடல் பகுதிகள் (3, 4) மூலத்திலும் ஸ்வரமின்றி உள்ளன. மரபுக்கு மரபு வரிசை மாறுபடும். மொழிபெயர்ப்பும் விளக்கமும் வரைவு.",
+      "Text nach dem Āpastamba-Śrāddha-Prayoga (Muddu Śroutigal, Rāja Veda Kāvya Pāṭhaśālā, Kumbakonam), über aupasana.com, mit Svaras. Die Dialogteile (3, 4) sind auch in der Vorlage ohne Svaras. Die Abfolge unterscheidet sich je nach Tradition. Übersetzung und Erklärung sind ein Entwurf.",
+      "Text after the Āpastamba Śrāddha Prayoga (Muddu Śroutigal, Rāja Veda Kāvya Pāṭhaśālā, Kumbakonam), via aupasana.com, with svaras. The dialogue parts (3, 4) are without svaras in the source too. The sequence varies by tradition. Translation and explanation are a draft.",
+      "Texte d'après l'Āpastamba Śrāddha Prayoga (Muddu Śroutigal, Rāja Veda Kāvya Pāṭhaśālā, Kumbakonam), via aupasana.com, avec svaras. Les parties dialoguées (3, 4) sont aussi sans svaras dans la source. L'ordre varie selon la tradition. Traduction et explication sont un brouillon.",
+      "Texto según el Āpastamba Śrāddha Prayoga (Muddu Śroutigal, Rāja Veda Kāvya Pāṭhaśālā, Kumbakonam), vía aupasana.com, con svaras. Las partes de diálogo (3, 4) tampoco llevan svaras en la fuente. La secuencia varía según la tradición. Traducción y explicación son un borrador."), ss=False)
 
 ORDER = ["durga", "sri", "brahma", "shanti", "ayushya", "proksha", "vishnu", "rudras", "srirudram", "bhu", "bhagya",
          "namakam", "camakam", "punyaha", "mpushpa", "ghosha", "navagraha", "mrittika", "medha"]
