@@ -63,12 +63,12 @@ add("ayushya", "Āyuṣya Sūktam", "man",
       "L'hymne pour une longue vie, avec des offrandes de ghee à Śiva, au soleil, à la déesse et à tous les dieux – récité aux anniversaires et lors de l'Āyuṣya homa.",
       "El himno por la larga vida, con ofrendas de ghee a Śiva, al sol, a la diosa y a todos los dioses, recitado en cumpleaños y en el Āyuṣya homa."), [])
 
-add("proksha", "Prokṣaṇa Mantra", "man",
-    X("பூஜைக்கு முன் நீர் தெளித்துத் தூய்மைப்படுத்தும் மந்திரம்: ‘ஆபோ ஹி ஷ்டா’ (தைத்திரீய சம்ஹிதை 4.1.5).",
-      "Das Mantra zum Besprengen und Reinigen mit Wasser vor der Pūjā: »Āpo hi ṣṭhā« (Taittirīya Saṃhitā 4.1.5).",
-      "The mantra for sprinkling and purifying with water before pūjā: 'Āpo hi ṣṭhā' (Taittirīya Saṃhitā 4.1.5).",
-      "Le mantra pour asperger et purifier avec de l'eau avant la pūjā : « Āpo hi ṣṭhā » (Taittirīya Saṃhitā 4.1.5).",
-      "El mantra para rociar y purificar con agua antes de la pūjā: «Āpo hi ṣṭhā» (Taittirīya Saṃhitā 4.1.5)."), [])
+add("proksha", "Prokṣaṇa Mantrāḥ", "man",
+    X("நீர் தெளித்துத் தூய்மைப்படுத்தும் மந்திரங்கள்: ‘ஆபோ ஹி ஷ்டா’, ஐந்து ‘தேவஸ்ய த்வா … அபிஷிஞ்சாமி’, ‘த்ருபதாதிவ’, ‘ஆபோ வா இதம் ஸர்வம்’.",
+      "Die Mantras zum Besprengen und Reinigen mit Wasser: »Āpo hi ṣṭhā«, fünfmal »Devasya tvā … abhiṣiñcāmi«, »Drupadād iva« und »Āpo vā idaṃ sarvam«.",
+      "The mantras for sprinkling and purifying with water: 'Āpo hi ṣṭhā', five times 'Devasya tvā … abhiṣiñcāmi', 'Drupadād iva' and 'Āpo vā idaṃ sarvam'.",
+      "Les mantras pour asperger et purifier avec de l'eau : « Āpo hi ṣṭhā », cinq fois « Devasya tvā … abhiṣiñcāmi », « Drupadād iva » et « Āpo vā idaṃ sarvam ».",
+      "Los mantras para rociar y purificar con agua: «Āpo hi ṣṭhā», cinco veces «Devasya tvā … abhiṣiñcāmi», «Drupadād iva» y «Āpo vā idaṃ sarvam»."), [])
 
 add("vishnu", "Viṣṇu Sūktam", "man",
     X("விஷ்ணுவின் மூன்று அடிகளைப் போற்றும் சூக்தம், தைத்திரீய சம்ஹிதையிலிருந்து (ரிக் வேதம் 1.154 உடன் தொடர்புடையது).",
