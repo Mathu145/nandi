@@ -188,6 +188,7 @@ html = (html.replace("__PANCHJS__", open(os.path.join(HERE, "panchanga.js"), enc
             .replace("__ZALIAS__", json.dumps(ALIAS, separators=(",", ":")))
             .replace("__FAVICON__", fav)
             .replace("__SERIFLINK__", serif_link)
+            .replace("__INFO__", json.dumps(__import__("info_pages").data(), ensure_ascii=False))
             .replace("__SKDATA__", json.dumps({"sub": SUB, "cont": CONT, "sk": SK, "w": SKWS}, ensure_ascii=False, separators=(",", ":"))))
 import hashlib
 VER = hashlib.sha1(html.encode("utf-8")).hexdigest()[:12]

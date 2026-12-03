@@ -259,6 +259,15 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
 .upd[hidden]{display:none}.upd>div{flex:1;min-width:0}.upd b{display:block;font:600 15px var(--ui)}.upd small{display:block;font-size:13px;color:var(--lab2)}
 .upd button{flex:none;border:0;border-radius:12px;background:var(--tint);color:#fff;font:600 15px var(--ui);padding:10px 14px;cursor:pointer}
 .zoom{display:inline-flex;border-radius:18px;background:var(--bg3);overflow:hidden}.zoom button{min-width:48px;min-height:36px;border:0;background:none;color:var(--lab);font:600 15px var(--ui);cursor:pointer}.zoom button+button{border-left:1px solid var(--sep)}.zoom button:active{background:var(--hover)}
+.hfoot{margin:48px 0 24px;padding-top:22px;border-top:1px solid var(--sep);color:var(--lab2);font-size:14px;line-height:1.6;text-align:center}
+.hfoot p{margin:0 0 10px}.hfoot .by{color:var(--lab);font-weight:600;margin-top:14px}
+.hfoot nav{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:6px}.hfoot a,.info a{color:var(--tint)}
+.info{padding-top:12px}.info .ib2{display:inline-flex;align-items:center;gap:4px;border:0;background:none;color:var(--tint);font:500 16px var(--ui);padding:8px 0;cursor:pointer}
+.info h1{font:600 clamp(30px,7vw,40px)/1.15 var(--head);margin:10px 0 6px}.info .stand{color:var(--lab3);font-size:14px;margin:0 0 18px}
+.info h2{font:600 19px/1.3 var(--head);margin:26px 0 6px}.info p{font-size:calc(16px*var(--z,1));line-height:1.65;color:var(--lab);margin:0 0 10px}
+.info .cbtn{display:flex;flex-direction:column;gap:10px;margin:14px 0}.info .cbtn a{display:block;padding:14px 16px;border-radius:14px;background:var(--bg3);text-decoration:none;font-weight:600}
+.info .cbtn small{display:block;font-weight:400;color:var(--lab2);font-size:13px}
+.info dt{font-weight:600;margin-top:14px;font-size:calc(16px*var(--z,1))}.info dd{margin:4px 0 0;color:var(--lab2);line-height:1.6;font-size:calc(15px*var(--z,1))}
 .pbox{margin-top:0}
 .pbox b{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
 .pbox dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 20px;margin:0}
@@ -364,7 +373,9 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
     <div class="pbox" id="skout"></div>
     <button class="skedit" id="skedit"></button>
   </div></div>
+  <footer class="hfoot" id="hfoot"></footer>
 </main>
+<main class="read info" id="info" hidden></main>
 <main class="read" id="reader">
   <div class="head">
     <button class="lb" id="lb" aria-label="Pushpanjali"><svg viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg><span class="burst" id="burst" aria-hidden="true"></span><span class="water" id="water" aria-hidden="true"></span></button>
@@ -466,7 +477,8 @@ if(!SC.some(x=>x[0]===st.s))st.s=DEF.s;if(!UI[st.l])st.l=DEF.l;
 const $=id=>document.getElementById(id);let resetting=false;
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const num=(n,s)=>String(n).split("").map(d=>D.nums[s][+d]).join("");
-function isHome(){const h=location.hash.slice(1);return h===""||h==="start"}
+function isInfo(){const h=location.hash.slice(1);return h==="datenschutz"||h==="hilfe"}
+function isHome(){const h=location.hash.slice(1);return h===""||h==="start"||isInfo()}
 function loc(){const h=location.hash.slice(1);for(const t of T){const p=t.id+"-";if(h.startsWith(p)){const i=t.units.findIndex(u=>u.id===h.slice(p.length));if(i>=0)return{t,i}}}
   const i=T[0].units.findIndex(u=>u.id===h);if(i>=0)return{t:T[0],i};const t=T.find(x=>x.id===h);return{t:t||T[0],i:0}}
 const href=(t,u)=>"#"+t.id+"-"+u.id;
@@ -528,6 +540,7 @@ function sidebar(cur,ci){
      </li>`}).join("");
 }
 function render(){
+  if(isInfo())return renderInfo();$("info").hidden=true;
   const home=isHome();$("home").hidden=!home;$("reader").hidden=home;document.querySelector(".tb").hidden=home;$("progbar").parentNode.hidden=home;
   $("navstart").toggleAttribute("aria-current",home);if(home)$("navstart").setAttribute("aria-current","page");
   if(home)return renderHome();
@@ -562,7 +575,7 @@ function render(){
 function ringSvg(nr,n,sz){const R=sz/2-2.5,C=2*Math.PI*R;return `<svg class="big" width="${sz}" height="${sz}" viewBox="0 0 ${sz} ${sz}" aria-hidden="true"><circle cx="${sz/2}" cy="${sz/2}" r="${R}" fill="none" stroke="var(--fill)" stroke-width="3"/><circle cx="${sz/2}" cy="${sz/2}" r="${R}" fill="none" stroke="var(--tint)" stroke-width="3" stroke-linecap="round" stroke-dasharray="${(C*nr/n).toFixed(2)} ${C.toFixed(2)}" transform="rotate(-90 ${sz/2} ${sz/2})"/></svg>`}
 const GO='<svg class="go" width="9" height="15" viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l8 8-8 8"/></svg>';
 __PANCHJS__
-const SKD=__SKDATA__,PNM=__PANCHNAMES__,ZC=__ZONES__,ZA=__ZALIAS__;
+const INF=__INFO__,SKD=__SKDATA__,PNM=__PANCHNAMES__,ZC=__ZONES__,ZA=__ZALIAS__;
 const WIN=[["-11:00","Coordinated Universal Time-11","Pacific/Pago_Pago"],["-10:00","Aleutian Islands","America/Adak"],["-10:00","Hawaii","Pacific/Honolulu"],["-09:30","Marquesas Islands","Pacific/Marquesas"],["-09:00","Alaska","America/Anchorage"],["-08:00","Baja California","America/Tijuana"],["-08:00","Pacific Time (US & Canada)","America/Los_Angeles"],["-07:00","Arizona","America/Phoenix"],["-07:00","Chihuahua, La Paz, Mazatlan","America/Mazatlan"],["-07:00","Mountain Time (US & Canada)","America/Denver"],["-06:00","Central America","America/Guatemala"],["-06:00","Central Time (US & Canada)","America/Chicago"],["-06:00","Easter Island","Pacific/Easter"],["-06:00","Guadalajara, Mexico City, Monterrey","America/Mexico_City"],["-06:00","Saskatchewan","America/Regina"],["-05:00","Bogota, Lima, Quito, Rio Branco","America/Bogota"],["-05:00","Chetumal","America/Cancun"],["-05:00","Eastern Time (US & Canada)","America/New_York"],["-05:00","Haiti","America/Port-au-Prince"],["-05:00","Havana","America/Havana"],["-05:00","Indiana (East)","America/Indiana/Indianapolis"],["-05:00","Turks and Caicos","America/Grand_Turk"],["-04:00","Asuncion","America/Asuncion"],["-04:00","Atlantic Time (Canada)","America/Halifax"],["-04:00","Caracas","America/Caracas"],["-04:00","Cuiaba","America/Cuiaba"],["-04:00","Georgetown, La Paz, Manaus, San Juan","America/Guyana"],["-04:00","Port of Spain","America/Port_of_Spain"],["-04:00","Santiago","America/Santiago"],["-03:30","Newfoundland","America/St_Johns"],["-03:00","Araguaina","America/Araguaina"],["-03:00","Brasilia","America/Sao_Paulo"],["-03:00","Cayenne, Fortaleza","America/Cayenne"],["-03:00","City of Buenos Aires","America/Argentina/Buenos_Aires"],["-03:00","Greenland","America/Nuuk"],["-03:00","Montevideo","America/Montevideo"],["-03:00","Paramaribo","America/Paramaribo"],["-03:00","Punta Arenas","America/Punta_Arenas"],["-03:00","Saint Pierre and Miquelon","America/Miquelon"],["-03:00","Salvador","America/Bahia"],["-02:00","Fernando de Noronha","America/Noronha"],["-01:00","Azores","Atlantic/Azores"],["-01:00","Cabo Verde Islands","Atlantic/Cape_Verde"],["","Dublin, Edinburgh, Lisbon, London","Europe/London"],["","Monrovia, Reykjavik","Atlantic/Reykjavik"],["+00:00","Sao Tome","Africa/Sao_Tome"],["+01:00","Casablanca","Africa/Casablanca"],["+01:00","Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna","Europe/Zurich"],["+01:00","Belgrade, Bratislava, Budapest, Ljubljana, Prague","Europe/Budapest"],["+01:00","Brussels, Copenhagen, Madrid, Paris","Europe/Paris"],["+01:00","Sarajevo, Skopje, Warsaw, Zagreb","Europe/Warsaw"],["+01:00","West Central Africa","Africa/Lagos"],["+02:00","Amman","Asia/Amman"],["+02:00","Athens, Bucharest","Europe/Bucharest"],["+02:00","Beirut","Asia/Beirut"],["+02:00","Cairo","Africa/Cairo"],["+02:00","Chisinau","Europe/Chisinau"],["+02:00","Damascus","Asia/Damascus"],["+02:00","Gaza, Hebron","Asia/Hebron"],["+02:00","Harare, Pretoria, Durban","Africa/Johannesburg"],["+02:00","Helsinki, Kyiv, Riga, Sofia, Tallinn, Vilnius","Europe/Kyiv"],["+02:00","Jerusalem","Asia/Jerusalem"],["+02:00","Juba","Africa/Juba"],["+02:00","Kaliningrad","Europe/Kaliningrad"],["+02:00","Khartoum","Africa/Khartoum"],["+02:00","Tripoli","Africa/Tripoli"],["+02:00","Windhoek","Africa/Windhoek"],["+03:00","Baghdad","Asia/Baghdad"],["+03:00","Istanbul","Europe/Istanbul"],["+03:00","Kuwait, Riyadh, Doha","Asia/Riyadh"],["+03:00","Minsk","Europe/Minsk"],["+03:00","Moscow, St. Petersburg","Europe/Moscow"],["+03:00","Nairobi","Africa/Nairobi"],["+03:00","Volgograd","Europe/Volgograd"],["+03:30","Tehran","Asia/Tehran"],["+04:00","Abu Dhabi, Dubai, Muscat","Asia/Dubai"],["+04:00","Astrakhan, Ulyanovsk","Europe/Astrakhan"],["+04:00","Baku","Asia/Baku"],["+04:00","Izhevsk, Samara","Europe/Samara"],["+04:00","Port Louis","Indian/Mauritius"],["+04:00","Saint-Denis (Réunion)","Indian/Reunion"],["+04:00","Saratov","Europe/Saratov"],["+04:00","Tbilisi","Asia/Tbilisi"],["+04:00","Yerevan","Asia/Yerevan"],["+04:30","Kabul","Asia/Kabul"],["+05:00","Ashgabat, Tashkent","Asia/Tashkent"],["+05:00","Ekaterinburg","Asia/Yekaterinburg"],["+05:00","Islamabad, Karachi","Asia/Karachi"],["+05:00","Maldives","Indian/Maldives"],["+05:30","Chennai, Kolkata, Mumbai, New Delhi","Asia/Kolkata"],["+05:30","Sri Jayawardenepura, Colombo, Jaffna","Asia/Colombo"],["+05:45","Kathmandu","Asia/Kathmandu"],["+06:00","Astana","Asia/Almaty"],["+06:00","Dhaka","Asia/Dhaka"],["+06:00","Omsk","Asia/Omsk"],["+06:30","Yangon (Rangoon)","Asia/Yangon"],["+07:00","Bangkok, Hanoi, Jakarta","Asia/Bangkok"],["+07:00","Barnaul, Gorno-Altaysk","Asia/Barnaul"],["+07:00","Hovd","Asia/Hovd"],["+07:00","Krasnoyarsk","Asia/Krasnoyarsk"],["+07:00","Novosibirsk","Asia/Novosibirsk"],["+07:00","Tomsk","Asia/Tomsk"],["+08:00","Beijing, Chongqing, Hong Kong, Urumqi","Asia/Shanghai"],["+08:00","Irkutsk","Asia/Irkutsk"],["+08:00","Kuala Lumpur, Singapore","Asia/Singapore"],["+08:00","Perth","Australia/Perth"],["+08:00","Taipei","Asia/Taipei"],["+08:00","Ulaanbaatar","Asia/Ulaanbaatar"],["+08:45","Eucla","Australia/Eucla"],["+09:00","Chita","Asia/Chita"],["+09:00","Osaka, Sapporo, Tokyo","Asia/Tokyo"],["+09:00","Pyongyang","Asia/Pyongyang"],["+09:00","Seoul","Asia/Seoul"],["+09:00","Yakutsk","Asia/Yakutsk"],["+09:30","Adelaide","Australia/Adelaide"],["+09:30","Darwin","Australia/Darwin"],["+10:00","Brisbane","Australia/Brisbane"],["+10:00","Canberra, Melbourne, Sydney","Australia/Sydney"],["+10:00","Guam, Port Moresby","Pacific/Port_Moresby"],["+10:00","Hobart","Australia/Hobart"],["+10:00","Vladivostok","Asia/Vladivostok"],["+10:30","Lord Howe Island","Australia/Lord_Howe"],["+11:00","Bougainville Island","Pacific/Bougainville"],["+11:00","Chokurdakh","Asia/Srednekolymsk"],["+11:00","Magadan","Asia/Magadan"],["+11:00","Norfolk Island","Pacific/Norfolk"],["+11:00","Sakhalin","Asia/Sakhalin"],["+11:00","Solomon Islands, New Caledonia","Pacific/Guadalcanal"],["+12:00","Anadyr, Petropavlovsk-Kamchatsky","Asia/Kamchatka"],["+12:00","Auckland, Wellington","Pacific/Auckland"],["+12:00","Fiji","Pacific/Fiji"],["+12:45","Chatham Islands","Pacific/Chatham"],["+13:00","Nuku'alofa","Pacific/Tongatapu"],["+13:00","Samoa","Pacific/Apia"],["+14:00","Kiritimati Island","Pacific/Kiritimati"]];
 // Ort für den Sonnenaufgang: erste Stadt der Zeile, wo sie von der Zeitzonen-Hauptstadt abweicht
 const WCO={"Asia/Kolkata":[13.08,80.27],"Europe/Zurich":[47.38,8.54],"Asia/Colombo":[6.93,79.86]};
@@ -683,11 +696,23 @@ $("onext").addEventListener("click",()=>{if(obStep>=OBN-1)return obDone();obStep
 $("oback").addEventListener("click",()=>{if(obStep>0){obStep--;obRender()}});
 $("oskip").addEventListener("click",obDone);
 $("obagain").addEventListener("click",obOpen);
+function footHtml(){const I=INF.i[st.l];return I.foot.map(x=>`<p>${esc(x)}</p>`).join("")+`<p class="by">${esc(I.by)} ${esc(INF.name)}</p><nav><a href="#datenschutz">${esc(I.priv)}</a><a href="#hilfe">${esc(I.help)}</a></nav>`}
+function renderInfo(){const I=INF.i[st.l],pv=location.hash==="#datenschutz";
+  $("home").hidden=true;$("reader").hidden=true;document.querySelector(".tb").hidden=true;$("progbar").parentNode.hidden=true;$("ztop").hidden=true;$("info").hidden=false;
+  document.title=(pv?I.privT:I.helpT)+" · Nandi";
+  let h=`<button class="ib2" id="infoback">‹ ${esc(I.back)}</button><h1>${esc(pv?I.privT:I.helpT)}</h1><p class="stand">${esc(I.upd)} ${esc(I.date)}</p>`;
+  if(pv)h+=I.P.map(([a,b])=>`<h2>${esc(a)}</h2><p>${esc(b)}</p>`).join("");
+  else{const [q,...rest]=I.H;
+    h+=`<h2>${esc(q[0])}</h2><p>${esc(q[1])}</p><div class="cbtn"><a href="mailto:${esc(INF.email)}?subject=Nandi">${esc(I.mail)}<small>${esc(INF.email)}</small></a><a href="${esc(INF.issues)}" target="_blank" rel="noopener">${esc(I.gh)}<small>${esc(I.ghN)}</small></a></div>`;
+    h+=rest.map(([a,b])=>`<h2>${esc(a)}</h2><p>${esc(b)}</p>`).join("");
+    h+=`<h2>${esc(I.fq)}</h2><dl>${I.F.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${omTxt(b)}</dd>`).join("")}</dl>`;
+    h+=`<p style="margin-top:22px">${esc(I.src)}: <a href="${esc(INF.repo)}" target="_blank" rel="noopener">github.com/Mathu145/nandi</a> · <a href="#datenschutz">${esc(I.priv)}</a></p>`}
+  $("info").innerHTML=h;$("infoback").onclick=()=>{if(history.length>1)history.back();else location.hash="#start"};sidebar({id:""},-1)}
 function renderHome(){
   const u=UI[st.l],L=st.l,s=st.s;document.title="Nandi";$("ztop").hidden=true;
   $("htag").textContent=u.tag;$("hpanh").textContent=u.pan;$("habouth").textContent=u.aboutH;$("habout").innerHTML=u.about.map(x=>`<p lang="${st.l}">${esc(x)}</p>`).join("");$("hlibh").textContent=u.mylib;
   const cnt=t=>t.units.filter(x=>rd(t.id).includes(x.id)).length;
-  renderPanch();renderSk();
+  renderPanch();renderSk();$("hfoot").innerHTML=footHtml();
   const fv=T.filter(t=>st.fav.includes(t.id));
   $("hlib").innerHTML=fv.length?`<div class="group">${fv.map(t=>`<div class="ccard fv"><button class="fav" data-fav="${t.id}" aria-pressed="true" aria-label="${esc(u.favRem)}" title="${esc(u.favRem)}">${BOOK}</button><a class="cin" href="${href(t,t.units[0])}"><span class="tx"><b>${esc(t.title)}</b><small>Veda · ${esc(u.readN.replace("{n}",cnt(t)).replace("{t}",t.units.length))}</small><span class="pbar wide"><i style="width:${cnt(t)?Math.max(3,100*cnt(t)/t.units.length):0}%"></i></span></span>${GO}</a><span class="omr">${OMK()}</span></div>`).join("")}</div>`
     :`<div class="group"><div class="cell favempty">${OMK()}<div><p>${omTxt(u.favEmpty)}</p><button id="favopen">${esc(u.favOpen)}</button></div></div></div>`;
