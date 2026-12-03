@@ -40,7 +40,8 @@ a{color:var(--tint)}
 .scrim{position:fixed;inset:0;z-index:30;background:var(--scrim);opacity:0;pointer-events:none;transition:opacity .25s}
 .scrim.on{opacity:1;pointer-events:auto}
 .side h2{font:700 28px/1.15 var(--uid);letter-spacing:-.02em;margin:6px 10px 14px}
-.grp{font:600 15px var(--ui);color:var(--lab2);display:flex;align-items:center;gap:6px;padding:10px 10px 6px;border:0;background:none;width:100%;cursor:pointer;text-align:left}
+.grp{font:600 22px/1.2 var(--head);color:var(--lab);display:flex;align-items:center;gap:10px;margin:14px 0 8px;padding:12px 14px;border:1px solid var(--sep);border-radius:14px;background:var(--goldbg);width:100%;cursor:pointer;text-align:left}
+.grp svg{color:var(--gold);flex:none}.grp .gname{flex:1}.grp .gcount{font:500 13px var(--ui);color:var(--gold);background:var(--bg2);border:1px solid var(--sep);border-radius:10px;padding:2px 8px}
 .grp svg,.disc svg{transition:transform .2s}.grp[aria-expanded=false] svg,.disc[aria-expanded=false] svg{transform:rotate(-90deg)}
 .nav{list-style:none;margin:0;padding:0}
 .item{display:flex;align-items:center;gap:2px}
@@ -355,7 +356,7 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
   <a class="brand" href="#start"><svg width="24" height="24" viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg>Nandi</a>
   <h2 id="libt"></h2>
   <ul class="nav"><li><div class="item"><a href="#start" id="navstart"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg><span id="navstartt"></span></a></div></li></ul>
-  <button class="grp" id="grpv" aria-controls="navv"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>Veda</button>
+  <button class="grp" id="grpv" aria-controls="navv"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span class="gname">Veda</span><span class="gcount" id="grpn"></span></button>
   <ul class="nav" id="navv"></ul>
   <p class="soon" id="soon"></p>
 </aside>
@@ -536,7 +537,7 @@ function chrome(){
   $("tsv").setAttribute("aria-checked",st.sv);$("tlat").setAttribute("aria-checked",st.lat);
   applySb();
 }
-function sidebar(cur,ci){
+function sidebar(cur,ci){{const gn=$("grpn");if(gn)gn.textContent=T.length}
   const u=UI[st.l],R=7,C=2*Math.PI*R;
   $("grpv").setAttribute("aria-expanded",!st.fold.veda);$("navv").hidden=!!st.fold.veda;
   $("navv").innerHTML=T.map(t=>{const r=rd(t.id),nr=t.units.filter(x=>r.includes(x.id)).length,open=!folded(t.id,cur.id),isc=t.id===cur.id;
@@ -814,7 +815,7 @@ applyZ();
 $("zm").addEventListener("click",()=>zoomBy(-1));
 $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
-const VER="5337483c3e99";let updShown=false;
+const VER="192d20a6272f";let updShown=false;
 function checkUpd(){if(updShown||!/^https?:$/.test(location.protocol))return;
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.v&&j.v!==VER){updShown=true;const u=UI[st.l];$("updt").textContent=u.upd;$("updn").textContent=u.updN;$("updb").textContent=u.updB;$("upd").hidden=false}}).catch(()=>{})}
 $("updb").addEventListener("click",()=>{save();location.reload()});
