@@ -746,7 +746,7 @@ const omTxt=x=>esc(x).split("ॐ").join(`<span class="sc-${st.s}" style="color:v
 function toggleFav(id){const i=st.fav.indexOf(id);if(i<0)st.fav.push(id);else st.fav.splice(i,1);save();const{t,i:ci}=loc();if(isHome())renderHome();else sidebar(t,ci)}
 document.addEventListener("click",e=>{const b=e.target.closest(".fav");if(b){e.preventDefault();toggleFav(b.dataset.fav);return}
   if(e.target.closest("#favopen")){if(innerWidth>=900){st.sb=true;save();applySb()}else side(true)}});
-let obStep=0;const OBN=7;
+let obStep=0;const OBN=8;
 function obOpen(){obStep=0;$("onb").hidden=false;sheet(false);obRender()}
 function obDone(){st.onb=1;save();$("onb").hidden=true;chrome();render()}
 function obRender(){const u=UI[st.l],B=$("obody");
@@ -775,6 +775,7 @@ function obRender(){const u=UI[st.l],B=$("obody");
       <p style="margin-top:18px">${esc(u.obP)}</p><div class="list">${sw("pl",u.skA,L.auto)}</div>${plc}
       <label class="oplace" style="display:block;margin-top:12px"><b>${esc(u.skR)}</b><input class="tz fld" id="obstreet" style="margin-top:6px" placeholder="${esc(u.skPh)}" value="${esc(L.a)}" autocomplete="street-address"></label>`}
   else if(obStep===5)h=`<h2 id="obh">${esc(u.obD)}</h2><div class="list">${sw("sv",u.sv,st.sv)}${sw("lat",u.lat,st.lat)}</div>`;
+  else if(obStep===6)h=`<h2 id="obh">${esc(u.updG)}</h2><div class="list">${sw("un",u.updS,st.un!==false)}</div><p style="margin-top:12px">${esc(u.updH)}</p>`;
   else h=`<h2 id="obh">${esc(u.obF)}</h2><p>${omTxt(u.obFt)}</p><p>${esc(u.obG)}</p>`;
   B.innerHTML=h;
   $("oback").textContent=u.obB;$("oback").hidden=obStep===0;$("oskip").textContent=u.obSk;$("oskip").hidden=obStep===OBN-1;
@@ -783,7 +784,7 @@ $("obody").addEventListener("click",e=>{const b=e.target.closest("button");if(!b
   if(d.obpm)st.pm=d.obpm;else if(d.obl)st.l=d.obl;else if(d.obs)st.s=d.obs;else if(d.obt)st.th=d.obt;
   else if(d.ob==="tz")st.tz=st.tz==="auto"?((WIN.find(w=>w[2]===devTz)||WIN.find(w=>w[2]==="Europe/Zurich"))[2]):"auto";
   else if(d.ob==="pl"){const L=skLoc();st.loc=Object.assign({},st.loc||{},L.auto?{auto:false,c:L.c,cc:L.cc,r:L.r}:{auto:true});fillSk();renderSk()}
-  else if(d.ob==="sv")st.sv=!st.sv;else if(d.ob==="lat")st.lat=!st.lat;else return;
+  else if(d.ob==="sv")st.sv=!st.sv;else if(d.ob==="lat")st.lat=!st.lat;else if(d.ob==="un")st.un=st.un===false;else return;
   save();chrome();render();obRender()});
 $("obody").addEventListener("input",e=>{const k=e.target.id==="obstreet"?"a":e.target.id==="obplace"?"p":"";if(k){st.loc=Object.assign({},st.loc||{},{[k]:e.target.value});save();fillSk();renderSk()}});
 $("obody").addEventListener("change",e=>{const t=e.target;if(t.id==="obtz"){st.tz=t.value;save();fillTz();renderPanch();renderSk();obRender()}
@@ -872,7 +873,7 @@ applyZ();
 $("zm").addEventListener("click",()=>zoomBy(-1));
 $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
-const VER="2d6074538435";let updShown=false;
+const VER="2d973a491f00";let updShown=false;
 function checkUpd(){if(updShown||!/^https?:$/.test(location.protocol))return;
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.v&&j.v!==VER){let tried="";try{tried=sessionStorage.getItem("nandiUpd")||""}catch(e){}if(tried===j.v)return;updShown=true;updTo=j.v;if(st.un===false){doUpd();return}const u=UI[st.l];let n=15;$("updt").textContent=u.upd;$("updb").textContent=u.updB;
     const tick=()=>{$("updn").textContent=u.updN+" "+u.updC.replace("{n}",n);if(n--<=0)doUpd();else setTimeout(tick,1000)};tick();$("upd").hidden=false;$("updbg").hidden=false}}).catch(()=>{})}

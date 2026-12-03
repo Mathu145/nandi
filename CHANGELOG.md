@@ -23,6 +23,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ## 2026-12-03
 
 ### Geändert (später am Tag)
+- Einführung (`tools/template.html`): neuer Schritt „Aktualisierungen“ mit dem Schalter „Hinweis bei neuer Version“ (jetzt 8 Schritte).
 - Neue Version (`tools/template.html`): Die Hinweis-Meldung zählt jetzt 15 Sekunden herunter und aktualisiert die Seite danach von selbst, wenn man nicht vorher auf „Aktualisieren“ tippt.
 - Einstellungen: neuer Bereich „Aktualisierungen“ mit dem Schalter „Hinweis bei neuer Version“ (Standard: ein; Feld `un` in den gespeicherten Einstellungen). Aus = die Seite aktualisiert sich bei einer neuen Version sofort ohne Hinweis. Texte in 5 Sprachen. Schutz gegen Endlos-Neuladen, falls der Browser noch die alte Seite aus dem Zwischenspeicher liefert (`sessionStorage` „nandiUpd“).
 - Meldung „Neue Version verfügbar“ (`tools/template.html`): Die Seite dahinter wird jetzt unscharf (geblurt) und leicht abgedunkelt, bis man auf „Aktualisieren“ tippt.
