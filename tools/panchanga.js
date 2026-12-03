@@ -29,6 +29,9 @@ function compute(z,lat,lon,now=new Date()){
   const s=sunLon(T),mo=moonLon(T),ss=n360(s-a),ms=n360(mo-a),el=n360(mo-s);
   const ti=Math.floor(el/12),rasi=Math.floor(ss/30),wd=new Date(Date.UTC(y,m-1,d)).getUTCDay();
   const yr=y-((m<=4&&rasi>=9)?1:0);
-  return{inst,approx,rise,noon,sset,yi:((yr-1987)%60+60)%60,ay:(rasi>=9||rasi<=2)?0:1,rtu:Math.floor(((rasi+12)%12)/2),masa:rasi,pk:ti<15?0:1,ti,wd,nk:Math.floor(ms/(360/27)),sun:ss,moon:ms}}
+  const yg=Math.floor(n360(ss+ms)/(360/27)),kn=Math.floor(el/6),kar=kn===0?10:kn>=57?kn-50:(kn-1)%7,cr=Math.floor(ms/30);
+  let lg=null;if(lat!=null){const jn=now.getTime()/864e5+2440587.5,ra=n360(280.46061837+360.98564736629*(jn-2451545)+lon)*Math.PI/180,ep=23.4393*Math.PI/180,ph=lat*Math.PI/180;
+    const asc=n360(Math.atan2(Math.cos(ra),-(Math.sin(ra)*Math.cos(ep)+Math.tan(ph)*Math.sin(ep)))*180/Math.PI);lg=Math.floor(n360(asc-ayan(jn))/30)}
+  return{inst,approx,rise,noon,sset,yi:((yr-1987)%60+60)%60,ay:(rasi>=9||rasi<=2)?0:1,rtu:Math.floor(((rasi+12)%12)/2),masa:rasi,pk:ti<15?0:1,ti,wd,nk:Math.floor(ms/(360/27)),yg,kar,cr,lg,now,sun:ss,moon:ms}}
 return{compute,sunrise,sunLon,moonLon};
 })();

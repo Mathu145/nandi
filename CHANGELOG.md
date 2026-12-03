@@ -23,6 +23,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ## 2026-12-03
 
 ### Hinzugefügt
+- Pañcāṅgam: Rāśi (Mond), Yoga und Karaṇa zum Sonnenaufgang sowie Lagna für die aktuelle Uhrzeit; geprüft gegen Swiss Ephemeris (`tools/panchanga.js`, `tools/build.py`, `tools/template.html`).
 - `CHANGELOG.md` (diese Datei) und `AGENTS.md`: Pflicht, jede Änderung hier festzuhalten.
 - Seite **Rückmeldung senden** (`#rueckmeldung`): Formular über Web3Forms mit hCaptcha, Link zu GitHub-Issues (`tools/info_pages.py`, `tools/template.html`).
 - Seiten **Datenschutz** (`#datenschutz`) und **Hilfe & Kontakt** (`#hilfe`) in 5 Sprachen; Fusszeile auf der Startseite mit Zweck (nicht kommerziell), KI-Hinweis und „Erstellt von Mathusan Sharma Aiyadurai Iyer“.

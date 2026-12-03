@@ -601,7 +601,8 @@ function renderPanch(){const u=UI[st.l],P=place(),z=P.z,cname=P.name,s=st.s;let 
   try{r=PN.compute(z,P.lat,P.lon)}catch(e){$("ptab").innerHTML="";return}
   const N=PNM[s],NI=PNM.iast,ti=r.ti%15,tiN=r.ti===14?"purn":r.ti===29?"ama":ti;
   const pick=(k,i)=>[N[k][i],NI[k][i]];
-  const rows=[["Saṃvatsara",pick("yr",r.yi)],["Ayana",pick("ay",r.ay)],["Ṛtu",pick("rtu",r.rtu)],["Māsa",pick("masa",r.masa)],["Pakṣa",pick("pk",r.pk)],["Tithi",tiN==="purn"?[N.purn,NI.purn]:tiN==="ama"?[N.ama,NI.ama]:pick("ti",ti)],["Vāra",pick("vara",r.wd)],["Nakṣatra",pick("nk",r.nk)]];
+  const rows=[["Saṃvatsara",pick("yr",r.yi)],["Ayana",pick("ay",r.ay)],["Ṛtu",pick("rtu",r.rtu)],["Māsa",pick("masa",r.masa)],["Pakṣa",pick("pk",r.pk)],["Tithi",tiN==="purn"?[N.purn,NI.purn]:tiN==="ama"?[N.ama,NI.ama]:pick("ti",ti)],["Vāra",pick("vara",r.wd)],["Nakṣatra",pick("nk",r.nk)],["Rāśi",pick("masa",r.cr)],["Yoga",pick("yoga",r.yg)],["Karaṇa",pick("kar",r.kar)]];
+  if(r.lg!=null)rows.push(["Lagna · "+new Intl.DateTimeFormat(st.l==="ta"?"ta-IN":st.l,{timeZone:z,hour:"2-digit",minute:"2-digit"}).format(r.now),pick("masa",r.lg)]);
   const tm=new Intl.DateTimeFormat(st.l==="ta"?"ta-IN":st.l,{timeZone:z,hour:"2-digit",minute:"2-digit"}).format(r.inst);
   const fT=d=>d?new Intl.DateTimeFormat(st.l==="ta"?"ta-IN":st.l,{timeZone:z,hour:"2-digit",minute:"2-digit"}).format(d):"—";
   const SI=p=>`<svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">${p}</svg>`;

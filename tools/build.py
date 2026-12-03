@@ -125,9 +125,11 @@ P = {
  "ti": "prathamāyām dvitīyāyām tṛtīyāyām caturthyām pañcamyām ṣaṣṭhyām saptamyām aṣṭamyām navamyām daśamyām ekādaśyām dvādaśyām trayodaśyām caturdaśyām".split(),
  "vara": "bhānu indu bhauma saumya guru bhṛgu sthira".split(),
  "nk": ["aśvinī","bharaṇī","kṛttikā","rohiṇī","mṛgaśīrṣa","ārdrā","punarvasu","puṣya","āśleṣā","maghā","pūrva phalgunī","uttara phalgunī","hasta","citrā","svātī","viśākhā","anurādhā","jyeṣṭhā","mūla","pūrva āṣāḍhā","uttara āṣāḍhā","śravaṇa","dhaniṣṭhā","śatabhiṣaj","pūrva bhādrapadā","uttara bhādrapadā","revatī"],
+ "yoga": "viṣkambha prīti āyuṣmān saubhāgya śobhana atigaṇḍa sukarman dhṛti śūla gaṇḍa vṛddhi dhruva vyāghāta harṣaṇa vajra siddhi vyatīpāta varīyas parigha śiva siddha sādhya śubha śukla brahma aindra vaidhṛti".split(),
+ "kar": "bava bālava kaulava taitila gara vaṇija viṣṭi śakuni catuṣpāda nāga kiṃstughna".split(),
  "purn": "paurṇamāsyām", "ama": "amāvāsyāyām",
 }
-assert len(P["yr"]) == 60 and len(P["nk"]) == 27
+assert len(P["yr"]) == 60 and len(P["nk"]) == 27 and len(P["yoga"]) == 27 and len(P["kar"]) == 11
 def tr(x, s): return x if s == "iast" else (t.process("IAST", SCRIPTS[s], x).strip() if isinstance(x, str) else [tr(y, s) for y in x])
 PNAMES = {s: {k: tr(v, s) for k, v in P.items()} for s in SCRIPTS}
 for _s in SCRIPTS: PNAMES[_s]["om"] = "oṃ namaḥ śivāya" if _s == "iast" else t.process("Devanagari", SCRIPTS[_s], "ॐ नमः शिवाय").strip()
