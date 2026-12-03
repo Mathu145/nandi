@@ -94,6 +94,22 @@ add("namakam", "Namakam", "anu",
       "La primera parte del Śrī Rudram (Taittirīya Saṃhitā 4.5): once anuvākas que honran a Rudra en todo con «namo namaḥ»."),
     [["https://sanskritdocuments.org/doc_veda/rudra.html", SD]])
 
+add("bhu", "Bhū Sūktam", "man",
+    X("பூமித் தாயையும் அக்னியையும் போற்றும் பூ சூக்தம், தைத்திரீய சம்ஹிதை 1.5.3 இலிருந்து.",
+      "Das Bhū Sūktam an die Mutter Erde und an Agni, aus der Taittirīya Saṃhitā 1.5.3.",
+      "The Bhū Sūktam to Mother Earth and to Agni, from the Taittirīya Saṃhitā 1.5.3.",
+      "Le Bhū Sūktam à la Terre mère et à Agni, tiré de la Taittirīya Saṃhitā 1.5.3.",
+      "El Bhū Sūktam a la Madre Tierra y a Agni, de la Taittirīya Saṃhitā 1.5.3."),
+    [["https://sanskritdocuments.org/doc_veda/bhuusuukta.html", SD]])
+
+add("bhagya", "Bhāgya Sūktam", "man",
+    X("காலையில் தேவர்களையும் பகனையும் அழைத்து நல்வாழ்வையும் பாக்கியத்தையும் வேண்டும் பாக்ய சூக்தம் (ருக் வேதம் 7.41, தைத்திரீய பிராமணம் 2.8.9).",
+      "Das Bhāgya Sūktam: Am Morgen werden die Götter und Bhaga angerufen, um Glück und Wohlergehen zu erbitten (Ṛgveda 7.41, Taittirīya Brāhmaṇa 2.8.9).",
+      "The Bhāgya Sūktam: in the morning the gods and Bhaga are invoked for fortune and well-being (Ṛgveda 7.41, Taittirīya Brāhmaṇa 2.8.9).",
+      "Le Bhāgya Sūktam : le matin, on invoque les dieux et Bhaga pour la fortune et le bien-être (Ṛgveda 7.41, Taittirīya Brāhmaṇa 2.8.9).",
+      "El Bhāgya Sūktam: por la mañana se invoca a los dioses y a Bhaga para pedir fortuna y bienestar (Ṛgveda 7.41, Taittirīya Brāhmaṇa 2.8.9)."),
+    [["https://sanskritdocuments.org/doc_veda/bhaagyasuukta.html", SD]])
+
 ORDER = ["durga", "sri", "brahma", "shanti", "ayushya", "proksha", "vishnu", "rudras", "srirudram", "bhu", "bhagya",
          "namakam", "camakam", "punyaha", "mpushpa", "ghosha", "navagraha", "mrittika", "medha"]
 def ordered(): return sorted(META, key=lambda m: ORDER.index(m["id"]))
