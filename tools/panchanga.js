@@ -39,7 +39,7 @@ function compute(z,lat,lon,now=new Date(),sys="drk"){
   const rise=approx?null:inst,sset=lat==null?null:toInst(sunrise(y,m,d,lat,lon,true)),noon=rise&&sset?new Date((rise.getTime()+sset.getTime())/2):null;
   const jd=inst.getTime()/864e5+2440587.5,T=(jd-2451545)/36525,a=ayan(jd);
   let s=sunLon(T),mo=moonLon(T),ss=n360(s-a),ms=n360(mo-a);
-  if(sys==="vakya"){const A=Math.round(Date.UTC(y,m-1,d)/864e5+2440588)-588466;ss=vSun(A);ms=vMoon(A)}
+  if(sys==="vakya"){const A=Math.round(Date.UTC(y,m-1,d)/864e5+2440588)-588466;const Ai=A+(inst-Date.UTC(y,m-1,d))/864e5;ss=vSun(Ai);ms=vMoon(Ai)}
   const el=n360(ms-ss);
   const ti=Math.floor(el/12),rasi=Math.floor(ss/30),wd=new Date(Date.UTC(y,m-1,d)).getUTCDay();
   const yr=y-((m<=4&&rasi>=9)?1:0);
@@ -49,7 +49,7 @@ function compute(z,lat,lon,now=new Date(),sys="drk"){
   const lg=lat!=null?Math.floor(ascAt(now)/30):null;
   // Positionen zu beliebiger Zeit im gewählten System
   const A0=Math.round(Date.UTC(y,m-1,d)/864e5+2440588)-588466;
-  const pos=t=>{if(sys==="vakya"){const A=A0+(t-inst)/864e5;return[vSun(A),vMoon(A)]}
+  const pos=t=>{if(sys==="vakya"){const A=A0+(t-Date.UTC(y,m-1,d))/864e5;return[vSun(A),vMoon(A)]}
     const j=t.getTime()/864e5+2440587.5,TT=(j-2451545)/36525,aa=ayan(j);return[n360(sunLon(TT)-aa),n360(moonLon(TT)-aa)]};
   // nächster Wechsel: Grösse fn (0–360°, wachsend) erreicht die nächste Grenze im Abstand w
   const nextB=(fn,w,t0,stepH,maxD)=>{const q0=fn(t0),tg=(Math.floor(q0/w+1e-9)+1)*w;let a=t0.getTime(),acc=q0,qa=q0;const lim=a+maxD*864e5;
