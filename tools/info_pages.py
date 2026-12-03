@@ -21,7 +21,7 @@ INFO = {
   ["Standort", "Die Seite fragt nie nach deinem Standort. Pañcāṅgam, Sonnenzeiten und Saṅkalpam-Ort werden auf deinem Gerät aus der Zeitzone berechnet oder aus dem, was du selbst einstellst."],
   ["Hosting und Schriften", "Die Seite liegt auf GitHub Pages (GitHub). Die Schriften werden von Google Fonts geladen. Dabei erhalten GitHub bzw. Google technisch bedingt deine IP-Adresse; es gelten deren Datenschutzerklärungen. Die Prüfung auf eine neue Version lädt nur eine kleine Datei von dieser Seite."],
   ["Vorlesen", "Das Vorlesen nutzt die Sprachausgabe deines Geräts bzw. Browsers. Je nach Gerät kann diese einen Online-Dienst des Herstellers verwenden."],
-  ["Wenn du mir schreibst", "Das Formular wird über den Dienst Web3Forms an mich weitergeleitet. Eine E-Mail-Adresse, die du freiwillig angibst, verwende ich nur, um dir zu antworten. Eine Meldung über GitHub ist öffentlich sichtbar."],
+  ["Wenn du mir schreibst", "Das Formular wird über den Dienst Web3Forms an mich weitergeleitet. Gegen Spam prüft hCaptcha, dass ein Mensch sendet; dabei erhält hCaptcha technische Daten wie deine IP-Adresse, es gilt dessen Datenschutzerklärung. Eine E-Mail-Adresse, die du freiwillig angibst, verwende ich nur, um dir zu antworten. Eine Meldung über GitHub ist öffentlich sichtbar."],
   ["Kinder", "Die Seite ist für alle Altersgruppen geeignet und sammelt von niemandem persönliche Daten."],
   ["Verantwortlich", NAME + ". Bei Änderungen dieser Hinweise steht hier das neue Datum."]],
  "H": [
@@ -49,7 +49,7 @@ INFO = {
   ["Location", "The site never asks for your location. The pañcāṅgam, sun times and saṅkalpam place are worked out on your device from the time zone, or from what you set yourself."],
   ["Hosting and fonts", "The site is hosted on GitHub Pages (GitHub). Fonts are loaded from Google Fonts. For technical reasons GitHub and Google receive your IP address; their privacy policies apply. The check for a new version only loads a small file from this site."],
   ["Read aloud", "Reading aloud uses your device's or browser's speech engine. Depending on the device, it may use an online service of the manufacturer."],
-  ["If you write to me", "The form is forwarded to me through the Web3Forms service. An email address you choose to add is used only to reply to you. A report on GitHub is public."],
+  ["If you write to me", "The form is forwarded to me through the Web3Forms service. Against spam, hCaptcha checks that a person is sending; hCaptcha receives technical data such as your IP address, and its privacy policy applies. An email address you choose to add is used only to reply to you. A report on GitHub is public."],
   ["Children", "The site is suitable for all ages and collects no personal data from anyone."],
   ["Responsible", NAME + ". If these notes change, the new date appears here."]],
  "H": [
@@ -77,7 +77,7 @@ INFO = {
   ["Localisation", "Le site ne demande jamais votre position. Le pañcāṅgam, les heures du soleil et le lieu du saṅkalpam sont calculés sur votre appareil à partir du fuseau horaire ou de ce que vous réglez vous-même."],
   ["Hébergement et polices", "Le site est hébergé sur GitHub Pages (GitHub). Les polices sont chargées depuis Google Fonts. Pour des raisons techniques, GitHub et Google reçoivent votre adresse IP ; leurs politiques de confidentialité s'appliquent. La vérification d'une nouvelle version ne charge qu'un petit fichier de ce site."],
   ["Lecture à voix haute", "La lecture utilise la synthèse vocale de votre appareil ou navigateur. Selon l'appareil, elle peut passer par un service en ligne du fabricant."],
-  ["Si vous m'écrivez", "Le formulaire m'est transmis par le service Web3Forms. Une adresse e-mail que vous indiquez sert uniquement à vous répondre. Un signalement sur GitHub est public."],
+  ["Si vous m'écrivez", "Le formulaire m'est transmis par le service Web3Forms. Contre le spam, hCaptcha vérifie qu'une personne envoie le message ; hCaptcha reçoit des données techniques comme votre adresse IP, sa politique de confidentialité s'applique. Une adresse e-mail que vous indiquez sert uniquement à vous répondre. Un signalement sur GitHub est public."],
   ["Enfants", "Le site convient à tous les âges et ne collecte aucune donnée personnelle."],
   ["Responsable", NAME + ". Si ces informations changent, la nouvelle date figure ici."]],
  "H": [
@@ -105,7 +105,7 @@ INFO = {
   ["Ubicación", "El sitio nunca pide tu ubicación. El pañcāṅgam, las horas del sol y el lugar del saṅkalpam se calculan en tu dispositivo a partir de la zona horaria o de lo que configures tú."],
   ["Alojamiento y fuentes", "El sitio está alojado en GitHub Pages (GitHub). Las fuentes se cargan desde Google Fonts. Por motivos técnicos, GitHub y Google reciben tu dirección IP; se aplican sus políticas de privacidad. La comprobación de una nueva versión solo carga un pequeño archivo de este sitio."],
   ["Lectura en voz alta", "La lectura usa la síntesis de voz de tu dispositivo o navegador. Según el dispositivo, puede usar un servicio en línea del fabricante."],
-  ["Si me escribes", "El formulario me llega a través del servicio Web3Forms. Un correo que indiques voluntariamente solo se usa para responderte. Un aviso en GitHub es público."],
+  ["Si me escribes", "El formulario me llega a través del servicio Web3Forms. Contra el spam, hCaptcha comprueba que envía una persona; hCaptcha recibe datos técnicos como tu dirección IP y se aplica su política de privacidad. Un correo que indiques voluntariamente solo se usa para responderte. Un aviso en GitHub es público."],
   ["Niños", "El sitio es apto para todas las edades y no recoge datos personales de nadie."],
   ["Responsable", NAME + ". Si estas indicaciones cambian, aquí aparece la nueva fecha."]],
  "H": [
@@ -133,7 +133,7 @@ INFO = {
   ["இருப்பிடம்", "இந்தத் தளம் உங்கள் இருப்பிடத்தைக் கேட்பதில்லை. பஞ்சாங்கம், சூரிய நேரங்கள், சங்கல்ப இடம் ஆகியவை நேர மண்டலத்திலிருந்தோ நீங்கள் அமைத்ததிலிருந்தோ உங்கள் சாதனத்திலேயே கணக்கிடப்படுகின்றன."],
   ["ஹோஸ்டிங் மற்றும் எழுத்துருக்கள்", "தளம் GitHub Pages (GitHub) இல் உள்ளது. எழுத்துருக்கள் Google Fonts இலிருந்து ஏற்றப்படுகின்றன. தொழில்நுட்பக் காரணங்களால் GitHub, Google உங்கள் IP முகவரியைப் பெறுகின்றன; அவற்றின் தனியுரிமைக் கொள்கைகள் பொருந்தும். புதிய பதிப்புச் சோதனை இந்தத் தளத்திலிருந்து ஒரு சிறிய கோப்பை மட்டுமே ஏற்றுகிறது."],
   ["படித்துக் காட்டுதல்", "உங்கள் சாதனத்தின் அல்லது உலாவியின் குரல் பயன்படுத்தப்படுகிறது. சாதனத்தைப் பொறுத்து அது உற்பத்தியாளரின் இணையச் சேவையைப் பயன்படுத்தலாம்."],
-  ["நீங்கள் எனக்கு எழுதினால்", "படிவம் Web3Forms சேவை மூலம் எனக்கு அனுப்பப்படுகிறது. நீங்கள் விரும்பித் தரும் மின்னஞ்சல் உங்களுக்குப் பதிலளிக்க மட்டுமே பயன்படும். GitHub இல் செய்யும் புகார் பொதுவில் தெரியும்."],
+  ["நீங்கள் எனக்கு எழுதினால்", "படிவம் Web3Forms சேவை மூலம் எனக்கு அனுப்பப்படுகிறது. ஸ்பாமைத் தடுக்க, அனுப்புபவர் மனிதர் என்பதை hCaptcha சரிபார்க்கிறது; அதற்காக hCaptcha உங்கள் IP முகவரி போன்ற தொழில்நுட்பத் தரவைப் பெறுகிறது, அதன் தனியுரிமைக் கொள்கை பொருந்தும். நீங்கள் விரும்பித் தரும் மின்னஞ்சல் உங்களுக்குப் பதிலளிக்க மட்டுமே பயன்படும். GitHub இல் செய்யும் புகார் பொதுவில் தெரியும்."],
   ["குழந்தைகள்", "இந்தத் தளம் எல்லா வயதினருக்கும் ஏற்றது; யாரிடமிருந்தும் தனிப்பட்ட தரவைச் சேகரிப்பதில்லை."],
   ["பொறுப்பாளர்", NAME + ". இந்தக் குறிப்புகள் மாறினால், புதிய தேதி இங்கே இருக்கும்."]],
  "H": [
@@ -152,6 +152,7 @@ INFO = {
 
 FS = {
 "de": {
+"fCapErr": "Die Sicherheitsprüfung konnte nicht geladen werden. Bitte später erneut versuchen oder über GitHub melden.",
 "fLink": "Formular, kein Konto nötig",
 "fT": "Rückmeldung senden",
 "fI": "Ein Fehler, eine Korrektur an einem Mantra oder ein Wunsch. Deine Nachricht kommt direkt bei mir an; du brauchst kein Konto.",
@@ -173,6 +174,7 @@ FS = {
 "fCtx": "Mitgeschickt werden nur: die Seite, von der du kommst, Sprache und Schrift. Dein Ort wird nicht mitgeschickt."
 },
 "en": {
+"fCapErr": "The security check could not be loaded. Please try again later or report on GitHub.",
 "fLink": "Form, no account needed",
 "fT": "Send feedback",
 "fI": "A bug, a correction to a mantra, or something you would like added. Your message comes straight to me; no account is needed.",
@@ -194,6 +196,7 @@ FS = {
 "fCtx": "Only this is sent along: the page you came from, language and script. Your place is not sent."
 },
 "fr": {
+"fCapErr": "La vérification de sécurité n'a pas pu être chargée. Réessayez plus tard ou signalez sur GitHub.",
 "fLink": "Formulaire, sans compte",
 "fT": "Envoyer un retour",
 "fI": "Un bug, une correction d'un mantra ou une suggestion. Votre message m'arrive directement ; aucun compte n'est nécessaire.",
@@ -215,6 +218,7 @@ FS = {
 "fCtx": "Seuls sont joints : la page d'où vous venez, la langue et l'écriture. Votre lieu n'est pas envoyé."
 },
 "es": {
+"fCapErr": "No se pudo cargar la verificación de seguridad. Inténtalo más tarde o avisa en GitHub.",
 "fLink": "Formulario, sin cuenta",
 "fT": "Enviar comentarios",
 "fI": "Un error, una corrección de un mantra o algo que te gustaría añadir. Tu mensaje me llega directamente; no hace falta cuenta.",
@@ -236,6 +240,7 @@ FS = {
 "fCtx": "Solo se envía además: la página de la que vienes, idioma y escritura. Tu lugar no se envía."
 },
 "ta": {
+"fCapErr": "பாதுகாப்புச் சோதனையை ஏற்ற முடியவில்லை. பின்னர் முயலுங்கள் அல்லது GitHub இல் தெரிவியுங்கள்.",
 "fLink": "படிவம், கணக்கு தேவையில்லை",
 "fT": "கருத்தை அனுப்பு",
 "fI": "ஒரு பிழை, ஒரு மந்திரத் திருத்தம், அல்லது நீங்கள் விரும்பும் ஒன்று. உங்கள் செய்தி நேரடியாக எனக்கு வரும்; கணக்கு தேவையில்லை.",
