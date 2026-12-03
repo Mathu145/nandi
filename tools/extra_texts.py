@@ -148,6 +148,14 @@ add("navagraha", "Navagraha Sūktam", "man",
       "Los versos védicos a los nueve graha: para cada uno un verso al planeta, a la adhidevatā y a la pratyadhidevatā."),
     [["https://sanskritdocuments.org/doc_veda/navagraha.html", SD]])
 
+add("mrittika", "Mṛttikā Sūktam", "man",
+    X("புனித மண்ணைப் போற்றும் மந்திரங்கள் (மகாநாராயண உபநிஷத், தைத்திரீய ஆரண்யகம் 10.1) – ம்ருத்திகா ஸ்நானத்தில் ஓதப்படுவது.",
+      "Die Verse an die heilige Erde (Mahānārāyaṇa Upaniṣad, Taittirīya Āraṇyaka 10.1) – gesprochen beim Mṛttikā-Snāna, dem Bad mit heiliger Erde.",
+      "The verses to the sacred earth (Mahānārāyaṇa Upaniṣad, Taittirīya Āraṇyaka 10.1) – recited at the mṛttikā snāna, the bath with sacred earth.",
+      "Les versets à la terre sacrée (Mahānārāyaṇa Upaniṣad, Taittirīya Āraṇyaka 10.1) – récités lors du mṛttikā snāna, le bain à la terre sacrée.",
+      "Los versos a la tierra sagrada (Mahānārāyaṇa Upaniṣad, Taittirīya Āraṇyaka 10.1), recitados en el mṛttikā snāna, el baño con tierra sagrada."),
+    [["https://sanskritdocuments.org/doc_upanishhat/mahanarayana.html", "sanskritdocuments.org · Mahānārāyaṇa"]])
+
 ORDER = ["durga", "sri", "brahma", "shanti", "ayushya", "proksha", "vishnu", "rudras", "srirudram", "bhu", "bhagya",
          "namakam", "camakam", "punyaha", "mpushpa", "ghosha", "navagraha", "mrittika", "medha"]
 def ordered(): return sorted(META, key=lambda m: ORDER.index(m["id"]))
