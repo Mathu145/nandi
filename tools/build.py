@@ -109,6 +109,13 @@ TEXTS = [
   "src": [],
   "units": convert(sp_text.units())},
 ]
+import unicodedata
+def _ascii(x):
+    x = x.replace("ś", "sh").replace("Ś", "Sh").replace("ṣ", "sh").replace("Ṣ", "Sh").replace("ṛ", "ri").replace("ṝ", "ri")
+    return "".join(c for c in unicodedata.normalize("NFD", x) if unicodedata.category(c) != "Mn")
+for _x in TEXTS:   # Standard-Tags: Name in allen Schriften + einfache Lateinschreibung
+    _tg = [_x["title"], _ascii(_x["title"])] + [t.process("IAST", SCRIPTS[_s], _x["title"]).strip() for _s in ("taml", "deva", "gran")]
+    _x["tags"] = list(dict.fromkeys(_tg))
 data = json.dumps({"texts": TEXTS, "nums": NUMS}, ensure_ascii=False)
 tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
 open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(tpl.replace("__DATA__", data))

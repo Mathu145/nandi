@@ -22,6 +22,11 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-04
 
+### Hinzugefügt (abends, Tags)
+- Tags (`tools/build.py`, `tools/template.html`): Jeder Text bekommt automatisch Standard-Tags mit seinem Namen in IAST, einfacher Lateinschreibung (z. B. „Sri Suktam“), Tamil, Devanagari und Grantha. Sie stehen unten bei jedem Text („Tags“). Eigene Tags lassen sich dort hinzufügen und wieder entfernen (gespeichert nur auf dem Gerät, Feld `tags`; reisen mit dem persönlichen Link mit). Tippen auf einen Tag startet die Suche über alle Texte.
+- Suche findet Texte jetzt auch über Standard- und eigene Tags (Treffer-Art „Tag“). Hochgestellte Ziffern der Tamil-Umschrift (z. B. க³) werden beim Suchen ignoriert.
+- Einführung: neuer Schritt „Suchen und Tags“ (jetzt 9 Schritte) und im letzten Schritt ein Hinweis, dass Nandi keine persönlichen Daten speichert, alles nur auf dem Gerät liegt und man für ein anderes Gerät den persönlichen Link braucht. 5 Sprachen.
+
 ### Geändert (abends)
 - Knopf „Nach oben“ wird jetzt schon nach 5 Sekunden ohne Scrollen blass (vorher 10).
 - Umschalter „Vers für Vers | Gesamttext“ ist jetzt auf allen Bildschirmgrössen mittig (CSS-Klasse `vseg`; vorher kollidierte `seg2` mit den Umschaltern in den Einstellungen).
