@@ -18,3 +18,5 @@ Die Reihenfolge steht in `tools/extra_texts.py` (ORDER) bzw. in `tools/build.py`
 - Jeder Text: sasvara-Text, Übersetzung, Erklärung und Wort für Wort in ta, de, en, fr, es.
 - Nach jeder fertigen Änderung selbstständig `python tools/build.py`, testen, committen (inkl. `index.html` und `version.json`) und auf main pushen. `version.json` löst bei den Nutzern den Hinweis „Neue Version verfügbar“ aus.
 - Offene Punkte stehen im README unter "Pendent".
+
+- Jeder Text bekommt automatisch einen letzten Abschnitt „Gesamttext“ (virtuelle Einheit `ganz` in `tools/template.html`). Nichts dafür von Hand anlegen.

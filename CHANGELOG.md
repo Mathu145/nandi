@@ -20,6 +20,11 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ---
 
+## 2026-12-04
+
+### Hinzugefügt
+- Leseansicht (`tools/template.html`): Jeder Text hat am Schluss einen eigenen Abschnitt „Gesamttext“ (ta/de/en/fr/es). Er zeigt den ganzen Text am Stück, ohne Übersetzung, Erklärung oder Wort für Wort, in der gewählten Schrift; Svaras und IAST folgen den Einstellungen. Bei Śrī Rudram mit Zwischentiteln Namakam/Camakam; noch nicht übertragene Mantras werden übersprungen. Der Abschnitt wird automatisch für jeden Text erzeugt, auch für künftige, und zählt nicht zum Lesefortschritt.
+
 ## 2026-12-03
 
 ### Hinzugefügt (später am Tag)
