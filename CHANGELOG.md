@@ -22,6 +22,10 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-04
 
+### Geändert (abends)
+- Umschalter „Vers für Vers | Gesamttext“ ist jetzt auf allen Bildschirmgrössen mittig (CSS-Klasse `vseg`; vorher kollidierte `seg2` mit den Umschaltern in den Einstellungen).
+- Knopf „Nach oben“ wird nach 10 Sekunden ohne Scrollen blass (30 % Deckkraft), bleibt aber sichtbar; beim Scrollen oder Darüberfahren wieder kräftig.
+
 ### Hinzugefügt (abends)
 - Suche (`tools/template.html`): Lupe oben in der Leiste. In einem Text sucht sie nur in diesem Text, auf der Startseite (eigenes Suchfeld unter dem Logo) in allen Texten. Gesucht wird im Text (gewählte Schrift und IAST), in Übersetzung, Erklärung und Wort für Wort der eingestellten Sprache; Treffer mit Fundstelle, Art und hervorgehobenem Ausschnitt, Tippen springt zum Vers. Svaras und Diakritika werden ignoriert, „sh“/„ch“ und doppelte Vokale gelten wie einfache (z. B. „shiva“ findet „śiva“). Höchstens 150 Treffer werden gezeigt. 5 Sprachen.
 - Knopf „Nach oben“: runder, halbtransparent roter Knopf mit Pfeil unten rechts, erscheint nach etwas Scrollen und bringt ganz nach oben.
