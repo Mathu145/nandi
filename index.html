@@ -122,13 +122,13 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
  .pcancel{display:none}
 }
 .lede{color:var(--lab2);font-size:15px;margin:10px 0 0;max-width:60ch}
-.totop{position:fixed;right:16px;bottom:calc(86px + env(safe-area-inset-bottom));z-index:40;width:46px;height:46px;border-radius:50%;border:0;display:flex;align-items:center;justify-content:center;color:#fff;background:color-mix(in srgb,var(--tint) 72%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 3px 12px rgba(0,0,0,.2);cursor:pointer;transition:opacity .2s}.totop[hidden]{display:none}.totop.home{bottom:calc(22px + env(safe-area-inset-bottom))}
+.totop{position:fixed;right:16px;bottom:calc(86px + env(safe-area-inset-bottom));z-index:40;width:46px;height:46px;border-radius:50%;border:0;display:flex;align-items:center;justify-content:center;color:#fff;background:color-mix(in srgb,var(--tint) 72%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 3px 12px rgba(0,0,0,.2);cursor:pointer;transition:opacity .6s}.totop.dim{opacity:.3}.totop.dim:hover,.totop.dim:focus-visible{opacity:1}.totop[hidden]{display:none}.totop.home{bottom:calc(22px + env(safe-area-inset-bottom))}
 .hsearch{display:flex;align-items:center;gap:10px;width:100%;max-width:560px;margin:18px auto 0;padding:0 16px;min-height:46px;border-radius:14px;border:1px solid var(--sep);background:var(--bg2);color:var(--lab2);font:16px var(--ui);cursor:text;text-align:left}
 .sov{position:fixed;inset:0;z-index:70;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch}.sov[hidden]{display:none}.sovin{max-width:760px;margin:0 auto;padding:calc(12px + env(safe-area-inset-top)) 16px 40px}
 .shd{display:flex;gap:10px;align-items:center;position:sticky;top:0;background:var(--bg);padding:6px 0 10px;z-index:1}.sfield{flex:1;display:flex;align-items:center;gap:8px;padding:0 12px;min-height:44px;border-radius:12px;background:var(--bg3);color:var(--lab2)}.sfield input{flex:1;min-width:0;border:0;background:none;outline:none;color:var(--lab);font:17px var(--ui)}
 .sclose{border:0;background:none;color:var(--tint);font:600 16px var(--ui);cursor:pointer;padding:8px 4px}.sscope{margin:2px 0 10px;font-size:13px;color:var(--lab2)}
 .sr{display:block;padding:12px 14px;border-radius:12px;background:var(--bg2);margin:0 0 8px;text-decoration:none;color:var(--lab)}.sr b{display:block;font-size:14px}.sr small{display:inline-block;margin:2px 0 4px;font-size:12px;color:var(--gold,var(--tint));font-weight:600}.sr p{margin:0;font-size:15px;color:var(--lab2);line-height:1.5}.sr mark{background:var(--goldbg,#f3dfa8);color:var(--lab);border-radius:3px;padding:0 1px}
-.seg2{display:flex;gap:3px;margin:14px 0 0;padding:3px;border-radius:10px;background:var(--fill);max-width:420px}.seg2 a{flex:1;text-align:center;padding:7px 6px;border-radius:8px;font-size:14px;font-weight:600;color:var(--lab2);text-decoration:none}.seg2 a[aria-selected=true]{background:var(--bg2,var(--bg));color:var(--lab);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.vseg{display:flex;gap:3px;margin:16px auto 0;width:100%;padding:3px;border-radius:10px;background:var(--fill);max-width:420px}.vseg a{flex:1;text-align:center;padding:7px 6px;border-radius:8px;font-size:14px;font-weight:600;color:var(--lab2);text-decoration:none}.vseg a[aria-selected=true]{background:var(--bg2,var(--bg));color:var(--lab);box-shadow:0 1px 3px rgba(0,0,0,.15)}
 .isfull #prev,.isfull #next,.isfull #pos{visibility:hidden}.toc a.tfull{font-style:italic}.toc a.tfull svg{flex:none;opacity:.75}.jbtn{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:0 14px;border-radius:999px;border:1px solid var(--gold,var(--tint));color:var(--gold,var(--tint));background:var(--goldbg,transparent);font-size:14px;font-weight:600;text-decoration:none}.jbtn:hover{filter:brightness(1.08)}
 .sec{font:600 13px var(--ui);color:var(--tint);margin:34px 0 10px;text-align:center}
 .verse{text-align:center;color:var(--lab);line-height:2.05}
@@ -419,7 +419,7 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
       <p class="meta" id="meta"></p></div>
   </div>
   <p class="lede" id="lede"></p>
-  <div class="seg2" id="vmode" role="tablist"><a role="tab" id="vmv" href="#"></a><a role="tab" id="vmf" href="#"></a></div>
+  <div class="vseg" id="vmode" role="tablist"><a role="tab" id="vmv" href="#"></a><a role="tab" id="vmf" href="#"></a></div>
   <div id="main"></div>
   <p class="gh" id="srch"></p>
   <div class="group foot"><div class="cell" id="notes"></div><ul id="srcs"></ul></div>
@@ -904,7 +904,7 @@ applyZ();
 $("zm").addEventListener("click",()=>zoomBy(-1));
 $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
-const VER="f03c3b0512b0";let updShown=false;
+const VER="e13450698092";let updShown=false;
 function checkUpd(){if(updShown||!/^https?:$/.test(location.protocol))return;
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.v&&j.v!==VER){let tried="";try{tried=sessionStorage.getItem("nandiUpd")||""}catch(e){}if(tried===j.v)return;updShown=true;updTo=j.v;if(st.un===false){doUpd();return}const u=UI[st.l];let n=15;$("updt").textContent=u.upd;$("updb").textContent=u.updB;
     const tick=()=>{$("updn").textContent=u.updN+" "+u.updC.replace("{n}",n);if(n--<=0)doUpd();else setTimeout(tick,1000)};tick();$("upd").hidden=false;$("updbg").hidden=false}}).catch(()=>{})}
@@ -949,7 +949,7 @@ $("sbtn").addEventListener("click",sOpen);$("hsearch").addEventListener("click",
 $("sq").addEventListener("input",()=>{clearTimeout(sTm);sTm=setTimeout(sRun,140)});
 $("sres").addEventListener("click",e=>{if(e.target.closest("a.sr"))sClose()});
 /* Nach oben */
-const totop=()=>{const y=scrollY||document.documentElement.scrollTop;$("totop").hidden=y<500||!$("sov").hidden;$("totop").classList.toggle("home",isHome())};
+let ttm=0;const totop=()=>{const y=scrollY||document.documentElement.scrollTop;$("totop").classList.remove("dim");clearTimeout(ttm);ttm=setTimeout(()=>$("totop").classList.add("dim"),10000);$("totop").hidden=y<500||!$("sov").hidden;$("totop").classList.toggle("home",isHome())};
 addEventListener("scroll",totop,{passive:true});addEventListener("hashchange",()=>setTimeout(totop,50));
 $("totop").addEventListener("click",()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!$("sov").hidden){sClose();return}side(false);sheet(false);pop(false);return}if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||$("sheet").classList.contains("open"))return;if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)});
