@@ -22,6 +22,11 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-04
 
+### Geändert (später am Tag)
+- Gesamttext (`tools/template.html`): Statt des Knopfs „Gesamttext lesen“ und des Menüeintrags gibt es unter der Textbeschreibung einen Umschalter „Vers für Vers | Gesamttext“ (5 Sprachen). „Vers für Vers“ führt zurück zum zuletzt gelesenen Vers dieses Textes (neu gespeichert pro Text in `vp`).
+- Der Gesamttext gehört nicht mehr zur Versfolge: keine Vor/Zurück-Pfeile und keine Zählung „x von n“, kein Lesefortschritt, nicht per Pfeiltaste erreichbar. Adresse `#<text>-ganz`.
+- Bibliothek: „Gesamttext“ steht als erster Eintrag unter jedem Text, mit eigenem Symbol und ohne Fortschritts-Häkchen.
+
 ### Hinzugefügt
 - Leseansicht (`tools/template.html`): Knopf „Gesamttext lesen“ unter der Textbeschreibung springt direkt zum Gesamttext; im Gesamttext wird er zu „Zum Anfang“. Zusätzlich Eintrag „Gesamttext lesen“ im Menü des Texttitels. 5 Sprachen.
 - Leseansicht (`tools/template.html`): Jeder Text hat am Schluss einen eigenen Abschnitt „Gesamttext“ (ta/de/en/fr/es). Er zeigt den ganzen Text am Stück, ohne Übersetzung, Erklärung oder Wort für Wort, in der gewählten Schrift; Svaras und IAST folgen den Einstellungen. Bei Śrī Rudram mit Zwischentiteln Namakam/Camakam; noch nicht übertragene Mantras werden übersprungen. Der Abschnitt wird automatisch für jeden Text erzeugt, auch für künftige, und zählt nicht zum Lesefortschritt.
