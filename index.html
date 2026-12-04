@@ -904,7 +904,7 @@ applyZ();
 $("zm").addEventListener("click",()=>zoomBy(-1));
 $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
-const VER="e13450698092";let updShown=false;
+const VER="42d7caaa1988";let updShown=false;
 function checkUpd(){if(updShown||!/^https?:$/.test(location.protocol))return;
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.v&&j.v!==VER){let tried="";try{tried=sessionStorage.getItem("nandiUpd")||""}catch(e){}if(tried===j.v)return;updShown=true;updTo=j.v;if(st.un===false){doUpd();return}const u=UI[st.l];let n=15;$("updt").textContent=u.upd;$("updb").textContent=u.updB;
     const tick=()=>{$("updn").textContent=u.updN+" "+u.updC.replace("{n}",n);if(n--<=0)doUpd();else setTimeout(tick,1000)};tick();$("upd").hidden=false;$("updbg").hidden=false}}).catch(()=>{})}
@@ -949,7 +949,7 @@ $("sbtn").addEventListener("click",sOpen);$("hsearch").addEventListener("click",
 $("sq").addEventListener("input",()=>{clearTimeout(sTm);sTm=setTimeout(sRun,140)});
 $("sres").addEventListener("click",e=>{if(e.target.closest("a.sr"))sClose()});
 /* Nach oben */
-let ttm=0;const totop=()=>{const y=scrollY||document.documentElement.scrollTop;$("totop").classList.remove("dim");clearTimeout(ttm);ttm=setTimeout(()=>$("totop").classList.add("dim"),10000);$("totop").hidden=y<500||!$("sov").hidden;$("totop").classList.toggle("home",isHome())};
+let ttm=0;const totop=()=>{const y=scrollY||document.documentElement.scrollTop;$("totop").classList.remove("dim");clearTimeout(ttm);ttm=setTimeout(()=>$("totop").classList.add("dim"),5000);$("totop").hidden=y<500||!$("sov").hidden;$("totop").classList.toggle("home",isHome())};
 addEventListener("scroll",totop,{passive:true});addEventListener("hashchange",()=>setTimeout(totop,50));
 $("totop").addEventListener("click",()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!$("sov").hidden){sClose();return}side(false);sheet(false);pop(false);return}if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||$("sheet").classList.contains("open"))return;if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)});
