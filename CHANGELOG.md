@@ -23,6 +23,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ## 2026-12-04
 
 ### Geändert (abends)
+- Knopf „Nach oben“ wird jetzt schon nach 5 Sekunden ohne Scrollen blass (vorher 10).
 - Umschalter „Vers für Vers | Gesamttext“ ist jetzt auf allen Bildschirmgrössen mittig (CSS-Klasse `vseg`; vorher kollidierte `seg2` mit den Umschaltern in den Einstellungen).
 - Knopf „Nach oben“ wird nach 10 Sekunden ohne Scrollen blass (30 % Deckkraft), bleibt aber sichtbar; beim Scrollen oder Darüberfahren wieder kräftig.
 
