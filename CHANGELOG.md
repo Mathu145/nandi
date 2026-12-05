@@ -20,6 +20,19 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ---
 
+## 2026-12-05
+
+### Hinzugefügt
+- Neue, eigene Bibliotheks-Gruppe **Tiruppugazh** (getrennt von Veda): Vināyakar Tuti (Lieder 1, 3, 4), Nūl · Muttaittaru (6), Tirupparaṅkuṉṟam (9–20), Tiruccentūr (21–50) – 46 Lieder. Jedes Lied mit Rāgam, Tāḷam, Santham, Tamil-Text (Segmente wie im Buch), Umschrift (ISO 15919), Übersetzung, Erklärung und Wort für Wort in ta/de/en/fr/es. Text per Tamil-Texterkennung aus dem PDF von Ingersol erfasst und Stelle für Stelle am Seitenbild geprüft; Bedeutungen mit kaumaram.com u. a. abgeglichen, nicht belegbare Aussagen gestrichen, Zweifel als „unsicher“ markiert.
+- Dateien: `tools/tiruppugazh.py` (Bündelung nach Ort, Tags, Quellen), `tools/tp_data/b01.py`–`b05.py` (je 10 Lieder). Lieder 2, 5, 7, 8 vorerst zurückgehalten (`HOLD`), bis sie mit einer Quelle geprüft sind.
+
+### Geändert
+- Bibliothek (`tools/template.html`): Gruppen werden jetzt dynamisch aus `GRP` erzeugt (Veda, Tiruppugazh), je mit eigener Zahl und eigenem Auf-/Zuklappen. Die Zeile über dem Titel zeigt die Gruppe des Textes.
+- Leseansicht für Tamil-Texte (`lang: "ta"`): Rāgam/Tāḷam/Santham über dem Lied, Zeilenumbruch nach jeder Liedzeile, keine Daṇḍas; neue Einheit „Lied {n}“ (5 Sprachen).
+- `tools/build.py`: Tiruppugazh-Texte eingebunden; Feld `grp` je Text; Tamil-Tags übernommen.
+- `CLAUDE.md`: Regeln zu den Gruppen und „Wahrheit vor Vollständigkeit“. README: Inhalt, Pendent, Quellen.
+- `.gitignore`: alle `__pycache__`-Ordner.
+
 ## 2026-12-04
 
 ### Hinzugefügt (abends, Tags)

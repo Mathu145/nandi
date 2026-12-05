@@ -28,8 +28,6 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
   - Brahma Sūktam, Taittirīya Brāhmaṇa 2.8.8 (4 Teile)
   - Rudra Sūktam (5 Teile)
   - Śrī Rudram (Namakam und Camakam vollständig)
-  - Namakam (Anuvākas 1–11, Schluss)
-  - Camakam (Anuvākas 1–11, Schluss)
   - Durgā Sūktam, Taittirīya Āraṇyaka 10.2 (Mantras 1–7, Durgā-Gāyatrī)
   - Śrī Sūktam (Mantras 1–16 sasvara, Śeṣam 1–11)
   - Bhū Sūktam, Taittirīya Saṃhitā 1.5.3 (3 Teile)
@@ -46,8 +44,14 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
   - Mṛttikā Sūktam, Mahānārāyaṇa Upaniṣad (4 Mantras)
   - Mantrapuṣpam, Taittirīya Āraṇyaka 1.22 (Śānti, 7 Āyatana-Teile, Rājādhirājāya)
   - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
+- **Tiruppugazh** (eigene Gruppe; Aruṇagirinātar, Lied-Nummern nach der Sammlung von Ingersol)
+  - Vināyakar Tuti (Lieder 1, 3, 4)
+  - Nūl · Muttaittaru (Lied 6)
+  - Tirupparaṅkuṉṟam (Lieder 9–20)
+  - Tiruccentūr (Lieder 21–50)
 
 ## Pendent
+- Tiruppugazh: Lieder 2, 5, 7, 8 sind fertig vorbereitet, aber noch nicht mit einer Quelle geprüft (kaumaram.com war nicht erreichbar) und darum zurückgehalten (`HOLD` in `tools/tiruppugazh.py`). Danach Lieder 51 ff. in Blöcken zu 10 bis 1326.
 - Vākya-Pañcāṅgam: mit gedrucktem tamilischem Vākya-Kalender (Dez. 2026) abgeglichen, Abweichung ≤ ~20 Min. Restabweichung (wächst gegen Neumond) eventuell später feinjustieren.
 - Śivapūjā Vedamantrāḥ, noch nicht übertragen (Grantha-Druck nicht sicher lesbar, keine Vedastelle zugeordnet): 9–18, 41–47, 49, 51, 62, 71, 79, 83, 85, 87, 89–91, 93, 98, 101, 102, 107, 116, 118, 122–129, 140, 142–144, 147, 148, 151, 152, 156, 162, 165, 166, 168, 171, 176. Hilfe: pro Nummer die ersten Worte angeben.
 - Śivapūjā Vedamantrāḥ, als unsicher markiert und mit dem Buch zu prüfen: 8, 30, 36, 38, 39, 48, 50, 52–58, 60, 66–68, 73, 76, 77, 84, 88, 109, 115, 119–121, 132–134, 136, 139, 141, 150, 153, 154, 160, 163, 164, 169, 174, 175.
@@ -55,7 +59,6 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 ## Geplant
 - Purāṇa (beginnend mit dem Śiva Purāṇa)
 - Tirumurai (Tevaram, Tiruvacakam …)
-- Tiruppugazh
 - Itihāsa: Rāmāyaṇam, Mahābhāratam
 - Bhagavad Gītā
 - Rezitationen (Audio) für alle Texte
@@ -78,5 +81,6 @@ python tools/build.py
 
 ## Quellen und Hinweise
 - Sanskrit-Text: sanskritdocuments.org ([Ganapati Upanishad](https://sanskritdocuments.org/doc_veda/ganapatiaccent.html), [Purusha Suktam](https://sanskritdocuments.org/doc_veda/puruSukta.html), [Narayana Suktam](https://sanskritdocuments.org/doc_veda/narayanasukta.html)). Verwendet mit Erlaubnis; Svaras u. a. von Rajagopal Iyer, Korrektur u. a. Swami Mahayogananda.
+- Tiruppugazh: Text nach der elektronischen Sammlung von Ingersol ([valluvarvallalarvattam.com](https://www.valluvarvallalarvattam.com)), per Texterkennung erfasst und am Seitenbild geprüft. Bedeutungen geprüft u. a. mit [kaumaram.com](https://kaumaram.com) (in eigenen Worten).
 - Umschrift: [Aksharamukha](https://github.com/virtualvinodh/aksharamukha)
 - Übersetzungen und Erklärungen sind ein Entwurf und noch nicht von Gelehrten geprüft.
