@@ -58,7 +58,7 @@ def _key(place):
 
 
 # Noch nicht mit einer Quelle geprüft (kaumaram.com war nicht erreichbar) -> erst nach Prüfung veröffentlichen
-HOLD = {2, 5, 7, 8}
+HOLD = set()
 
 
 def _songs():

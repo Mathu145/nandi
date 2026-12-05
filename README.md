@@ -45,9 +45,9 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
   - Mantrapuṣpam, Taittirīya Āraṇyaka 1.22 (Śānti, 7 Āyatana-Teile, Rājādhirājāya)
   - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
 - **Tiruppugazh** (eigene Gruppe; Aruṇagirinātar, Lied-Nummern nach der Sammlung von Ingersol)
-  - Vināyakar Tuti (Lieder 1, 3, 4)
+  - Vināyakar Tuti (Lieder 1–5)
   - Nūl · Muttaittaru (Lied 6)
-  - Tirupparaṅkuṉṟam (Lieder 9–20)
+  - Tirupparaṅkuṉṟam (Lieder 7–20)
   - Tiruccentūr (Lieder 21–50)
 
 ## Pendent
@@ -55,7 +55,7 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 - Recht: prüfen lassen, ob „Name + Kontaktformular“ in der Datenschutzerklärung nach revDSG genügt oder ob eine Kontaktadresse nötig ist (z. B. eigene E-Mail-Adresse nur für Nandi).
 - E-Mail-Adresse aus der Git-Historie entfernen (Commits 42da881, 8f2f4e5) – braucht Umschreiben der Historie und Force-Push, nur nach ausdrücklicher Freigabe.
 - Grosse Texte (z. B. Tiruccentūr mit allen Liedern) später in kleinere Dateien teilen; Suchindex bei vielen Liedern in Teile aufteilen.
-- Tiruppugazh: Lieder 2, 5, 7, 8 sind fertig vorbereitet, aber noch nicht mit einer Quelle geprüft (kaumaram.com war nicht erreichbar) und darum zurückgehalten (`HOLD` in `tools/tiruppugazh.py`). Danach Lieder 51 ff. in Blöcken zu 10 bis 1326.
+- Tiruppugazh: Lieder 51 ff. in Blöcken zu 10 bis 1326. Lied 8 ist erst mit einer Quelle (mayuragiri.com) geprüft; sobald kaumaram.com erreichbar ist, nachprüfen.
 - Vākya-Pañcāṅgam: mit gedrucktem tamilischem Vākya-Kalender (Dez. 2026) abgeglichen, Abweichung ≤ ~20 Min. Restabweichung (wächst gegen Neumond) eventuell später feinjustieren.
 - Śivapūjā Vedamantrāḥ, noch nicht übertragen (Grantha-Druck nicht sicher lesbar, keine Vedastelle zugeordnet): 9–18, 41–47, 49, 51, 62, 71, 79, 83, 85, 87, 89–91, 93, 98, 101, 102, 107, 116, 118, 122–129, 140, 142–144, 147, 148, 151, 152, 156, 162, 165, 166, 168, 171, 176. Hilfe: pro Nummer die ersten Worte angeben.
 - Śivapūjā Vedamantrāḥ, als unsicher markiert und mit dem Buch zu prüfen: 8, 30, 36, 38, 39, 48, 50, 52–58, 60, 66–68, 73, 76, 77, 84, 88, 109, 115, 119–121, 132–134, 136, 139, 141, 150, 153, 154, 160, 163, 164, 169, 174, 175.

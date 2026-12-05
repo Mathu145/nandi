@@ -145,58 +145,60 @@ S = [{'n': 1,
             ['டெச்சில்பய றப்பவகை', 'பச்சரிசி பிட்டுவெள', 'ரிப்பழமி டிப்பல்வகை', 'தனிமூலம்'],
             ['மிக்கஅடி சிற்கடலை', 'பட்சணமெ னக்கொளொரு', 'விக்கிநச மர்த்தனெனும்', 'அருளாழி'],
             ['வெற்பகுடி லச்சடில', 'விற்பரம ரப்பரருள்', 'வித்தகம ருப்புடைய', 'பெருமாளே.']],
-  't': {'ta': 'வியத்தகு மணிகள் பதித்த அங்கவடியும், பொன் சேணமும் பூண்ட, பறவை நடை கொண்ட வலிமையான குதிரையாகிய மயிலும், பக்குவமாக மலர்ந்த கடம்ப மலர் மாலையும், அந்தக் (கிரௌஞ்ச) மலை அழியும்படி ஊடுருவச் '
-              'செலுத்திய திருக்கையில் உள்ள கூரிய வேலும், திசைகளெல்லாம் கலங்கும்படி கூவும் சேவலும், காப்பு அருளும் சிறிய திருவடிகளும், முதிர்ந்த பன்னிரு தோள்களும், வயலூர்த் தலமும் வைத்து, உயர்ந்த '
-              'திருப்புகழை விருப்பத்துடன் பாடு என்று (முருகன்) எனக்கு அருளியதை நான் மறக்க மாட்டேன். கரும்பு, அவரை, நல்ல பழங்கள், சர்க்கரை, பருப்புடன் நெய், எள், பொரி, அவல், துவரை, இளநீர், தேன், '
-              'பயறு, அப்ப வகைகள், பச்சரிசி, பிட்டு, வெள்ளரிப்பழம், இடித்த மாவால் ஆன பலவகைப் பண்டங்கள், கிழங்கு வகைகள், மிகுந்த அன்னம், கடலை — இவற்றை உணவாக ஏற்றுக்கொள்ளும் விக்கின சமர்த்தன் என்னும் '
-              'அருட்கடலே! மேரு மலையை வில்லாகக் கொண்ட, சுருண்ட சடை உடைய பரமனாகிய தந்தை அருளிய ஞானியே, தந்தம் உடைய பெருமானே!',
-        'de': 'Den Steigbügel mit wunderbaren Edelsteinen, den goldenen Sattel, das mächtige Ross (den Pfau) mit vogelgleichem Gang, den Kranz aus voll erblühten Kadamba-Blüten, den scharfen Speer '
-              '(Vel) in der gnädigen Hand, der jenen Berg (Krauñca) durchbohrte, bis er zerfiel, den Hahn, dessen Ruf alle Himmelsrichtungen erzittern lässt, die kleinen Füsse, die Schutz gewähren, '
-              'die zwölf vollkommenen Schultern und Vayalūr (Ceyppati) – all dies legte (Murugan) vor mich hin und gebot mir gnädig: «Singe mit Hingabe das erhabene Tiruppugazh!» Das werde ich nie '
-              'vergessen. Zuckerrohr, Bohnen, gute Früchte, Zucker, Linsen mit Ghee, Sesam, Puffreis, Aval, Straucherbsen, Kokoswasser, Honig, Mungbohnen, allerlei Appam, roher Reis, Piṭṭu, Gurken, '
-              'vielerlei Gerichte aus gestampftem Mehl, erlesene Wurzeln, reichlich gekochter Reis und Kichererbsen – dies nimmst du als Speise an, o Meer der Gnade, Vighna-Samartha genannt! O '
-              'weiser Herr mit dem Stosszahn, geschenkt durch die Gnade des Vaters, des Höchsten mit dem Berg als Bogen und dem gelockten Flechtenhaar!',
-        'en': 'The stirrups with wondrous gems, the golden saddle, the mighty steed (the peacock) with a bird’s gait, the garland of fully opened kadamba flowers, the sharp spear (Vel) in the '
-              'gracious hand that pierced that mountain (Krauñca) till it was destroyed, the cock whose crowing makes all quarters tremble, the small feet that give protection, the twelve mature '
-              'shoulders, and Vayalūr (Ceyppati): placing all these before me, (Murugan) graciously bade me ‘Sing the lofty Tiruppugazh with love!’ – that I shall never forget. Sugarcane, beans, '
-              'fine fruits, sugar, lentils with ghee, sesame, puffed rice, aval, pigeon peas, tender coconut, honey, green gram, many kinds of appam, raw rice, piṭṭu, cucumber, many dishes of '
-              'pounded flour, choice roots, plenty of cooked rice and chickpeas – these you accept as food, O ocean of grace called Vighna-Samartha! O wise Lord with the tusk, given by the grace of '
-              'the Father, the Supreme with the mountain for a bow and curling matted locks!',
-        'fr': 'L’étrier aux gemmes merveilleuses, la selle d’or, le puissant coursier (le paon) à l’allure d’oiseau, la guirlande de fleurs de kadamba bien écloses, la lance acérée (Vel) dans la '
-              'main bienveillante, qui transperça cette montagne (Krauñca) jusqu’à la détruire, le coq dont le chant fait trembler toutes les directions, les petits pieds qui protègent, les douze '
-              'épaules accomplies et Vayalūr (Ceyppati) : plaçant tout cela devant moi, (Murugan) m’ordonna avec grâce : « Chante avec amour le sublime Tiruppugazh ! » – cela, je ne l’oublierai '
-              'jamais. Canne à sucre, haricots, bons fruits, sucre, lentilles au ghee, sésame, riz soufflé, aval, pois d’Angole, eau de coco, miel, haricots mungo, toutes sortes d’appam, riz cru, '
-              'piṭṭu, concombre, maints mets de farine pilée, racines de choix, riz cuit en abondance et pois chiches – tu les acceptes comme nourriture, ô océan de grâce nommé Vighna-Samartha ! Ô '
-              'sage Seigneur à la défense, donné par la grâce du Père, le Suprême qui a la montagne pour arc et des tresses bouclées !',
-        'es': 'El estribo con gemas maravillosas, la silla de oro, el poderoso corcel (el pavo real) de andar de ave, la guirnalda de flores de kadamba bien abiertas, la lanza afilada (Vel) en la '
-              'mano bondadosa que atravesó aquel monte (Krauñca) hasta destruirlo, el gallo cuyo canto hace temblar todos los rumbos, los pequeños pies que dan amparo, los doce hombros cumplidos y '
-              'Vayalūr (Ceyppati): poniendo todo esto ante mí, (Murugan) me mandó con gracia: «¡Canta con amor el excelso Tiruppugazh!» – eso nunca lo olvidaré. Caña de azúcar, judías, buenas '
-              'frutas, azúcar, lentejas con ghee, sésamo, arroz inflado, aval, guandú, agua de coco, miel, frijol mungo, toda clase de appam, arroz crudo, piṭṭu, pepino, muchos platos de harina '
-              'molida, raíces escogidas, arroz cocido en abundancia y garbanzos: esto aceptas como alimento, ¡oh océano de gracia llamado Vighna-Samartha! ¡Oh sabio Señor del colmillo, dado por la '
-              'gracia del Padre, el Supremo que tiene el monte por arco y trenzas rizadas!'},
-  'e': {'ta': 'இந்தப் பாடலில் அருணகிரிநாதர் முருகன் தமக்குக் காட்சி தந்து திருப்புகழைப் பாடுமாறு அருளிய அனுபவத்தை நினைவுகூர்கிறார்; மயில், கடம்ப மாலை, வேல், சேவல், பன்னிரு தோள்கள், வயலூர் ஆகியவை '
-              'முருகனின் அடையாளங்கள். வேல் கிரௌஞ்ச மலையைப் பிளந்த கதை சுட்டப்படுகிறது. செய்ப்பதி என்பது திருச்சிராப்பள்ளி மாவட்டத்திலுள்ள வயலூர் எனக் கொள்ளப்படுகிறது; அருணகிரியார் அங்குச் சென்று '
-              'முருகனைப் பாடினார். பின்பகுதி விநாயகருக்குப் படைக்கப்படும் நிவேதனப் பொருட்களை நீண்ட பட்டியலாகக் கூறி, இடையூறுகளை நீக்கும் வல்லவர் (விக்கின சமர்த்தன்) எனப் போற்றுகிறது. இறுதியில் '
-              'மேருவை வில்லாகக் கொண்ட சிவனின் மகனாக, தந்தம் உடைய விநாயகர் வணங்கப்படுகிறார்.',
-        'de': 'In diesem Lied erinnert Arunagirinathar daran, wie Murugan ihm erschien und ihm gebot, das Tiruppugazh zu singen; Pfau, Kadamba-Kranz, Speer, Hahn, zwölf Schultern und Vayalūr sind '
-              'Murugans Kennzeichen. Angespielt wird auf den Speer, der den Berg Krauñca spaltete. Ceyppati wird mit Vayalūr im Bezirk Tiruccirāppaḷḷi gleichgesetzt; Arunagiri besuchte diesen Ort '
-              'und besang dort Murugan. Der zweite Teil zählt in einer langen Liste die Speiseopfer (Naivedya) für Gaṇapati auf und preist ihn als Vighna-Samartha, den, der Hindernisse zu beseitigen '
-              'vermag. Am Ende wird der Elefantengott mit dem Stosszahn als Sohn Śivas verehrt, der den Berg Meru als Bogen führte.',
-        'en': 'In this song Arunagirinathar recalls how Murugan appeared to him and commanded him to sing the Tiruppugazh; peacock, kadamba garland, Vel, cock, twelve shoulders and Vayalūr are '
-              'Murugan’s emblems. The Vel that split Mount Krauñca is alluded to. Ceyppati is taken to be Vayalūr in Tiruccirāppaḷḷi district; Arunagiri visited it and sang Murugan’s praise there. '
-              'The second half lists at length the food offerings (naivedya) made to Gaṇapati and praises him as Vighna-Samartha, the one able to remove obstacles. At the end the tusked elephant-god '
-              'is hailed as the son of Śiva, who used Mount Meru as his bow.',
-        'fr': 'Dans ce chant, Arunagirinathar rappelle comment Murugan lui apparut et lui ordonna de chanter le Tiruppugazh ; paon, guirlande de kadamba, Vel, coq, douze épaules et Vayalūr sont les '
-              'emblèmes de Murugan. Il est fait allusion à la lance qui fendit le mont Krauñca. Ceyppati est identifié à Vayalūr, dans le district de Tiruccirāppaḷḷi ; Arunagiri s’y rendit et y '
-              'chanta Murugan. La seconde partie énumère longuement les offrandes de nourriture (naivedya) faites à Gaṇapati et le loue comme Vighna-Samartha, celui qui peut écarter les obstacles. À '
-              'la fin, le dieu-éléphant à la défense est célébré comme fils de Śiva, qui prit le mont Meru pour arc.',
-        'es': 'En este canto Arunagirinathar recuerda cómo Murugan se le apareció y le mandó cantar el Tiruppugazh; el pavo real, la guirnalda de kadamba, la Vel, el gallo, los doce hombros y '
-              'Vayalūr son emblemas de Murugan. Se alude a la lanza que partió el monte Krauñca. Ceyppati se identifica con Vayalūr, en el distrito de Tiruccirāppaḷḷi; Arunagiri lo visitó y allí '
-              'cantó a Murugan. La segunda parte enumera por extenso las ofrendas de comida (naivedya) a Gaṇapati y lo alaba como Vighna-Samartha, el capaz de quitar los obstáculos. Al final se '
-              'venera al dios elefante del colmillo como hijo de Śiva, que usó el monte Meru como arco.'},
+  't': {'ta': 'அங்கவடியும், அழகிய வேலைப்பாடுள்ள மணிகளும், பொன் சேணமும் பூண்ட, பறவை நடை கொண்ட வலிமையான குதிரையாகிய மயிலும், பக்குவமாக மலர்ந்த கடம்ப மலர் மாலையும், அந்தக் (கிரௌஞ்ச) மலை அழியும்படி '
+              'ஊடுருவச் செலுத்திய திருக்கையில் உள்ள கூரிய வேலும், திசைகள் எல்லாம் மதிக்கும்படி விளங்கும் சேவலும் (சேவற்கொடியும்), காப்பு அருளும் சிறிய திருவடிகளும், முதிர்ந்த பன்னிரு தோள்களும், '
+              'வயலூர்த் தலத்தையும் (பாடலில்) அமைத்து, உயர்ந்த திருப்புகழை விருப்பத்துடன் பாடு என்று (முருகன்) எனக்கு அருளியதை நான் மறக்க மாட்டேன். கரும்பு, அவரை, நல்ல பழங்கள், சர்க்கரை, பருப்புடன் '
+              'நெய், எள், பொரி, அவல், துவரை, இளநீர், தேன், பயறு, அப்ப வகைகள், பச்சரிசி, பிட்டு, வெள்ளரிப்பழம், இடித்த மாவால் ஆன பலவகைப் பண்டங்கள், கிழங்கு வகைகள், மிகுந்த அன்னம், கடலை — இவற்றை உணவாக '
+              'ஏற்றுக்கொள்ளும் விக்கின சமர்த்தன் என்னும் அருட்கடலே! மலை போன்றவனே! வளைந்த சடையும் வில்லும் உடைய பரமனாகிய தந்தை (சிவன்) அருள் புரிந்த ஞானியே! தந்தம் உடைய பெருமானே!',
+        'de': 'Den Steigbügel, die kunstvoll gearbeiteten Glöckchen, den goldenen Sattel, das mächtige Ross (den Pfau) mit vogelgleichem Gang, den Kranz aus voll erblühten Kadamba-Blüten, den '
+              'scharfen Speer (Vel) in der gnädigen Hand, der jenen Berg (Krauñca) durchbohrte, bis er zerfiel, den Hahn (im Banner), den alle Himmelsrichtungen ehren, die kleinen Füsse, die Schutz '
+              'gewähren, die zwölf vollkommenen Schultern und Vayalūr (Ceyppati) – all dies solle ich (in meine Lieder) aufnehmen und mit Hingabe das erhabene Tiruppugazh singen: so gebot mir '
+              '(Murugan) gnädig, und diese Gnade werde ich nie vergessen. Zuckerrohr, Bohnen, gute Früchte, Zucker, Linsen mit Ghee, Sesam, Puffreis, Aval, Straucherbsen, Kokoswasser, Honig, '
+              'Mungbohnen, allerlei Appam, roher Reis, Piṭṭu, Gurken, vielerlei Gerichte aus gestampftem Mehl, erlesene Wurzeln, reichlich gekochter Reis und Kichererbsen – dies nimmst du als Speise '
+              'an, o Meer der Gnade, Vighna-Samartha genannt! O Berg (an Grösse)! O Weiser, dem der Vater, der Höchste mit dem gewundenen Flechtenhaar und dem Bogen, seine Gnade schenkte! O grosser '
+              'Herr mit dem Stosszahn!',
+        'en': 'The stirrups, the finely wrought bells, the golden saddle, the mighty steed (the peacock) with a bird’s gait, the garland of fully opened kadamba flowers, the sharp spear (Vel) in the '
+              'gracious hand that pierced that mountain (Krauñca) till it was destroyed, the cock (on the banner) honoured by all the quarters, the small feet that give protection, the twelve mature '
+              'shoulders, and Vayalūr (Ceyppati) – taking all these as my theme, I was to sing the lofty Tiruppugazh with love: so (Murugan) graciously bade me, and that grace I shall never forget. '
+              'Sugarcane, beans, fine fruits, sugar, lentils with ghee, sesame, puffed rice, aval, pigeon peas, tender coconut, honey, green gram, many kinds of appam, raw rice, piṭṭu, cucumber, '
+              'many dishes of pounded flour, choice roots, plenty of cooked rice and chickpeas – these you accept as food, O ocean of grace called Vighna-Samartha! O mountain (of a Lord)! O wise one '
+              'blessed by the Father, the Supreme with curling matted locks who bears the bow! O great Lord with the tusk!',
+        'fr': 'L’étrier, les clochettes finement ouvragées, la selle d’or, le puissant coursier (le paon) à l’allure d’oiseau, la guirlande de fleurs de kadamba bien écloses, la lance acérée (Vel) '
+              'dans la main bienveillante, qui transperça cette montagne (Krauñca) jusqu’à la détruire, le coq (de l’étendard) que toutes les directions honorent, les petits pieds qui protègent, les '
+              'douze épaules accomplies et Vayalūr (Ceyppati) – en prenant tout cela pour thème, je devais chanter avec amour le sublime Tiruppugazh : ainsi (Murugan) me l’ordonna avec grâce, et '
+              'cette grâce, je ne l’oublierai jamais. Canne à sucre, haricots, bons fruits, sucre, lentilles au ghee, sésame, riz soufflé, aval, pois d’Angole, eau de coco, miel, haricots mungo, '
+              'toutes sortes d’appam, riz cru, piṭṭu, concombre, maints mets de farine pilée, racines de choix, riz cuit en abondance et pois chiches – tu les acceptes comme nourriture, ô océan de '
+              'grâce nommé Vighna-Samartha ! Ô montagne (de grandeur) ! Ô sage comblé par la grâce du Père, le Suprême aux tresses enroulées qui porte l’arc ! Ô grand Seigneur à la défense !',
+        'es': 'El estribo, las campanillas primorosamente labradas, la silla de oro, el poderoso corcel (el pavo real) de andar de ave, la guirnalda de flores de kadamba bien abiertas, la lanza '
+              'afilada (Vel) en la mano bondadosa que atravesó aquel monte (Krauñca) hasta destruirlo, el gallo (del estandarte) al que honran todos los rumbos, los pequeños pies que dan amparo, los '
+              'doce hombros cumplidos y Vayalūr (Ceyppati): tomando todo esto como tema, yo debía cantar con amor el excelso Tiruppugazh; así me lo mandó (Murugan) con gracia, y esa gracia nunca la '
+              'olvidaré. Caña de azúcar, judías, buenas frutas, azúcar, lentejas con ghee, sésamo, arroz inflado, aval, guandú, agua de coco, miel, frijol mungo, toda clase de appam, arroz crudo, '
+              'piṭṭu, pepino, muchos platos de harina molida, raíces escogidas, arroz cocido en abundancia y garbanzos: esto aceptas como alimento, ¡oh océano de gracia llamado Vighna-Samartha! ¡Oh '
+              'montaña (de grandeza)! ¡Oh sabio agraciado por el Padre, el Supremo de trenzas enroscadas que porta el arco! ¡Oh gran Señor del colmillo!'},
+  'e': {'ta': 'இந்தப் பாடலில், முருகனின் மயில், கடம்ப மாலை, வேல், சேவல், சிறிய திருவடிகள், பன்னிரு தோள்கள், வயலூர் (செய்ப்பதி) ஆகியவற்றை அமைத்துத் திருப்புகழைப் பாடுமாறு தமக்குக் கிடைத்த அருளை '
+              'அருணகிரிநாதர் நன்றியுடன் நினைவுகூர்கிறார். வேல் கிரௌஞ்ச மலையைப் பிளந்த கதை சுட்டப்படுகிறது. பின்பகுதி விநாயகருக்குப் படைக்கப்படும் உணவுப் பொருட்களை நீண்ட பட்டியலாகக் கூறி, அவரை '
+              'இடையூறுகளை நீக்க வல்லவர் (விக்கின சமர்த்தன்), அருட்கடல் எனப் போற்றுகிறது. இறுதியில் அவர் தந்தை சிவனின் அருள் பெற்ற ஞானியாகவும் தந்தம் உடையவராகவும் வணங்கப்படுகிறார்; வியாசர் சொன்ன '
+              'மகாபாரதத்தை எழுதத் தம் தந்தத்தை ஒடித்தார் என்ற மரபை உரைகள் இதனுடன் இணைக்கின்றன.',
+        'de': 'In diesem Lied erinnert Arunagirinathar dankbar an die Gnade, die ihm gebot, das Tiruppugazh zu singen und darin Murugans Pfau, Kadamba-Kranz, Speer, Hahn, kleine Füsse, zwölf '
+              'Schultern und Vayalūr (hier Ceyppati genannt) zu besingen. Angespielt wird auf den Speer, der den Berg Krauñca spaltete. Der zweite Teil zählt in einer langen Liste die Speisen auf, '
+              'die Gaṇapati dargebracht werden, und preist ihn als Vighna-Samartha, den, der Hindernisse zu beseitigen vermag, und als Meer der Gnade. Am Ende wird er als der Weise verehrt, dem sein '
+              'Vater Śiva Gnade schenkte, und als der Herr mit dem Stosszahn; die Kommentare verbinden dies mit der Überlieferung, dass Gaṇapati einen Stosszahn abbrach, um das von Vyāsa '
+              'vorgetragene Mahābhārata niederzuschreiben.',
+        'en': 'In this song Arunagirinathar gratefully recalls the grace that bade him sing the Tiruppugazh, taking as its theme Murugan’s peacock, kadamba garland, Vel, cock, small feet, twelve '
+              'shoulders and Vayalūr (here called Ceyppati). The Vel that split Mount Krauñca is alluded to. The second half lists at length the foods offered to Gaṇapati and praises him as '
+              'Vighna-Samartha, the one able to remove obstacles, and as an ocean of grace. At the end he is hailed as the wise one blessed by his father Śiva and as the Lord with the tusk; the '
+              'commentaries link this to the tradition that Gaṇapati broke off a tusk to write down the Mahābhārata recited by Vyāsa.',
+        'fr': 'Dans ce chant, Arunagirinathar rappelle avec gratitude la grâce qui lui ordonna de chanter le Tiruppugazh en prenant pour thème le paon de Murugan, sa guirlande de kadamba, la Vel, le '
+              'coq, ses petits pieds, ses douze épaules et Vayalūr (appelé ici Ceyppati). Il est fait allusion à la lance qui fendit le mont Krauñca. La seconde partie énumère longuement les mets '
+              'offerts à Gaṇapati et le loue comme Vighna-Samartha, celui qui peut écarter les obstacles, et comme océan de grâce. À la fin, il est célébré comme le sage comblé par la grâce de son '
+              'père Śiva et comme le Seigneur à la défense ; les commentaires y rattachent la tradition selon laquelle Gaṇapati brisa une de ses défenses pour écrire le Mahābhārata récité par Vyāsa.',
+        'es': 'En este canto Arunagirinathar recuerda con gratitud la gracia que le mandó cantar el Tiruppugazh tomando como tema el pavo real de Murugan, su guirnalda de kadamba, la Vel, el gallo, '
+              'sus pequeños pies, sus doce hombros y Vayalūr (aquí llamado Ceyppati). Se alude a la lanza que partió el monte Krauñca. La segunda parte enumera por extenso los alimentos ofrecidos a '
+              'Gaṇapati y lo alaba como Vighna-Samartha, el capaz de quitar los obstáculos, y como océano de gracia. Al final se le venera como el sabio agraciado por su padre Śiva y como el Señor '
+              'del colmillo; los comentarios lo relacionan con la tradición de que Gaṇapati se rompió un colmillo para escribir el Mahābhārata recitado por Vyāsa.'},
   'w': [['பக்கரை', {'ta': 'அங்கவடி', 'de': 'Steigbügel', 'en': 'stirrup', 'fr': 'étrier', 'es': 'estribo'}],
-        ['விசித்ர', {'ta': 'வியத்தகு', 'de': 'wunderbar', 'en': 'wondrous', 'fr': 'merveilleux', 'es': 'maravilloso'}],
-        ['மணி', {'ta': 'மணிகள்', 'de': 'Edelsteine', 'en': 'gems', 'fr': 'gemmes', 'es': 'gemas'}],
+        ['விசித்ர', {'ta': 'அழகிய வேலைப்பாடுள்ள', 'de': 'kunstvoll gearbeitet', 'en': 'finely wrought', 'fr': 'finement ouvragé', 'es': 'primorosamente labrado'}],
+        ['மணி', {'ta': 'மணிகள் (ஒலிக்கும் மணி)', 'de': 'Glöckchen', 'en': 'bells', 'fr': 'clochettes', 'es': 'campanillas'}],
         ['பொற்கலணை', {'ta': 'பொன் சேணம்', 'de': 'goldener Sattel', 'en': 'golden saddle', 'fr': 'selle d’or', 'es': 'silla de oro'}],
         ['இட்ட', {'ta': 'பூட்டிய', 'de': 'aufgelegt', 'en': 'fitted with', 'fr': 'pourvu de', 'es': 'provisto de'}],
         ['நடை', {'ta': 'நடை', 'de': 'Gang', 'en': 'gait', 'fr': 'allure', 'es': 'andar'}],
@@ -213,14 +215,15 @@ S = [{'n': 1,
         ['கை', {'ta': 'திருக்கை', 'de': 'Hand', 'en': 'hand', 'fr': 'main', 'es': 'mano'}],
         ['வடிவேலும்', {'ta': 'கூரிய வேலும்', 'de': 'und der scharfe Speer', 'en': 'and the sharp Vel', 'fr': 'et la lance acérée', 'es': 'y la lanza afilada'}],
         ['திக்கு அது', {'ta': 'திசைகள்', 'de': 'die Himmelsrichtungen', 'en': 'the quarters', 'fr': 'les directions', 'es': 'los rumbos'}],
-        ['மதிக்க வரு', {'ta': 'கலங்கும்படி வரும்', 'de': 'erschütternd', 'en': 'making tremble', 'fr': 'qui fait trembler', 'es': 'que hace temblar'}],
-        ['குக்குடமும்', {'ta': 'சேவலும்', 'de': 'und der Hahn', 'en': 'and the cock', 'fr': 'et le coq', 'es': 'y el gallo'}],
+        ['மதிக்க வரு', {'ta': 'மதிக்கும்படி விளங்கும்', 'de': 'von ihnen geehrt', 'en': 'honoured (by them)', 'fr': 'honoré (par elles)', 'es': 'honrado (por ellos)'}],
+        ['குக்குடமும்',
+         {'ta': 'சேவலும் (சேவற்கொடியும்)', 'de': 'und der Hahn (im Banner)', 'en': 'and the cock (on the banner)', 'fr': 'et le coq (de l’étendard)', 'es': 'y el gallo (del estandarte)'}],
         ['ரட்சைதரு', {'ta': 'காப்பு அருளும்', 'de': 'Schutz gewährend', 'en': 'giving protection', 'fr': 'qui protègent', 'es': 'que dan amparo'}],
         ['சிற்றடியும்', {'ta': 'சிறிய திருவடிகளும்', 'de': 'und die kleinen Füsse', 'en': 'and the small feet', 'fr': 'et les petits pieds', 'es': 'y los pequeños pies'}],
         ['முற்றிய', {'ta': 'முதிர்ந்த', 'de': 'vollkommen', 'en': 'mature', 'fr': 'accomplies', 'es': 'cumplidos'}],
         ['பனிருதோளும்', {'ta': 'பன்னிரண்டு தோள்களும்', 'de': 'und die zwölf Schultern', 'en': 'and the twelve shoulders', 'fr': 'et les douze épaules', 'es': 'y los doce hombros'}],
         ['செய்ப்பதியும்', {'ta': 'வயலூர்த் தலமும்', 'de': 'und Vayalūr', 'en': 'and Vayalūr', 'fr': 'et Vayalūr', 'es': 'y Vayalūr'}],
-        ['வைத்து', {'ta': 'வைத்து', 'de': 'hinlegend', 'en': 'placing', 'fr': 'plaçant', 'es': 'poniendo'}],
+        ['வைத்து', {'ta': '(பாடலில்) அமைத்து', 'de': '(ins Lied) aufnehmend', 'en': 'including (in the song)', 'fr': 'en (les) intégrant (au chant)', 'es': 'incluyendo (en el canto)'}],
         ['உயர்', {'ta': 'உயர்ந்த', 'de': 'erhaben', 'en': 'lofty', 'fr': 'sublime', 'es': 'excelso'}],
         ['திருப்புகழ்', {'ta': 'திருப்புகழ்', 'de': 'Tiruppugazh', 'en': 'Tiruppugazh', 'fr': 'Tiruppugazh', 'es': 'Tiruppugazh'}],
         ['விருப்பமொடு', {'ta': 'விருப்பத்துடன்', 'de': 'mit Hingabe', 'en': 'with love', 'fr': 'avec amour', 'es': 'con amor'}],
@@ -253,18 +256,18 @@ S = [{'n': 1,
         ['விக்கின சமர்த்தன்', {'ta': 'இடையூறுகளை நீக்க வல்லவன்', 'de': 'Herr über die Hindernisse', 'en': 'master of obstacles', 'fr': 'maître des obstacles', 'es': 'señor de los obstáculos'}],
         ['எனும்', {'ta': 'என்னும்', 'de': 'genannt', 'en': 'called', 'fr': 'nommé', 'es': 'llamado'}],
         ['அருளாழி', {'ta': 'அருட்கடலே', 'de': 'o Meer der Gnade', 'en': 'O ocean of grace', 'fr': 'ô océan de grâce', 'es': 'oh océano de gracia'}],
-        ['வெற்பு', {'ta': 'மேரு மலை (வில்லாக)', 'de': 'der Berg (Meru, als Bogen)', 'en': 'the mountain (Meru, as bow)', 'fr': 'la montagne (Meru, comme arc)', 'es': 'el monte (Meru, como arco)'}],
-        ['குடில சடில', {'ta': 'சுருண்ட சடை உடைய', 'de': 'mit gelocktem Flechtenhaar', 'en': 'with curling matted locks', 'fr': 'aux tresses bouclées', 'es': 'de trenzas rizadas'}],
+        ['வெற்ப', {'ta': 'மலை போன்றவனே', 'de': 'o Berg (an Grösse)', 'en': 'O mountain (of a Lord)', 'fr': 'ô montagne (de grandeur)', 'es': 'oh montaña (de grandeza)'}],
+        ['குடில சடில', {'ta': 'வளைந்த சடை உடைய', 'de': 'mit gewundenem Flechtenhaar', 'en': 'with curling matted locks', 'fr': 'aux tresses enroulées', 'es': 'de trenzas enroscadas'}],
         ['வில் பரமர்', {'ta': 'வில் ஏந்திய பரமன்', 'de': 'der Höchste mit dem Bogen', 'en': 'the Supreme with the bow', 'fr': 'le Suprême à l’arc', 'es': 'el Supremo del arco'}],
         ['அப்பர்', {'ta': 'தந்தை (சிவன்)', 'de': 'der Vater (Śiva)', 'en': 'the Father (Śiva)', 'fr': 'le Père (Śiva)', 'es': 'el Padre (Śiva)'}],
-        ['அருள்', {'ta': 'அருளிய', 'de': 'durch Gnade geschenkt', 'en': 'granted by grace', 'fr': 'donné par grâce', 'es': 'dado por gracia'}],
+        ['அருள்', {'ta': 'அருள் பெற்ற', 'de': 'begnadet (von ihm)', 'en': 'blessed (by him)', 'fr': 'comblé de (sa) grâce', 'es': 'agraciado (por él)'}],
         ['வித்தக', {'ta': 'ஞானியே', 'de': 'o Weiser', 'en': 'O wise one', 'fr': 'ô sage', 'es': 'oh sabio'}],
         ['மருப்பு உடைய', {'ta': 'தந்தம் உடைய', 'de': 'mit dem Stosszahn', 'en': 'with the tusk', 'fr': 'à la défense', 'es': 'del colmillo'}],
         ['பெருமாளே', {'ta': 'பெருமானே', 'de': 'o grosser Herr', 'en': 'O great Lord', 'fr': 'ô grand Seigneur', 'es': 'oh gran Señor'}]],
   'unsure': True,
-  'doubt': 'Im PDF steht im Wort «தன?முலம்» ein nicht darstellbares Zeichen (Tofu-Kästchen, im Textlayer U+0BA7). Übernommen wurde die übliche Lesart «தனிமூலம்»; Bedeutung («erlesene '
-           'Wurzeln/Knollen») nicht sicher. Der Kommentar auf kaumaram.com war nicht abrufbar (robots.txt-Fehler); die Bedeutung des Liedes ist daher nicht extern geprüft (v. a. «செய்ப்பதி» = '
-           'Vayalūr, «வெற்ப குடில சடில விற்பரமர்»).'},
+  'doubt': 'Im PDF steht im Wort «தன?முலம்» ein nicht darstellbares Zeichen (Tofu-Kästchen, im Textlayer U+0BA7). Die Lesart «தனிமூலம்» («erlesene/unvergleichliche Wurzeln und Knollen») ist durch '
+           'den Kommentar von Gopalasundaram bestätigt. Gesamtsinn durch zwei Kommentare geprüft. Offen bleibt nur «வெற்ப»: Gopalasundaram liest es als Anrede an Gaṇapati («o Berg»), mayuragiri.com '
+           'als den Berg Meru (Śivas Bogen); übernommen wurde die erste Deutung. Auch wer das Singen gebot, wird nicht einheitlich erklärt (Gopalasundaram: Murugan in Vayalūr).'},
  {'n': 3,
   'place': 'விநாயகர்',
   'raga': 'ஹம்ஸத்வனி / ஆனந்தபைரவி',
@@ -527,56 +530,64 @@ S = [{'n': 1,
             ['இதயமிக வாடி யுடையபிளை நாத', 'கணபதியெ னாம', 'முறைகூற'],
             ['அடையலவர் ஆவி வெருவஅடி கூர', 'அசலுமறி யாமல்', 'அவரோட'],
             ['அகல்வதென டாசொல் எனவுமுடி சாட', 'அறிவருளும் ஆனை', 'முகவோனே.']],
-  't': {'ta': 'நஞ்சு நிறைந்த கடல், தேவரின் படைக்கலமான சூலம், அருச்சுனன் எய்த அம்பு என்று சொல்லத்தக்க கண்களையும், மிகுந்த பாரமான (தனங்களையும்), பல சாகசங்களையும் உடைய பெண்களால் வரும் வினைப்பயன் '
+  't': {'ta': 'நஞ்சு தோய்ந்த வேல், தேவர் படையின் சூலம், விசயன் (அருச்சுனன்) எய்த அம்பு என்றே சொல்லத்தக்க கண்களையும், மிகுந்த பாரமான (தனங்களையும்), பல சாகசங்களையும் உடைய பெண்களால் வரும் வினைப்பயன் '
               'எதையும் அறியாமல், மணம் கமழும் படுக்கையில் பகல் இரவு என்று பாராமல் கலவியில் மூழ்கி வீணான இழிந்தவனும் அறிவற்றவனுமான இவனும் உனது உயர்ந்த, நீண்ட கழலணிந்த திருவடிகளைச் சேர அருள்வாயாக. '
-              "இடையர்கள் (வீட்டுச்) சிறிது பாலைத் திருடிக்கொண்டு போனதாக (பழி சுமத்தப்பட்டபோது), இறைவனின் மகள் உண்மை அறியப்படாததால் மனம் மிக வாடி, 'என் சொந்தப் பிள்ளையே, நாதனே, கணபதியே' என்று "
-              "முறையிட, பகைவர்களின் உயிர் நடுங்க, அடிகள் மிகுந்து விழ, அருகில் உள்ளவர்களும் அறியாமல் அவர்கள் ஓட, 'ஏன் ஓடுகிறீர்கள்? சொல்லுங்கடா!' என்று அவர்கள் தலையில் அடித்து, (அவர்களுக்கு) அறிவு "
-              'புகட்டிய யானைமுகப் பெருமானே!',
-        'de': 'Frauen, deren Augen man mit dem giftgefüllten Ozean, dem Dreizack, der Waffe der Götter, und dem von Vijaya (Arjuna) abgeschossenen Pfeil vergleichen kann, mit schwerer Last (der '
-              'Brüste) und mancherlei Listen – ohne irgend die Frucht des Karmas zu bedenken, versank ich auf dem duftenden Lager, Tag und Nacht nicht unterscheidend, in der Liebeslust und wurde '
-              'nichtig. Gewähre auch diesem Niedrigen, Unverständigen, deine erhabenen, langen, mit Fussringen geschmückten Füsse zu erreichen. Als (eine) die Hirten um ein wenig Milch bestohlen '
-              'haben sollte und die Wahrheit der Tochter des Herrn nicht erkannt wurde, rief sie, im Herzen tief betrübt, klagend: «Mein eigenes Kind, Herr, Gaṇapati!» – da zitterten die Feinde um '
-              'ihr Leben, die Schläge hagelten, und sie flohen, ohne auch nur die Nachbarn zu bemerken; «Warum lauft ihr davon? Sprecht, Kerle!» riefst du und schlugst sie auf den Kopf, und so '
-              'brachtest du sie zur Einsicht – o Elefantengesichtiger!',
-        'en': 'Women whose eyes may be likened to the poison-filled ocean, to the trident that is the weapon of the gods, to the arrow shot by Vijaya (Arjuna), who have heavy burdens (of breasts) '
-              'and many wiles – without considering at all the fruit of karma, I sank in lovemaking on the fragrant bed, not telling day from night, and became worthless. Grant that this base and '
-              'ignorant man, too, may reach your lofty, long, anklet-adorned feet. When (someone) was said to have stolen a little milk from the cowherds and the truth of the Lord’s daughter went '
-              'unrecognised, she, deeply grieved at heart, cried in complaint: ‘My own child, Lord, Gaṇapati!’ – then the enemies trembled for their lives, blows rained down, and they fled without '
-              'even noticing their neighbours; ‘Why are you running away? Speak, fellows!’ you cried and struck them on the head, and so brought them to their senses – O elephant-faced one!',
-        'fr': 'Des femmes dont les yeux se comparent à l’océan plein de poison, au trident, arme des dieux, à la flèche décochée par Vijaya (Arjuna), chargées d’un lourd fardeau (de seins) et de '
-              'mille ruses – sans songer le moins du monde au fruit du karma, j’ai sombré dans l’étreinte sur la couche parfumée, sans distinguer le jour de la nuit, et je suis devenu vain. Accorde '
-              'à ce vil ignorant, lui aussi, d’atteindre tes pieds sublimes et longs, ornés d’anneaux. Lorsque (quelqu’un) fut accusé d’avoir volé un peu de lait aux bouviers et que la vérité de la '
-              'fille du Seigneur ne fut pas reconnue, elle, le cœur accablé, s’écria en se plaignant : « Mon propre enfant, Seigneur, Gaṇapati ! » – alors les ennemis tremblèrent pour leur vie, les '
-              'coups s’abattirent et ils s’enfuirent sans même voir leurs voisins ; « Pourquoi fuyez-vous ? Parlez, gaillards ! » cria-tu en les frappant à la tête, et tu leur fis entendre raison – '
-              'ô toi à face d’éléphant !',
-        'es': 'Mujeres cuyos ojos pueden compararse con el océano lleno de veneno, con el tridente, arma de los dioses, con la flecha disparada por Vijaya (Arjuna), con pesada carga (de senos) y '
-              'muchas astucias – sin pensar en absoluto en el fruto del karma, me hundí en el amor sobre el lecho perfumado, sin distinguir el día de la noche, y quedé vacío. Concede también a este '
-              'vil ignorante alcanzar tus pies excelsos y largos, adornados con ajorcas. Cuando (alguien) fue acusado de haber robado un poco de leche a los pastores y no se reconoció la verdad de '
-              'la hija del Señor, ella, con el corazón muy afligido, clamó quejándose: «¡Mi propio hijo, Señor, Gaṇapati!» – entonces los enemigos temblaron por su vida, llovieron los golpes y '
-              'huyeron sin siquiera ver a sus vecinos; «¿Por qué huís? ¡Hablad, tipos!», gritaste golpeándoles en la cabeza, y así les hiciste entrar en razón – ¡oh el de rostro de elefante!'},
-  'e': {'ta': 'இப்பாடலின் முதற்பகுதி திருப்புகழில் அடிக்கடி வரும் கருப்பொருளான பெண்ணாசையில் மூழ்கிய வாழ்வின் வீணையைக் கூறி, இறைவன் திருவடியைச் சேர அருள வேண்டுகிறது. கண்களை நஞ்சுக் கடல், சூலம், '
-              'அருச்சுனனின் அம்பு ஆகியவற்றோடு ஒப்பிடுவது அவற்றின் கொல்லும் தன்மையைக் காட்டுகிறது. பின்பகுதி, துயருற்று ‘கணபதியே’ என்று முறையிட்ட ஒருவருக்காக விநாயகர் பகைவர்களை அடித்து விரட்டியதாகக் '
-              'கூறும் ஒரு கதையைச் சுட்டுகிறது; அதன் விவரங்களை உறுதிப்படுத்த முடியவில்லை. இறுதியில் விநாயகர் ‘ஆனைமுகவோன்’ என விளிக்கப்படுகிறார்.',
+              "இடையர்களின் சிறிது பாலைத் (குழந்தைக் கண்ணன்) திருடிக்கொண்டு போக, (அவன் இறைவன் என்ற) உண்மையை அறியாத (அவன் தாய்) மனம் மிக வாடி, 'என் பிள்ளையைக் காக்கும் நாதனே, கணபதியே' என்று முறையிட, "
+              "(முறையிட வந்த) பகைவர்களின் உயிர் நடுங்கும்படி அடியெடுத்து முன்னே சென்று, அருகிலுள்ளவரும் அறியாதபடி அவர்கள் ஓட, 'ஏன் ஓடுகிறீர்கள்? சொல்லுங்கடா!' என்று அவர்கள் தலையில் அடித்த, அறிவை "
+              'அருளும் யானைமுகப் பெருமானே!',
+        'de': 'Frauen, deren Augen man geradezu den giftbestrichenen Speer, den Dreizack des Götterheeres und den von Vijaya (Arjuna) abgeschossenen Pfeil nennen kann, mit schwerer Last (der Brüste) '
+              'und mancherlei Listen – ohne irgend die Frucht des Karmas zu bedenken, versank ich auf dem duftenden Lager, Tag und Nacht nicht unterscheidend, in der Liebeslust und wurde nichtig. '
+              'Gewähre auch diesem Niedrigen, Unverständigen, deine erhabenen, langen, mit Fussringen geschmückten Füsse zu erreichen. Als (das Kind Kṛṣṇa) den Hirten ein wenig Milch stahl und '
+              'davontrug, war (seine Mutter), die die Wahrheit (dass er Gott ist) nicht kannte, im Herzen tief betrübt und rief klagend: «Herr, Beschützer meines Kindes, Gaṇapati!» – da tratest du '
+              'vor, sodass die Widersacher (die Klage führenden Hirten) um ihr Leben zitterten und davonliefen, ohne dass selbst die Nachbarn es merkten; «Warum lauft ihr davon? Sprecht, Kerle!» '
+              'riefst du und schlugst sie auf den Kopf – o Elefantengesichtiger, der Weisheit schenkt!',
+        'en': 'Women whose eyes may well be called the poison-smeared spear, the trident of the celestial host and the arrow shot by Vijaya (Arjuna), who have heavy burdens (of breasts) and many '
+              'wiles – without considering at all the fruit of karma, I sank in lovemaking on the fragrant bed, not telling day from night, and became worthless. Grant that this base and ignorant '
+              'man, too, may reach your lofty, long, anklet-adorned feet. When (the child Kṛṣṇa) stole a little of the cowherds’ milk and carried it off, (his mother), not knowing the truth (that he '
+              'is God), was deeply grieved at heart and cried in complaint: ‘Lord, protector of my child, Gaṇapati!’ – then you stepped forward, so that the adversaries (the complaining cowherds) '
+              'trembled for their lives and ran off without even the neighbours noticing; ‘Why are you running away? Speak, fellows!’ you cried and struck them on the head – O elephant-faced one who '
+              'grants wisdom!',
+        'fr': 'Des femmes dont on peut bien appeler les yeux la lance enduite de poison, le trident de l’armée céleste et la flèche décochée par Vijaya (Arjuna), chargées d’un lourd fardeau (de '
+              'seins) et de mille ruses – sans songer le moins du monde au fruit du karma, j’ai sombré dans l’étreinte sur la couche parfumée, sans distinguer le jour de la nuit, et je suis devenu '
+              'vain. Accorde à ce vil ignorant, lui aussi, d’atteindre tes pieds sublimes et longs, ornés d’anneaux. Lorsque (l’enfant Kṛṣṇa) eut volé un peu du lait des bouviers et l’eut emporté, '
+              '(sa mère), ignorant la vérité (qu’il est Dieu), eut le cœur accablé et s’écria en se plaignant : « Seigneur, protecteur de mon enfant, Gaṇapati ! » – alors tu t’avanças, si bien que '
+              'les adversaires (les bouviers venus se plaindre) tremblèrent pour leur vie et s’enfuirent sans que même les voisins s’en aperçoivent ; « Pourquoi fuyez-vous ? Parlez, gaillards ! » '
+              'cria-tu en les frappant à la tête – ô toi à face d’éléphant qui accordes la sagesse !',
+        'es': 'Mujeres cuyos ojos bien pueden llamarse la lanza untada de veneno, el tridente de la hueste celestial y la flecha disparada por Vijaya (Arjuna), con pesada carga (de senos) y muchas '
+              'astucias – sin pensar en absoluto en el fruto del karma, me hundí en el amor sobre el lecho perfumado, sin distinguir el día de la noche, y quedé vacío. Concede también a este vil '
+              'ignorante alcanzar tus pies excelsos y largos, adornados con ajorcas. Cuando (el niño Kṛṣṇa) robó un poco de la leche de los pastores y se la llevó, (su madre), sin conocer la verdad '
+              '(de que él es Dios), con el corazón muy afligido clamó quejándose: «¡Señor, protector de mi hijo, Gaṇapati!» – entonces avanzaste, de modo que los adversarios (los pastores que venían '
+              'a quejarse) temblaron por su vida y huyeron sin que ni los vecinos lo notaran; «¿Por qué huís? ¡Hablad, tipos!», gritaste golpeándoles en la cabeza – ¡oh el de rostro de elefante que '
+              'concede la sabiduría!'},
+  'e': {'ta': 'இப்பாடலின் முதற்பகுதி திருப்புகழில் அடிக்கடி வரும் கருப்பொருளான பெண்ணாசையில் மூழ்கிய வாழ்வின் வீணையைக் கூறி, இறைவன் திருவடியைச் சேர அருள வேண்டுகிறது. பெண்களின் கண்களை நஞ்சு தோய்ந்த '
+              'வேல், சூலம், அருச்சுனனின் அம்பு ஆகியவற்றோடு ஒப்பிடுவது அவற்றின் கொல்லும் தன்மையைக் காட்டுகிறது. பின்பகுதி, உரையாசிரியர்கள் விளக்குவதுபடி, குழந்தைக் கண்ணன் இடையர்களின் பாலைத் '
+              'திருடியபோது, அவன் இறைவன் என்பதை அறியாத தாய் கணபதியை வேண்ட, முறையிட வந்தவர்களை விநாயகர் விரட்டினார் என்ற கதையைச் சுட்டுகிறது; இக்கதையின் மூல நூல் கண்டறியப்படவில்லை, அதன் விவரங்களும் '
+              'உரைகளில் சற்று வேறுபடுகின்றன. இறுதியில் விநாயகர் அறிவை அருளும் ‘ஆனைமுகவோன்’ என விளிக்கப்படுகிறார்.',
         'de': 'Der erste Teil des Liedes beklagt ein in Sinnenlust vertanes Leben – ein häufiges Thema des Tiruppugazh – und bittet um die Gnade, Gottes Füsse zu erreichen. Die Augen der Frauen '
-              'werden mit dem Giftozean, dem Dreizack und Arjunas Pfeil verglichen – Bilder ihrer tödlichen Macht. Der zweite Teil spielt auf eine Legende an, in der Gaṇapati für jemanden, der ihn '
-              'in Not anrief, die Widersacher verprügelte und vertrieb; ihre Einzelheiten liessen sich nicht überprüfen. Am Schluss wird Gaṇapati als «der Elefantengesichtige» angerufen.',
-        'en': 'The first half laments a life wasted in sensual desire – a frequent theme of the Tiruppugazh – and asks for the grace to reach God’s feet. The women’s eyes are likened to the poison '
-              'ocean, the trident and Arjuna’s arrow – images of their deadly power. The second half alludes to a legend in which Gaṇapati beat and drove off adversaries for someone who cried to him '
-              'in distress; its details could not be verified. At the end Gaṇapati is invoked as ‘the elephant-faced one’.',
+              'werden mit dem giftbestrichenen Speer, dem Dreizack und Arjunas Pfeil verglichen – Bilder ihrer tödlichen Macht. Der zweite Teil bezieht sich nach den Kommentaren auf eine Geschichte '
+              'vom Kind Kṛṣṇa: Als es den Hirten Milch gestohlen hatte, rief seine Mutter, die seine Göttlichkeit nicht kannte, Gaṇapati an, und dieser vertrieb die Hirten, die sich beschweren '
+              'kamen. Eine Textquelle dieser Geschichte liess sich nicht ermitteln, und die Kommentare erzählen sie im Detail unterschiedlich. Am Schluss wird Gaṇapati als «der Elefantengesichtige, '
+              'der Weisheit schenkt» angerufen.',
+        'en': 'The first half laments a life wasted in sensual desire – a frequent theme of the Tiruppugazh – and asks for the grace to reach God’s feet. The women’s eyes are likened to the '
+              'poison-smeared spear, the trident and Arjuna’s arrow – images of their deadly power. According to the commentaries, the second half refers to a story of the child Kṛṣṇa: when he had '
+              'stolen the cowherds’ milk, his mother, unaware of his divinity, called on Gaṇapati, who drove away the cowherds who had come to complain. No textual source for this story could be '
+              'identified, and the commentaries differ in its details. At the end Gaṇapati is invoked as ‘the elephant-faced one who grants wisdom’.',
         'fr': 'La première partie déplore une vie gaspillée dans le désir sensuel – thème fréquent du Tiruppugazh – et demande la grâce d’atteindre les pieds de Dieu. Les yeux des femmes sont '
-              'comparés à l’océan de poison, au trident et à la flèche d’Arjuna – images de leur pouvoir mortel. La seconde partie fait allusion à une légende où Gaṇapati rossa et chassa des '
-              'adversaires pour quelqu’un qui l’avait invoqué dans la détresse ; ses détails n’ont pu être vérifiés. À la fin, Gaṇapati est invoqué comme « celui à face d’éléphant ».',
+              'comparés à la lance enduite de poison, au trident et à la flèche d’Arjuna – images de leur pouvoir mortel. Selon les commentaires, la seconde partie renvoie à une histoire de l’enfant '
+              'Kṛṣṇa : comme il avait volé le lait des bouviers, sa mère, ignorant sa divinité, invoqua Gaṇapati, qui chassa les bouviers venus se plaindre. Aucune source textuelle de cette histoire '
+              'n’a pu être identifiée, et les commentaires en diffèrent dans le détail. À la fin, Gaṇapati est invoqué comme « celui à face d’éléphant qui accorde la sagesse ».',
         'es': 'La primera parte lamenta una vida malgastada en el deseo sensual – tema frecuente del Tiruppugazh – y pide la gracia de alcanzar los pies de Dios. Los ojos de las mujeres se comparan '
-              'con el océano de veneno, el tridente y la flecha de Arjuna, imágenes de su poder mortal. La segunda parte alude a una leyenda en la que Gaṇapati apaleó y ahuyentó a unos adversarios '
-              'por alguien que lo invocó en su aflicción; sus detalles no pudieron verificarse. Al final se invoca a Gaṇapati como «el de rostro de elefante».'},
+              'con la lanza untada de veneno, el tridente y la flecha de Arjuna, imágenes de su poder mortal. Según los comentarios, la segunda parte alude a una historia del niño Kṛṣṇa: cuando '
+              'había robado la leche de los pastores, su madre, sin conocer su divinidad, invocó a Gaṇapati, que ahuyentó a los pastores que venían a quejarse. No se ha podido identificar una fuente '
+              'textual de esta historia, y los comentarios difieren en los detalles. Al final se invoca a Gaṇapati como «el de rostro de elefante que concede la sabiduría».'},
   'w': [['விடம்', {'ta': 'நஞ்சு', 'de': 'Gift', 'en': 'poison', 'fr': 'poison', 'es': 'veneno'}],
-        ['அடைசு', {'ta': 'நிறைந்த', 'de': 'gefüllt', 'en': 'filled', 'fr': 'rempli', 'es': 'lleno'}],
-        ['வேலை', {'ta': 'கடல்', 'de': 'Ozean', 'en': 'ocean', 'fr': 'océan', 'es': 'océano'}],
-        ['அமரர் படை', {'ta': 'தேவரின் படைக்கலம்', 'de': 'Waffe der Götter', 'en': 'weapon of the gods', 'fr': 'arme des dieux', 'es': 'arma de los dioses'}],
+        ['அடைசு', {'ta': 'தோய்ந்த', 'de': 'bestrichen', 'en': 'smeared', 'fr': 'enduit', 'es': 'untado'}],
+        ['வேலை', {'ta': 'வேலை (வேல்)', 'de': 'den Speer', 'en': 'the spear', 'fr': 'la lance', 'es': 'la lanza'}],
+        ['அமரர் படை', {'ta': 'தேவர் படையின்', 'de': 'des Götterheeres', 'en': 'of the celestial host', 'fr': 'de l’armée céleste', 'es': 'de la hueste celestial'}],
         ['சூலம்', {'ta': 'சூலம்', 'de': 'Dreizack', 'en': 'trident', 'fr': 'trident', 'es': 'tridente'}],
         ['விசையன்', {'ta': 'அருச்சுனன்', 'de': 'Vijaya (Arjuna)', 'en': 'Vijaya (Arjuna)', 'fr': 'Vijaya (Arjuna)', 'es': 'Vijaya (Arjuna)'}],
         ['விடு பாணம்', {'ta': 'எய்த அம்பு', 'de': 'abgeschossener Pfeil', 'en': 'arrow shot', 'fr': 'flèche décochée', 'es': 'flecha disparada'}],
-        ['எனவே தான்', {'ta': 'என்று சொல்லத்தக்க', 'de': 'so zu nennen', 'en': 'so to be called', 'fr': 'ainsi qu’on peut dire', 'es': 'así llamables'}],
+        ['எனவே தான்', {'ta': 'என்றே சொல்லத்தக்க', 'de': 'geradezu so zu nennen', 'en': 'may well be called so', 'fr': 'qu’on peut bien appeler ainsi', 'es': 'que bien pueden llamarse así'}],
         ['விழியும்', {'ta': 'கண்களும்', 'de': 'Augen', 'en': 'eyes', 'fr': 'yeux', 'es': 'ojos'}],
         ['அதி பார', {'ta': 'மிகுந்த பாரமான (தனங்கள்)', 'de': 'sehr schwer (Brüste)', 'en': 'very heavy (breasts)', 'fr': 'très lourds (seins)', 'es': 'muy pesados (senos)'}],
         ['விதமும்', {'ta': 'பல சாகசங்களும்', 'de': 'und Listen', 'en': 'and wiles', 'fr': 'et ruses', 'es': 'y astucias'}],
@@ -601,31 +612,53 @@ S = [{'n': 1,
         ['அருள்வாயே', {'ta': 'அருள்வாயாக', 'de': 'gewähre', 'en': 'grant', 'fr': 'accorde', 'es': 'concede'}],
         ['இடையர்', {'ta': 'இடையர்களின்', 'de': 'der Hirten', 'en': 'of the cowherds', 'fr': 'des bouviers', 'es': 'de los pastores'}],
         ['சிறு பாலை', {'ta': 'சிறிது பாலை', 'de': 'ein wenig Milch', 'en': 'a little milk', 'fr': 'un peu de lait', 'es': 'un poco de leche'}],
-        ['திருடி கொடு போக', {'ta': 'திருடிக்கொண்டு போனதாக', 'de': 'gestohlen und fortgetragen', 'en': 'stolen and carried off', 'fr': 'volé et emporté', 'es': 'robado y llevado'}],
-        ['இறைவன் மகள்', {'ta': 'இறைவனின் மகள்', 'de': 'Tochter des Herrn', 'en': 'the Lord’s daughter', 'fr': 'la fille du Seigneur', 'es': 'la hija del Señor'}],
-        ['வாய்மை', {'ta': 'உண்மை', 'de': 'Wahrheit', 'en': 'truth', 'fr': 'vérité', 'es': 'verdad'}],
-        ['அறியாதே', {'ta': 'அறியப்படாமல்', 'de': 'unerkannt', 'en': 'unrecognised', 'fr': 'méconnue', 'es': 'sin ser reconocida'}],
+        ['திருடி கொடு போக',
+         {'ta': '(குழந்தைக் கண்ணன்) திருடிக்கொண்டு போக',
+          'de': 'als (das Kind Kṛṣṇa) stahl und davontrug',
+          'en': 'when (the child Kṛṣṇa) stole and carried off',
+          'fr': 'quand (l’enfant Kṛṣṇa) vola et emporta',
+          'es': 'cuando (el niño Kṛṣṇa) robó y se llevó'}],
+        ['இறைவன் மகள்',
+         {'ta': 'இறைவனின் மகள் (உரைகளின்படி கண்ணனின் தாய்)',
+          'de': 'wörtl. «Tochter des Herrn» (laut Kommentar Kṛṣṇas Mutter)',
+          'en': 'lit. ‘the Lord’s daughter’ (per commentary Kṛṣṇa’s mother)',
+          'fr': 'litt. « fille du Seigneur » (selon le commentaire, la mère de Kṛṣṇa)',
+          'es': 'lit. «hija del Señor» (según el comentario, la madre de Kṛṣṇa)'}],
+        ['வாய்மை',
+         {'ta': 'உண்மை (அவன் இறைவன் என்பது)', 'de': 'die Wahrheit (dass er Gott ist)', 'en': 'the truth (that he is God)', 'fr': 'la vérité (qu’il est Dieu)', 'es': 'la verdad (de que él es Dios)'}],
+        ['அறியாதே', {'ta': 'அறியாமல்', 'de': 'nicht kennend', 'en': 'not knowing', 'fr': 'ignorant', 'es': 'sin conocer'}],
         ['இதயம் மிக வாடி', {'ta': 'மனம் மிக வாடி', 'de': 'im Herzen tief betrübt', 'en': 'deeply grieved at heart', 'fr': 'le cœur accablé', 'es': 'con el corazón afligido'}],
-        ['உடைய பிள்ளை', {'ta': 'சொந்தப் பிள்ளையே', 'de': 'mein eigenes Kind', 'en': 'my own child', 'fr': 'mon propre enfant', 'es': 'mi propio hijo'}],
-        ['நாத', {'ta': 'நாதனே', 'de': 'Herr', 'en': 'Lord', 'fr': 'Seigneur', 'es': 'Señor'}],
+        ['உடைய பிள்ளை', {'ta': '(என்) பிள்ளையின்', 'de': '(meines) Kindes', 'en': 'of (my) child', 'fr': 'de (mon) enfant', 'es': 'de (mi) hijo'}],
+        ['நாத', {'ta': 'நாதனே (காப்பவனே)', 'de': 'o Herr (Beschützer)', 'en': 'O Lord (protector)', 'fr': 'ô Seigneur (protecteur)', 'es': 'oh Señor (protector)'}],
         ['கணபதி', {'ta': 'கணபதியே', 'de': 'Gaṇapati', 'en': 'Gaṇapati', 'fr': 'Gaṇapati', 'es': 'Gaṇapati'}],
         ['எனா', {'ta': 'என்று', 'de': 'so', 'en': 'thus', 'fr': 'ainsi', 'es': 'así'}],
         ['முறைகூற', {'ta': 'முறையிட', 'de': 'klagend rufend', 'en': 'crying in complaint', 'fr': 'se plaignant', 'es': 'clamando'}],
-        ['அடையலவர்', {'ta': 'பகைவர்', 'de': 'Feinde', 'en': 'enemies', 'fr': 'ennemis', 'es': 'enemigos'}],
+        ['அடையலவர்',
+         {'ta': 'பகைவர் (முறையிட வந்த இடையர்)',
+          'de': 'Widersacher (die klagenden Hirten)',
+          'en': 'adversaries (the complaining cowherds)',
+          'fr': 'adversaires (les bouviers plaignants)',
+          'es': 'adversarios (los pastores quejosos)'}],
         ['ஆவி வெருவ', {'ta': 'உயிர் நடுங்க', 'de': 'um ihr Leben zitternd', 'en': 'trembling for their lives', 'fr': 'tremblant pour leur vie', 'es': 'temblando por su vida'}],
-        ['அடி கூர', {'ta': 'அடிகள் மிக விழ', 'de': 'Schläge hagelnd', 'en': 'blows raining down', 'fr': 'les coups pleuvant', 'es': 'lloviendo los golpes'}],
+        ['அடி கூர', {'ta': 'அடியெடுத்து முன்னே வர', 'de': 'vortretend', 'en': 'stepping forward', 'fr': 's’avançant', 'es': 'avanzando'}],
         ['அசலும் அறியாமல்',
-         {'ta': 'அருகிலுள்ளவரும் அறியாமல்', 'de': 'ohne die Nachbarn zu bemerken', 'en': 'without even noticing neighbours', 'fr': 'sans voir leurs voisins', 'es': 'sin ver a los vecinos'}],
+         {'ta': 'அருகிலுள்ளவரும் அறியாதபடி',
+          'de': 'ohne dass selbst die Nachbarn es merkten',
+          'en': 'without even the neighbours noticing',
+          'fr': 'sans que même les voisins s’en aperçoivent',
+          'es': 'sin que ni los vecinos lo notaran'}],
         ['அவர் ஓட', {'ta': 'அவர்கள் ஓட', 'de': 'als sie flohen', 'en': 'as they fled', 'fr': 'tandis qu’ils fuyaient', 'es': 'mientras huían'}],
         ['அகல்வது என்', {'ta': 'ஏன் ஓடுகிறீர்', 'de': 'warum flieht ihr', 'en': 'why do you run', 'fr': 'pourquoi fuyez-vous', 'es': 'por qué huís'}],
         ['டா சொல்', {'ta': 'சொல்லுங்கடா', 'de': 'sprecht, Kerle', 'en': 'speak, fellows', 'fr': 'parlez, gaillards', 'es': 'hablad, tipos'}],
         ['எனவும்', {'ta': 'என்றும்', 'de': 'so sprechend', 'en': 'saying so', 'fr': 'en disant', 'es': 'diciendo'}],
         ['முடி சாட', {'ta': 'தலையில் அடிக்க', 'de': 'auf den Kopf schlagend', 'en': 'striking the head', 'fr': 'frappant la tête', 'es': 'golpeando la cabeza'}],
-        ['அறிவருளும்', {'ta': 'அறிவு புகட்டிய', 'de': 'der zur Einsicht brachte', 'en': 'who brought to their senses', 'fr': 'qui fit entendre raison', 'es': 'que hizo entrar en razón'}],
+        ['அறிவருளும்', {'ta': 'அறிவை அருளும்', 'de': 'der Weisheit schenkt', 'en': 'who grants wisdom', 'fr': 'qui accorde la sagesse', 'es': 'que concede la sabiduría'}],
         ['ஆனைமுகவோனே', {'ta': 'யானைமுகனே', 'de': 'o Elefantengesichtiger', 'en': 'O elephant-faced one', 'fr': 'ô toi à face d’éléphant', 'es': 'oh el de rostro de elefante'}]],
   'unsure': True,
-  'doubt': 'Die Legende in der zweiten Hälfte (Milchdiebstahl, «இறைவன் மகள்», Gaṇapati verprügelt die Widersacher) ist nicht sicher identifiziert; Übersetzung folgt dem Wortlaut. «இடையர்சிறு பாலை» '
-           'ist mehrdeutig (Milch / Kind). Raga «கெளளை» im PDF als கௌளை normalisiert. Kommentar auf kaumaram.com nicht abrufbar (robots.txt-Fehler); Bedeutung nicht extern geprüft.'},
+  'doubt': 'Gesamtsinn durch zwei Kommentare geprüft (mayuragiri.com; Gopalasundaram via murugaa.com), die in Einzelheiten voneinander abweichen. Offen: (1) «விடமடைசு வேலை»: «giftbestrichener Speer» '
+           '(so beide) oder «Giftozean» (von mayuragiri als zweite Möglichkeit genannt). (2) «இறைவன் மகள்»: mayuragiri versteht Kṛṣṇas Mutter (Yaśodā); die Angabe bei murugaa.com ist unklar. (3) '
+           '«அசலும் அறியாமல்» (Nachbarn merken nichts / ohne den Grund zu kennen) und «முடி சாட» (auf den Kopf schlagen / den Kopf schütteln bzw. nicken) werden verschieden erklärt. (4) Die '
+           'Kṛṣṇa-Geschichte ist nur aus den Kommentaren bekannt; eine Textquelle wurde nicht gefunden. Raga «கெளளை» im PDF als கௌளை normalisiert.'},
  {'n': 6,
   'place': 'நூல்',
   'raga': 'கௌளை',
@@ -813,57 +846,60 @@ S = [{'n': 1,
               'ஆசையை மிஞ்சும் அனுபவத்தின் பயனைப் பெற, கையில் உள்ள கனிக்கு நிகராக விளங்கும் தனங்களின் மேல் விழுந்து, உருவம் கலங்கி உடல் உருக, அமுதம் சொட்டும் பெருத்த உந்தியில் முழுகி, மெய்யுணர்வு '
               'அழிய, உழைக்கின்ற பெரும் கலவியில் மகிழ்வதை நான் விட மாட்டேனோ? ரிக் வேத மந்திரத்தை ஏழு முனிவர்கள் பெறும்படி உபதேசித்த சிறப்புடைய சரவணபவனே, குகனே, இனிமையும் இங்கிதமும் விளங்கும் '
               'ஆறுமுகனே, அழகிய வேளே என்று, இலக்கணங்களும் இயல், இசைத் தமிழும் மிக விரிந்த, (புலவர்) சபையில் இயற்றப்பட்ட இனிய கவிதைகளைச் செந்தமிழ் முறையில் தோள்களில் மாலையாகப் புனைபவனே! பெருமை மிக்க '
-              "அம்பலத்தில் அசைந்து நடனமாடிய சங்கரர், வழிவழி வந்த அடியவர் திருக்குருந்த மரத்தடியில் அருள்பெற அருளிய குருநாதர் — அவர் 'என் திருக்குழந்தை' என்று வழிபடும், குருமார்களின் சிறப்பாக வந்த "
-              'பெரியவனே! திருப்பரங்குன்றத்தில் உறையும் சரவணப் பெருமானே!',
+              "அம்பலத்தில் (சிதம்பரத்தில்) அசைந்து நடனமாடிய சங்கரர், வழிவழி அடியவரான (மாணிக்கவாசகர்) திருக்குருந்த மரத்தடியில் அருள் பெறும்படி அருளிய குருநாதர் — அவர் 'என் திருக்குழந்தை' என்று "
+              'வழிபடும், குருமார்களின் சிறப்பாக வந்த பெரியவனே! திருப்பரங்குன்றத்தில் உறையும் சரவணப் பெருமானே!',
         'de': 'Den spröde tuenden Frauen die Blütenfüsse streichelnd, ihre Gedanken erratend, dann das Gewand an ihrer Hüfte lösend, das pipalblattförmige Verborgene dort streichelnd, sie mit beiden '
               'Schultern umarmend, bei jedem Griff der Hand Nagelspuren hinterlassend, die Lippen beissend, auch Zahnmale setzend, aus tiefer Kehle laut rufend wie Pfau, Kuckuck und Taube, '
               'zerschmelzend wie Wachs im schmelzenden Feuer, um die Frucht einer Erfahrung zu gewinnen, die das Verlangen übersteigt, auf die Brüste fallend, die wie eine Frucht in der Hand '
               'leuchten, verstört, mit schmelzendem Leib, eintauchend in den grossen, nektartriefenden Nabel, das wahre Bewusstsein verlierend – werde ich je aufhören, mich an der mühevollen, '
               'schweren Liebeslust zu freuen? O herrlicher Saravaṇabhava, der den sieben Weisen den Ṛg-Veda-Mantra mitteilte, o Guha, o Sechsgesichtiger voll Lieblichkeit und Anmut, o schöner Vēḷ – '
               'der du an deine Schultern den Kranz der süssen Dichtung legst, die in der Versammlung in edlem Tamil verfasst wird, reich an Grammatik, Dichtung und Musik! Śaṅkara, der in der '
-              'herrlichen Halle (Ambalam) bewegt tanzte, der Guru, der den Verehrern von Generation zu Generation unter dem heiligen Kuruntam-Baum Gnade gewährte – o Grosser, den er als sein '
-              'heiliges Kind verehrt, der du als die Vollendung der Gurus kamst! O Saravaṇa, grosser Herr, der in Tirupparaṅkuṉṟam wohnt!',
+              'herrlichen Halle (Ambalam, in Chidambaram) bewegt tanzte, der Guru, der unter dem heiligen Kuruntam-Baum dem Verehrer aus altem Verehrergeschlecht (Māṇikkavācakar) Gnade gewährte – o '
+              'Grosser, den er als sein heiliges Kind verehrt, der du als die Vollendung der Gurus kamst! O Saravaṇa, grosser Herr, der in Tirupparaṅkuṉṟam wohnt!',
         'en': 'Stroking the flower-feet of coy women, reading their minds, then loosening the cloth at the waist, caressing the pipal-leaf-shaped secret place there, embracing them with both '
               'shoulders, leaving nail marks wherever the palm presses, biting the lips, leaving tooth marks too, crying out loud from deep in the throat like peacock, koel and dove, melting like '
               'wax in a melting fire, to gain the fruit of an experience beyond desire, falling upon breasts that shine like a fruit held in the hand, bewildered, body melting, plunging into the '
               'large nectar-dripping navel, losing true awareness – shall I ever give up delighting in that toilsome, heavy lovemaking? O splendid Saravaṇabhava who imparted the Ṛg-Veda mantra to '
               'the seven sages, O Guha, O six-faced one radiant with sweetness and grace, O beautiful Vēḷ – you who wear on your shoulders the garland of sweet poems composed in the assembly in '
-              'elegant Tamil, rich in grammar, poetry and music! Śaṅkara, who danced swaying in the glorious Hall (Ambalam), the Guru who granted grace beneath the holy kuruntam tree to devotees of '
-              'generation after generation – O Great One whom he worships as his holy child, who came as the very excellence of gurus! O Saravaṇa, great Lord dwelling in Tirupparaṅkuṉṟam!',
+              'elegant Tamil, rich in grammar, poetry and music! Śaṅkara, who danced swaying in the glorious Hall (Ambalam, at Chidambaram), the Guru who beneath the holy kuruntam tree granted grace '
+              'to the devotee of an ancient line of devotees (Māṇikkavācakar) – O Great One whom he worships as his holy child, who came as the very excellence of gurus! O Saravaṇa, great Lord '
+              'dwelling in Tirupparaṅkuṉṟam!',
         'fr': 'Caressant les pieds-fleurs des femmes qui font les coquettes, devinant leurs pensées, puis dénouant le vêtement à leur taille, caressant là l’intimité en forme de feuille de pipal, '
               'les étreignant des deux épaules, laissant des marques d’ongles à chaque pression de la paume, mordant les lèvres, imprimant aussi des marques de dents, criant fort du fond de la gorge '
               'comme le paon, le coucou et la colombe, fondant comme la cire dans un feu qui fait fondre, pour cueillir le fruit d’une expérience qui dépasse le désir, tombant sur des seins qui '
               'brillent comme un fruit dans la main, troublé, le corps fondant, plongeant dans le grand nombril ruisselant de nectar, perdant la vraie conscience – cesserai-je jamais de me délecter '
               'de cette lourde étreinte laborieuse ? Ô splendide Saravaṇabhava qui transmis le mantra du Ṛg-Veda aux sept sages, ô Guha, ô toi aux six visages rayonnant de douceur et de grâce, ô '
               'beau Vēḷ – toi qui portes à tes épaules la guirlande des doux poèmes composés dans l’assemblée en tamoul raffiné, riche de grammaire, de poésie et de musique ! Śaṅkara, qui dansa en '
-              'ondoyant dans la glorieuse Salle (Ambalam), le Guru qui accorda sa grâce sous l’arbre sacré kuruntam aux fidèles de génération en génération – ô Grand que lui-même vénère comme son '
-              'saint enfant, toi qui vins comme l’excellence même des gurus ! Ô Saravaṇa, grand Seigneur qui demeures à Tirupparaṅkuṉṟam !',
+              'ondoyant dans la glorieuse Salle (Ambalam, à Chidambaram), le Guru qui, sous l’arbre sacré kuruntam, accorda sa grâce au fidèle issu d’une longue lignée de fidèles (Māṇikkavācakar) – '
+              'ô Grand que lui-même vénère comme son saint enfant, toi qui vins comme l’excellence même des gurus ! Ô Saravaṇa, grand Seigneur qui demeures à Tirupparaṅkuṉṟam !',
         'es': 'Acariciando los pies de flor de mujeres que se hacen de rogar, adivinando sus pensamientos, desatando luego la tela de la cintura, acariciando allí la intimidad en forma de hoja de '
               'pipal, abrazándolas con ambos hombros, dejando marcas de uñas en cada presión de la palma, mordiendo los labios, dejando también marcas de dientes, gritando fuerte desde lo hondo de '
               'la garganta como pavo real, cuclillo y paloma, derritiéndome como cera en un fuego que funde, para lograr el fruto de una experiencia que supera el deseo, cayendo sobre senos que '
               'brillan como una fruta en la mano, turbado, el cuerpo derretido, sumergiéndome en el gran ombligo que gotea néctar, perdiendo la verdadera conciencia – ¿dejaré alguna vez de '
               'deleitarme en ese pesado y fatigoso amor carnal? Oh espléndido Saravaṇabhava que transmitiste el mantra del Ṛg-Veda a los siete sabios, oh Guha, oh el de seis rostros radiante de '
               'dulzura y gracia, oh bello Vēḷ – tú que llevas en los hombros la guirnalda de dulces poemas compuestos en la asamblea en tamil refinado, rico en gramática, poesía y música. Śaṅkara, '
-              'que danzó meciéndose en la gloriosa Sala (Ambalam), el Guru que bajo el sagrado árbol kuruntam concedió su gracia a los devotos de generación en generación – ¡oh Grande, a quien él '
-              'venera como su santo hijo, que viniste como la excelencia misma de los gurus! ¡Oh Saravaṇa, gran Señor que moras en Tirupparaṅkuṉṟam!'},
+              'que danzó meciéndose en la gloriosa Sala (Ambalam, en Chidambaram), el Guru que bajo el sagrado árbol kuruntam concedió su gracia al devoto de antiguo linaje de devotos '
+              '(Māṇikkavācakar) – ¡oh Grande, a quien él venera como su santo hijo, que viniste como la excelencia misma de los gurus! ¡Oh Saravaṇa, gran Señor que moras en Tirupparaṅkuṉṟam!'},
   'e': {'ta': 'திருப்பரங்குன்றம் (மதுரை அருகில்) முருகனின் அறுபடை வீடுகளில் ஒன்று. பாடலின் முதற்பகுதி காமக் கலவியின் விவரங்களை வெளிப்படையாகக் கூறி, அதிலிருந்து விடுபட முடியுமோ என்று ஏங்குகிறது; இது '
-              'திருப்புகழில் அடிக்கடி வரும் கருப்பொருள். பின்பகுதியில் முருகன் சரவணபவன், குகன், ஆறுமுகன், வேள் எனப் போற்றப்பட்டு, தமிழ்க் கவிதைகளை மாலையாக அணிபவன் எனப்படுகிறார். சிவபெருமான் '
-              'திருக்குருந்த மரத்தடியில் குருவாக அடியவர்களுக்கு அருளியது பாடலில் குறிப்பிடப்படுகிறது; அந்தச் சிவனும் ‘திருக்குழந்தை’ என வழிபடும் குருவாக முருகன் போற்றப்படுகிறார்.',
+              'திருப்புகழில் அடிக்கடி வரும் கருப்பொருள். பின்பகுதியில் முருகன் சரவணபவன், குகன், ஆறுமுகன், வேள் எனப் போற்றப்பட்டு, தமிழ்க் கவிதைகளை மாலையாக அணிபவன் எனப்படுகிறார். அம்பலத்தில் '
+              '(சிதம்பரத்தில்) ஆடும் சிவபெருமான், திருப்பெருந்துறையில் குருந்த மரத்தடியில் குருவாக எழுந்தருளி மாணிக்கவாசகருக்கு அருளிய வரலாறு சுட்டப்படுகிறது; அந்தச் சிவனும் ‘திருக்குழந்தை’ என '
+              'வழிபடும் பெரியவனாக முருகன் போற்றப்படுகிறார்.',
         'de': 'Tirupparaṅkuṉṟam (bei Madurai) ist eine der sechs Hauptstätten (Āṟupaṭai vīṭu) Murugans. Der erste Teil schildert offen die Einzelheiten sinnlicher Liebe und fragt sehnsüchtig, ob der '
               'Dichter davon je loskommt – ein häufiges Thema im Tiruppugazh. Im zweiten Teil wird Murugan als Saravaṇabhava, Guha, Sechsgesichtiger und Vēḷ gepriesen, der tamilische Dichtung wie '
-              'einen Kranz trägt. Das Lied erwähnt, dass Śiva als Guru unter dem heiligen Kuruntam-Baum Verehrern Gnade schenkte; Murugan wird als der Guru gepriesen, den selbst dieser Śiva als '
-              '«heiliges Kind» verehrt.',
+              'einen Kranz trägt. Angespielt wird auf Śiva, der in der Halle (Ambalam) von Chidambaram tanzt und der in Tirupperuntuṟai als Guru unter einem Kuruntam-Baum dem Dichterheiligen '
+              'Māṇikkavācakar Gnade schenkte; Murugan wird als der Grosse gepriesen, den selbst dieser Śiva als «heiliges Kind» verehrt.',
         'en': 'Tirupparaṅkuṉṟam (near Madurai) is one of Murugan’s six principal shrines (Āṟupaṭai vīṭu). The first half frankly describes sensual lovemaking and longs to know whether the poet can '
-              'ever give it up – a frequent theme of the Tiruppugazh. In the second half Murugan is praised as Saravaṇabhava, Guha, the six-faced one and Vēḷ, who wears Tamil poetry as a garland. '
-              'The song mentions Śiva granting grace to devotees as a Guru beneath the holy kuruntam tree; Murugan is hailed as the Guru whom even this Śiva worships as his ‘holy child’.',
+              'ever give it up – a frequent theme of the Tiruppugazh. In the second half Murugan is praised as Saravaṇabhava, Guha, the six-faced one and Vēḷ, who wears Tamil poetry as a garland. It '
+              'alludes to Śiva, who dances in the Hall (Ambalam) of Chidambaram and who at Tirupperuntuṟai, as a Guru beneath a kuruntam tree, granted grace to the poet-saint Māṇikkavācakar; Murugan '
+              'is hailed as the Great One whom even this Śiva worships as his ‘holy child’.',
         'fr': 'Tirupparaṅkuṉṟam (près de Madurai) est l’un des six sanctuaires principaux (Āṟupaṭai vīṭu) de Murugan. La première partie décrit franchement l’étreinte sensuelle et se demande si le '
               'poète pourra jamais y renoncer – thème fréquent du Tiruppugazh. Dans la seconde, Murugan est loué comme Saravaṇabhava, Guha, celui aux six visages et Vēḷ, qui porte la poésie tamoule '
-              'en guirlande. Le chant mentionne la grâce accordée par Śiva, comme Guru, à des fidèles sous l’arbre sacré kuruntam ; Murugan est célébré comme le Guru que ce Śiva lui-même vénère '
-              'comme son « saint enfant ».',
+              'en guirlande. Il est fait allusion à Śiva, qui danse dans la Salle (Ambalam) de Chidambaram et qui, à Tirupperuntuṟai, sous un arbre kuruntam, accorda en Guru sa grâce au poète-saint '
+              'Māṇikkavācakar ; Murugan est célébré comme le Grand que ce Śiva lui-même vénère comme son « saint enfant ».',
         'es': 'Tirupparaṅkuṉṟam (cerca de Madurai) es uno de los seis santuarios principales (Āṟupaṭai vīṭu) de Murugan. La primera parte describe abiertamente el amor sensual y se pregunta con '
               'anhelo si el poeta podrá dejarlo alguna vez, tema frecuente del Tiruppugazh. En la segunda, Murugan es alabado como Saravaṇabhava, Guha, el de seis rostros y Vēḷ, que lleva la poesía '
-              'tamil como guirnalda. El canto menciona que Śiva, como Guru, concedió su gracia a devotos bajo el sagrado árbol kuruntam; Murugan es aclamado como el Guru a quien incluso ese Śiva '
-              'venera como su «santo hijo».'},
+              'tamil como guirnalda. Se alude a Śiva, que danza en la Sala (Ambalam) de Chidambaram y que en Tirupperuntuṟai, como Guru bajo un árbol kuruntam, concedió su gracia al poeta santo '
+              'Māṇikkavācakar; Murugan es aclamado como el Grande a quien incluso ese Śiva venera como su «santo hijo».'},
   'w': [['அருக்கு', {'ta': 'பிகுவு காட்டும்', 'de': 'spröde tuend', 'en': 'coy', 'fr': 'qui font les coquettes', 'es': 'que se hacen de rogar'}],
         ['மங்கையர்', {'ta': 'பெண்கள்', 'de': 'Frauen', 'en': 'women', 'fr': 'femmes', 'es': 'mujeres'}],
         ['மலரடி', {'ta': 'மலர் போன்ற பாதம்', 'de': 'Blütenfüsse', 'en': 'flower-feet', 'fr': 'pieds-fleurs', 'es': 'pies de flor'}],
@@ -948,19 +984,19 @@ S = [{'n': 1,
           'fr': 'toi qui portes à tes épaules',
           'es': 'tú que llevas en los hombros'}],
         ['செருக்கும் அம்பலம் மிசைதனில்',
-         {'ta': 'பெருமை மிக்க அம்பலத்தில்',
-          'de': 'in der herrlichen Halle (Ambalam)',
-          'en': 'in the glorious Hall (Ambalam)',
-          'fr': 'dans la glorieuse Salle (Ambalam)',
-          'es': 'en la gloriosa Sala (Ambalam)'}],
+         {'ta': 'பெருமை மிக்க அம்பலத்தில் (சிதம்பரம்)',
+          'de': 'in der herrlichen Halle (Ambalam, Chidambaram)',
+          'en': 'in the glorious Hall (Ambalam, Chidambaram)',
+          'fr': 'dans la glorieuse Salle (Ambalam, Chidambaram)',
+          'es': 'en la gloriosa Sala (Ambalam, Chidambaram)'}],
         ['அசைவுற நடித்த', {'ta': 'அசைந்து நடனமாடிய', 'de': 'der bewegt tanzte', 'en': 'who danced swaying', 'fr': 'qui dansa en ondoyant', 'es': 'que danzó meciéndose'}],
         ['சங்கரர்', {'ta': 'சிவபெருமான்', 'de': 'Śaṅkara (Śiva)', 'en': 'Śaṅkara (Śiva)', 'fr': 'Śaṅkara (Śiva)', 'es': 'Śaṅkara (Śiva)'}],
         ['வழிவழி அடியவர்',
-         {'ta': 'வழிவழி வந்த அடியார்கள்',
-          'de': 'Verehrer von Generation zu Generation',
-          'en': 'devotees of generation after generation',
-          'fr': 'fidèles de génération en génération',
-          'es': 'devotos de generación en generación'}],
+         {'ta': 'வழிவழி அடியவர் (மாணிக்கவாசகர்)',
+          'de': 'der Verehrer aus altem Verehrergeschlecht (Māṇikkavācakar)',
+          'en': 'the devotee of an ancient line (Māṇikkavācakar)',
+          'fr': 'le fidèle d’une longue lignée (Māṇikkavācakar)',
+          'es': 'el devoto de antiguo linaje (Māṇikkavācakar)'}],
         ['திருக்குருந்தடி',
          {'ta': 'திருக்குருந்த மரத்தடியில்',
           'de': 'unter dem heiligen Kuruntam-Baum',
@@ -982,8 +1018,10 @@ S = [{'n': 1,
         ['உறை', {'ta': 'உறையும்', 'de': 'wohnend', 'en': 'dwelling', 'fr': 'qui demeures', 'es': 'que moras'}],
         ['சரவண பெருமாளே', {'ta': 'சரவணப் பெருமானே', 'de': 'o Saravaṇa, grosser Herr', 'en': 'O Saravaṇa, great Lord', 'fr': 'ô Saravaṇa, grand Seigneur', 'es': 'oh Saravaṇa, gran Señor'}]],
   'unsure': True,
-  'doubt': 'Kommentar (kaumaram.com) konnte nicht abgerufen werden (robots.txt-Fehler); Bedeutung nach eigener Lesung. Unsicher v. a.: «அருக்கு மங்கையர்» (spröde/stolze Frauen), «அம்பல» in Zeile 6 '
-           '(Versammlung vs. Chidambaram), Zeilen 7–8 (Kuruntam-Baum = Māṇikkavācakar-Episode; wer «அவர்» ist).'},
+  'doubt': 'Gesamtsinn durch zwei Kommentare geprüft (mayuragiri.com; Gopalasundaram via murugaa.com), u. a. Śivas Tanz im Ambalam und die Gnade an Māṇikkavācakar unter dem Kuruntam-Baum in '
+           'Tirupperuntuṟai. Offen: (1) «அம்பல» in Zeile 6 – hier als «Versammlung (der Dichter)» gedeutet; die Kommentare erklären es nicht eindeutig (mayuragiri bezieht es auf Chidambaram). (2) '
+           '«அருக்கு மங்கையர்»: «spröde, sich kostbar machende Frauen» (murugaa: «kostbare» Frauen; mayuragiri: Kurtisanen). (3) «அரசிலை»: pipalblattförmige Scham bzw. der gleichnamige Hüftschmuck '
+           '(die Kommentare unterscheiden sich).'},
  {'n': 8,
   'place': 'திருப்பரங்குன்றம்',
   'raga': 'ஸாவேரி',
@@ -1160,8 +1198,10 @@ S = [{'n': 1,
           'es': 'que mora en Tirupparaṅkuṉṟam'}],
         ['சரவண பெருமாளே', {'ta': 'சரவணப் பெருமானே', 'de': 'o Saravaṇa, grosser Herr', 'en': 'O Saravaṇa, great Lord', 'fr': 'ô Saravaṇa, grand Seigneur', 'es': 'oh Saravaṇa, gran Señor'}]],
   'unsure': True,
-  'doubt': 'Kommentar (kaumaram.com) konnte nicht abgerufen werden (robots.txt-Fehler); Bedeutung nach eigener Lesung, nicht extern geprüft. Unsicher u. a. «சினத்தை நிந்தனை செயும் முநிவரர்» und '
-           '«பொதியவிணவரொடு» (= பொதிய விண்ணவரொடு?). Im PDF «திருப் பரங்கிரி» mit Leerzeichen (so belassen).'},
+  'doubt': 'Gesamtsinn durch einen externen Kommentar (mayuragiri.com) bestätigt: Bekenntnis fehlender Verehrung, Yamas Boten mit Schlinge und Keule auf dem brüllenden Büffel, Bitte um Murugans '
+           'Kommen auf dem Pfau im Todesaugenblick, Asura-Kampf, Vaḷḷi (கொடிச்சி), Verehrung durch Veda-Weise, Himmlische und zornlose Weise, Bienen in den Hainen. Eine zweite unabhängige Quelle war '
+           'nicht erreichbar (kaumaram.com gesperrt, Blogspot-Seiten nicht abrufbar). Dort nicht einzeln erklärt: «அளவைகொள் கணத்தில்» (hier: «im bemessenen Augenblick»), «விழுக்கு» (hier: Fett) und '
+           'die Worttrennung «பொதிய விணவரொடு» (= பொதிய விண்ணவரொடு). Im PDF «திருப் பரங்கிரி» mit Leerzeichen (so belassen).'},
  {'n': 9,
   'place': 'திருப்பரங்குன்றம்',
   'raga': 'ஹிந்தோளம் / வராளி',
