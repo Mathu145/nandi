@@ -51,6 +51,10 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
   - Tiruccentūr (Lieder 21–50)
 
 ## Pendent
+- Google Search Console: Seite eintragen und `https://mathu145.github.io/nandi/sitemap.xml` einreichen (nur der Inhaber kann das). Eine `robots.txt` wirkt bei GitHub-Projektseiten nicht, weil sie im Hauptverzeichnis der Domain liegen müsste.
+- Recht: prüfen lassen, ob „Name + Kontaktformular“ in der Datenschutzerklärung nach revDSG genügt oder ob eine Kontaktadresse nötig ist (z. B. eigene E-Mail-Adresse nur für Nandi).
+- E-Mail-Adresse aus der Git-Historie entfernen (Commits 42da881, 8f2f4e5) – braucht Umschreiben der Historie und Force-Push, nur nach ausdrücklicher Freigabe.
+- Grosse Texte (z. B. Tiruccentūr mit allen Liedern) später in kleinere Dateien teilen; Suchindex bei vielen Liedern in Teile aufteilen.
 - Tiruppugazh: Lieder 2, 5, 7, 8 sind fertig vorbereitet, aber noch nicht mit einer Quelle geprüft (kaumaram.com war nicht erreichbar) und darum zurückgehalten (`HOLD` in `tools/tiruppugazh.py`). Danach Lieder 51 ff. in Blöcken zu 10 bis 1326.
 - Vākya-Pañcāṅgam: mit gedrucktem tamilischem Vākya-Kalender (Dez. 2026) abgeglichen, Abweichung ≤ ~20 Min. Restabweichung (wächst gegen Neumond) eventuell später feinjustieren.
 - Śivapūjā Vedamantrāḥ, noch nicht übertragen (Grantha-Druck nicht sicher lesbar, keine Vedastelle zugeordnet): 9–18, 41–47, 49, 51, 62, 71, 79, 83, 85, 87, 89–91, 93, 98, 101, 102, 107, 116, 118, 122–129, 140, 142–144, 147, 148, 151, 152, 156, 162, 165, 166, 168, 171, 176. Hilfe: pro Nummer die ersten Worte angeben.
@@ -66,18 +70,26 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 ## Aufbau
 | Datei | Zweck |
 |---|---|
-| `index.html` | die fertige Seite (wird erzeugt) |
-| `tools/gu_text.py`, `tools/ps_text.py`, `tools/ns_text.py` | Sanskrit-Text mit Svaras |
-| `tools/gu_content.py`, `tools/gu_ta.py`, `tools/ps_content.py`, `tools/ns_content.py` | Übersetzungen, Erklärungen, Wörter |
+| `index.html` | Gerüst der Seite: Oberfläche, Liste der Texte (wird erzeugt) |
+| `data/*.json` | Inhalte je Text und Suchindex, erst bei Bedarf geladen (wird erzeugt, Name mit Inhalts-Hash) |
+| `t/*.html`, `sitemap.xml` | statische Seiten je Text für Suchmaschinen (wird erzeugt) |
+| `sw.js` | Service Worker: gelesene Texte offline verfügbar |
+| `fonts/` | selbst gehostete Schriften (SIL OFL), erzeugt mit `tools/fonts.py` |
+| `og.png` | Vorschaubild für geteilte Links (`tools/og_image.py`) |
+| `tools/*_text.py`, `tools/*_content.py`, `tools/tp_data/` | Texte, Übersetzungen, Erklärungen, Wörter |
 | `tools/template.html` | Design und Logik der Seite |
-| `tools/build.py` | baut `index.html` neu |
-| `audio/` | Rezitationen (MP3) |
+| `tools/build.py` | baut alles neu |
+| `tests/smoke.py`, `.github/workflows/check.yml` | Rauchtest, läuft bei jedem Pull Request |
 
-Neu bauen:
+Neu bauen und testen:
 ```
-pip install aksharamukha
+pip install -r requirements.txt
 python tools/build.py
+python -m http.server 8765 &   # dann:
+python tests/smoke.py
 ```
+
+Arbeitsablauf: eigener Branch → Pull Request → Review → Merge durch den Projektinhaber (siehe `AGENTS.md`).
 
 ## Quellen und Hinweise
 - Sanskrit-Text: sanskritdocuments.org ([Ganapati Upanishad](https://sanskritdocuments.org/doc_veda/ganapatiaccent.html), [Purusha Suktam](https://sanskritdocuments.org/doc_veda/puruSukta.html), [Narayana Suktam](https://sanskritdocuments.org/doc_veda/narayanasukta.html)). Verwendet mit Erlaubnis; Svaras u. a. von Rajagopal Iyer, Korrektur u. a. Swami Mahayogananda.
