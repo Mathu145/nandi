@@ -22,6 +22,9 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-05
 
+### Hinzugefügt (Tiruppugazh 2, 5, 7, 8)
+- Lieder 2 und 5 (Vināyakar Tuti) sowie 7 und 8 (Tirupparaṅkuṉṟam) freigegeben (`HOLD` in `tools/tiruppugazh.py` geleert). Vorher mit Quellen geprüft, da kaumaram.com nicht erreichbar war: mayuragiri.com (alle vier), Gopalasundaram über rangammalmanikkavel.blogspot.com bzw. murugaa.com (2, 5, 7). Korrigiert in `tools/tp_data/b01.py`, u. a.: Lied 2 „மணி“ = Glöckchen, Schluss als Anrede an Gaṇapati; Lied 5 zweite Hälfte = Kṛṣṇa stiehlt die Milch der Hirten, Gaṇapati vertreibt die Klagenden; Lied 7 „வழிவழி அடியவர்“ = Māṇikkavācakar unter dem Kuruntam-Baum, Ambalam = Chidambaram. Nicht belegbare Aussagen gestrichen. Alle vier bleiben wegen einzelner Wörter als „unsicher“ markiert; Lied 8 ist erst mit einer Quelle geprüft.
+
 ### Geändert (Audit-Massnahmen, Branch `perf/audit-massnahmen`)
 - **Leistung:** `index.html` enthält nur noch das Gerüst (4,5 MB → 0,38 MB, komprimiert 1,18 MB → 0,12 MB). Inhalte je Text in `data/<id>.<hash>.json`, geladen beim Öffnen; Suchindex je Sprache/Schrift in `data/s-*.json`, geladen bei der ersten Suche. Gemessen (Handy-Simulation, 4× langsamere CPU): grösstes Element sichtbar nach 1,05 s statt 4,3 s. Anpassungen in `tools/build.py` und `tools/template.html` (Laden, Fehlermeldung mit „Nochmals versuchen“, 5 Sprachen).
 - **Offline:** neuer Service Worker `sw.js`; gelesene Texte, Schriften und Seite funktionieren ohne Internet. Veraltete Daten werden automatisch aus dem Zwischenspeicher entfernt.
