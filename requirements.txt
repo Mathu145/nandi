@@ -1,0 +1,4 @@
+# Für tools/build.py und die Tests (Versionen fest, damit der Build überall gleich herauskommt)
+aksharamukha==2.3
+pycountry==26.2.16
+playwright==1.63.0

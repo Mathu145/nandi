@@ -6,7 +6,7 @@ FORM_KEY = "81e5f039-3e48-4d10-9422-5c2072c2be99"
 REPO = "https://github.com/Mathu145/nandi"
 ISSUES = REPO + "/issues/new"
 NAME = "Mathusan Sharma Aiyadurai Iyer"
-DATE = {"de": "3. Dezember 2026", "en": "3 December 2026", "fr": "3 décembre 2026", "es": "3 de diciembre de 2026", "ta": "3 டிசம்பர் 2026"}
+DATE = {"de": "5. Dezember 2026", "en": "5 December 2026", "fr": "5 décembre 2026", "es": "5 de diciembre de 2026", "ta": "5 டிசம்பர் 2026"}
 
 INFO = {
 "de": {
@@ -19,14 +19,14 @@ INFO = {
   ["Was auf deinem Gerät bleibt", "Einstellungen, Lesefortschritt, Favoriten, Zeitzone und dein Saṅkalpam-Ort (auch Strasse und Nummer) werden nur im Speicher deines Browsers abgelegt und nie an mich oder andere gesendet. Wenn du die Website-Daten im Browser löschst, sind sie weg."],
   ["Link für ein anderes Gerät", "Der Link unter „Auf anderes Gerät übertragen“ enthält alle deine Einstellungen, auch deinen Saṅkalpam-Ort. Teile ihn nur mit deinen eigenen Geräten."],
   ["Standort", "Die Seite fragt nie nach deinem Standort. Pañcāṅgam, Sonnenzeiten und Saṅkalpam-Ort werden auf deinem Gerät aus der Zeitzone berechnet oder aus dem, was du selbst einstellst."],
-  ["Hosting und Schriften", "Die Seite liegt auf GitHub Pages (GitHub). Die Schriften werden von Google Fonts geladen. Dabei erhalten GitHub bzw. Google technisch bedingt deine IP-Adresse; es gelten deren Datenschutzerklärungen. Die Prüfung auf eine neue Version lädt nur eine kleine Datei von dieser Seite."],
+  ["Hosting und Schriften", "Die Seite liegt auf GitHub Pages (GitHub); dabei erhält GitHub technisch bedingt deine IP-Adresse, es gilt dessen Datenschutzerklärung. Die Schriften liegen auf dieser Seite selbst, es wird nichts von Google oder anderen Diensten nachgeladen. Damit gelesene Texte auch ohne Internet funktionieren, speichert dein Browser sie zwischen (nur auf deinem Gerät). Die Prüfung auf eine neue Version lädt nur eine kleine Datei von dieser Seite."],
   ["Vorlesen", "Das Vorlesen nutzt die Sprachausgabe deines Geräts bzw. Browsers. Je nach Gerät kann diese einen Online-Dienst des Herstellers verwenden."],
   ["Wenn du mir schreibst", "Das Formular wird über den Dienst Web3Forms an mich weitergeleitet. Gegen Spam prüft hCaptcha, dass ein Mensch sendet; dabei erhält hCaptcha technische Daten wie deine IP-Adresse, es gilt dessen Datenschutzerklärung. Eine E-Mail-Adresse, die du freiwillig angibst, verwende ich nur, um dir zu antworten. Eine Meldung über GitHub ist öffentlich sichtbar."],
   ["Kinder", "Die Seite ist für alle Altersgruppen geeignet und sammelt von niemandem persönliche Daten."],
-  ["Verantwortlich", NAME + ". Bei Änderungen dieser Hinweise steht hier das neue Datum."]],
+  ["Verantwortlich", NAME + ", privat und nicht kommerziell. Kontakt über das Formular unter „Hilfe & Kontakt“. Bei Änderungen dieser Hinweise steht hier das neue Datum."]],
  "H": [
   ["Fragen und Korrekturen", "Wenn ein Mantra, eine Übersetzung oder eine Erklärung falsch ist, etwas nicht funktioniert oder du dir etwas wünschst, melde dich bitte. Nenne den Text und den Vers."],
-  ["Über die Texte", "Die Texte folgen dem Krishna Yajur Veda im Taittirīya-Stil. Quellen: sanskritdocuments.org (mit Erlaubnis), StotraSamhita, aupasana.com und eine gedruckte Vorlage für die Śivapūjā-Mantras; die Umschrift in die anderen Schriften macht Aksharamukha. Die Angaben zum Saṅkalpam-Ort folgen Stotrasagar. Bei jedem Text stehen die Quellen."],
+  ["Über die Texte", "Die Texte folgen dem Krishna Yajur Veda im Taittirīya-Stil. Quellen: sanskritdocuments.org (mit Erlaubnis), StotraSamhita, aupasana.com und eine gedruckte Vorlage für die Śivapūjā-Mantras; die Umschrift in die anderen Schriften macht Aksharamukha. Die Angaben zum Saṅkalpam-Ort folgen Stotrasagar. Bei jedem Text stehen die Quellen. Die Tiruppugazh-Lieder folgen der elektronischen Sammlung von Ingersol (valluvarvallalarvattam.com); ihre Bedeutungen wurden u. a. mit kaumaram.com geprüft."],
   ["Über das Pañcāṅgam", "Das Pañcāṅgam wird auf deinem Gerät berechnet (Dṛk-Gaṇita, Lahiri-Ayanāṃśa). Vergleiche es einmal mit deinem eigenen Pañcāṅgam."],
   ["Über das Vorlesen", "Vorgelesen wird mit der Stimme deines Geräts. Natürlichere Stimmen kannst du selbst installieren, auf dem iPhone unter Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen (eine „Premium“- oder „Erweitert“-Stimme laden)."]],
  "F": [
@@ -47,14 +47,14 @@ INFO = {
   ["What stays on your device", "Settings, reading progress, favourites, time zone and your saṅkalpam place (including street and number) are kept only in your browser's storage and are never sent to me or anyone else. Clearing the site's data in your browser removes them."],
   ["Link for another device", "The link under “Move to another device” contains all your settings, including your saṅkalpam place. Only share it with your own devices."],
   ["Location", "The site never asks for your location. The pañcāṅgam, sun times and saṅkalpam place are worked out on your device from the time zone, or from what you set yourself."],
-  ["Hosting and fonts", "The site is hosted on GitHub Pages (GitHub). Fonts are loaded from Google Fonts. For technical reasons GitHub and Google receive your IP address; their privacy policies apply. The check for a new version only loads a small file from this site."],
+  ["Hosting and fonts", "The site is hosted on GitHub Pages (GitHub); for technical reasons GitHub receives your IP address, and its privacy policy applies. The fonts are stored on this site itself; nothing is loaded from Google or other services. So that texts you have read also work offline, your browser keeps a copy of them (only on your device). The check for a new version only loads a small file from this site."],
   ["Read aloud", "Reading aloud uses your device's or browser's speech engine. Depending on the device, it may use an online service of the manufacturer."],
   ["If you write to me", "The form is forwarded to me through the Web3Forms service. Against spam, hCaptcha checks that a person is sending; hCaptcha receives technical data such as your IP address, and its privacy policy applies. An email address you choose to add is used only to reply to you. A report on GitHub is public."],
   ["Children", "The site is suitable for all ages and collects no personal data from anyone."],
-  ["Responsible", NAME + ". If these notes change, the new date appears here."]],
+  ["Responsible", NAME + ", private and non-commercial. Contact via the form under “Help & contact”. If these notes change, the new date appears here."]],
  "H": [
   ["Questions and corrections", "If a mantra, a translation or an explanation is wrong, something does not work, or you would like something added, please get in touch. Say which text and verse it is."],
-  ["About the texts", "The texts follow the Krishna Yajur Veda in Taittirīya style. Sources: sanskritdocuments.org (with permission), StotraSamhita, aupasana.com and a printed source for the Śivapūjā mantras; Aksharamukha converts them into the other scripts. The saṅkalpam place follows Stotrasagar. Each text lists its sources."],
+  ["About the texts", "The texts follow the Krishna Yajur Veda in Taittirīya style. Sources: sanskritdocuments.org (with permission), StotraSamhita, aupasana.com and a printed source for the Śivapūjā mantras; Aksharamukha converts them into the other scripts. The saṅkalpam place follows Stotrasagar. Each text lists its sources. The Tiruppugazh songs follow Ingersol's electronic collection (valluvarvallalarvattam.com); their meanings were checked against kaumaram.com and other sources."],
   ["About the pañcāṅgam", "The pañcāṅgam is calculated on your device (Dṛk-gaṇita, Lahiri ayanāṃśa). Please compare it once with your own pañcāṅgam."],
   ["About reading aloud", "Reading aloud uses your device's voice. You can install more natural voices yourself; on iPhone under Settings → Accessibility → Spoken Content → Voices (download a “Premium” or “Enhanced” voice)."]],
  "F": [
@@ -75,14 +75,14 @@ INFO = {
   ["Ce qui reste sur votre appareil", "Réglages, progression, favoris, fuseau horaire et votre lieu pour le saṅkalpam (rue et numéro compris) sont enregistrés uniquement dans la mémoire de votre navigateur et ne sont jamais envoyés à moi ni à personne. Effacer les données du site dans le navigateur les supprime."],
   ["Lien pour un autre appareil", "Le lien sous « Transférer vers un autre appareil » contient tous vos réglages, y compris votre lieu pour le saṅkalpam. Ne le partagez qu'avec vos propres appareils."],
   ["Localisation", "Le site ne demande jamais votre position. Le pañcāṅgam, les heures du soleil et le lieu du saṅkalpam sont calculés sur votre appareil à partir du fuseau horaire ou de ce que vous réglez vous-même."],
-  ["Hébergement et polices", "Le site est hébergé sur GitHub Pages (GitHub). Les polices sont chargées depuis Google Fonts. Pour des raisons techniques, GitHub et Google reçoivent votre adresse IP ; leurs politiques de confidentialité s'appliquent. La vérification d'une nouvelle version ne charge qu'un petit fichier de ce site."],
+  ["Hébergement et polices", "Le site est hébergé sur GitHub Pages (GitHub) ; pour des raisons techniques, GitHub reçoit votre adresse IP et sa politique de confidentialité s'applique. Les polices se trouvent sur ce site même ; rien n'est chargé depuis Google ou d'autres services. Pour que les textes déjà lus fonctionnent aussi hors ligne, votre navigateur en garde une copie (uniquement sur votre appareil). La vérification d'une nouvelle version ne charge qu'un petit fichier de ce site."],
   ["Lecture à voix haute", "La lecture utilise la synthèse vocale de votre appareil ou navigateur. Selon l'appareil, elle peut passer par un service en ligne du fabricant."],
   ["Si vous m'écrivez", "Le formulaire m'est transmis par le service Web3Forms. Contre le spam, hCaptcha vérifie qu'une personne envoie le message ; hCaptcha reçoit des données techniques comme votre adresse IP, sa politique de confidentialité s'applique. Une adresse e-mail que vous indiquez sert uniquement à vous répondre. Un signalement sur GitHub est public."],
   ["Enfants", "Le site convient à tous les âges et ne collecte aucune donnée personnelle."],
-  ["Responsable", NAME + ". Si ces informations changent, la nouvelle date figure ici."]],
+  ["Responsable", NAME + ", à titre privé et non commercial. Contact via le formulaire sous « Aide et contact ». Si ces informations changent, la nouvelle date figure ici."]],
  "H": [
   ["Questions et corrections", "Si un mantra, une traduction ou une explication est erroné, si quelque chose ne fonctionne pas ou si vous souhaitez un ajout, écrivez-moi. Indiquez le texte et le verset."],
-  ["À propos des textes", "Les textes suivent le Krishna Yajur Veda dans le style Taittirīya. Sources : sanskritdocuments.org (avec autorisation), StotraSamhita, aupasana.com et une source imprimée pour les mantras de la Śivapūjā ; Aksharamukha les convertit dans les autres écritures. Le lieu du saṅkalpam suit Stotrasagar. Chaque texte indique ses sources."],
+  ["À propos des textes", "Les textes suivent le Krishna Yajur Veda dans le style Taittirīya. Sources : sanskritdocuments.org (avec autorisation), StotraSamhita, aupasana.com et une source imprimée pour les mantras de la Śivapūjā ; Aksharamukha les convertit dans les autres écritures. Le lieu du saṅkalpam suit Stotrasagar. Chaque texte indique ses sources. Les chants de la Tiruppugazh suivent la collection électronique d'Ingersol (valluvarvallalarvattam.com) ; leur sens a été vérifié notamment avec kaumaram.com."],
   ["À propos du pañcāṅgam", "Le pañcāṅgam est calculé sur votre appareil (Dṛk-gaṇita, ayanāṃśa de Lahiri). Comparez-le une fois avec votre propre pañcāṅgam."],
   ["À propos de la lecture", "La lecture utilise la voix de votre appareil. Vous pouvez installer des voix plus naturelles ; sur iPhone dans Réglages → Accessibilité → Contenu énoncé → Voix (voix « Premium » ou « Améliorée »)."]],
  "F": [
@@ -103,14 +103,14 @@ INFO = {
   ["Lo que se queda en tu dispositivo", "Ajustes, progreso, favoritos, zona horaria y tu lugar para el saṅkalpam (calle y número incluidos) se guardan solo en el almacenamiento de tu navegador y nunca se envían a mí ni a nadie. Al borrar los datos del sitio en el navegador desaparecen."],
   ["Enlace para otro dispositivo", "El enlace de «Pasar a otro dispositivo» contiene todos tus ajustes, también tu lugar para el saṅkalpam. Compártelo solo con tus propios dispositivos."],
   ["Ubicación", "El sitio nunca pide tu ubicación. El pañcāṅgam, las horas del sol y el lugar del saṅkalpam se calculan en tu dispositivo a partir de la zona horaria o de lo que configures tú."],
-  ["Alojamiento y fuentes", "El sitio está alojado en GitHub Pages (GitHub). Las fuentes se cargan desde Google Fonts. Por motivos técnicos, GitHub y Google reciben tu dirección IP; se aplican sus políticas de privacidad. La comprobación de una nueva versión solo carga un pequeño archivo de este sitio."],
+  ["Alojamiento y fuentes", "El sitio está alojado en GitHub Pages (GitHub); por razones técnicas GitHub recibe tu dirección IP y se aplica su política de privacidad. Las fuentes están en este mismo sitio; no se carga nada de Google ni de otros servicios. Para que los textos que ya leíste funcionen también sin conexión, tu navegador guarda una copia (solo en tu dispositivo). La comprobación de una nueva versión solo carga un archivo pequeño de este sitio."],
   ["Lectura en voz alta", "La lectura usa la síntesis de voz de tu dispositivo o navegador. Según el dispositivo, puede usar un servicio en línea del fabricante."],
   ["Si me escribes", "El formulario me llega a través del servicio Web3Forms. Contra el spam, hCaptcha comprueba que envía una persona; hCaptcha recibe datos técnicos como tu dirección IP y se aplica su política de privacidad. Un correo que indiques voluntariamente solo se usa para responderte. Un aviso en GitHub es público."],
   ["Niños", "El sitio es apto para todas las edades y no recoge datos personales de nadie."],
-  ["Responsable", NAME + ". Si estas indicaciones cambian, aquí aparece la nueva fecha."]],
+  ["Responsable", NAME + ", a título privado y sin fines comerciales. Contacto mediante el formulario en «Ayuda y contacto». Si estas indicaciones cambian, aquí aparece la nueva fecha."]],
  "H": [
   ["Preguntas y correcciones", "Si un mantra, una traducción o una explicación es incorrecta, algo no funciona o quieres que se añada algo, escríbeme. Indica el texto y el verso."],
-  ["Sobre los textos", "Los textos siguen el Krishna Yajur Veda al estilo Taittirīya. Fuentes: sanskritdocuments.org (con permiso), StotraSamhita, aupasana.com y una fuente impresa para los mantras de la Śivapūjā; Aksharamukha los convierte a las demás escrituras. El lugar del saṅkalpam sigue a Stotrasagar. Cada texto indica sus fuentes."],
+  ["Sobre los textos", "Los textos siguen el Krishna Yajur Veda al estilo Taittirīya. Fuentes: sanskritdocuments.org (con permiso), StotraSamhita, aupasana.com y una fuente impresa para los mantras de la Śivapūjā; Aksharamukha los convierte a las demás escrituras. El lugar del saṅkalpam sigue a Stotrasagar. Cada texto indica sus fuentes. Los cantos de la Tiruppugazh siguen la colección electrónica de Ingersol (valluvarvallalarvattam.com); su significado se comprobó, entre otros, con kaumaram.com."],
   ["Sobre el pañcāṅgam", "El pañcāṅgam se calcula en tu dispositivo (Dṛk-gaṇita, ayanāṃśa de Lahiri). Compáralo una vez con tu propio pañcāṅgam."],
   ["Sobre la lectura en voz alta", "Se lee con la voz de tu dispositivo. Puedes instalar voces más naturales; en el iPhone en Ajustes → Accesibilidad → Contenido leído → Voces (voz «Premium» o «Mejorada»)."]],
  "F": [
@@ -131,14 +131,14 @@ INFO = {
   ["உங்கள் சாதனத்தில் இருப்பவை", "அமைப்புகள், படித்த முன்னேற்றம், பிடித்தவை, நேர மண்டலம், சங்கல்ப இடம் (தெரு, எண் உட்பட) உங்கள் உலாவியின் சேமிப்பில் மட்டுமே இருக்கும்; எனக்கோ வேறு யாருக்கோ அனுப்பப்படாது. உலாவியில் தளத் தரவை அழித்தால் அவை நீங்கும்."],
   ["மற்றொரு சாதனத்திற்கான இணைப்பு", "„மற்றொரு சாதனத்திற்கு மாற்று“ இணைப்பில் உங்கள் சங்கல்ப இடம் உட்பட எல்லா அமைப்புகளும் உள்ளன. அதை உங்கள் சொந்தச் சாதனங்களுடன் மட்டும் பகிருங்கள்."],
   ["இருப்பிடம்", "இந்தத் தளம் உங்கள் இருப்பிடத்தைக் கேட்பதில்லை. பஞ்சாங்கம், சூரிய நேரங்கள், சங்கல்ப இடம் ஆகியவை நேர மண்டலத்திலிருந்தோ நீங்கள் அமைத்ததிலிருந்தோ உங்கள் சாதனத்திலேயே கணக்கிடப்படுகின்றன."],
-  ["ஹோஸ்டிங் மற்றும் எழுத்துருக்கள்", "தளம் GitHub Pages (GitHub) இல் உள்ளது. எழுத்துருக்கள் Google Fonts இலிருந்து ஏற்றப்படுகின்றன. தொழில்நுட்பக் காரணங்களால் GitHub, Google உங்கள் IP முகவரியைப் பெறுகின்றன; அவற்றின் தனியுரிமைக் கொள்கைகள் பொருந்தும். புதிய பதிப்புச் சோதனை இந்தத் தளத்திலிருந்து ஒரு சிறிய கோப்பை மட்டுமே ஏற்றுகிறது."],
+  ["ஹோஸ்டிங் மற்றும் எழுத்துருக்கள்", "தளம் GitHub Pages (GitHub) இல் உள்ளது; தொழில்நுட்பக் காரணத்தால் GitHub உங்கள் IP முகவரியைப் பெறுகிறது, அதன் தனியுரிமைக் கொள்கை பொருந்தும். எழுத்துருக்கள் இந்தத் தளத்திலேயே உள்ளன; Google அல்லது பிற சேவைகளிலிருந்து எதுவும் ஏற்றப்படுவதில்லை. படித்த நூல்கள் இணையம் இல்லாமலும் வேலை செய்ய, உங்கள் உலாவி அவற்றின் நகலை வைத்திருக்கும் (உங்கள் சாதனத்தில் மட்டும்). புதிய பதிப்பைச் சரிபார்க்க இந்தத் தளத்திலிருந்து ஒரு சிறிய கோப்பு மட்டுமே ஏற்றப்படுகிறது."],
   ["படித்துக் காட்டுதல்", "உங்கள் சாதனத்தின் அல்லது உலாவியின் குரல் பயன்படுத்தப்படுகிறது. சாதனத்தைப் பொறுத்து அது உற்பத்தியாளரின் இணையச் சேவையைப் பயன்படுத்தலாம்."],
   ["நீங்கள் எனக்கு எழுதினால்", "படிவம் Web3Forms சேவை மூலம் எனக்கு அனுப்பப்படுகிறது. ஸ்பாமைத் தடுக்க, அனுப்புபவர் மனிதர் என்பதை hCaptcha சரிபார்க்கிறது; அதற்காக hCaptcha உங்கள் IP முகவரி போன்ற தொழில்நுட்பத் தரவைப் பெறுகிறது, அதன் தனியுரிமைக் கொள்கை பொருந்தும். நீங்கள் விரும்பித் தரும் மின்னஞ்சல் உங்களுக்குப் பதிலளிக்க மட்டுமே பயன்படும். GitHub இல் செய்யும் புகார் பொதுவில் தெரியும்."],
   ["குழந்தைகள்", "இந்தத் தளம் எல்லா வயதினருக்கும் ஏற்றது; யாரிடமிருந்தும் தனிப்பட்ட தரவைச் சேகரிப்பதில்லை."],
-  ["பொறுப்பாளர்", NAME + ". இந்தக் குறிப்புகள் மாறினால், புதிய தேதி இங்கே இருக்கும்."]],
+  ["பொறுப்பாளர்", NAME + ", தனிப்பட்ட முறையில், வணிக நோக்கமின்றி. தொடர்புக்கு „உதவி & தொடர்பு“ பக்கத்திலுள்ள படிவம். இந்தக் குறிப்புகள் மாறினால், புதிய தேதி இங்கே இருக்கும்."]],
  "H": [
   ["கேள்விகளும் திருத்தங்களும்", "ஒரு மந்திரம், மொழிபெயர்ப்பு அல்லது விளக்கம் தவறாக இருந்தால், ஏதாவது வேலை செய்யவில்லை என்றால், அல்லது ஏதாவது சேர்க்க விரும்பினால், எனக்குத் தெரிவியுங்கள். நூலையும் வரியையும் குறிப்பிடுங்கள்."],
-  ["நூல்கள் பற்றி", "நூல்கள் கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய முறையைப் பின்பற்றுகின்றன. ஆதாரங்கள்: sanskritdocuments.org (அனுமதியுடன்), StotraSamhita, aupasana.com, சிவபூஜா மந்திரங்களுக்கு ஒரு அச்சிட்ட நூல்; பிற எழுத்துகளுக்கு Aksharamukha. சங்கல்ப இடம் Stotrasagar ஐப் பின்பற்றுகிறது. ஒவ்வொரு நூலிலும் ஆதாரங்கள் உள்ளன."],
+  ["நூல்கள் பற்றி", "நூல்கள் கிருஷ்ண யஜுர் வேதத்தின் தைத்திரீய முறையைப் பின்பற்றுகின்றன. ஆதாரங்கள்: sanskritdocuments.org (அனுமதியுடன்), StotraSamhita, aupasana.com, சிவபூஜா மந்திரங்களுக்கு ஒரு அச்சிட்ட நூல்; பிற எழுத்துகளுக்கு Aksharamukha. சங்கல்ப இடம் Stotrasagar ஐப் பின்பற்றுகிறது. ஒவ்வொரு நூலிலும் ஆதாரங்கள் உள்ளன. திருப்புகழ்ப் பாடல்கள் இங்கர்சால் தொகுத்த மின்னியல் தொகுப்பைப் (valluvarvallalarvattam.com) பின்பற்றுகின்றன; பொருள் kaumaram.com முதலியவற்றுடன் சரிபார்க்கப்பட்டது."],
   ["பஞ்சாங்கம் பற்றி", "பஞ்சாங்கம் உங்கள் சாதனத்தில் கணக்கிடப்படுகிறது (த்ருக் கணிதம், லாஹிரி அயனாம்சம்). உங்கள் பஞ்சாங்கத்துடன் ஒருமுறை ஒப்பிட்டுப் பாருங்கள்."],
   ["படித்துக் காட்டுதல் பற்றி", "உங்கள் சாதனத்தின் குரலில் வாசிக்கப்படுகிறது. இயல்பான குரல்களை நீங்களே நிறுவலாம்; iPhone இல் Settings → Accessibility → Spoken Content → Voices („Premium“ அல்லது „Enhanced“ குரல்)."]],
  "F": [

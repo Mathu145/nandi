@@ -1,0 +1,30 @@
+name: Prüfen
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  build-und-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Abhängigkeiten
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Build ist aktuell (index.html, data/, t/ wurden nach der Änderung neu gebaut)
+        run: |
+          python tools/build.py
+          # Texte (data/, t/) müssen exakt dem Build entsprechen; index.html kann wegen der Zeitzonen-Daten
+          # des Rechners leicht abweichen und wird darum nur angezeigt.
+          git status --porcelain
+          git diff --stat -- index.html version.json || true
+          test -z "$(git status --porcelain -- data t sitemap.xml)"
+      - name: Rauchtest
+        run: |
+          python -m http.server 8765 &
+          sleep 2
+          python tests/smoke.py http://localhost:8765/index.html

@@ -122,7 +122,33 @@ for _x in TEXTS:   # Standard-Tags: Name in allen Schriften + einfache Lateinsch
     else:
         _tg = [_x["title"], _ascii(_x["title"])] + [t.process("IAST", SCRIPTS[_s], _x["title"]).strip() for _s in ("taml", "deva", "gran")]
     _x["tags"] = list(dict.fromkeys(_tg))
-data = json.dumps({"texts": TEXTS, "nums": NUMS}, ensure_ascii=False)
+# ---- Daten aufteilen: index.html enthält nur das Gerüst, Inhalte liegen in data/*.json
+# (werden erst beim Öffnen eines Textes geladen; Dateinamen mit Inhalts-Hash, damit Caches nie Altes liefern)
+import hashlib, shutil
+DATA_DIR = os.path.join(HERE, "..", "data")
+shutil.rmtree(DATA_DIR, ignore_errors=True); os.makedirs(DATA_DIR)
+def _put(name, obj):
+    raw = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+    fn = "%s.%s.json" % (name, hashlib.sha1(raw.encode("utf-8")).hexdigest()[:10])
+    open(os.path.join(DATA_DIR, fn), "w", encoding="utf-8").write(raw)
+    return "data/" + fn
+CONTENT_KEYS = ("l", "term", "t", "e", "w", "tp", "unsure")
+LANGS = ("ta", "de", "en", "fr", "es")
+FILES, SX, SL = {}, {s: {} for s in SCRIPTS if s != "iast"}, {L: {} for L in LANGS}
+skel = []
+for tx in TEXTS:
+    FILES[tx["id"]] = _put(tx["id"], [{k: u[k] for k in CONTENT_KEYS if k in u} for u in tx["units"]])
+    for s_ in SX: SX[s_][tx["id"]] = [" ".join(u["l"][s_]) for u in tx["units"]]
+    for L in LANGS:
+        SL[L][tx["id"]] = [[" ".join(u["l"]["iast"]), u["t"][L] if u.get("t") else "", u["e"][L] if u.get("e") else "",
+                            [(w["iast"] if isinstance(w, dict) else w) + " – " + m[L] for w, m in u.get("w", [])]] for u in tx["units"]]
+    skel.append({**{k: v for k, v in tx.items() if k != "units"},
+                 "units": [{k: u[k] for k in ("id", "n", "g") if u.get(k) is not None} for u in tx["units"]]})
+import static_pages
+print("Statische Seiten:", static_pages.build(os.path.join(HERE, ".."), TEXTS,
+      {"man": "Mantra {n}", "sec": "Section {n}", "anu": "Anuvāka {n}", "pad": "Song {n}", "ver": "Verse {n}", "part": "Part {n}"}))
+SIDX = {"x": {s_: _put("s-x-" + s_, v) for s_, v in SX.items()}, "l": {L: _put("s-" + L, v) for L, v in SL.items()}}
+data = json.dumps({"texts": skel, "nums": NUMS, "files": FILES, "sidx": SIDX}, ensure_ascii=False, separators=(",", ":"))
 tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
 open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(tpl.replace("__DATA__", data))
 print("index.html gebaut:", ", ".join(f"{x['id']}={len(x['units'])}" for x in TEXTS))
@@ -204,7 +230,6 @@ html = (html.replace("__PANCHJS__", open(os.path.join(HERE, "panchanga.js"), enc
             .replace("__ZONES__", json.dumps(ZONES, separators=(",", ":")))
             .replace("__ZALIAS__", json.dumps(ALIAS, separators=(",", ":")))
             .replace("__FAVICON__", fav)
-            .replace("__SERIFLINK__", serif_link)
             .replace("__INFO__", json.dumps(__import__("info_pages").data(), ensure_ascii=False))
             .replace("__SKDATA__", json.dumps({"sub": SUB, "cont": CONT, "sk": SK, "w": SKWS}, ensure_ascii=False, separators=(",", ":"))))
 import hashlib
