@@ -53,7 +53,6 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 ## Pendent
 - Google Search Console: Seite eintragen und `https://mathu145.github.io/nandi/sitemap.xml` einreichen (nur der Inhaber kann das). Eine `robots.txt` wirkt bei GitHub-Projektseiten nicht, weil sie im Hauptverzeichnis der Domain liegen müsste.
 - Recht: prüfen lassen, ob „Name + Kontaktformular“ in der Datenschutzerklärung nach revDSG genügt oder ob eine Kontaktadresse nötig ist (z. B. eigene E-Mail-Adresse nur für Nandi).
-- Erlaubnis von Valluvar Vallalar Vattam (Ingersol) für die Nutzung der Tiruppugazh-Abschrift einholen.
 - E-Mail-Adresse aus der Git-Historie entfernen (Commits 42da881, 8f2f4e5) – braucht Umschreiben der Historie und Force-Push, nur nach ausdrücklicher Freigabe.
 - Grosse Texte (z. B. Tiruccentūr mit allen Liedern) später in kleinere Dateien teilen; Suchindex bei vielen Liedern in Teile aufteilen.
 - Tiruppugazh: Lieder 2, 5, 7, 8 sind fertig vorbereitet, aber noch nicht mit einer Quelle geprüft (kaumaram.com war nicht erreichbar) und darum zurückgehalten (`HOLD` in `tools/tiruppugazh.py`). Danach Lieder 51 ff. in Blöcken zu 10 bis 1326.
