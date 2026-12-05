@@ -32,7 +32,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ### Hinzugefügt (Audit-Massnahmen)
 - **Suchmaschinen:** Beschreibung, Canonical, Open-Graph- und Twitter-Angaben im Kopf; Vorschaubild `og.png`; statische Seite je Text `t/<id>.html` (Text in Originalschrift und IAST, englische Übersetzung, Link in die App) und `sitemap.xml` (`tools/static_pages.py`).
 - **Prüfung:** Rauchtest `tests/smoke.py` (alle Texte, Gesamttext, Suche, JS-Fehler) und GitHub-Workflow `.github/workflows/check.yml` (Build aktuell + Rauchtest bei jedem Pull Request); `requirements.txt` mit festen Versionen.
-- **Regeln:** Git-Ablauf mit Branch und Pull Request in `AGENTS.md` und `CLAUDE.md`; README-Abschnitt „Aufbau“ neu, Pendenzen ergänzt.
+- **Regeln:** Git-Ablauf mit Branch und Pull Request in `AGENTS.md` und `CLAUDE.md`; README-Abschnitt „Aufbau“ neu, Pendenzen ergänzt. Die Tiruppugazh ist ein gemeinfreies Werk; eine Erlaubnis für die Abschrift ist darum nicht als Pendenz aufgeführt.
 
 ### Hinzugefügt
 - Neue, eigene Bibliotheks-Gruppe **Tiruppugazh** (getrennt von Veda): Vināyakar Tuti (Lieder 1, 3, 4), Nūl · Muttaittaru (6), Tirupparaṅkuṉṟam (9–20), Tiruccentūr (21–50) – 46 Lieder. Jedes Lied mit Rāgam, Tāḷam, Santham, Tamil-Text (Segmente wie im Buch), Umschrift (ISO 15919), Übersetzung, Erklärung und Wort für Wort in ta/de/en/fr/es. Text per Tamil-Texterkennung aus dem PDF von Ingersol erfasst und Stelle für Stelle am Seitenbild geprüft; Bedeutungen mit kaumaram.com u. a. abgeglichen, nicht belegbare Aussagen gestrichen, Zweifel als „unsicher“ markiert.
