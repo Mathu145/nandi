@@ -22,6 +22,18 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-05
 
+### Geändert (Audit-Massnahmen, Branch `perf/audit-massnahmen`)
+- **Leistung:** `index.html` enthält nur noch das Gerüst (4,5 MB → 0,38 MB, komprimiert 1,18 MB → 0,12 MB). Inhalte je Text in `data/<id>.<hash>.json`, geladen beim Öffnen; Suchindex je Sprache/Schrift in `data/s-*.json`, geladen bei der ersten Suche. Gemessen (Handy-Simulation, 4× langsamere CPU): grösstes Element sichtbar nach 1,05 s statt 4,3 s. Anpassungen in `tools/build.py` und `tools/template.html` (Laden, Fehlermeldung mit „Nochmals versuchen“, 5 Sprachen).
+- **Offline:** neuer Service Worker `sw.js`; gelesene Texte, Schriften und Seite funktionieren ohne Internet. Veraltete Daten werden automatisch aus dem Zwischenspeicher entfernt.
+- **Datenschutz:** Schriften selbst gehostet (`fonts/`, `tools/fonts.py`), keine Verbindung mehr zu Google. Datenschutzerklärung angepasst (Schriften, Offline-Speicher, Verantwortlicher mit Kontakt über das Formular), „Über die Texte“ um die Tiruppugazh-Quelle ergänzt; Stand 5. Dezember 2026 (`tools/info_pages.py`).
+- **Tiruppugazh-Anzeige:** Rāga/Tāḷa bzw. Santham erscheinen nur, wenn das Buch sie angibt (vorher leere „Rāga: · Tāḷa:“).
+- **Barrierefreiheit (axe, WCAG 2 AA, hell/dunkel, Handy/Desktop: 0 Verstösse):** helles Gold dunkler (`#86611a`), Rot im dunklen Thema heller (`#f05a5c`) mit dunkler Schrift auf roten Knöpfen (`--ontint`), kleine Zusatztexte mit stärkerem Kontrast, Vor/Zurück-Knöpfe immer mit Namen, geschlossene Dialoge (Einstellungen, Textmenü) mit `inert`, Menüeintrag „Abbrechen“ mit Rolle.
+
+### Hinzugefügt (Audit-Massnahmen)
+- **Suchmaschinen:** Beschreibung, Canonical, Open-Graph- und Twitter-Angaben im Kopf; Vorschaubild `og.png`; statische Seite je Text `t/<id>.html` (Text in Originalschrift und IAST, englische Übersetzung, Link in die App) und `sitemap.xml` (`tools/static_pages.py`).
+- **Prüfung:** Rauchtest `tests/smoke.py` (alle Texte, Gesamttext, Suche, JS-Fehler) und GitHub-Workflow `.github/workflows/check.yml` (Build aktuell + Rauchtest bei jedem Pull Request); `requirements.txt` mit festen Versionen.
+- **Regeln:** Git-Ablauf mit Branch und Pull Request in `AGENTS.md` und `CLAUDE.md`; README-Abschnitt „Aufbau“ neu, Pendenzen ergänzt.
+
 ### Hinzugefügt
 - Neue, eigene Bibliotheks-Gruppe **Tiruppugazh** (getrennt von Veda): Vināyakar Tuti (Lieder 1, 3, 4), Nūl · Muttaittaru (6), Tirupparaṅkuṉṟam (9–20), Tiruccentūr (21–50) – 46 Lieder. Jedes Lied mit Rāgam, Tāḷam, Santham, Tamil-Text (Segmente wie im Buch), Umschrift (ISO 15919), Übersetzung, Erklärung und Wort für Wort in ta/de/en/fr/es. Text per Tamil-Texterkennung aus dem PDF von Ingersol erfasst und Stelle für Stelle am Seitenbild geprüft; Bedeutungen mit kaumaram.com u. a. abgeglichen, nicht belegbare Aussagen gestrichen, Zweifel als „unsicher“ markiert.
 - Dateien: `tools/tiruppugazh.py` (Bündelung nach Ort, Tags, Quellen), `tools/tp_data/b01.py`–`b05.py` (je 10 Lieder). Lieder 2, 5, 7, 8 vorerst zurückgehalten (`HOLD`), bis sie mit einer Quelle geprüft sind.

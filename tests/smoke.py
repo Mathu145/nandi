@@ -1,0 +1,39 @@
+"""Rauchtest für Nandi: öffnet jeden Text (erster Abschnitt und Gesamttext), prüft Suche, Offline-Laden
+und dass keine JavaScript-Fehler auftreten. Aufruf: Server im Repo starten (python -m http.server 8765), dann
+python tests/smoke.py [http://localhost:8765/index.html]"""
+import asyncio, os, sys
+from playwright.async_api import async_playwright
+
+URL = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8765/index.html"
+CHROME = "/usr/bin/google-chrome" if os.path.exists("/usr/bin/google-chrome") else None
+
+async def main():
+    fails = []
+    async with async_playwright() as p:
+        b = await p.chromium.launch(executable_path=CHROME)
+        pg = await b.new_page(viewport={"width": 390, "height": 800})
+        errs = []
+        pg.on("pageerror", lambda e: errs.append(str(e)))
+        await pg.add_init_script("localStorage.setItem('nandi',JSON.stringify({v:2,onb:1,l:'de',s:'deva'}))")
+        await pg.goto(URL + "#start"); await pg.wait_for_timeout(1200)
+        ids = await pg.evaluate("[...new Set([...document.querySelectorAll('#navg .item a')].map(a=>a.getAttribute('href').slice(1).split('-')[0]))]")
+        if len(ids) < 20: fails.append(f"zu wenige Texte in der Bibliothek: {len(ids)}")
+        for tid in ids:
+            await pg.evaluate(f"location.hash='#{tid}-ganz'"); await pg.wait_for_timeout(300)
+            if not await pg.evaluate("document.querySelectorAll('.full .fv').length"):
+                fails.append(f"{tid}: Gesamttext leer")
+            first = await pg.evaluate(f"document.querySelector('#navg a[href^=\"#{tid}-\"]:not(.tfull)')?.getAttribute('href')")
+            if first:
+                await pg.evaluate(f"location.hash='{first}'"); await pg.wait_for_timeout(250)
+                if await pg.evaluate("document.querySelector('.loading[role=alert]')!==null"):
+                    fails.append(f"{tid}: Laden fehlgeschlagen")
+        await pg.evaluate("location.hash='#start'"); await pg.wait_for_timeout(300)
+        await pg.click("#hsearch"); await pg.fill("#sq", "Wasser"); await pg.wait_for_timeout(1500)
+        if not await pg.evaluate("document.querySelectorAll('.sr').length"): fails.append("Suche ohne Treffer für 'Wasser'")
+        fails += [f"JS-Fehler: {e}" for e in errs]
+        await b.close()
+    if fails:
+        print("FEHLER:\n- " + "\n- ".join(fails)); sys.exit(1)
+    print(f"OK: {len(ids)} Texte geprüft")
+
+asyncio.run(main())
