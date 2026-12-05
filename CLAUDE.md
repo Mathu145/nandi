@@ -13,6 +13,13 @@ Neue Texte werden thematisch eingeordnet, nicht einfach hinten angehängt.
 
 Die Reihenfolge steht in `tools/extra_texts.py` (ORDER) bzw. in `tools/build.py`; das README "Inhalt" in derselben Reihenfolge halten.
 
+## Gruppen der Bibliothek
+- Die Bibliothek hat getrennte Gruppen: **Veda** und **Tiruppugazh** (Feld `grp` je Text, Liste `GRP` in `tools/template.html`). Tiruppugazh gehört nie in die Veda-Gruppe.
+- Tiruppugazh: Liedtexte und Inhalte in `tools/tp_data/bXX.py` (10 Lieder je Datei), gebündelt nach Ort in `tools/tiruppugazh.py` (`PLACES`, Reihenfolge wie im Buch). Textvorlage: PDF von Ingersol (valluvarvallalarvattam.com), Lied-Nummern wie dort.
+
+## Wahrheit vor Vollständigkeit
+- Nichts erfinden. Jede Übersetzung, Erklärung und Wortbedeutung muss geprüft sein, bei Bedarf mit Quellen aus dem Internet (in eigenen Worten, nicht abschreiben). Was sich nicht bestätigen lässt, weglassen oder als unsicher markieren (`unsure`, Grund in `doubt`) und den Nutzer fragen.
+
 ## Allgemein
 - **Pflicht:** Jede Änderung bekommt im selben Commit einen Eintrag in `CHANGELOG.md` (neueste oben, pro Tag, Hinzugefügt/Geändert/Entfernt, was und wo). Gilt für jede Person und jedes KI-Werkzeug. Siehe `AGENTS.md`.
 - Jeder Text: sasvara-Text, Übersetzung, Erklärung und Wort für Wort in ta, de, en, fr, es.
