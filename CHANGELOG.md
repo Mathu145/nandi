@@ -24,6 +24,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ### Hinzugefügt
 - Startseite: neuer Block **„Hindu-Dharma – oft gefragt“** (vor der Fusszeile) mit sechs aufklappbaren Fragen in ta/de/en/fr/es: Warum kein einzelnes Buch wie Bibel/Koran (Śruti, Smṛti, Āgamas, Tirumurai; Urteil des Supreme Court of India 1966), gibt es keine Gesetze (Dharma, Manusmṛti 2.12 und 10.63, Yoga-Sūtra 2.30, ehrlicher Hinweis auf zeitgebundene Regeln), kann ich leben wie ich will (Karma, vier Puruṣārthas), darf ich alles (Ahiṃsā, Svadharma, Gītā, Tirukkuṟaḷ), muss ein Hindu beten (kein einheitliches Pflichtgebet; Sandhyāvandana nach Upanayana; Gītā 9.26; vier Wege), woran hält sich ein Śaiva (vier Pādas, Veden/Āgamas/Tirumurai, Meykaṇṭār, Pañcākṣara aus Śrī Rudram TS 4.5.8.1). Quellenliste unter dem Block. Inhalt in `tools/know.py`, eingebunden über `__KNOW__` in `tools/build.py` und `tools/template.html`.
+- Startseite: siebte Frage „Warum gibt es Brahmanen-Priester – und warum bleibt das Amt in der Familie?“ (Ādiśaivas, parārtha-/ātmārtha-pūjā, Vater als Dīkṣā-Guru, Urteile des Supreme Court 2002/2015, Priester aller Kasten in Tamil Nadu seit 2021, Tirukkuṟaḷ 972, Nāyaṉmār aus vielen Gemeinschaften; beide Sichtweisen, kein Urteil), fünf neue Quellen. Block steht jetzt direkt nach „Über Nandi“.
 
 ## 2026-12-05
 
