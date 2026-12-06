@@ -20,6 +20,11 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ---
 
+## 2026-12-06
+
+### Hinzugefügt
+- Startseite: neuer Block **„Hindu-Dharma – oft gefragt“** (vor der Fusszeile) mit sechs aufklappbaren Fragen in ta/de/en/fr/es: Warum kein einzelnes Buch wie Bibel/Koran (Śruti, Smṛti, Āgamas, Tirumurai; Urteil des Supreme Court of India 1966), gibt es keine Gesetze (Dharma, Manusmṛti 2.12 und 10.63, Yoga-Sūtra 2.30, ehrlicher Hinweis auf zeitgebundene Regeln), kann ich leben wie ich will (Karma, vier Puruṣārthas), darf ich alles (Ahiṃsā, Svadharma, Gītā, Tirukkuṟaḷ), muss ein Hindu beten (kein einheitliches Pflichtgebet; Sandhyāvandana nach Upanayana; Gītā 9.26; vier Wege), woran hält sich ein Śaiva (vier Pādas, Veden/Āgamas/Tirumurai, Meykaṇṭār, Pañcākṣara aus Śrī Rudram TS 4.5.8.1). Quellenliste unter dem Block. Inhalt in `tools/know.py`, eingebunden über `__KNOW__` in `tools/build.py` und `tools/template.html`.
+
 ## 2026-12-05
 
 ### Hinzugefügt (Tiruppugazh 2, 5, 7, 8)
