@@ -149,7 +149,8 @@ print("Statische Seiten:", static_pages.build(os.path.join(HERE, ".."), TEXTS,
       {"man": "Mantra {n}", "sec": "Section {n}", "anu": "Anuvāka {n}", "pad": "Song {n}", "ver": "Verse {n}", "part": "Part {n}"}))
 SIDX = {"x": {s_: _put("s-x-" + s_, v) for s_, v in SX.items()}, "l": {L: _put("s-" + L, v) for L, v in SL.items()}}
 data = json.dumps({"texts": skel, "nums": NUMS, "files": FILES, "sidx": SIDX}, ensure_ascii=False, separators=(",", ":"))
-tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
+import know
+tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read().replace("__KNOW__", json.dumps({"k": know.K, "src": know.SRC}, ensure_ascii=False))
 open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(tpl.replace("__DATA__", data))
 print("index.html gebaut:", ", ".join(f"{x['id']}={len(x['units'])}" for x in TEXTS))
 
