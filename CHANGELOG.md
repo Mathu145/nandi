@@ -20,6 +20,11 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ---
 
+## 2026-12-07
+
+### Geändert
+- Startseite, Frage zum Übertritt (Review): unbelegte Aussage „die meisten Traditionen werben nicht“ durch belegte ersetzt (Arya Samaj als erste missionierende Hindu-Organisation); Hinweis, dass das Urteil von 1970 indisches Recht betrifft; Smārta-Aussage präzisiert („unter den vier grossen Strömungen“); Pañcākṣara als Praxis der Himalayan-Academy-Linie gekennzeichnet; Tamil-Satzanfang entdoppelt; neue Quelle Wikipedia Arya Samaj (`tools/know.py`).
+
 ## 2026-12-06
 
 ### Hinzugefügt
