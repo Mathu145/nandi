@@ -20,6 +20,12 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ---
 
+## 2026-12-13
+
+### Geändert
+- Einstellungen: Der Schalter für IAST steht jetzt direkt unter der Schriftwahl („Zusätzlich IAST (Latein) zeigen“) statt unter „Anzeige“ und wird ausgeblendet, wenn IAST selbst die gewählte Schrift ist. In der Einführung erscheint er beim Schritt zur Schrift (`tools/template.html`).
+- Startseite, Frage „Warum kein einzelnes Buch“: Śruti und Smṛti genauer beschrieben – vier Veden und ihre Schichten, apauruṣeya, mündliche Überlieferung (UNESCO 2003), Vedāṅgas, Epen, Purāṇas, Dharmaśāstras, Vorrang der Śruti; 28 Śaiva-Āgamas und Tirumantiram; Einordnung der Texte auf Nandi (Śrī Rudram TS 4.5/4.7, Śrī Sūktam als Khila, Datierung der Gaṇapati-Upaniṣad, Tiruppugazh). Sieben neue Quellen (`tools/know.py`).
+
 ## 2026-12-06
 
 ### Hinzugefügt
