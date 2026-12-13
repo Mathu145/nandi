@@ -372,6 +372,11 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
 .sheet{border:1px solid var(--sep)}
 .ccard b{font-family:var(--head);font-weight:600}
 #latbox[hidden]{display:none}
+.vbar{display:flex;gap:8px;align-items:center;width:100%;max-width:420px;margin:16px auto 0}.vbar .vseg{margin:0;flex:1;min-width:0}
+.qlat{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 13px;border-radius:999px;border:1.5px solid var(--tint);background:transparent;color:var(--tint);font:600 13px var(--ui);letter-spacing:.03em;cursor:pointer}
+.qlat::before{content:"";width:8px;height:8px;border-radius:50%;border:1.5px solid currentColor;box-sizing:border-box}
+.qlat[aria-pressed=true]{background:var(--tint);color:var(--ontint,#fff)}.qlat[aria-pressed=true]::before{background:currentColor}
+.qlat:focus-visible{outline:2px solid var(--tint);outline-offset:2px}.qlat[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -439,7 +444,7 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
       <p class="meta" id="meta"></p></div>
   </div>
   <p class="lede" id="lede"></p>
-  <div class="vseg" id="vmode" role="tablist"><a role="tab" id="vmv" href="#"></a><a role="tab" id="vmf" href="#"></a></div>
+  <div class="vbar"><div class="vseg" id="vmode" role="tablist"><a role="tab" id="vmv" href="#"></a><a role="tab" id="vmf" href="#"></a></div><button class="qlat" id="qlat" type="button" aria-pressed="false">IAST</button></div>
   <div id="main"></div>
   <p class="gh" id="tagh"></p>
   <div class="group"><div class="cell tagbox"><div class="tagl" id="tagl"></div><form class="tagf" id="tagf"><input id="tagi" maxlength="40" autocomplete="off"><button type="submit" id="tagb"></button></form><p class="taghint" id="taghint"></p></div></div>
@@ -595,7 +600,7 @@ function chrome(){
   $("aa").setAttribute("aria-label",u.disp);
   $("lscr").innerHTML=SC.map(([k,n,e])=>`<button class="opt" role="radio" data-s="${k}" aria-checked="${st.s===k}"><span><span class="sc-${k}">${n}</span><span class="sub">${e}</span></span>${CK}</button>`).join("");
   $("llng").innerHTML=LG.map(([k,n])=>`<button class="opt" role="radio" data-l="${k}" aria-checked="${st.l===k}"><span lang="${k}">${n}</span>${CK}</button>`).join("");
-  $("tsv").setAttribute("aria-checked",st.sv);$("tlat").setAttribute("aria-checked",st.lat);$("latbox").hidden=st.s==="iast";$("tun").setAttribute("aria-checked",st.un!==false);
+  $("tsv").setAttribute("aria-checked",st.sv);$("tlat").setAttribute("aria-checked",st.lat);$("latbox").hidden=st.s==="iast";{const q=$("qlat");q.hidden=st.s==="iast";q.setAttribute("aria-pressed",!!st.lat);q.title=u.lat}$("tun").setAttribute("aria-checked",st.un!==false);
   applySb();
 }
 function sidebar(cur,ci){const FULLC=!!loc().full;
@@ -869,6 +874,7 @@ $("lscr").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!
 $("llng").addEventListener("click",e=>{const b=e.target.closest("[data-l]");if(!b)return;stopAll();st.l=b.dataset.l;save();chrome();render()});
 $("tsv").addEventListener("click",()=>{st.sv=!st.sv;save();chrome();render()});
 $("tlat").addEventListener("click",()=>{st.lat=!st.lat;save();chrome();render()});
+$("qlat").addEventListener("click",()=>{st.lat=!st.lat;save();chrome();render();$("qlat").focus()});
 $("tun").addEventListener("click",()=>{st.un=st.un===false;save();chrome()});
 function zoomBy(d){st.z=Math.min(1.8,Math.max(.8,Math.round((st.z+d*.1)*10)/10));save();applyZ();fit()}
 function applyZ(){document.documentElement.style.setProperty("--z",st.z)}
