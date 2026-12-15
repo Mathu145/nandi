@@ -20,6 +20,19 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ---
 
+## 2026-12-15
+
+### Hinzugefügt (Tirumurai, Branch `content/tevaram-1-1`)
+- Neue, eigene Bibliotheks-Gruppe **Tirumurai** (zwischen Veda und Tiruppugazh) mit dem ersten Text: **Tevāram 1.1 · Tōṭuṭaiya ceviyaṉ** von Tiruñāṉacampantar (Tirup Piramapuram/Cīrkāḻi, Paṇ Naṭṭapāṭai), alle 11 Verse mit Tamil-Text, Umschrift (ISO 15919), Übersetzung, Erklärung und Wort für Wort in ta/de/en/fr/es. Text nach Project Madurai, Buchstabe für Buchstabe abgeglichen (mit thevaaram.org und Tamil-Wikisource verglichen; dort nur Sandhi-Schreibvarianten). Bedeutungen mit Poḻippurai, Kuṟippurai und der Übersetzung von V. M. Subramanya Aiyar auf thevaaram.org geprüft, in eigenen Worten.
+- Dateien: `tools/tirumurai.py` (Liste `PATIKAMS`, Quellen, Hinweis), `tools/tm_data/p0101.py` (Verse und Inhalte); eingebunden in `tools/build.py`.
+- Neue Einheit „Vers {n}“ (`pat`) für Tevāram-Verse in 5 Sprachen (`tools/template.html`).
+
+### Geändert
+- Bibliothek: Liste `GRP` um „Tirumurai“ (திருமுறை) ergänzt (`tools/template.html`).
+- Startseite, Favoriten: Die Zeile unter dem Titel zeigt jetzt die Gruppe des Textes statt immer „Veda“ (`tools/template.html`).
+- Über die Texte: Quelle der Tirumurai-Texte ergänzt, 5 Sprachen (`tools/info_pages.py`).
+- README (Inhalt, Geplant, Aufbau) und `CLAUDE.md` (Gruppen) um die Tirumurai ergänzt.
+
 ## 2026-12-13
 
 ### Geändert
