@@ -14,7 +14,8 @@ Neue Texte werden thematisch eingeordnet, nicht einfach hinten angehängt.
 Die Reihenfolge steht in `tools/extra_texts.py` (ORDER) bzw. in `tools/build.py`; das README "Inhalt" in derselben Reihenfolge halten.
 
 ## Gruppen der Bibliothek
-- Die Bibliothek hat getrennte Gruppen: **Veda** und **Tiruppugazh** (Feld `grp` je Text, Liste `GRP` in `tools/template.html`). Tiruppugazh gehört nie in die Veda-Gruppe.
+- Die Bibliothek hat getrennte Gruppen: **Veda**, **Tirumurai** und **Tiruppugazh** (Feld `grp` je Text, Liste `GRP` in `tools/template.html`). Tiruppugazh gehört nie in die Veda-Gruppe.
+- Tirumurai: je Patikam eine Datei `tools/tm_data/pTTPP.py` (TT = Tirumurai, PP = Patikam), eingetragen in `tools/tirumurai.py` (`PATIKAMS`, Reihenfolge wie in der Tirumurai). Textvorlage: Project Madurai, Bedeutungen mit thevaaram.org prüfen.
 - Tiruppugazh: Liedtexte und Inhalte in `tools/tp_data/bXX.py` (10 Lieder je Datei), gebündelt nach Ort in `tools/tiruppugazh.py` (`PLACES`, Reihenfolge wie im Buch). Textvorlage: PDF von Ingersol (valluvarvallalarvattam.com), Lied-Nummern wie dort.
 
 ## Wahrheit vor Vollständigkeit

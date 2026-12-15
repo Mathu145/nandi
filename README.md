@@ -44,6 +44,8 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
   - Mṛttikā Sūktam, Mahānārāyaṇa Upaniṣad (4 Mantras)
   - Mantrapuṣpam, Taittirīya Āraṇyaka 1.22 (Śānti, 7 Āyatana-Teile, Rājādhirājāya)
   - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
+- **Tirumurai** (eigene Gruppe; Tevāram, Tiruvācakam …, ein Text je Patikam)
+  - Tevāram 1.1 · Tōṭuṭaiya ceviyaṉ, Tiruñāṉacampantar, Tirup Piramapuram (Cīrkāḻi), Paṇ Naṭṭapāṭai (11 Verse)
 - **Tiruppugazh** (eigene Gruppe; Aruṇagirinātar, Lied-Nummern nach der Sammlung von Ingersol)
   - Vināyakar Tuti (Lieder 1–5)
   - Nūl · Muttaittaru (Lied 6)
@@ -62,7 +64,7 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 
 ## Geplant
 - Purāṇa (beginnend mit dem Śiva Purāṇa)
-- Tirumurai (Tevaram, Tiruvacakam …)
+- Tirumurai: weitere Patikams des Tevāram (begonnen mit 1.1), Tiruvācakam …
 - Itihāsa: Rāmāyaṇam, Mahābhāratam
 - Bhagavad Gītā
 - Rezitationen (Audio) für alle Texte
@@ -76,7 +78,7 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 | `sw.js` | Service Worker: gelesene Texte offline verfügbar |
 | `fonts/` | selbst gehostete Schriften (SIL OFL), erzeugt mit `tools/fonts.py` |
 | `og.png` | Vorschaubild für geteilte Links (`tools/og_image.py`) |
-| `tools/*_text.py`, `tools/*_content.py`, `tools/tp_data/` | Texte, Übersetzungen, Erklärungen, Wörter |
+| `tools/*_text.py`, `tools/*_content.py`, `tools/tp_data/`, `tools/tm_data/` | Texte, Übersetzungen, Erklärungen, Wörter |
 | `tools/template.html` | Design und Logik der Seite |
 | `tools/build.py` | baut alles neu |
 | `tests/smoke.py`, `.github/workflows/check.yml` | Rauchtest, läuft bei jedem Pull Request |

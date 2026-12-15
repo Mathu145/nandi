@@ -115,6 +115,8 @@ def _ascii(x):
     return "".join(c for c in unicodedata.normalize("NFD", x) if unicodedata.category(c) != "Mn")
 import tiruppugazh
 TEXTS += tiruppugazh.texts()   # Gruppe "tp": Tiruppugazh
+import tirumurai
+TEXTS += tirumurai.texts()     # Gruppe "tm": Tirumurai (Tevāram …)
 for _x in TEXTS:   # Standard-Tags: Name in allen Schriften + einfache Lateinschreibung
     _x.setdefault("grp", "veda")
     if _x.get("lang") == "ta":
