@@ -117,12 +117,14 @@ import tiruppugazh
 TEXTS += tiruppugazh.texts()   # Gruppe "tp": Tiruppugazh
 import tirumurai
 TEXTS += tirumurai.texts()     # Gruppe "tm": Tirumurai (Tevāram …)
+import dhyana
+TEXTS += dhyana.texts()        # Gruppe "dhy": Dhyānam (Dhyāna-Ślokas je Gottheit)
 for _x in TEXTS:   # Standard-Tags: Name in allen Schriften + einfache Lateinschreibung
     _x.setdefault("grp", "veda")
     if _x.get("lang") == "ta":
         _tg = [_x["tags"][0], _ascii(_x["tags"][0])] + _x["tags"][1:]
     else:
-        _tg = [_x["title"], _ascii(_x["title"])] + [t.process("IAST", SCRIPTS[_s], _x["title"]).strip() for _s in ("taml", "deva", "gran")]
+        _tg = [_x["title"], _ascii(_x["title"])] + [t.process("IAST", SCRIPTS[_s], _x["title"]).strip() for _s in ("taml", "deva", "gran")] + _x.get("tags", [])[1:]
     _x["tags"] = list(dict.fromkeys(_tg))
 # ---- Daten aufteilen: index.html enthält nur das Gerüst, Inhalte liegen in data/*.json
 # (werden erst beim Öffnen eines Textes geladen; Dateinamen mit Inhalts-Hash, damit Caches nie Altes liefern)
@@ -145,10 +147,10 @@ for tx in TEXTS:
         SL[L][tx["id"]] = [[" ".join(u["l"]["iast"]), u["t"][L] if u.get("t") else "", u["e"][L] if u.get("e") else "",
                             [(w["iast"] if isinstance(w, dict) else w) + " – " + m[L] for w, m in u.get("w", [])]] for u in tx["units"]]
     skel.append({**{k: v for k, v in tx.items() if k != "units"},
-                 "units": [{k: u[k] for k in ("id", "n", "g") if u.get(k) is not None} for u in tx["units"]]})
+                 "units": [{k: u[k] for k in ("id", "n", "g", "h") if u.get(k) is not None} for u in tx["units"]]})
 import static_pages
 print("Statische Seiten:", static_pages.build(os.path.join(HERE, ".."), TEXTS,
-      {"man": "Mantra {n}", "sec": "Section {n}", "anu": "Anuvāka {n}", "pad": "Song {n}", "ver": "Verse {n}", "part": "Part {n}"}))
+      {"man": "Mantra {n}", "sec": "Section {n}", "anu": "Anuvāka {n}", "pad": "Song {n}", "ver": "Verse {n}", "part": "Part {n}", "dhy": "Dhyāna {n}", "pat": "Verse {n}"}))
 SIDX = {"x": {s_: _put("s-x-" + s_, v) for s_, v in SX.items()}, "l": {L: _put("s-" + L, v) for L, v in SL.items()}}
 data = json.dumps({"texts": skel, "nums": NUMS, "files": FILES, "sidx": SIDX}, ensure_ascii=False, separators=(",", ":"))
 import know
