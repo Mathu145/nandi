@@ -22,6 +22,9 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-17
 
+### Hinzugefügt (Startseite)
+- Startseite, Frage „Warum kein einzelnes Buch“: Übersicht der Aufteilung als Karten – **Śruti** (vier Veden, die vier Schichten Saṃhitā, Brāhmaṇa, Āraṇyaka, Upaniṣad), **Smṛti** (Vedāṅgas, Mahābhārata mit Bhagavad Gītā, Rāmāyaṇa, Purāṇas, Dharmaśāstras) und **Śaiva-Schriften** (Āgamas, Tirumurai), jeweils mit IAST, in fünf Sprachen. Antworten im Wissensblock können jetzt neben Absätzen auch einen solchen Baum enthalten (`tools/know.py`, `tools/template.html`).
+
 ### Hinzugefügt (Dhyānam, Branch `content/dhyanam-ganapati`)
 - Neue, eigene Bibliotheks-Gruppe **Dhyānam** (direkt nach Veda) für die Dhyāna-Ślokas aus „Sakala Devatā Dhyāna Mañjarī“ (Grantha-PDF, Gedenkausgabe für Śrī Jeyakāndha Gurukkaḷ). Erster Text: **Gaṇapati-Dhyānas**, Nr. 1–41 wie im Buch (Pañcamukha, Siddhi, die 32 Formen des Śrītattvanidhi, Mūṣika, Gaṇanāyaka, Kumbhodara, Balipīṭha, Aṅkuśāstra), mit Übersetzung, Erklärung und Wort für Wort in fünf Sprachen. Druckfehler des Buchs sind korrigiert und je Vers in der Erklärung genannt (`fix`); unsicher markiert: 1, 19, 27, 37, 38, 40, 41.
 - Neue Dateien: `tools/dhyana.py` (Texte, Einheit „Dhyāna {n}“), `tools/dhy_data/ganapati.py` (Text), `tools/dhy_data/gan_c1–c4.py` (Inhalte), `tools/dhy_pdf.py` (Hilfswerkzeug: liest die Grantha-Schrift „Kunchithapatham“ aus dem PDF und gibt IAST aus; nicht Teil des Builds).
