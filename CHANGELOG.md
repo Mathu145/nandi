@@ -20,6 +20,11 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ---
 
+## 2026-12-17 (Abend)
+
+### Geändert
+- Gaṇapati-Dhyānas: lange Komposita für bessere Lesbarkeit in ihre Glieder getrennt, wie im gedruckten Buch (z. B. „karastha kadalī cūta panasekṣuka modakam“ statt eines einzigen Wortes); dort, wo zwei Glieder durch Sandhi verschmolzen sind, bleibt die Verbindung bestehen (`tools/dhy_data/ganapati.py`).
+
 ## 2026-12-17
 
 ### Hinzugefügt (Startseite)
