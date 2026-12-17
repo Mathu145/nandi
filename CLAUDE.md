@@ -14,7 +14,8 @@ Neue Texte werden thematisch eingeordnet, nicht einfach hinten angehängt.
 Die Reihenfolge steht in `tools/extra_texts.py` (ORDER) bzw. in `tools/build.py`; das README "Inhalt" in derselben Reihenfolge halten.
 
 ## Gruppen der Bibliothek
-- Die Bibliothek hat getrennte Gruppen: **Veda**, **Tirumurai** und **Tiruppugazh** (Feld `grp` je Text, Liste `GRP` in `tools/template.html`). Tiruppugazh gehört nie in die Veda-Gruppe.
+- Die Bibliothek hat getrennte Gruppen: **Veda**, **Dhyānam**, **Tirumurai** und **Tiruppugazh** (Feld `grp` je Text, Liste `GRP` in `tools/template.html`). Tiruppugazh gehört nie in die Veda-Gruppe.
+- Dhyānam (direkt nach Veda): je Gottheit eine Textdatei `tools/dhy_data/<name>.py` (Liste `S`: `n` wie im Buch, `h` Name, `lines` in IAST, `fix` = Druckfehler [Buch, korrigiert], `unsure`) und Inhaltsdateien `<kurz>_cN.py` (`C[n]` mit t, e, w); eingetragen in `tools/dhyana.py` (`TEXTS`). Vorlage: „Sakala Devatā Dhyāna Mañjarī“ (Grantha-PDF). Jede Korrektur am Buchtext in `fix` und in der Erklärung nennen.
 - Tirumurai: je Patikam eine Datei `tools/tm_data/pTTPP.py` (TT = Tirumurai, PP = Patikam), eingetragen in `tools/tirumurai.py` (`PATIKAMS`, Reihenfolge wie in der Tirumurai). Textvorlage: Project Madurai, Bedeutungen mit thevaaram.org prüfen.
 - Tiruppugazh: Liedtexte und Inhalte in `tools/tp_data/bXX.py` (10 Lieder je Datei), gebündelt nach Ort in `tools/tiruppugazh.py` (`PLACES`, Reihenfolge wie im Buch). Textvorlage: PDF von Ingersol (valluvarvallalarvattam.com), Lied-Nummern wie dort.
 
