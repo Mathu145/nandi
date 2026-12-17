@@ -20,6 +20,11 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ---
 
+## 2026-12-17
+
+### Hinzugefügt
+- Startseite, Frage „Warum kein einzelnes Buch“: Übersicht der Aufteilung als Karten – **Śruti** (vier Veden, die vier Schichten Saṃhitā, Brāhmaṇa, Āraṇyaka, Upaniṣad), **Smṛti** (Vedāṅgas, Mahābhārata mit Bhagavad Gītā, Rāmāyaṇa, Purāṇas, Dharmaśāstras) und **Śaiva-Schriften** (Āgamas, Tirumurai), jeweils mit IAST, in fünf Sprachen. Antworten im Wissensblock können jetzt neben Absätzen auch einen solchen Baum enthalten (`tools/know.py`, `tools/template.html`).
+
 ## 2026-12-15
 
 ### Hinzugefügt (Tirumurai, Branch `content/tevaram-1-1`)

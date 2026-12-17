@@ -371,6 +371,12 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
 .obox h2{font:600 24px/1.2 var(--head)}
 .sheet{border:1px solid var(--sep)}
 .ccard b{font-family:var(--head);font-weight:600}
+.ktree{display:grid;gap:12px;margin:14px 0}.ktc{border:1px solid var(--sep);border-radius:14px;background:var(--bg2);padding:14px 16px 6px}
+.kth{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.kth .ktn{font:600 19px var(--ui)}
+.ktc>.ktd{margin:4px 0 8px;color:var(--lab2);font-size:14px}.ktc ul{list-style:none;margin:0;padding:0}
+.ktc li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--sep)}
+.ktc li>span:first-child{display:flex;flex-direction:column;min-width:0}.ktc li .ktn{font-weight:600}.ktc li .ktd{color:var(--lab2);font-size:14px}
+.ktl2{padding-left:16px!important}.kti{font-family:var(--head);font-style:italic;color:var(--tint);text-align:right;flex:none;max-width:48%}
 #latbox[hidden]{display:none}
 .vbar{display:flex;gap:8px;align-items:center;width:100%;max-width:420px;margin:16px auto 0}.vbar .vseg{margin:0;flex:1;min-width:0}
 .qlat{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 13px;border-radius:999px;border:1.5px solid var(--tint);background:transparent;color:var(--tint);font:600 13px var(--ui);letter-spacing:.03em;cursor:pointer}
@@ -839,7 +845,8 @@ function renderHome(){
   const cnt=t=>RU(t).filter(x=>rd(t.id).includes(x.id)).length;
   renderPanch();renderSk();$("hfoot").innerHTML=footHtml();
   {const k=KNOW.k[L]||KNOW.k.en,bf=x=>esc(x).replace(/&lt;(\/?)b&gt;/g,"<$1b>");$("knowh").textContent=k.h;$("klede").textContent=k.lede;$("ksrch").textContent=k.src;
-   $("kq").innerHTML=k.q.map(([q,a])=>`<details class="kq"><summary>${esc(q)}</summary>${a.map(x=>`<p lang="${L}">${bf(x)}</p>`).join("")}</details>`).join("");
+   const ktree=t=>{let o="",open=false;for(const[n,i,d,l]of t){if(!l){if(open)o+="</ul></div>";o+=`<div class="ktc"><div class="kth"><span class="ktn">${esc(n)}</span><span class="kti" lang="sa-Latn">${esc(i)}</span></div><p class="ktd">${esc(d)}</p><ul>`;open=true}else o+=`<li class="ktl${l}"><span><span class="ktn">${esc(n)}</span><span class="ktd">${esc(d)}</span></span><span class="kti" lang="sa-Latn">${esc(i)}</span></li>`}return o+(open?"</ul></div>":"")};
+   $("kq").innerHTML=k.q.map(([q,a])=>`<details class="kq"><summary>${esc(q)}</summary>${a.map(x=>x&&x.tree?`<div class="ktree" lang="${L}">${ktree(x.tree)}</div>`:`<p lang="${L}">${bf(x)}</p>`).join("")}</details>`).join("");
    $("ksrc").innerHTML=KNOW.src.map(([h,x])=>`<li><a href="${h}" target="_blank" rel="noopener">${esc(x)}<span aria-hidden="true">↗</span></a></li>`).join("")}
   const fv=T.filter(t=>st.fav.includes(t.id));
   $("hlib").innerHTML=fv.length?`<div class="group">${fv.map(t=>`<div class="ccard fv"><button class="fav" data-fav="${t.id}" aria-pressed="true" aria-label="${esc(u.favRem)}" title="${esc(u.favRem)}">${BOOK}</button><a class="cin" href="${href(t,t.units[0])}"><span class="tx"><b>${esc(t.title)}</b><small>${esc(gname(GRP.find(g=>g.id===t.grp)||GRP[0]))} · ${esc(u.readN.replace("{n}",cnt(t)).replace("{t}",RU(t).length))}</small><span class="pbar wide"><i style="width:${cnt(t)?Math.max(3,100*cnt(t)/RU(t).length):0}%"></i></span></span>${GO}</a><span class="omr">${OMK()}</span></div>`).join("")}</div>`

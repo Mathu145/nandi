@@ -251,3 +251,659 @@ K = {
    "சைவ நெறியில் உண்மையான நுழைவு குருவிடமிருந்து பெறும் <b>தீட்சை</b>: சமய தீட்சை ஒரு குரு மரபுடன் இணைத்து, பஞ்சாக்ஷரம் போன்ற நாள்தோறும் ஜபிக்கும் மந்திரத்தைத் தருகிறது. மாற விரும்புபவர் ஒரு கோயில் சமூகத்தையும் குருவையும் நாடி, அங்கே வழிபாட்டு முறையைக் கற்று, பெயர் சூட்டல், தீட்சை பற்றிக் கேட்பது சிறந்தது – கோயிலுக்குக் கோயில், குருவுக்குக் குரு நிபந்தனைகள் மாறுபடும்."]],
  ]},
 }
+
+# Übersicht Śruti/Smṛti als Baum in der ersten Frage (nach dem Absatz über die Traditionen)
+TREE = {
+ "de": {
+  "tree": [
+   [
+    "Śruti",
+    "śruti",
+    "„das Gehörte“: von den Ṛṣis empfangen, höchste Autorität",
+    0
+   ],
+   [
+    "Veden",
+    "veda",
+    "vier Sammlungen",
+    1
+   ],
+   [
+    "Ṛgveda",
+    "ṛgveda",
+    "Hymnen",
+    2
+   ],
+   [
+    "Yajurveda",
+    "yajurveda",
+    "Opferformeln",
+    2
+   ],
+   [
+    "Sāmaveda",
+    "sāmaveda",
+    "Gesänge",
+    2
+   ],
+   [
+    "Atharvaveda",
+    "atharvaveda",
+    "Sprüche, Rituale des Alltags",
+    2
+   ],
+   [
+    "Schichten jedes Veda",
+    "",
+    "jeder Veda hat vier Teile",
+    1
+   ],
+   [
+    "Saṃhitā",
+    "saṃhitā",
+    "Hymnen und Mantras",
+    2
+   ],
+   [
+    "Brāhmaṇas",
+    "brāhmaṇa",
+    "Erklärungen zum Ritual",
+    2
+   ],
+   [
+    "Āraṇyakas",
+    "āraṇyaka",
+    "Deutung des Rituals",
+    2
+   ],
+   [
+    "Upaniṣaden",
+    "upaniṣad",
+    "Ātman und Brahman",
+    2
+   ],
+   [
+    "Smṛti",
+    "smṛti",
+    "„das Erinnerte“: einem Verfasser zugeschrieben, gilt im Einklang mit der Śruti",
+    0
+   ],
+   [
+    "Vedāṅgas",
+    "vedāṅga",
+    "sechs Hilfswissenschaften",
+    1
+   ],
+   [
+    "Mahābhārata",
+    "mahābhārata",
+    "das grosse Epos",
+    1
+   ],
+   [
+    "Bhagavad Gītā",
+    "bhagavad gītā",
+    "Kṛṣṇa und Arjuna, Teil des Mahābhārata",
+    2
+   ],
+   [
+    "Rāmāyaṇa",
+    "rāmāyaṇa",
+    "die Geschichte Rāmas",
+    1
+   ],
+   [
+    "Purāṇas",
+    "purāṇa",
+    "Erzählungen der Gottheiten, z. B. Śiva-Purāṇa",
+    1
+   ],
+   [
+    "Dharmaśāstras",
+    "dharmaśāstra",
+    "Pflichten und Lebensordnung, z. B. Manusmṛti",
+    1
+   ],
+   [
+    "Śaiva-Schriften",
+    "śaiva",
+    "eigene Schriften der Tradition",
+    0
+   ],
+   [
+    "Śaiva-Āgamas",
+    "āgama",
+    "28 Āgamas: Tempel, Gottesdienst, Lehre; im Śaiva Siddhānta neben den Veden",
+    1
+   ],
+   [
+    "Tirumurai",
+    "tirumuṟai",
+    "zwölf Bücher tamilischer Śaiva-Lieder",
+    1
+   ]
+  ]
+ },
+ "en": {
+  "tree": [
+   [
+    "Śruti",
+    "śruti",
+    "“what is heard”: received by the Ṛṣis, highest authority",
+    0
+   ],
+   [
+    "Vedas",
+    "veda",
+    "four collections",
+    1
+   ],
+   [
+    "Ṛgveda",
+    "ṛgveda",
+    "hymns",
+    2
+   ],
+   [
+    "Yajurveda",
+    "yajurveda",
+    "sacrificial formulas",
+    2
+   ],
+   [
+    "Sāmaveda",
+    "sāmaveda",
+    "chants",
+    2
+   ],
+   [
+    "Atharvaveda",
+    "atharvaveda",
+    "charms, everyday rituals",
+    2
+   ],
+   [
+    "Layers of each Veda",
+    "",
+    "each Veda has four parts",
+    1
+   ],
+   [
+    "Saṃhitā",
+    "saṃhitā",
+    "hymns and mantras",
+    2
+   ],
+   [
+    "Brāhmaṇas",
+    "brāhmaṇa",
+    "explanations of ritual",
+    2
+   ],
+   [
+    "Āraṇyakas",
+    "āraṇyaka",
+    "interpretation of ritual",
+    2
+   ],
+   [
+    "Upaniṣads",
+    "upaniṣad",
+    "Ātman and Brahman",
+    2
+   ],
+   [
+    "Smṛti",
+    "smṛti",
+    "“what is remembered”: attributed to an author, valid in harmony with Śruti",
+    0
+   ],
+   [
+    "Vedāṅgas",
+    "vedāṅga",
+    "six auxiliary sciences",
+    1
+   ],
+   [
+    "Mahābhārata",
+    "mahābhārata",
+    "the great epic",
+    1
+   ],
+   [
+    "Bhagavad Gītā",
+    "bhagavad gītā",
+    "Kṛṣṇa and Arjuna, part of the Mahābhārata",
+    2
+   ],
+   [
+    "Rāmāyaṇa",
+    "rāmāyaṇa",
+    "the story of Rāma",
+    1
+   ],
+   [
+    "Purāṇas",
+    "purāṇa",
+    "stories of the deities, e.g. Śiva Purāṇa",
+    1
+   ],
+   [
+    "Dharmaśāstras",
+    "dharmaśāstra",
+    "duties and order of life, e.g. Manusmṛti",
+    1
+   ],
+   [
+    "Śaiva scriptures",
+    "śaiva",
+    "the tradition’s own scriptures",
+    0
+   ],
+   [
+    "Śaiva Āgamas",
+    "āgama",
+    "28 Āgamas: temple, worship, doctrine; beside the Vedas in Śaiva Siddhānta",
+    1
+   ],
+   [
+    "Tirumurai",
+    "tirumuṟai",
+    "twelve books of Tamil Śaiva hymns",
+    1
+   ]
+  ]
+ },
+ "fr": {
+  "tree": [
+   [
+    "Śruti",
+    "śruti",
+    "« ce qui est entendu » : reçue par les Ṛṣi, autorité suprême",
+    0
+   ],
+   [
+    "Veda",
+    "veda",
+    "quatre recueils",
+    1
+   ],
+   [
+    "Ṛgveda",
+    "ṛgveda",
+    "hymnes",
+    2
+   ],
+   [
+    "Yajurveda",
+    "yajurveda",
+    "formules sacrificielles",
+    2
+   ],
+   [
+    "Sāmaveda",
+    "sāmaveda",
+    "chants",
+    2
+   ],
+   [
+    "Atharvaveda",
+    "atharvaveda",
+    "formules, rites du quotidien",
+    2
+   ],
+   [
+    "Couches de chaque Veda",
+    "",
+    "chaque Veda a quatre parties",
+    1
+   ],
+   [
+    "Saṃhitā",
+    "saṃhitā",
+    "hymnes et mantras",
+    2
+   ],
+   [
+    "Brāhmaṇa",
+    "brāhmaṇa",
+    "explications du rituel",
+    2
+   ],
+   [
+    "Āraṇyaka",
+    "āraṇyaka",
+    "interprétation du rituel",
+    2
+   ],
+   [
+    "Upaniṣad",
+    "upaniṣad",
+    "Ātman et Brahman",
+    2
+   ],
+   [
+    "Smṛti",
+    "smṛti",
+    "« ce dont on se souvient » : attribuée à un auteur, valable en accord avec la Śruti",
+    0
+   ],
+   [
+    "Vedāṅga",
+    "vedāṅga",
+    "six sciences auxiliaires",
+    1
+   ],
+   [
+    "Mahābhārata",
+    "mahābhārata",
+    "la grande épopée",
+    1
+   ],
+   [
+    "Bhagavad-Gītā",
+    "bhagavad gītā",
+    "Kṛṣṇa et Arjuna, partie du Mahābhārata",
+    2
+   ],
+   [
+    "Rāmāyaṇa",
+    "rāmāyaṇa",
+    "l’histoire de Rāma",
+    1
+   ],
+   [
+    "Purāṇa",
+    "purāṇa",
+    "récits des divinités, p. ex. Śiva-Purāṇa",
+    1
+   ],
+   [
+    "Dharmaśāstra",
+    "dharmaśāstra",
+    "devoirs et ordre de vie, p. ex. Manusmṛti",
+    1
+   ],
+   [
+    "Écritures śivaïtes",
+    "śaiva",
+    "écritures propres à la tradition",
+    0
+   ],
+   [
+    "Śaiva-Āgama",
+    "āgama",
+    "28 Āgama : temple, culte, doctrine ; à côté des Veda dans le Śaiva Siddhānta",
+    1
+   ],
+   [
+    "Tirumurai",
+    "tirumuṟai",
+    "douze livres d’hymnes śivaïtes tamouls",
+    1
+   ]
+  ]
+ },
+ "es": {
+  "tree": [
+   [
+    "Śruti",
+    "śruti",
+    "«lo oído»: recibida por los Ṛṣis, autoridad suprema",
+    0
+   ],
+   [
+    "Vedas",
+    "veda",
+    "cuatro colecciones",
+    1
+   ],
+   [
+    "Ṛgveda",
+    "ṛgveda",
+    "himnos",
+    2
+   ],
+   [
+    "Yajurveda",
+    "yajurveda",
+    "fórmulas del sacrificio",
+    2
+   ],
+   [
+    "Sāmaveda",
+    "sāmaveda",
+    "cantos",
+    2
+   ],
+   [
+    "Atharvaveda",
+    "atharvaveda",
+    "conjuros, ritos cotidianos",
+    2
+   ],
+   [
+    "Capas de cada Veda",
+    "",
+    "cada Veda tiene cuatro partes",
+    1
+   ],
+   [
+    "Saṃhitā",
+    "saṃhitā",
+    "himnos y mantras",
+    2
+   ],
+   [
+    "Brāhmaṇas",
+    "brāhmaṇa",
+    "explicaciones del ritual",
+    2
+   ],
+   [
+    "Āraṇyakas",
+    "āraṇyaka",
+    "interpretación del ritual",
+    2
+   ],
+   [
+    "Upaniṣads",
+    "upaniṣad",
+    "Ātman y Brahman",
+    2
+   ],
+   [
+    "Smṛti",
+    "smṛti",
+    "«lo recordado»: atribuida a un autor, válida en armonía con la Śruti",
+    0
+   ],
+   [
+    "Vedāṅgas",
+    "vedāṅga",
+    "seis ciencias auxiliares",
+    1
+   ],
+   [
+    "Mahābhārata",
+    "mahābhārata",
+    "la gran epopeya",
+    1
+   ],
+   [
+    "Bhagavad-Gītā",
+    "bhagavad gītā",
+    "Kṛṣṇa y Arjuna, parte del Mahābhārata",
+    2
+   ],
+   [
+    "Rāmāyaṇa",
+    "rāmāyaṇa",
+    "la historia de Rāma",
+    1
+   ],
+   [
+    "Purāṇas",
+    "purāṇa",
+    "relatos de las deidades, p. ej. Śiva-Purāṇa",
+    1
+   ],
+   [
+    "Dharmaśāstras",
+    "dharmaśāstra",
+    "deberes y orden de vida, p. ej. Manusmṛti",
+    1
+   ],
+   [
+    "Escrituras śaivas",
+    "śaiva",
+    "escrituras propias de la tradición",
+    0
+   ],
+   [
+    "Śaiva-Āgamas",
+    "āgama",
+    "28 Āgamas: templo, culto, doctrina; junto a los Vedas en el Śaiva Siddhānta",
+    1
+   ],
+   [
+    "Tirumurai",
+    "tirumuṟai",
+    "doce libros de himnos śaivas tamiles",
+    1
+   ]
+  ]
+ },
+ "ta": {
+  "tree": [
+   [
+    "ஶ்ருதி",
+    "śruti",
+    "„கேட்கப்பட்டது“: ரிஷிகள் பெற்றது, மிக உயர்ந்த அதிகாரம்",
+    0
+   ],
+   [
+    "வேதங்கள்",
+    "veda",
+    "நான்கு தொகுப்புகள்",
+    1
+   ],
+   [
+    "ரிக் வேதம்",
+    "ṛgveda",
+    "துதிகள்",
+    2
+   ],
+   [
+    "யஜுர் வேதம்",
+    "yajurveda",
+    "வேள்வி மந்திரங்கள்",
+    2
+   ],
+   [
+    "சாம வேதம்",
+    "sāmaveda",
+    "இசைப் பாடல்கள்",
+    2
+   ],
+   [
+    "அதர்வண வேதம்",
+    "atharvaveda",
+    "மந்திரங்கள், அன்றாடச் சடங்குகள்",
+    2
+   ],
+   [
+    "ஒவ்வொரு வேதத்தின் அடுக்குகள்",
+    "",
+    "ஒவ்வொரு வேதத்துக்கும் நான்கு பகுதிகள்",
+    1
+   ],
+   [
+    "சம்ஹிதை",
+    "saṃhitā",
+    "துதிகளும் மந்திரங்களும்",
+    2
+   ],
+   [
+    "பிராமணங்கள்",
+    "brāhmaṇa",
+    "வேள்வி விளக்கங்கள்",
+    2
+   ],
+   [
+    "ஆரண்யகங்கள்",
+    "āraṇyaka",
+    "வேள்வியின் உட்பொருள்",
+    2
+   ],
+   [
+    "உபநிடதங்கள்",
+    "upaniṣad",
+    "ஆத்மனும் பிரம்மமும்",
+    2
+   ],
+   [
+    "ஸ்ம்ருதி",
+    "smṛti",
+    "„நினைவில் கொள்ளப்பட்டது“: ஆசிரியருக்கு உரியது, ஶ்ருதியுடன் இசைந்தே செல்லும்",
+    0
+   ],
+   [
+    "வேதாங்கங்கள்",
+    "vedāṅga",
+    "ஆறு துணை அறிவியல்கள்",
+    1
+   ],
+   [
+    "மகாபாரதம்",
+    "mahābhārata",
+    "பெரும் இதிகாசம்",
+    1
+   ],
+   [
+    "பகவத்கீதை",
+    "bhagavad gītā",
+    "கிருஷ்ணனும் அர்ஜுனனும், மகாபாரதத்தின் பகுதி",
+    2
+   ],
+   [
+    "இராமாயணம்",
+    "rāmāyaṇa",
+    "இராமனின் வரலாறு",
+    1
+   ],
+   [
+    "புராணங்கள்",
+    "purāṇa",
+    "தெய்வங்களின் கதைகள், எ.கா. சிவபுராணம்",
+    1
+   ],
+   [
+    "தர்மசாஸ்திரங்கள்",
+    "dharmaśāstra",
+    "கடமைகளும் வாழ்க்கை நெறியும், எ.கா. மனுஸ்ம்ருதி",
+    1
+   ],
+   [
+    "சைவ நூல்கள்",
+    "śaiva",
+    "மரபின் சொந்த நூல்கள்",
+    0
+   ],
+   [
+    "சைவ ஆகமங்கள்",
+    "āgama",
+    "28 ஆகமங்கள்: கோயில், வழிபாடு, கொள்கை; சைவ சித்தாந்தத்தில் வேதங்களுக்கு இணை",
+    1
+   ],
+   [
+    "திருமுறைகள்",
+    "tirumuṟai",
+    "பன்னிரு சைவத் தமிழ்ப் பாடல் நூல்கள்",
+    1
+   ]
+  ]
+ }
+}
+for _L, _t in TREE.items():
+    K[_L]["q"][0][1].insert(4, _t)
