@@ -20,6 +20,24 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ---
 
+## 2026-12-18
+
+### Hinzugefügt (Dhyānam, Branch `content/dhyanam-subrahmanya-2`)
+- Dhyānam: neuer Text **Subrahmaṇya-Dhyānas**, Nr. 42–78 wie im Buch (Jñānaśakti, Skanda, Agnijāta, Saurabheya, Gāṅgeya, Brahmaśāstā, Kārtikeya, Kumāra, Ṣaṇmukha, Tārakāri, Guha, Brahmacārī, Deśika, Krauñcabhedana, Śaktyāyudha, Śaravaṇabhava, Senānī, Devasenādhipati, Śaktidhara, Gajavāhana, Śikhivāhana, Bāhuleya, Bālasubrahmaṇya, Vallīkalyāṇa, Mahāvallī, Devasenā, Mayūra, Sumitracaṇḍeśvara, Guhāstra, Iḍumba), mit Übersetzung, Erklärung und Wort für Wort in fünf Sprachen; Druckfehler korrigiert und je Vers genannt, unsichere Verse markiert (`tools/dhy_data/sub1–3_t.py`, `sub1–3_c.py`, eingetragen in `tools/dhyana.py`).
+
+- Dhyānam: neuer Text **Śiva-Mūrti-Dhyānas**, Nr. 79–114 (Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Kāmadahana, Tripurāri, Jalandharahara, Kālasaṃhāra, Gajāsurasaṃhāra, Vīrabhadra, Ardhanārīśvara, Caṇḍeśvarānugraha, Kaṅkāla, Harihara, Ekapāda, Cakradāna, Somāskanda, Candraśekhara, Vighneśvaraprasanna, Vyākhyāna-Dakṣiṇāmūrti, Nīlakaṇṭha, Kirātārjuna, Sukhāsana, Ānandatāṇḍava, Bhava, Brahmaśiraśchedaka, Daśabhuja-Aghora, Gaurītāṇḍava, Kālikātāṇḍava, Maheśvara, Amṛtamṛtyuñjaya, Rudra, Sandhyātāṇḍava, Śarabha); Nr. 115–126 folgen (`tools/dhy_data/siva1–3_t.py`, `siva1–3_c.py`).
+- Dhyānam: neuer Text **Durgā-Dhyānas**, Nr. 139–149 (Navadurgā-Formen, Gaurī, Tripurabhairavī, achtarmige Mahākālī); übrige Durgā-/Kālī-Verse folgen (`tools/dhy_data/devi2_t.py`, `devi2_c.py`).
+- Dhyānam: neuer Text **Devī-Dhyānas**, Nr. 173–183 (Bhūdevī, Tripurasundarī, Tulasī, Mātṛkās, Dhārikā-Caṇḍeśvarī, Prāṇaśakti); übrige Devī-Verse folgen (`tools/dhy_data/lak2_t.py`, `lak2_c.py`).
+- Alle neuen Dhyānas: lange Komposita in ihre Glieder getrennt wie im Buch; Druckfehler korrigiert und je Vers genannt; Verse ohne zweite Quelle als unsicher markiert.
+
+### Geändert
+- `tools/dhyana.py`: ein Text kann aus mehreren Textdateien bestehen; Hinweis zur Vorlage gilt jetzt für alle Dhyāna-Texte.
+
+## 2026-12-17 (Abend)
+
+### Geändert
+- Gaṇapati-Dhyānas: lange Komposita für bessere Lesbarkeit in ihre Glieder getrennt, wie im gedruckten Buch (z. B. „karastha kadalī cūta panasekṣuka modakam“ statt eines einzigen Wortes); dort, wo zwei Glieder durch Sandhi verschmolzen sind, bleibt die Verbindung bestehen (`tools/dhy_data/ganapati.py`).
+
 ## 2026-12-17
 
 ### Hinzugefügt (Startseite)

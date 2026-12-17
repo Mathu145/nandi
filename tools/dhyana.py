@@ -47,13 +47,14 @@ def _unit(v, c):
 
 L5 = lambda ta, de, en, fr, es: {"ta": ta, "de": de, "en": en, "fr": fr, "es": es}
 NOTE = L5(
-    "மூலம்: „ஸகல தேவதா த்யான மஞ்ஜரீ“ (கிரந்த நூல், ஸ்ரீ ஜெயகாந்த குருக்கள் நினைவு வெளியீடு). உரை நூலிலிருந்து படிக்கப்பட்டு ஒவ்வொரு ஸ்லோகமாகச் சரிபார்க்கப்பட்டது; வெளிப்படையான அச்சுப் பிழைகள் திருத்தப்பட்டு விளக்கத்தில் குறிப்பிடப்பட்டுள்ளன. 32 கணபதி வடிவங்கள் ஸ்ரீதத்துவநிதியுடன் ஒப்பிடப்பட்டன. மொழிபெயர்ப்பும் விளக்கமும் வரைவு.",
-    "Vorlage: „Sakala Devatā Dhyāna Mañjarī“ (Grantha, Gedenkausgabe für Śrī Jeyakāndha Gurukkaḷ). Der Text wurde aus dem Buch gelesen und Vers für Vers geprüft; offensichtliche Druckfehler sind korrigiert und in der Erklärung genannt. Die 32 Gaṇapati-Formen wurden mit dem Śrītattvanidhi abgeglichen. Übersetzung und Erklärung sind ein Entwurf.",
-    "Source: “Sakala Devatā Dhyāna Mañjarī” (Grantha, memorial edition for Śrī Jeyakāndha Gurukkaḷ). The text was read from the book and checked verse by verse; obvious misprints are corrected and named in the explanation. The 32 forms of Gaṇapati were compared with the Śrītattvanidhi. Translation and explanation are a draft.",
-    "Source : « Sakala Devatā Dhyāna Mañjarī » (grantha, édition commémorative pour Śrī Jeyakāndha Gurukkaḷ). Le texte a été lu dans le livre et vérifié verset par verset ; les coquilles évidentes sont corrigées et signalées dans l’explication. Les 32 formes de Gaṇapati ont été comparées au Śrītattvanidhi. Traduction et explication sont un brouillon.",
-    "Fuente: «Sakala Devatā Dhyāna Mañjarī» (grantha, edición conmemorativa para Śrī Jeyakāndha Gurukkaḷ). El texto se leyó del libro y se revisó verso por verso; las erratas evidentes están corregidas y se indican en la explicación. Las 32 formas de Gaṇapati se cotejaron con el Śrītattvanidhi. Traducción y explicación son un borrador.")
+    "மூலம்: „ஸகல தேவதா த்யான மஞ்ஜரீ“ (கிரந்த நூல், ஸ்ரீ ஜெயகாந்த குருக்கள் நினைவு வெளியீடு). உரை நூலிலிருந்து படிக்கப்பட்டு ஒவ்வொரு ஸ்லோகமாகச் சரிபார்க்கப்பட்டது; வெளிப்படையான அச்சுப் பிழைகள் திருத்தப்பட்டு விளக்கத்தில் குறிப்பிடப்பட்டுள்ளன. இரண்டாம் மூலம் இல்லாத இடங்களில் பக்கப் படத்துடனும் யாப்புடனும் சரிபார்க்கப்பட்டது. மொழிபெயர்ப்பும் விளக்கமும் வரைவு.",
+    "Vorlage: „Sakala Devatā Dhyāna Mañjarī“ (Grantha, Gedenkausgabe für Śrī Jeyakāndha Gurukkaḷ). Der Text wurde aus dem Buch gelesen und Vers für Vers geprüft; offensichtliche Druckfehler sind korrigiert und in der Erklärung genannt. Wo es keine zweite Quelle gibt, wurde am Seitenbild und am Versmass geprüft. Übersetzung und Erklärung sind ein Entwurf.",
+    "Source: “Sakala Devatā Dhyāna Mañjarī” (Grantha, memorial edition for Śrī Jeyakāndha Gurukkaḷ). The text was read from the book and checked verse by verse; obvious misprints are corrected and named in the explanation. Where no second source exists, it was checked against the page image and the metre. Translation and explanation are a draft.",
+    "Source : « Sakala Devatā Dhyāna Mañjarī » (grantha, édition commémorative pour Śrī Jeyakāndha Gurukkaḷ). Le texte a été lu dans le livre et vérifié verset par verset ; les coquilles évidentes sont corrigées et signalées dans l’explication. Faute de seconde source, la vérification s’est faite sur l’image de la page et le mètre. Traduction et explication sont un brouillon.",
+    "Fuente: «Sakala Devatā Dhyāna Mañjarī» (grantha, edición conmemorativa para Śrī Jeyakāndha Gurukkaḷ). El texto se leyó del libro y se revisó verso por verso; las erratas evidentes están corregidas y se indican en la explicación. Donde no hay una segunda fuente, se revisó con la imagen de la página y la métrica. Traducción y explicación son un borrador.")
 
-# (Datei, Inhaltsdateien, id, Titel, Einleitung, Quellen, Tags)
+# (Textdatei(en), Inhaltsdateien, id, Titel, Einleitung, Quellen, Tags). Textdatei: Name oder Liste von Namen
+# (dann werden die Listen S aneinandergehängt, in dieser Reihenfolge).
 TEXTS = [
     ("ganapati", ["gan_c1", "gan_c2", "gan_c3", "gan_c4"], "dhy_ganapati", "Gaṇapati-Dhyānas",
      L5("கணபதியின் 41 தியான ஸ்லோகங்கள்: பஞ்சமுக விநாயகர், ஸித்தி விநாயகர், ஸ்ரீதத்துவநிதியின் 32 கணபதி வடிவங்கள், மூஷிகம், கணநாயகர், கும்போதரர், பலிபீடம், அங்குசாஸ்திரம்.",
@@ -64,18 +65,53 @@ TEXTS = [
      [["https://en.wikipedia.org/wiki/Thirty-two_forms_of_Ganesha", "Wikipedia · Thirty-two forms of Ganesha (Śrītattvanidhi, Abgleich)"],
       ["https://www.hindupedia.com/en/Dwatrimshath_Ganapathi_dhyanam", "Hindupedia · Dwatrimshath Ganapathi dhyanam (P. R. Ramachander)"]],
      ["Ganapati Dhyanam", "Ganesha", "Vinayaka", "Pillaiyar", "பிள்ளையார்", "விநாயகர்", "கணபதி", "32 Ganapati", "Dhyana Shloka", "தியானம்"]),
+    (["sub1_t", "sub2_t", "sub3_t"], ["sub1_c", "sub2_c", "sub3_c"], "dhy_subrahmanya", "Subrahmaṇya-Dhyānas",
+     L5("முருகனின் 37 தியான ஸ்லோகங்கள் (எண் 42–78): ஞானசக்தி, ஸ்கந்தர், கார்த்திகேயர், ஷண்முகர், குகர், பாலசுப்பிரமணியர், வள்ளி கல்யாணம், வள்ளி, தேவசேனை, மயில், அஸ்திரம், இடும்பன் முதலியன.",
+        "37 Dhyāna-Ślokas zu Subrahmaṇya/Murugan (Nr. 42–78): Jñānaśakti, Skanda, Kārtikeya, Ṣaṇmukha, Guha, Bālasubrahmaṇya, Vallī-Kalyāṇa, Vallī und Devasenā, der Pfau, das Astra und Iḍumban.",
+        "37 dhyāna ślokas on Subrahmaṇya/Murugan (nos. 42–78): Jñānaśakti, Skanda, Kārtikeya, Ṣaṇmukha, Guha, Bālasubrahmaṇya, Vallī Kalyāṇa, Vallī and Devasenā, the peacock, the astra and Iḍumban.",
+        "37 dhyāna ślokas sur Subrahmaṇya/Murugan (nos 42–78) : Jñānaśakti, Skanda, Kārtikeya, Ṣaṇmukha, Guha, Bālasubrahmaṇya, Vallī Kalyāṇa, Vallī et Devasenā, le paon, l’astra et Iḍumban.",
+        "37 dhyāna ślokas sobre Subrahmaṇya/Murugan (n.º 42–78): Jñānaśakti, Skanda, Kārtikeya, Ṣaṇmukha, Guha, Bālasubrahmaṇya, Vallī Kalyāṇa, Vallī y Devasenā, el pavo real, el astra e Iḍumban."),
+     [["https://sanskritdocuments.org/doc_subrahmanya/subrahmaNyadhyAnashlokampaLanIkShetra.html", "sanskritdocuments.org · Subrahmaṇya Dhyāna (Palani, Abgleich Nr. 58)"],
+      ["https://en.wikipedia.org/wiki/Idumban", "Wikipedia · Idumban"]],
+     ["Subrahmanya Dhyanam", "Murugan", "Skanda", "Kartikeya", "முருகன்", "சுப்பிரமணியர்", "ஸ்கந்தர்", "Dhyana Shloka", "தியானம்"]),
+    (["siva1_t", "siva2_t", "siva3_t"], ["siva1_c", "siva2_c", "siva3_c"], "dhy_siva", "Śiva-Mūrti-Dhyānas",
+     L5("சிவனின் 36 மூர்த்தி தியானங்கள் (எண் 79–114): லிங்கோத்பவர், உமாமகேஸ்வரர், ரிஷபாரூடர், நடராஜர், கல்யாணசுந்தரர், பிக்ஷாடனர், அர்த்தநாரீஸ்வரர், சோமாஸ்கந்தர், தக்ஷிணாமூர்த்தி, சரபர் முதலியன. எண் 115 முதல் அடுத்த பகுதியில் வரும்.",
+        "36 Mūrti-Dhyānas zu Śiva (Nr. 79–114): Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha u. a. Nr. 115–126 folgen.",
+        "36 mūrti dhyānas on Śiva (nos. 79–114): Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha and others. Nos. 115–126 will follow.",
+        "36 dhyānas des mūrti de Śiva (nos 79–114) : Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha, etc. Les nos 115–126 suivront.",
+        "36 dhyānas de las mūrtis de Śiva (n.º 79–114): Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha, etc. Los n.º 115–126 vendrán después."),
+     [["https://en.wikipedia.org/wiki/Sharabha", "Wikipedia · Sharabha (Ikonografie Nr. 114)"]],
+     ["Shiva Dhyanam", "Shiva Murti", "Nataraja", "Dakshinamurti", "சிவன்", "நடராஜர்", "தக்ஷிணாமூர்த்தி", "Dhyana Shloka", "தியானம்"]),
+    ("devi2_t", ["devi2_c"], "dhy_durga", "Durgā-Dhyānas",
+     L5("துர்கையின் 11 தியானங்கள் (எண் 139–149): நவதுர்கை வடிவங்கள் (பிரம்மசாரிணி, சந்திரகண்டை, ஸ்கந்தமாதா, கூஷ்மாண்டா, காத்யாயனி, காலராத்ரி, மகாகௌரி, ஸித்திதாத்ரி), கௌரி, திரிபுரபைரவி, அஷ்டபுஜ மகாகாளி. மற்ற துர்கை, காளி தியானங்கள் பின்னர் வரும்.",
+        "11 Dhyānas zu Durgā (Nr. 139–149): Formen der Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī und die achtarmige Mahākālī. Weitere Durgā- und Kālī-Dhyānas folgen.",
+        "11 dhyānas on Durgā (nos. 139–149): forms of the Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī and the eight-armed Mahākālī. More Durgā and Kālī dhyānas will follow.",
+        "11 dhyānas sur Durgā (nos 139–149) : formes de la Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī et Mahākālī à huit bras. D’autres dhyānas de Durgā et Kālī suivront.",
+        "11 dhyānas sobre Durgā (n.º 139–149): formas de la Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī y la Mahākālī de ocho brazos. Más dhyānas de Durgā y Kālī vendrán después."),
+     [["https://en.wikipedia.org/wiki/Navadurga", "Wikipedia · Navadurga"]],
+     ["Durga Dhyanam", "Navadurga", "Kali", "துர்கை", "நவதுர்கை", "காளி", "Dhyana Shloka", "தியானம்"]),
+    ("lak2_t", ["lak2_c"], "dhy_devi", "Devī-Dhyānas",
+     L5("தேவியின் 11 தியானங்கள் (எண் 173–183): பூதேவி, திரிபுரசுந்தரி, துளசி, சப்தமாதர்கள் (பிராம்மீ, மாஹேஸ்வரீ, கௌமாரீ, வைஷ்ணவீ, வாராஹீ, ஐந்த்ரீ), தாரிகா சண்டேஸ்வரி, பிராணசக்தி. மற்ற தேவி தியானங்கள் பின்னர் வரும்.",
+        "11 Dhyānas zur Devī (Nr. 173–183): Bhūdevī, Tripurasundarī, Tulasī, die Mātṛkās (Brāhmī, Māheśvarī, Kaumārī, Vaiṣṇavī, Vārāhī, Aindrī), Dhārikā-Caṇḍeśvarī und Prāṇaśakti. Weitere Devī-Dhyānas (Lakṣmī, Gāyatrī, Sarasvatī …) folgen.",
+        "11 dhyānas on the Devī (nos. 173–183): Bhūdevī, Tripurasundarī, Tulasī, the Mātṛkās (Brāhmī, Māheśvarī, Kaumārī, Vaiṣṇavī, Vārāhī, Aindrī), Dhārikā Caṇḍeśvarī and Prāṇaśakti. More Devī dhyānas (Lakṣmī, Gāyatrī, Sarasvatī …) will follow.",
+        "11 dhyānas sur la Devī (nos 173–183) : Bhūdevī, Tripurasundarī, Tulasī, les Mātṛkā (Brāhmī, Māheśvarī, Kaumārī, Vaiṣṇavī, Vārāhī, Aindrī), Dhārikā Caṇḍeśvarī et Prāṇaśakti. D’autres dhyānas de la Devī (Lakṣmī, Gāyatrī, Sarasvatī …) suivront.",
+        "11 dhyānas sobre la Devī (n.º 173–183): Bhūdevī, Tripurasundarī, Tulasī, las Mātṛkās (Brāhmī, Māheśvarī, Kaumārī, Vaiṣṇavī, Vārāhī, Aindrī), Dhārikā Caṇḍeśvarī y Prāṇaśakti. Más dhyānas de la Devī (Lakṣmī, Gāyatrī, Sarasvatī …) vendrán después."),
+     [["https://en.wikipedia.org/wiki/Matrikas", "Wikipedia · Matrikas"]],
+     ["Devi Dhyanam", "Matrika", "Saptamatrika", "Tulasi", "தேவி", "சப்தமாதர்", "துளசி", "Dhyana Shloka", "தியானம்"]),
 ]
 
 
 def texts():
     out = []
     for f, cfiles, tid, title, lede, src, tags in TEXTS:
-        m = _mod(f)
+        S = []
+        for tf in ([f] if isinstance(f, str) else f):
+            S += _mod(tf).S
         C = {}
         for cf in cfiles:
             cm = _mod(cf)
             if cm: C.update(cm.C)
-        units = [_unit(v, C.get(v["n"], {})) for v in m.S]
+        units = [_unit(v, C.get(v["n"], {})) for v in S]
         out.append({"id": tid, "title": title, "unit": "dhy", "grp": "dhy", "lede": lede, "note": NOTE,
                     "src": src, "units": units, "tags": [title, *tags]})
     return out
