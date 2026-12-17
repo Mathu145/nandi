@@ -20,6 +20,14 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ---
 
+## 2026-12-18
+
+### Hinzugefügt (Dhyānam, Branch `content/dhyanam-subrahmanya-2`)
+- Dhyānam: neuer Text **Subrahmaṇya-Dhyānas**, Nr. 42–78 wie im Buch (Jñānaśakti, Skanda, Agnijāta, Saurabheya, Gāṅgeya, Brahmaśāstā, Kārtikeya, Kumāra, Ṣaṇmukha, Tārakāri, Guha, Brahmacārī, Deśika, Krauñcabhedana, Śaktyāyudha, Śaravaṇabhava, Senānī, Devasenādhipati, Śaktidhara, Gajavāhana, Śikhivāhana, Bāhuleya, Bālasubrahmaṇya, Vallīkalyāṇa, Mahāvallī, Devasenā, Mayūra, Sumitracaṇḍeśvara, Guhāstra, Iḍumba), mit Übersetzung, Erklärung und Wort für Wort in fünf Sprachen; Druckfehler korrigiert und je Vers genannt, unsichere Verse markiert (`tools/dhy_data/sub1–3_t.py`, `sub1–3_c.py`, eingetragen in `tools/dhyana.py`).
+
+### Geändert
+- `tools/dhyana.py`: ein Text kann aus mehreren Textdateien bestehen; Hinweis zur Vorlage gilt jetzt für alle Dhyāna-Texte.
+
 ## 2026-12-17 (Abend)
 
 ### Geändert

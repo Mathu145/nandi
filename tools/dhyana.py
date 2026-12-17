@@ -47,13 +47,14 @@ def _unit(v, c):
 
 L5 = lambda ta, de, en, fr, es: {"ta": ta, "de": de, "en": en, "fr": fr, "es": es}
 NOTE = L5(
-    "மூலம்: „ஸகல தேவதா த்யான மஞ்ஜரீ“ (கிரந்த நூல், ஸ்ரீ ஜெயகாந்த குருக்கள் நினைவு வெளியீடு). உரை நூலிலிருந்து படிக்கப்பட்டு ஒவ்வொரு ஸ்லோகமாகச் சரிபார்க்கப்பட்டது; வெளிப்படையான அச்சுப் பிழைகள் திருத்தப்பட்டு விளக்கத்தில் குறிப்பிடப்பட்டுள்ளன. 32 கணபதி வடிவங்கள் ஸ்ரீதத்துவநிதியுடன் ஒப்பிடப்பட்டன. மொழிபெயர்ப்பும் விளக்கமும் வரைவு.",
-    "Vorlage: „Sakala Devatā Dhyāna Mañjarī“ (Grantha, Gedenkausgabe für Śrī Jeyakāndha Gurukkaḷ). Der Text wurde aus dem Buch gelesen und Vers für Vers geprüft; offensichtliche Druckfehler sind korrigiert und in der Erklärung genannt. Die 32 Gaṇapati-Formen wurden mit dem Śrītattvanidhi abgeglichen. Übersetzung und Erklärung sind ein Entwurf.",
-    "Source: “Sakala Devatā Dhyāna Mañjarī” (Grantha, memorial edition for Śrī Jeyakāndha Gurukkaḷ). The text was read from the book and checked verse by verse; obvious misprints are corrected and named in the explanation. The 32 forms of Gaṇapati were compared with the Śrītattvanidhi. Translation and explanation are a draft.",
-    "Source : « Sakala Devatā Dhyāna Mañjarī » (grantha, édition commémorative pour Śrī Jeyakāndha Gurukkaḷ). Le texte a été lu dans le livre et vérifié verset par verset ; les coquilles évidentes sont corrigées et signalées dans l’explication. Les 32 formes de Gaṇapati ont été comparées au Śrītattvanidhi. Traduction et explication sont un brouillon.",
-    "Fuente: «Sakala Devatā Dhyāna Mañjarī» (grantha, edición conmemorativa para Śrī Jeyakāndha Gurukkaḷ). El texto se leyó del libro y se revisó verso por verso; las erratas evidentes están corregidas y se indican en la explicación. Las 32 formas de Gaṇapati se cotejaron con el Śrītattvanidhi. Traducción y explicación son un borrador.")
+    "மூலம்: „ஸகல தேவதா த்யான மஞ்ஜரீ“ (கிரந்த நூல், ஸ்ரீ ஜெயகாந்த குருக்கள் நினைவு வெளியீடு). உரை நூலிலிருந்து படிக்கப்பட்டு ஒவ்வொரு ஸ்லோகமாகச் சரிபார்க்கப்பட்டது; வெளிப்படையான அச்சுப் பிழைகள் திருத்தப்பட்டு விளக்கத்தில் குறிப்பிடப்பட்டுள்ளன. இரண்டாம் மூலம் இல்லாத இடங்களில் பக்கப் படத்துடனும் யாப்புடனும் சரிபார்க்கப்பட்டது. மொழிபெயர்ப்பும் விளக்கமும் வரைவு.",
+    "Vorlage: „Sakala Devatā Dhyāna Mañjarī“ (Grantha, Gedenkausgabe für Śrī Jeyakāndha Gurukkaḷ). Der Text wurde aus dem Buch gelesen und Vers für Vers geprüft; offensichtliche Druckfehler sind korrigiert und in der Erklärung genannt. Wo es keine zweite Quelle gibt, wurde am Seitenbild und am Versmass geprüft. Übersetzung und Erklärung sind ein Entwurf.",
+    "Source: “Sakala Devatā Dhyāna Mañjarī” (Grantha, memorial edition for Śrī Jeyakāndha Gurukkaḷ). The text was read from the book and checked verse by verse; obvious misprints are corrected and named in the explanation. Where no second source exists, it was checked against the page image and the metre. Translation and explanation are a draft.",
+    "Source : « Sakala Devatā Dhyāna Mañjarī » (grantha, édition commémorative pour Śrī Jeyakāndha Gurukkaḷ). Le texte a été lu dans le livre et vérifié verset par verset ; les coquilles évidentes sont corrigées et signalées dans l’explication. Faute de seconde source, la vérification s’est faite sur l’image de la page et le mètre. Traduction et explication sont un brouillon.",
+    "Fuente: «Sakala Devatā Dhyāna Mañjarī» (grantha, edición conmemorativa para Śrī Jeyakāndha Gurukkaḷ). El texto se leyó del libro y se revisó verso por verso; las erratas evidentes están corregidas y se indican en la explicación. Donde no hay una segunda fuente, se revisó con la imagen de la página y la métrica. Traducción y explicación son un borrador.")
 
-# (Datei, Inhaltsdateien, id, Titel, Einleitung, Quellen, Tags)
+# (Textdatei(en), Inhaltsdateien, id, Titel, Einleitung, Quellen, Tags). Textdatei: Name oder Liste von Namen
+# (dann werden die Listen S aneinandergehängt, in dieser Reihenfolge).
 TEXTS = [
     ("ganapati", ["gan_c1", "gan_c2", "gan_c3", "gan_c4"], "dhy_ganapati", "Gaṇapati-Dhyānas",
      L5("கணபதியின் 41 தியான ஸ்லோகங்கள்: பஞ்சமுக விநாயகர், ஸித்தி விநாயகர், ஸ்ரீதத்துவநிதியின் 32 கணபதி வடிவங்கள், மூஷிகம், கணநாயகர், கும்போதரர், பலிபீடம், அங்குசாஸ்திரம்.",
@@ -64,18 +65,29 @@ TEXTS = [
      [["https://en.wikipedia.org/wiki/Thirty-two_forms_of_Ganesha", "Wikipedia · Thirty-two forms of Ganesha (Śrītattvanidhi, Abgleich)"],
       ["https://www.hindupedia.com/en/Dwatrimshath_Ganapathi_dhyanam", "Hindupedia · Dwatrimshath Ganapathi dhyanam (P. R. Ramachander)"]],
      ["Ganapati Dhyanam", "Ganesha", "Vinayaka", "Pillaiyar", "பிள்ளையார்", "விநாயகர்", "கணபதி", "32 Ganapati", "Dhyana Shloka", "தியானம்"]),
+    (["sub1_t", "sub2_t", "sub3_t"], ["sub1_c", "sub2_c", "sub3_c"], "dhy_subrahmanya", "Subrahmaṇya-Dhyānas",
+     L5("முருகனின் 37 தியான ஸ்லோகங்கள் (எண் 42–78): ஞானசக்தி, ஸ்கந்தர், கார்த்திகேயர், ஷண்முகர், குகர், பாலசுப்பிரமணியர், வள்ளி கல்யாணம், வள்ளி, தேவசேனை, மயில், அஸ்திரம், இடும்பன் முதலியன.",
+        "37 Dhyāna-Ślokas zu Subrahmaṇya/Murugan (Nr. 42–78): Jñānaśakti, Skanda, Kārtikeya, Ṣaṇmukha, Guha, Bālasubrahmaṇya, Vallī-Kalyāṇa, Vallī und Devasenā, der Pfau, das Astra und Iḍumban.",
+        "37 dhyāna ślokas on Subrahmaṇya/Murugan (nos. 42–78): Jñānaśakti, Skanda, Kārtikeya, Ṣaṇmukha, Guha, Bālasubrahmaṇya, Vallī Kalyāṇa, Vallī and Devasenā, the peacock, the astra and Iḍumban.",
+        "37 dhyāna ślokas sur Subrahmaṇya/Murugan (nos 42–78) : Jñānaśakti, Skanda, Kārtikeya, Ṣaṇmukha, Guha, Bālasubrahmaṇya, Vallī Kalyāṇa, Vallī et Devasenā, le paon, l’astra et Iḍumban.",
+        "37 dhyāna ślokas sobre Subrahmaṇya/Murugan (n.º 42–78): Jñānaśakti, Skanda, Kārtikeya, Ṣaṇmukha, Guha, Bālasubrahmaṇya, Vallī Kalyāṇa, Vallī y Devasenā, el pavo real, el astra e Iḍumban."),
+     [["https://sanskritdocuments.org/doc_subrahmanya/subrahmaNyadhyAnashlokampaLanIkShetra.html", "sanskritdocuments.org · Subrahmaṇya Dhyāna (Palani, Abgleich Nr. 58)"],
+      ["https://en.wikipedia.org/wiki/Idumban", "Wikipedia · Idumban"]],
+     ["Subrahmanya Dhyanam", "Murugan", "Skanda", "Kartikeya", "முருகன்", "சுப்பிரமணியர்", "ஸ்கந்தர்", "Dhyana Shloka", "தியானம்"]),
 ]
 
 
 def texts():
     out = []
     for f, cfiles, tid, title, lede, src, tags in TEXTS:
-        m = _mod(f)
+        S = []
+        for tf in ([f] if isinstance(f, str) else f):
+            S += _mod(tf).S
         C = {}
         for cf in cfiles:
             cm = _mod(cf)
             if cm: C.update(cm.C)
-        units = [_unit(v, C.get(v["n"], {})) for v in m.S]
+        units = [_unit(v, C.get(v["n"], {})) for v in S]
         out.append({"id": tid, "title": title, "unit": "dhy", "grp": "dhy", "lede": lede, "note": NOTE,
                     "src": src, "units": units, "tags": [title, *tags]})
     return out

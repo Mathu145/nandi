@@ -1,0 +1,102 @@
+# Dhyānas 42–53 aus „Sakala Devatā Dhyāna Mañjarī“ (Grantha): Formen des Subrahmaṇya
+# (Jñānaśakti, Skanda, Agnijāta, Saurabheya, Gāṅgeya, Brahmaśāstā, Kārtikeya, Kumāra, Ṣaṇmukha,
+# Tārakāri, Guha). Text maschinell gelesen, Vers für Vers am Seitenbild (PDF-Seiten 12–13,
+# Buchseiten 17–19) geprüft. Lange Komposita sind in ihre Glieder getrennt (wie im Buch),
+# ausser wo Glieder durch Vokal-Sandhi verschmolzen sind.
+# Abgleich der Attribute mit der Übersicht der Subrahmaṇya-Formen nach dem Śrītattvanidhi
+# (murugan.org, „Saptadasha Subrahmanya“).
+
+S = [
+{"n": 42, "h": "jñānaśaktisubrahmaṇya", "lines": [
+  "ekavaktraṃ dvinetraṃ ca jaṭā makuṭa saṃyutam |",
+  "śvetārka puṣpa mālaṃ ca hema ratna kirīṭinam |",
+  "caturbhujair vajra śakti kukkuṭābhaya dhāriṇam |",
+  "divya gandhānuliptāṅgaṃ śukla yajñopavītinam |",
+  "śiva śakti jñāna yogaṃ jñāna śakti svarūpakam ||"],
+ "unsure": ["śiva śakti jñāna yogaṃ: wörtlich „Verbindung von Śiva, Śakti und Wissen“; genaue Bedeutung nicht sicher"]},
+{"n": 43, "h": "skandasubrahmaṇya", "lines": [
+  "caturbhujaṃ dvinetraṃ ca śveta padmāsana sthitam |",
+  "kukkuṭābhaya vajrāṇi dadhataṃ varadaṃ kare |",
+  "kiñcit keśa śikhā baddha puṣpa mālābhir āvṛtam |",
+  "mekhalāmbara saṃvītaṃ ratna bhūṣaṇa bhūṣitam |",
+  "dhūmra varṇa prabhaṃ skanda prabhā maṇḍala maṇḍitam |",
+  "skanda rūpam idaṃ proktaṃ subrahmaṇyaṃ namāmy aham ||"],
+ "fix": [["skandarūpam itaṃ", "skanda rūpam idaṃ"]],
+ "unsure": ["dvinetraṃ (zwei Augen) so im Buch; die Übersicht nach dem Śrītattvanidhi nennt für Skanda drei Augen",
+            "skanda prabhā maṇḍala: im Buch ohne Endung (skanda), hier als Kompositum „Lichtkreis des Skanda“ gelesen"]},
+{"n": 44, "h": "agnijātasubrahmaṇya", "lines": [
+  "dvimukhaṃ cāṣṭabāhuṃ ca śvetaṃ vā śyāmakaṃ dadham |",
+  "sruvākṣa mālāṃ khaḍgaṃ ca svastikaṃ dakṣiṇe kare |",
+  "kukkuṭaṃ kheṭakaṃ vajram ājya pātraṃ tu vāmake |",
+  "agnihotra vidhiṃ devam agnijāta svarūpakam ||"],
+ "fix": [["deva agnijāta", "devam agnijāta"]],
+ "unsure": ["dadham: keine klassische Form; hier wie im ganzen Buch als „haltend“ verstanden"]},
+{"n": 45, "h": "saurabheyasubrahmaṇya", "lines": [
+  "caturvaktrāṣṭa nayanaṃ bhujāṣṭa kamalāsanam |",
+  "kuñcitaṃ vāma pādaṃ ca susthitaṃ dakṣiṇaṃ padam |",
+  "śaktyutpale puṣpa bāṇam abhayaṃ dakṣiṇe kare |",
+  "vajraṃ cekṣu dhanuś śūlaṃ varadaṃ vāmake dadham |",
+  "padma puṣpa nibhaṃ caiva saurabheya svarūpakam ||"],
+ "fix": [["catuvaktrāṣṭa", "caturvaktrāṣṭa"]],
+ "unsure": ["dadham: keine klassische Form; als „haltend“ verstanden"]},
+{"n": 46, "h": "gāṅgeyasubrahmaṇya", "lines": [
+  "ekavaktraṃ trinayanaṃ dāḍimī kusuma prabham |",
+  "karaṇḍa makuṭopetaṃ kukkuṭa dhvaja dhāriṇam |",
+  "nīlotpala dharaṃ vande makarārūḍham avyayam |",
+  "paraśuṃ pūrṇa kumbhaṃ ca savya haste tu dhāriṇam |",
+  "araṇiṃ kukkuṭaṃ vāme gāṅgeya sama rūpakam ||"],
+ "fix": [["dhāriṇam || (mitten im Vers)", "dhāriṇam |"]],
+ "unsure": ["savya heisst klassisch „links“; da die nächste Zeile vāme (links) nennt, ist hier wohl die rechte Hand gemeint",
+            "gāṅgeya sama rūpakam: wörtlich „mit einer Gestalt gleich Gāṅgeya“; die Wendung ist ungewöhnlich (sonst svarūpakam)"]},
+{"n": 47, "h": "brahmaśāstā", "lines": [
+  "vāme kare ca yugale vara kuṇḍike ca",
+  "savye 'kṣa sūtram abhayaṃ dadhataṃ viśākham |",
+  "vallyā yutaṃ vanaja locanam ekavaktraṃ",
+  "vandāmahe vanaja sambhava śāsitāram ||"],
+ "fix": [["yugaḍe", "yugale"], ["valyāyutaṃ", "vallyā yutaṃ"]],
+ "unsure": ["vara kuṇḍike: als „Wunschgewährung und Wassertopf“ gelesen (vara = varada); möglich ist auch „vorzüglicher Wassertopf“"]},
+{"n": 48, "h": "kārtikeyasubrahmaṇya", "lines": [
+  "trinetraṃ daśa hastaṃ ca mastake bilva dhāriṇam |",
+  "śaktiṃ śūlaṃ tathā cakram aṅkuśābhayam anyake |",
+  "varadaṃ tomaraṃ pāśaṃ śaṅkhaṃ vajraṃ ca vāmake |",
+  "mayūra vāhanārūḍhaṃ sarvābharaṇa bhūṣitam |",
+  "bāla sūrya pratīkāśaṃ kārtikeyaṃ śivātmajam ||"],
+ "fix": [["triṇetraṃ", "trinetraṃ"], ["aṃkuśāmabhaya manyake", "aṅkuśābhayam anyake (Versmass)"], ["vāhanārūḍaṃ", "vāhanārūḍhaṃ"]]},
+{"n": 49, "h": "kumārasubrahmaṇya", "lines": [
+  "caturbhujaṃ caikavaktraṃ karaṇḍa makuṭānvitam |",
+  "śaktiṃ cābhayadaṃ dakṣe savye varada vajrake |",
+  "padma puṣpa mālā dharaṃ kaṇṭhe devaṃ bāla svarūpakam ||"],
+ "unsure": ["die letzte Zeile ist für das Versmass zu lang; so im Buch"]},
+{"n": 50, "h": "ṣaṇmukhasubrahmaṇya", "lines": [
+  "śaktiṃ śaraṃ ca khaḍgaṃ cakraṃ pāśābhayau tathā |",
+  "kukkuṭaṃ ca dhanuḥ kheṭaṃ śaṅkhaṃ dhatte halaṃ varam |",
+  "mayūra vāhanopetaṃ sarva lakṣaṇa saṃyutam |",
+  "jayā vijayā caiva vāma dakṣiṇa pārśvayoḥ |",
+  "sarvālaṅkāra saṃyuktaṃ sarvābharaṇa bhūṣitam |",
+  "ṣaṇmukhaṃ ceti vikhyātaṃ savya vallabha svāminam ||"],
+ "unsure": ["Zeile 1 und 4 haben je eine Silbe zu wenig für das Versmass; so im Buch",
+            "savya vallabha svāminam: Bedeutung nicht sicher (wohl „den Herrn mit der Geliebten an der Seite“)"]},
+{"n": 51, "h": "tārakārisubrahmaṇya", "lines": [
+  "ekavaktraṃ trinayanaṃ gaja pṛṣṭhopari sthitam |",
+  "ṣaṇmukhaṃ cābhayaṃ khaḍgaṃ śaktiṃ vāmetare dadham |",
+  "kheṭakaṃ cākṣa mālāṃ ca kukkuṭaṃ vāme hastake |",
+  "tārakāri bhaje khyātaṃ rakta varṇaṃ śivātmajam ||"],
+ "unsure": ["ṣaṇmukhaṃ (sechsgesichtig) widerspricht ekavaktraṃ (eingesichtig); da sechs Gegenstände folgen, war wohl ṣaḍbhujaṃ (sechsarmig) gemeint. Nicht geändert, da keine Quelle für den Wortlaut",
+            "tārakāri bhaje khyātaṃ: Lesung im Buch undeutlich; als „ich verehre den als Tārakāri Bekannten“ verstanden",
+            "dadham: keine klassische Form; als „haltend“ verstanden"]},
+{"n": 52, "h": "tārakārisvāmī", "lines": [
+  "varadam aṅkuśa dhvaje ca kaṭaka cāpa vajrakam",
+  "abhaya pāśa cakra khaḍga musala śaktim anvaham |",
+  "dvidaśa pāṇibhir dadhānam aruṇa koṭi sannibham |",
+  "bhajata tārakārim atra bhava vināśa kāraṇam ||"],
+ "fix": [["pāśavakra", "pāśa cakra"]],
+ "unsure": ["kaṭaka: wörtlich „Armreif“; ob hier ein Gegenstand oder eine Handhaltung gemeint ist, ist nicht sicher"]},
+{"n": 53, "h": "guhasubrahmaṇya", "lines": [
+  "caturbhujaṃ trinetraṃ ca hema rakta kirīṭinam |",
+  "śūlaṃ vajraṃ dharaṃ savye varābhayakam anyake |",
+  "śveta vastra dharaṃ devaṃ sarveṣāṃ rakṣaṇonmukham |",
+  "jayayā vāma pārśve tu kalyāṇotsava vigraham |",
+  "pādāmbujaṃ hṛdi dhyātvā guha rūpaṃ samāśraye ||"],
+ "fix": [["triṇetraṃ", "trinetraṃ"], ["saveṣāṃ", "sarveṣāṃ"], ["hṛtadi", "hṛdi (Versmass)"]],
+ "unsure": ["savye … anyake: welche Seite savya hier meint, ist nicht sicher (im Buch wird savya teils für links, teils für rechts gebraucht)"]},
+]

@@ -46,6 +46,7 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
   - Śivapūjā Vedamantrāḥ, 176 Mantras nach der Druckvorlage (Entwurf, 118 übertragen)
 - **Dhyānam** (eigene Gruppe, direkt nach Veda; Dhyāna-Ślokas aus „Sakala Devatā Dhyāna Mañjarī“, ein Text je Gottheit)
   - Gaṇapati-Dhyānas (Nr. 1–41: Pañcamukha, Siddhi, die 32 Formen des Śrītattvanidhi, Mūṣika, Gaṇanāyaka, Kumbhodara, Balipīṭha, Aṅkuśāstra)
+  - Subrahmaṇya-Dhyānas (Nr. 42–78: Jñānaśakti, Skanda, Kārtikeya, Ṣaṇmukha, Guha, Bālasubrahmaṇya, Vallī, Devasenā, Mayūra, Iḍumba …)
 - **Tirumurai** (eigene Gruppe; Tevāram, Tiruvācakam …, ein Text je Patikam)
   - Tevāram 1.1 · Tōṭuṭaiya ceviyaṉ, Tiruñāṉacampantar, Tirup Piramapuram (Cīrkāḻi), Paṇ Naṭṭapāṭai (11 Verse)
 - **Tiruppugazh** (eigene Gruppe; Aruṇagirinātar, Lied-Nummern nach der Sammlung von Ingersol)
@@ -60,7 +61,7 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 - E-Mail-Adresse aus der Git-Historie entfernen (Commits 42da881, 8f2f4e5) – braucht Umschreiben der Historie und Force-Push, nur nach ausdrücklicher Freigabe.
 - Grosse Texte (z. B. Tiruccentūr mit allen Liedern) später in kleinere Dateien teilen; Suchindex bei vielen Liedern in Teile aufteilen.
 - Tiruppugazh: Lieder 51 ff. in Blöcken zu 10 bis 1326. Lied 8 ist erst mit einer Quelle (mayuragiri.com) geprüft; sobald kaumaram.com erreichbar ist, nachprüfen.
-- Dhyānam: weitere Blöcke aus der „Dhyāna Mañjarī“ (Subrahmaṇya ab Nr. 42, Śiva, Devī, Viṣṇu, Bhairava, Nāyaṉmār …, bis Nr. 278). Unsicher im Gaṇapati-Block: 1, 19, 27, 37, 38, 40, 41 (siehe `unsure` in `tools/dhy_data/ganapati.py`).
+- Dhyānam: weitere Blöcke aus der „Dhyāna Mañjarī“ (Śiva ab Nr. 79, Devī, Viṣṇu, Bhairava, Nāyaṉmār …, bis Nr. 278). Unsicher im Gaṇapati-Block: 1, 19, 27, 37, 38, 40, 41 (siehe `unsure` in `tools/dhy_data/ganapati.py`).
 - Vākya-Pañcāṅgam: mit gedrucktem tamilischem Vākya-Kalender (Dez. 2026) abgeglichen, Abweichung ≤ ~20 Min. Restabweichung (wächst gegen Neumond) eventuell später feinjustieren.
 - Śivapūjā Vedamantrāḥ, noch nicht übertragen (Grantha-Druck nicht sicher lesbar, keine Vedastelle zugeordnet): 9–18, 41–47, 49, 51, 62, 71, 79, 83, 85, 87, 89–91, 93, 98, 101, 102, 107, 116, 118, 122–129, 140, 142–144, 147, 148, 151, 152, 156, 162, 165, 166, 168, 171, 176. Hilfe: pro Nummer die ersten Worte angeben.
 - Śivapūjā Vedamantrāḥ, als unsicher markiert und mit dem Buch zu prüfen: 8, 30, 36, 38, 39, 48, 50, 52–58, 60, 66–68, 73, 76, 77, 84, 88, 109, 115, 119–121, 132–134, 136, 139, 141, 150, 153, 154, 160, 163, 164, 169, 174, 175.
