@@ -8,6 +8,15 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 > Neueste Einträge stehen oben. Pro Tag ein Abschnitt; darin die Gruppen *Hinzugefügt*, *Geändert*, *Entfernt*.
 > Jeder Punkt nennt kurz, **was** und **wo** (Datei oder Bereich der Seite). Siehe auch `AGENTS.md` und `CLAUDE.md`.
 
+## 2026-12-19
+
+### Hinzugefügt (Dhyānam, Branch `content/dhyanam-115-134`)
+- Śiva-Mūrti-Dhyānas um Nr. 115–126 ergänzt (Sadyojāta, Tripuratāṇḍava, Umātāṇḍava, Vāmadeva, Viṣāpahara, Brahmaśiraśchedaka, Kailāsa, Īśāna, Mallāriśiva, Medhā- und Yoga-Dakṣiṇāmūrti, Mahākailāsa); Nr. 115, 118, 122 mit dem Śiva-Kavaca, Nr. 123 mit dem Mallārimāhātmya abgeglichen. Nr. 120 steht im Buch wortgleich wie Nr. 106 (`tools/dhy_data/r01_*.py`, `r02_*.py`).
+- Durgā-Dhyānas um Nr. 127–134 ergänzt (Agni-, Jaya-, Viṣṇu-, Vindhyavāsinī-, Vana-, Rudrāṃśa-, Śūlinī-, Ṣoḍaśabhuja-Durgā); Nr. 128 und 131 mit Fassungen auf sanskritdocuments.org abgeglichen.
+
+### Geändert
+- `tools/dhyana.py`: Textdateien können mit Nummernbereich eingetragen werden (`("r02_t", 115, 126)`), Verse werden nach Nummer sortiert.
+
 ## Aufbau des Projekts (Kurzüberblick)
 - `index.html` – die fertige Seite (wird gebaut, nicht von Hand bearbeiten).
 - `version.json` – Versionsnummer; löst bei den Nutzern „Neue Version verfügbar“ aus.
