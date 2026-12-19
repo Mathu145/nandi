@@ -74,20 +74,20 @@ TEXTS = [
      [["https://sanskritdocuments.org/doc_subrahmanya/subrahmaNyadhyAnashlokampaLanIkShetra.html", "sanskritdocuments.org · Subrahmaṇya Dhyāna (Palani, Abgleich Nr. 58)"],
       ["https://en.wikipedia.org/wiki/Idumban", "Wikipedia · Idumban"]],
      ["Subrahmanya Dhyanam", "Murugan", "Skanda", "Kartikeya", "முருகன்", "சுப்பிரமணியர்", "ஸ்கந்தர்", "Dhyana Shloka", "தியானம்"]),
-    (["siva1_t", "siva2_t", "siva3_t"], ["siva1_c", "siva2_c", "siva3_c"], "dhy_siva", "Śiva-Mūrti-Dhyānas",
-     L5("சிவனின் 36 மூர்த்தி தியானங்கள் (எண் 79–114): லிங்கோத்பவர், உமாமகேஸ்வரர், ரிஷபாரூடர், நடராஜர், கல்யாணசுந்தரர், பிக்ஷாடனர், அர்த்தநாரீஸ்வரர், சோமாஸ்கந்தர், தக்ஷிணாமூர்த்தி, சரபர் முதலியன. எண் 115 முதல் அடுத்த பகுதியில் வரும்.",
-        "36 Mūrti-Dhyānas zu Śiva (Nr. 79–114): Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha u. a. Nr. 115–126 folgen.",
-        "36 mūrti dhyānas on Śiva (nos. 79–114): Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha and others. Nos. 115–126 will follow.",
-        "36 dhyānas des mūrti de Śiva (nos 79–114) : Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha, etc. Les nos 115–126 suivront.",
-        "36 dhyānas de las mūrtis de Śiva (n.º 79–114): Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha, etc. Los n.º 115–126 vendrán después."),
+    (["siva1_t", "siva2_t", "siva3_t", "r01_t", ("r02_t", 115, 126)], ["siva1_c", "siva2_c", "siva3_c", "r01_c", "r02_c"], "dhy_siva", "Śiva-Mūrti-Dhyānas",
+     L5("சிவனின் 48 மூர்த்தி தியானங்கள் (எண் 79–126): லிங்கோத்பவர், உமாமகேஸ்வரர், ரிஷபாரூடர், நடராஜர், கல்யாணசுந்தரர், பிக்ஷாடனர், அர்த்தநாரீஸ்வரர், சோமாஸ்கந்தர், தக்ஷிணாமூர்த்தி, சரபர் முதலியன.",
+        "48 Mūrti-Dhyānas zu Śiva (Nr. 79–126): Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha u. a.",
+        "48 mūrti dhyānas on Śiva (nos. 79–126): Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha and others.",
+        "48 dhyānas des mūrti de Śiva (nos 79–126) : Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha, etc.",
+        "48 dhyānas de las mūrtis de Śiva (n.º 79–126): Liṅgodbhava, Umāmaheśvara, Vṛṣabhārūḍha, Naṭarāja, Kalyāṇasundara, Bhikṣāṭana, Ardhanārīśvara, Somāskanda, Dakṣiṇāmūrti, Śarabha, etc."),
      [["https://en.wikipedia.org/wiki/Sharabha", "Wikipedia · Sharabha (Ikonografie Nr. 114)"]],
      ["Shiva Dhyanam", "Shiva Murti", "Nataraja", "Dakshinamurti", "சிவன்", "நடராஜர்", "தக்ஷிணாமூர்த்தி", "Dhyana Shloka", "தியானம்"]),
-    ("devi2_t", ["devi2_c"], "dhy_durga", "Durgā-Dhyānas",
-     L5("துர்கையின் 11 தியானங்கள் (எண் 139–149): நவதுர்கை வடிவங்கள் (பிரம்மசாரிணி, சந்திரகண்டை, ஸ்கந்தமாதா, கூஷ்மாண்டா, காத்யாயனி, காலராத்ரி, மகாகௌரி, ஸித்திதாத்ரி), கௌரி, திரிபுரபைரவி, அஷ்டபுஜ மகாகாளி. மற்ற துர்கை, காளி தியானங்கள் பின்னர் வரும்.",
-        "11 Dhyānas zu Durgā (Nr. 139–149): Formen der Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī und die achtarmige Mahākālī. Weitere Durgā- und Kālī-Dhyānas folgen.",
-        "11 dhyānas on Durgā (nos. 139–149): forms of the Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī and the eight-armed Mahākālī. More Durgā and Kālī dhyānas will follow.",
-        "11 dhyānas sur Durgā (nos 139–149) : formes de la Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī et Mahākālī à huit bras. D’autres dhyānas de Durgā et Kālī suivront.",
-        "11 dhyānas sobre Durgā (n.º 139–149): formas de la Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī y la Mahākālī de ocho brazos. Más dhyānas de Durgā y Kālī vendrán después."),
+    ([("r02_t", 127, 138), "devi2_t"], ["r02_c", "devi2_c"], "dhy_durga", "Durgā-Dhyānas",
+     L5("துர்கையின் 19 தியானங்கள் (எண் 127–134, 139–149): அக்னி, ஜய, விஷ்ணு, விந்த்யவாஸினி, வன, ருத்ராம்ச, சூலினி, ஷோடசபுஜ துர்கை, நவதுர்கை வடிவங்கள் (பிரம்மசாரிணி, சந்திரகண்டை, ஸ்கந்தமாதா, கூஷ்மாண்டா, காத்யாயனி, காலராத்ரி, மகாகௌரி, ஸித்திதாத்ரி), கௌரி, திரிபுரபைரவி, அஷ்டபுஜ மகாகாளி. மற்ற துர்கை, காளி தியானங்கள் பின்னர் வரும்.",
+        "19 Dhyānas zu Durgā (Nr. 127–134 und 139–149): Agni-, Jaya-, Viṣṇu-, Vindhyavāsinī-, Vana-, Rudrāṃśa-, Śūlinī- und sechzehnarmige Durgā, Formen der Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī und die achtarmige Mahākālī. Weitere Durgā- und Kālī-Dhyānas folgen.",
+        "19 dhyānas on Durgā (nos. 127–134 and 139–149): Agni, Jaya, Viṣṇu, Vindhyavāsinī, Vana, Rudrāṃśa, Śūlinī and sixteen-armed Durgā, forms of the Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī and the eight-armed Mahākālī. More Durgā and Kālī dhyānas will follow.",
+        "19 dhyānas sur Durgā (nos 127–134 et 139–149) : Durgā Agni, Jaya, Viṣṇu, Vindhyavāsinī, Vana, Rudrāṃśa, Śūlinī et à seize bras, formes de la Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī et Mahākālī à huit bras. D’autres dhyānas de Durgā et Kālī suivront.",
+        "19 dhyānas sobre Durgā (n.º 127–134 y 139–149): Durgā Agni, Jaya, Viṣṇu, Vindhyavāsinī, Vana, Rudrāṃśa, Śūlinī y de dieciséis brazos, formas de la Navadurgā (Brahmacāriṇī, Candraghaṇṭā, Skandamātā, Kūṣmāṇḍā, Kātyāyanī, Kālarātrī, Mahāgaurī, Siddhidāyinī), Gaurī, Tripurabhairavī y la Mahākālī de ocho brazos. Más dhyānas de Durgā y Kālī vendrán después."),
      [["https://en.wikipedia.org/wiki/Navadurga", "Wikipedia · Navadurga"]],
      ["Durga Dhyanam", "Navadurga", "Kali", "துர்கை", "நவதுர்கை", "காளி", "Dhyana Shloka", "தியானம்"]),
     ("lak2_t", ["lak2_c"], "dhy_devi", "Devī-Dhyānas",
@@ -106,7 +106,10 @@ def texts():
     for f, cfiles, tid, title, lede, src, tags in TEXTS:
         S = []
         for tf in ([f] if isinstance(f, str) else f):
-            S += _mod(tf).S
+            # Eintrag: Dateiname oder (Dateiname, von, bis) für einen Nummernbereich daraus
+            name, lo, hi = (tf, 0, 10**6) if isinstance(tf, str) else tf
+            S += [v for v in _mod(name).S if lo <= v["n"] <= hi]
+        S.sort(key=lambda v: v["n"])
         C = {}
         for cf in cfiles:
             cm = _mod(cf)
