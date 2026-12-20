@@ -8,6 +8,13 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 > Neueste Einträge stehen oben. Pro Tag ein Abschnitt; darin die Gruppen *Hinzugefügt*, *Geändert*, *Entfernt*.
 > Jeder Punkt nennt kurz, **was** und **wo** (Datei oder Bereich der Seite). Siehe auch `AGENTS.md` und `CLAUDE.md`.
 
+## 2026-12-20
+
+### Hinzugefügt (Dhyānam, Branch `content/dhyanam-135-166`)
+- Durgā-Dhyānas um Nr. 135–138 ergänzt (Caṇḍikā, Ripumāriṇī, Cāmuṇḍeśvarī, Śailaputrī); damit Nr. 127–149 vollständig (`tools/dhy_data/r03_*.py`).
+- Neuer Text **Kālī-Dhyānas**, Nr. 150–160 (Mahākālī, achtzehnarmige Bhadrakālī, Pratyaṅgirā, Rudra-, Dṛṣṭi-, Kaṅkā-, Daṇḍa-, Darśana-, Caṇḍakālī, Sapta- und Aṣṭamātṛkā-Kālī) (`r03_*.py`, `r04_*.py`).
+- Neuer Text **Lakṣmī-Dhyānas**, Nr. 161–166 (Mahā-, Ādi-, Dhana-, Dhānya-, Vīra-, Vijayalakṣmī) (`r04_*.py`).
+
 ## 2026-12-19
 
 ### Hinzugefügt (Dhyānam, Branch `content/dhyanam-115-134`)
