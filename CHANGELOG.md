@@ -8,6 +8,12 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 > Neueste Einträge stehen oben. Pro Tag ein Abschnitt; darin die Gruppen *Hinzugefügt*, *Geändert*, *Entfernt*.
 > Jeder Punkt nennt kurz, **was** und **wo** (Datei oder Bereich der Seite). Siehe auch `AGENTS.md` und `CLAUDE.md`.
 
+## 2026-12-20 (2)
+
+### Hinzugefügt (Dhyānam, Branch `content/dhyanam-167-197`)
+- Lakṣmī-Dhyānas um Nr. 167–172 ergänzt (Vīralakṣmī mit 8/4/2 Armen, Santāna-, Gaja-, Liṅgalakṣmī); Nr. 170 mit dem Aṣṭalakṣmī-Mahāmantra abgeglichen (`tools/dhy_data/r05_*.py`).
+- Devī-Dhyānas um Nr. 184–197 ergänzt (Pīṭhaśakti, Gāyatrī, Sāvitrī, Śaktitraya, Sarasvatī, Tripurasundarī, Bālātripurasundarī, Annapūrṇā, Indrākṣī, Gaṅgā, Bhuvaneśvarī, Laghuśyāmalā, Manonmanī, Vāgīśvarī); Nr. 195 mit der Śyāmalā-Stuti abgeglichen; Nr. 189 ist im Buch derselbe Vers wie Nr. 174 (`r05_*.py`, `r06_*.py`).
+
 ## 2026-12-20
 
 ### Hinzugefügt (Dhyānam, Branch `content/dhyanam-135-166`)
