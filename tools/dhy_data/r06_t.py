@@ -1,0 +1,97 @@
+# Dhyānas 188–197 aus „Sakala Devatā Dhyāna Mañjarī“ (Grantha): Sarasvatī (Abend-Sandhyā),
+# Tripurasundarī, Bālātripurasundarī, zweiarmige Annapūrṇā, Indrākṣī, Gaṅgā, Bhuvaneśvarī,
+# Laghuśyāmalā, Manonmanī, Vāgīśvarī. Text maschinell gelesen, Vers für Vers am Seitenbild
+# (PDF-Seiten 34–35, Buchseiten 61–64) und am Versmass geprüft. Nummern nach dem Buch
+# (stimmen mit der Lesung überein). 189 wiederholt Vers 174 (Tripurasundarī).
+# Laghuśyāmalā (195) entspricht Vers 22 der Śyāmalā-Stuti (Devipuram-Ausgabe).
+# "fix": Druckfehler des Buchs (Buch → hier). "unsure": Lesung oder Bedeutung nicht sicher.
+
+S = [
+{"n": 188, "h": "sarasvatī", "lines": [
+  "sarasvatīṃ tu sāyāhne sandhyāyāṃ viṣṇu rūpiṇīm |",
+  "sthavirendīvara śyāmāṃ nīla kuñcita mūrdhajām |",
+  "caturbhujāṃ caika vaktrāṃ padma patrāyatekṣaṇām |",
+  "śaṅkhaṃ cakraṃ gadāṃ caiva tathaivābhayadaṃ punaḥ |",
+  "pītāmbaraṃ dadhānāṃ ca divya srag anulepanām |",
+  "tṛtīya savanākhyāṃ ca dhyāyec caiva viṣṇu rūpiṇīm |",
+  "nīla pīṭhe sthitāṃ dhyāyet sāmaveda svarūpiṇīm |",
+  "varadāṃ garuḍārūḍhām āhavanīye vyavasthitām ||"],
+ "fix": [["sthavīrendīvara", "sthavirendīvara"], ["dhyāyeccai viṣṇurūpiṇīṃ", "dhyāyec caiva viṣṇu rūpiṇīm"]],
+ "unsure": ["sandhyāyāṃ: im Druck teilweise unleserlich, nach Sinn und Versmass ergänzt",
+            "sthavirā („betagt“): Lesung des Drucks mit langem ī, nach dem Wortsinn zu sthavira korrigiert",
+            "dhyāyec caiva: der Druck hat „dhyāyeccai“; „caiva“ ergibt eine Silbe zu viel für das Versmass, gemeint ist vielleicht „dhyāyec ca“",
+            "nīla pīṭhe („auf dunklem/blauem Sitz“): genaue Bedeutung nicht sicher"]},
+{"n": 189, "h": "tripurasundarī", "lines": [
+  "ikṣu kodaṇḍa puṣpeṣu pāśāṅkuśa kara dvayām |",
+  "udyat sūrya nibhāṃ devīṃ vande tripurasundarīm ||"],
+ "unsure": ["udyatsūrya: im Druck teilweise unleserlich, nach Sinn und Versmass ergänzt (wie Vers 174)",
+            "karadvayām („Händepaar“): gemeint sind wohl je zwei Hände für Bogen und Pfeile sowie Schlinge und Haken"]},
+{"n": 190, "h": "bālātripurasundarī", "lines": [
+  "sadyas samudyata sahasra divākarābhāṃ",
+  "vidyākṣa sūtra varadābhaya hasta cihnām |",
+  "netrotpalais tribhir alaṅkṛta padma vaktrāṃ",
+  "tvāṃ hāra bhāra rucirāṃ tripure bhajanti ||"],
+ "fix": [["netraitpalaistrabhir", "netrotpalais tribhir"], ["bhayanti", "bhajanti"]],
+ "unsure": ["Die Vokalzeichen in „netraitpalais trabhir“ sind im Druck schwer zu erkennen; die Korrektur folgt dem Wortsinn (netra-utpala, tribhiḥ) und dem Versmass Vasantatilakā"]},
+{"n": 191, "h": "dvibhujānnapūrṇā", "lines": [
+  "vāme māṇikya pātraṃ madhurasa bharitaṃ",
+  "bibhratīṃ pāṇi padme |",
+  "divyair annaiḥ prapūrṇaṃ dhṛta maṇi valaye",
+  "dakṣiṇe ratna darvīm |",
+  "raktāṅgīṃ pīna tuṅga stana bhara vilasat",
+  "tāra hārāṃ triṇetrām |",
+  "vande pūrṇendu bimba pratinidhi vadanām",
+  "ambikām annapūrṇām ||"],
+ "fix": [["pratinidhivadanā aṃbikā mannapūrṇām", "pratinidhi vadanām ambikām annapūrṇām"]]},
+{"n": 192, "h": "indrākṣī", "lines": [
+  "vande 'haṃ dvibhujāṃ devīṃ pīta vastra dvayānvitām |",
+  "vāma haste vajra dharāṃ dakṣiṇena vara pradām |",
+  "indrākṣīṃ saha yuvatīṃ nānālaṅkāra bhūṣitām |",
+  "prasanna vadanāmbhojām apsaro gaṇa sevitām ||"],
+ "fix": [["bhūṣitaṃ", "bhūṣitām"]],
+ "unsure": ["saha yuvatīṃ („mit jungen Frauen“ bzw. „die junge Frau zusammen mit …“): Bedeutung nicht sicher"]},
+{"n": 193, "h": "gaṅgā", "lines": [
+  "sita makara niṣaṇṇāṃ śubhra varṇāṃ triṇetrāṃ",
+  "dadhānā dvibhujāḥ pūjyā nadyo makara vāhanāḥ ||"],
+ "unsure": ["Der Vers ist im Buch unvollständig: Zeile 1 ist nur das erste Viertel einer Strophe im Versmass Mālinī, Zeile 2 eine Halbstrophe (Śloka) über die Flussgöttinnen allgemein; das Objekt zu „dadhānā“ (tragend) fehlt"]},
+{"n": 194, "h": "bhuvaneśvarī", "lines": [
+  "udyad bhāsvat samābhāṃ vijita nava japām",
+  "indu khaṇḍāvanaddhām |",
+  "jyotir mālāṃ triṇetrāṃ vividha maṇi lasat",
+  "kuṇḍalāṃ padma saṃsthām |",
+  "hāra graiveya kāñcī maṇi gaṇa valayaiḥ",
+  "saṃyutām ambarāḍhyām |",
+  "ādyāṃ pāśāṅkuśābhyām abhaya vara karāṃ",
+  "bhāvayed bhuvaneśvarīm ||"],
+ "fix": [["jotirmālāṃ triṇetiṃ", "jyotir mālāṃ triṇetrāṃ"], ["hārāgraiveya", "hāra graiveya"],
+         ["valaye sṃyuktām", "valayaiḥ saṃyutām"], ["bhuvaneśvarī", "bhuvaneśvarīm"]],
+ "unsure": ["„valayaiḥ saṃyutām“ ist nach Versmass (Sragdharā) und Grammatik hergestellt; der Druck hat „valaye saṃyuktām“",
+            "Der letzte Abschnitt „bhāvayed bhuvaneśvarīm“ passt nicht ins Versmass Sragdharā; der ursprüngliche Wortlaut ist wohl anders",
+            "jyotir mālāṃ („Lichterkranz“): Lesung und Bedeutung nicht ganz sicher"]},
+{"n": 195, "h": "laghuśyāmalā", "lines": [
+  "smaret prathama puṣpiṇīṃ rucira bindu śoṇāmbarām |",
+  "gṛhīta madhu pātrikāṃ mada vighūrṇa netrāñcalām |",
+  "kara sphurita vallakīṃ vimala śaṅkha tāṭaṅkinīm |",
+  "ghana stana bharālasāṃ galita cūlikāṃ śyāmalām ||"],
+ "fix": [["netrañcalāṃ", "netrāñcalām"], ["tāṭaṃkanīṃ", "tāṭaṅkinīm"], ["ghanastara", "ghanastana"]],
+ "unsure": ["Zeile 1: das Buch hat „rucirabindu śoṇāmbarām“, die Devipuram-Ausgabe der Śyāmalā-Stuti „rudhirabindu nīlāmbarām“; hier die Lesung des Buchs",
+            "kara sphurita: im Druck teilweise unleserlich, nach der Śyāmalā-Stuti (Devipuram) und dem Versmass Pṛthvī ergänzt"]},
+{"n": 196, "h": "manonmanī", "lines": [
+  "udyad dinakarābhāsās triṇetrāś ca caturbhujāḥ |",
+  "jaṭā makuṭa khaṇḍendu maṇḍitā dhṛta cāmarāḥ |",
+  "varadābhaya hastāś ca akṣa padma karāmbujāḥ |",
+  "sarvābharaṇa bhūṣāḍhyāḥ sadāśiva parivṛtāḥ ||"],
+ "fix": [["udyaddinakarāpāsā", "udyad dinakarābhāsās"], ["padhivṛtā", "parivṛtāḥ"]],
+ "unsure": ["Schluss „sadāśiva parivṛtāḥ“: der Druck hat „sadāśivapadhivṛtā“; die Korrektur zu parivṛtāḥ ist eine Vermutung",
+            "Der Vers steht im Plural (mehrere Gestalten); worauf er sich genau bezieht, sagt das Buch nicht"]},
+{"n": 197, "h": "vāgīśvarī", "lines": [
+  "śveta padmāsanārūḍhā śukla varṇā caturbhujā |",
+  "jaṭā makuṭa saṃyuktā ratna kuṇḍala maṇḍitā |",
+  "yajñopavītinī hāra muktābharaṇa bhūṣitā |",
+  "dukūla vasanā devī netra traya samanvitā |",
+  "sudaṇḍaṃ dakṣiṇe haste vāma haste tu pustakam |",
+  "dakṣiṇe cākṣamālāṃ ca kuṇḍikāṃ vāma hastake |",
+  "sarva lakṣaṇa sampannāṃ vāgīśvarīṃ namo 'stu te ||"],
+ "unsure": ["sudaṇḍaṃ („schöner Stab“): Lesung und Bedeutung nicht sicher",
+            "samanvitā: im Druck teilweise unleserlich, nach Sinn ergänzt"]},
+]
