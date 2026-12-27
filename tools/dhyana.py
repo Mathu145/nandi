@@ -36,7 +36,8 @@ def _unit(v, c):
     segs = [_split(x) for x in v["lines"]]
     d = {"id": "d%d" % v["n"], "n": v["n"], "g": None, "term": [t for _, t in segs],
          "l": {k: [tr(x, k) for x, _ in segs] for k in SCRIPTS},
-         "h": {k: tr(v["h"], k) for k in SCRIPTS}}
+         }
+    if v.get("h"): d["h"] = {k: tr(v["h"], k) for k in SCRIPTS}
     for k in ("t", "e"):
         if c.get(k): d[k] = c[k]
     if c.get("w"):
@@ -106,14 +107,30 @@ TEXTS = [
         "12 dhyānas sobre Lakṣmī (n.º 161–172): Mahālakṣmī, Lakṣmī Ādi, Dhana, Dhānya, Vīra (de ocho, cuatro y dos brazos), Vijaya, Santāna, Gaja y Liṅga."),
      [["https://en.wikipedia.org/wiki/Ashtalakshmi", "Wikipedia · Ashtalakshmi"]],
      ["Lakshmi Dhyanam", "Ashtalakshmi", "Mahalakshmi", "லக்ஷ்மி", "அஷ்டலக்ஷ்மி", "மகாலக்ஷ்மி", "Dhyana Shloka", "தியானம்"]),
-    (["lak2_t", ("r05_t", 184, 206), ("r06_t", 184, 206)], ["lak2_c", "r05_c", "r06_c"], "dhy_devi", "Devī-Dhyānas",
-     L5("தேவியின் 25 தியானங்கள் (எண் 173–197): பூதேவி, திரிபுரசுந்தரி, துளசி, சப்தமாதர்கள், தாரிகா சண்டேஸ்வரி, பிராணசக்தி, பீடசக்தி, காயத்ரி, சாவித்ரி, சக்தித்ரயம், சரஸ்வதி, பாலா திரிபுரசுந்தரி, அன்னபூர்ணா, இந்திராக்ஷி, கங்கை, புவனேஸ்வரி, லகுசியாமளா, மனோன்மணி, வாகீஸ்வரி. மற்றவை பின்னர் வரும்.",
-        "25 Dhyānas zur Devī (Nr. 173–197): Bhūdevī, Tripurasundarī, Tulasī, die Mātṛkās, Dhārikā-Caṇḍeśvarī, Prāṇaśakti, Pīṭhaśakti, Gāyatrī, Sāvitrī, Śaktitraya, Sarasvatī, Bālātripurasundarī, Annapūrṇā, Indrākṣī, Gaṅgā, Bhuvaneśvarī, Laghuśyāmalā, Manonmanī und Vāgīśvarī. Weitere folgen.",
-        "25 dhyānas on the Devī (nos. 173–197): Bhūdevī, Tripurasundarī, Tulasī, the Mātṛkās, Dhārikā Caṇḍeśvarī, Prāṇaśakti, Pīṭhaśakti, Gāyatrī, Sāvitrī, Śaktitraya, Sarasvatī, Bālā Tripurasundarī, Annapūrṇā, Indrākṣī, Gaṅgā, Bhuvaneśvarī, Laghuśyāmalā, Manonmanī and Vāgīśvarī. More will follow.",
-        "25 dhyānas sur la Devī (nos 173–197) : Bhūdevī, Tripurasundarī, Tulasī, les Mātṛkā, Dhārikā Caṇḍeśvarī, Prāṇaśakti, Pīṭhaśakti, Gāyatrī, Sāvitrī, Śaktitraya, Sarasvatī, Bālā Tripurasundarī, Annapūrṇā, Indrākṣī, Gaṅgā, Bhuvaneśvarī, Laghuśyāmalā, Manonmanī et Vāgīśvarī. D’autres suivront.",
-        "25 dhyānas sobre la Devī (n.º 173–197): Bhūdevī, Tripurasundarī, Tulasī, las Mātṛkās, Dhārikā Caṇḍeśvarī, Prāṇaśakti, Pīṭhaśakti, Gāyatrī, Sāvitrī, Śaktitraya, Sarasvatī, Bālā Tripurasundarī, Annapūrṇā, Indrākṣī, Gaṅgā, Bhuvaneśvarī, Laghuśyāmalā, Manonmanī y Vāgīśvarī. Vendrán más."),
+    (["lak2_t", ("r05_t", 184, 206), ("r06_t", 184, 206), ("r07_t", 184, 206)], ["lak2_c", "r05_c", "r06_c", "r07_c"], "dhy_devi", "Devī-Dhyānas",
+     L5("தேவியின் 34 தியானங்கள் (எண் 173–206): பூதேவி, திரிபுரசுந்தரி, துளசி, சப்தமாதர்கள், தாரிகா சண்டேஸ்வரி, பிராணசக்தி, பீடசக்தி, காயத்ரி, சாவித்ரி, சக்தித்ரயம், சரஸ்வதி, பாலா திரிபுரசுந்தரி, அன்னபூர்ணா, இந்திராக்ஷி, கங்கை, புவனேஸ்வரி, லகுசியாமளா, மனோன்மணி, வாகீஸ்வரி, பாலா, வாருணி, மாரி, சீதளா, சௌபாக்ய வடிவங்கள், கண்ணகி.",
+        "34 Dhyānas zur Devī (Nr. 173–206): Bhūdevī, Tripurasundarī, Tulasī, die Mātṛkās, Dhārikā-Caṇḍeśvarī, Prāṇaśakti, Pīṭhaśakti, Gāyatrī, Sāvitrī, Śaktitraya, Sarasvatī, Bālātripurasundarī, Annapūrṇā, Indrākṣī, Gaṅgā, Bhuvaneśvarī, Laghuśyāmalā, Manonmanī, Vāgīśvarī, Bālā, Vāruṇī, Māri, Śītalā, die Saubhāgya-Formen und Kaṇṇakī.",
+        "34 dhyānas on the Devī (nos. 173–206): Bhūdevī, Tripurasundarī, Tulasī, the Mātṛkās, Dhārikā Caṇḍeśvarī, Prāṇaśakti, Pīṭhaśakti, Gāyatrī, Sāvitrī, Śaktitraya, Sarasvatī, Bālā Tripurasundarī, Annapūrṇā, Indrākṣī, Gaṅgā, Bhuvaneśvarī, Laghuśyāmalā, Manonmanī, Vāgīśvarī, Bālā, Vāruṇī, Māri, Śītalā, the Saubhāgya forms and Kaṇṇakī.",
+        "34 dhyānas sur la Devī (nos 173–206) : Bhūdevī, Tripurasundarī, Tulasī, les Mātṛkā, Dhārikā Caṇḍeśvarī, Prāṇaśakti, Pīṭhaśakti, Gāyatrī, Sāvitrī, Śaktitraya, Sarasvatī, Bālā Tripurasundarī, Annapūrṇā, Indrākṣī, Gaṅgā, Bhuvaneśvarī, Laghuśyāmalā, Manonmanī, Vāgīśvarī, Bālā, Vāruṇī, Māri, Śītalā, les formes Saubhāgya et Kaṇṇakī.",
+        "34 dhyānas sobre la Devī (n.º 173–206): Bhūdevī, Tripurasundarī, Tulasī, las Mātṛkās, Dhārikā Caṇḍeśvarī, Prāṇaśakti, Pīṭhaśakti, Gāyatrī, Sāvitrī, Śaktitraya, Sarasvatī, Bālā Tripurasundarī, Annapūrṇā, Indrākṣī, Gaṅgā, Bhuvaneśvarī, Laghuśyāmalā, Manonmanī, Vāgīśvarī, Bālā, Vāruṇī, Māri, Śītalā, las formas Saubhāgya y Kaṇṇakī."),
      [["https://en.wikipedia.org/wiki/Matrikas", "Wikipedia · Matrikas"]],
      ["Devi Dhyanam", "Matrika", "Saptamatrika", "Tulasi", "தேவி", "சப்தமாதர்", "துளசி", "Dhyana Shloka", "தியானம்"]),
+    ([("r07_t", 207, 211), ("r08_t", 207, 211)], ["r07_c", "r08_c"], "dhy_parivara", "Parivāra-Dhyānas",
+     L5("கோயில் பரிவார தேவதைகளின் 5 தியானங்கள் (எண் 207–211): நந்தீஸ்வரர், மகாகாலர், துவாரபாலகர்கள் டிண்டி, முண்டி, சண்ட-ப்ரசண்டர்.",
+        "5 Dhyānas zu den Begleit- und Torgottheiten des Tempels (Nr. 207–211): Nandīśvara, Mahākāla und die Dvārapālakas Ḍiṇḍī, Muṇḍī und Caṇḍa-Pracaṇḍa.",
+        "5 dhyānas on the temple’s attendant and door deities (nos. 207–211): Nandīśvara, Mahākāla and the Dvārapālakas Ḍiṇḍī, Muṇḍī and Caṇḍa-Pracaṇḍa.",
+        "5 dhyānas sur les divinités d’escorte et gardiennes des portes du temple (nos 207–211) : Nandīśvara, Mahākāla et les Dvārapālaka Ḍiṇḍī, Muṇḍī et Caṇḍa-Pracaṇḍa.",
+        "5 dhyānas sobre las deidades acompañantes y guardianas de las puertas del templo (n.º 207–211): Nandīśvara, Mahākāla y los Dvārapālakas Ḍiṇḍī, Muṇḍī y Caṇḍa-Pracaṇḍa."),
+     [],
+     ["Nandi", "Nandishvara", "Dvarapalaka", "நந்தி", "நந்தீஸ்வரர்", "துவாரபாலகர்", "Dhyana Shloka", "தியானம்"]),
+    ([("r08_t", 212, 243)], ["r08_c"], "dhy_visnu", "Viṣṇu-Dhyānas",
+     L5("விஷ்ணுவின் தியானங்கள் (எண் 212–218): சூர்யநாராயணர், கேசவர், நாராயணர், மாதவர், கோவிந்தர், விஷ்ணு, மதுசூதனர். மற்ற விஷ்ணு நாமங்களும் அவதாரங்களும் பின்னர் வரும்.",
+        "Dhyānas zu Viṣṇu (Nr. 212–218): Sūryanārāyaṇa und die Namen Keśava, Nārāyaṇa, Mādhava, Govinda, Viṣṇu, Madhusūdana. Weitere Namen und die Avatāras folgen.",
+        "Dhyānas on Viṣṇu (nos. 212–218): Sūryanārāyaṇa and the names Keśava, Nārāyaṇa, Mādhava, Govinda, Viṣṇu, Madhusūdana. More names and the avatāras will follow.",
+        "Dhyānas sur Viṣṇu (nos 212–218) : Sūryanārāyaṇa et les noms Keśava, Nārāyaṇa, Mādhava, Govinda, Viṣṇu, Madhusūdana. D’autres noms et les avatāra suivront.",
+        "Dhyānas sobre Viṣṇu (n.º 212–218): Sūryanārāyaṇa y los nombres Keśava, Nārāyaṇa, Mādhava, Govinda, Viṣṇu, Madhusūdana. Más nombres y los avatāras vendrán después."),
+     [],
+     ["Vishnu Dhyanam", "Keshava", "Narayana", "Surya Narayana", "விஷ்ணு", "நாராயணர்", "கேசவர்", "Dhyana Shloka", "தியானம்"]),
 ]
 
 

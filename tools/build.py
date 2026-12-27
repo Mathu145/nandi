@@ -119,6 +119,8 @@ import tirumurai
 TEXTS += tirumurai.texts()     # Gruppe "tm": Tirumurai (Tevāram …)
 import dhyana
 TEXTS += dhyana.texts()        # Gruppe "dhy": Dhyānam (Dhyāna-Ślokas je Gottheit)
+import stotra
+TEXTS += stotra.texts()        # Gruppe "stotra": Stotram (Śiva Tāṇḍava …)
 for _x in TEXTS:   # Standard-Tags: Name in allen Schriften + einfache Lateinschreibung
     _x.setdefault("grp", "veda")
     if _x.get("lang") == "ta":

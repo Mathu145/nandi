@@ -1,0 +1,96 @@
+# Dhyānas 198–208 aus „Sakala Devatā Dhyāna Mañjarī“ (Grantha): Bālā, Vāruṇī, Māri, Śītalā,
+# vierarmige Annapūrṇā, Saubhāgya-Vāgīśvarī, Saubhāgya-Bhuvaneśvarī, Kaṇṇakī, Sarasvatī,
+# Nandīśvara, Mahākāla. Text maschinell gelesen, Vers für Vers am Seitenbild (PDF-Seiten 35–37,
+# Buchseiten 64–67) und am Versmass geprüft. Nummern wie im Buch gedruckt: 201 ist Śītalā
+# (die maschinelle Lesung hatte sie an Māri angehängt), 205 ist Kaṇṇakī, 207 Nandīśvara.
+# Vāruṇī (199) = Lalitopākhyāna (Brahmāṇḍa-Purāṇa) Kap. 35, Verse 29–33 (sanskritdocuments.org).
+# "fix": Druckfehler des Buchs (Buch → hier). "unsure": Lesung oder Bedeutung nicht sicher.
+
+S = [
+{"n": 198, "h": "bālā", "lines": [
+  "japā kusuma saṅkāśā phulla padmāsanā sthitā |",
+  "akṣa srak pustakābhīti vara hastā tu bālikā ||"]},
+{"n": 199, "h": "vāruṇī", "lines": [
+  "sākṣāc ca vāruṇī devī tatra naukādhināyikā |",
+  "yāṃ sudhāmālinīm āhur yām āhur amṛteśvarīm |",
+  "sā tatra maṇi naukāsthā śakti senā samāvṛtā |",
+  "īṣad āloka mātreṇa trailokya mada dāyinī |",
+  "taruṇāditya saṅkāśā mada rakta kapola bhūḥ |",
+  "pārijāta prasūna srak parivīta kacoccayā |",
+  "vahantī madirā pūrṇaṃ caṣakaṃ lolad utpalam |",
+  "pakvaṃ piśita khaṇḍaṃ ca maṇi pātre tathānyake |",
+  "vāruṇī taraṇi śreṇī nāyikā tatra rājate ||"],
+ "fix": [["īśad", "īṣad"], ["prasūnāsrak", "prasūna srak"], ["kacocayā", "kacoccayā"],
+         ["taruṇī", "taraṇi"]],
+ "unsure": ["taraṇi („Boot“): das Buch hat „taruṇī“ („junge Frau“); korrigiert nach dem Lalitopākhyāna (35.33, „vāruṇītaraṇiśreṇīnāyikā“)",
+            "Das Lalitopākhyāna hat „madārakta“ und „kacācitā“; das Buch liest „madarakta“ und (korrigiert) „kacoccayā“ – beides beibehalten, da sinnvoll",
+            "Der erste Buchstabe von „īṣad“ ist im Druck ein schwer lesbares Zeichen; Lesung nach der Quelle"]},
+{"n": 200, "h": "māri", "lines": [
+  "aruṇa maṇi nibhāṅgāṃ cāgni keśāṃ karaṇḍaṃ",
+  "ḍamaruka dhṛta śūlaṃ khaḍga hastāṃ kapālam |",
+  "anala nayana nāgam āsanaṃ padma pīṭhām",
+  "akhila bhuvana mātā śītalā mārim īḍe ||"],
+ "unsure": ["Zeile 3 („anala nayana nāgam āsanaṃ padma pīṭhām“): Zusammenhang der Wörter unklar; „āsanaṃ“ ist im Druck schwer lesbar",
+            "„mātā śītalā“ stehen im Nominativ, obwohl „mārim īḍe“ einen Akkusativ verlangt (wohl „mātāṃ śītalāṃ“ gemeint); so belassen, da das Versmass beides zulässt"]},
+{"n": 201, "h": "śītalā", "lines": [
+  "dhyāyec chītalāṃ devīṃ rāsabhasthāṃ digambarām |",
+  "mārjanī kalaśopetāṃ śūrpālaṅkṛta mastakām ||"],
+ "unsure": ["Zeile 1 hat nur 7 statt 8 Silben; der bekannte Śītalāṣṭaka-Vers beginnt „vande 'haṃ śītalāṃ devīṃ“"]},
+{"n": 202, "h": "caturbhujānnapūrṇā", "lines": [
+  "sindūrābhāṃ triṇetrām amṛta śaśikalāṃ",
+  "khecarīṃ rakta vastrām |",
+  "pīnottuṅga stanāḍhyām abhinava vilasad",
+  "yauvanārambha ramyām |",
+  "nānālaṅkāra yuktāṃ sarasija nayanām",
+  "indu saṅkrānta mūrtim |",
+  "devīṃ pāśāṅkuśāḍhyām abhaya vara karām",
+  "annapūrṇāṃ namāmi ||"],
+ "fix": [["nayanā", "nayanām"]]},
+{"n": 203, "h": "saubhāgyavāgīśvarī", "lines": [
+  "taruṇa śakalam indor bibhratīṃ śubhra kāntiṃ",
+  "kuca bhara namitāṅgīṃ sanniṣaṇṇā sitābje |",
+  "nija kara kamalodyal lekhinī pustaka śrīḥ",
+  "sakala vibhava saṅghaiḥ pātu vāg devatā naḥ ||"],
+ "unsure": ["„bibhratīṃ śubhra kāntiṃ“ und „namitāṅgīṃ“ stehen im Akkusativ, passen aber grammatisch zum Nominativ „pātu vāg devatā“; wohl Nominative („bibhratī śubhrakāntiḥ … namitāṅgī“) gemeint. Nicht an einer Quelle bestätigt, darum belassen",
+            "sakala vibhava saṅghaiḥ („mit allen Scharen von Reichtum“): Bezug im Satz nicht ganz sicher"]},
+{"n": 204, "h": "saubhāgyabhuvaneśvarī", "lines": [
+  "sindūrāruṇa vigrahāṃ trinayanāṃ",
+  "māṇikya mauli sphurat",
+  "tārā nāyaka śekharāṃ smita mukhīm",
+  "āpīna vakṣoruhām |",
+  "pāṇibhyāṃ maṇi pūrṇa ratna caṣakaṃ",
+  "raktotpalaṃ bibhratīṃ |",
+  "saumyāṃ ratna nidhi stha savya caraṇāṃ",
+  "dhyāyet parām ambikām ||"],
+ "unsure": ["„maṇi pūrṇa“ und „ratna nidhi stha savya caraṇāṃ“: der bekannte Lalitā-Dhyāna-Vers hat hier „alipūrṇa“ bzw. „ratnaghaṭastha rakta caraṇāṃ“; die Lesart des Buchs ist metrisch richtig und wurde beibehalten"]},
+{"n": 205, "h": "kaṇṇakī", "lines": [
+  "dhyāyed devīṃ tribhaṅgīṃ kanaka kuca bharām",
+  "indu vaktrāṃ dvinetrām |",
+  "muktā mālā vibhūṣāṃ vimala guṇa nibhāṃ",
+  "dakṣiṇe nūpurāṅgām |",
+  "vāme haste dadhānāṃ viracita maṇinā",
+  "kandukaṃ śyāmalāṅgīṃ |",
+  "bālāṃ bālendu mauliṃ sakala vara guṇāṃ",
+  "kaṇṇakīṃ tāṃ namāmi ||"],
+ "unsure": ["kandukaṃ („Ball“): im Druck schwer lesbar (maschinell „kantukaṃ“)",
+            "dakṣiṇe nūpurāṅgām („rechts mit einem Fussreif“) und viracita maṇinā („mit Edelsteinen gefertigt“): genaue Bedeutung nicht sicher"]},
+{"n": 206, "h": "sarasvatī", "lines": [
+  "śuklāṃ śuklāmbarām akṣa mālā pustaka dhāriṇīm |",
+  "savya vāma karābhyāṃ ca suprasannāṃ sarasvatīm ||"],
+ "fix": [["śuklābarā", "śuklāmbarām"]]},
+{"n": 207, "h": "nandīśvara", "lines": [
+  "śūlākṣa mālāṃ dadhataṃ karābhyāṃ",
+  "vāmetarābhyāṃ jaṭilaṃ triṇetram |",
+  "dvārottarasthaṃ samavāpya śākhāṃ",
+  "raktaṃ sthitaṃ nandinam āśrayāmi ||"],
+ "fix": [["dvarottarasthaṃ", "dvārottarasthaṃ"], ["nandinaṃ śiyāmi", "nandinam āśrayāmi"]],
+ "unsure": ["āśrayāmi („ich nehme Zuflucht“): im Druck „śiyāmi“; nach Sinn und Versmass (Upajāti) ergänzt",
+            "samavāpya śākhām („an den Türpfosten gelangt“): Bedeutung nicht ganz sicher"]},
+{"n": 208, "h": "mahākāla", "lines": [
+  "tad dakṣiṇe saṃsthita kṛṣṇa mūrtiṃ",
+  "nāgopavītaṃ jaṭilaṃ triṇetram |",
+  "kapāla śūlānvita vāma savya",
+  "karaṃ mahākālam ahaṃ prapadye ||"],
+ "fix": [["tadakṣiṇe", "tad dakṣiṇe"]],
+ "unsure": ["Im Buch steht „karaṃ“ am Ende der dritten Zeile; nach dem Versmass (je 11 Silben) gehört es an den Anfang der vierten Zeile"]},
+]
