@@ -10,6 +10,10 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-27
 
+### Hinzugefügt
+- **Aktualisieren per Liṅga-Logo** (`tools/template.html`): Wer oben links (oder in der Seitenleiste) auf das Liṅga-Logo tippt, kommt wie bisher zur Startseite; zusätzlich sucht Nandi im Hintergrund nach einer neuen Version (`version.json`) und lässt den Service Worker nachladen. Gibt es eine, erscheint das bekannte Update-Banner (oder es wird je nach Einstellung direkt aktualisiert); sonst meldet kurz ein Hinweis «Nandi ist auf dem neuesten Stand» bzw. «Keine Verbindung» (5 Sprachen, `#toast`, `role="status"`). Kleine Tipp-Animation am Logo, abgeschaltet bei `prefers-reduced-motion`.
+- Auch das grosse Liṅga der Puṣpāñjali sucht beim Tippen nach einer neuen Version: auf der Startseite mit demselben Hinweis wie beim Logo, im Textkopf still.
+
 ### Hinzugefügt (Branch `content/dhyanam-198-218-stotram`)
 - Neue Bibliotheks-Gruppe **Stotram** (direkt nach Dhyānam) mit dem **Śiva Tāṇḍava Stotram** (Rāvaṇa zugeschrieben): 17 Strophen (15 + Phalaśruti) mit Übersetzung, Erklärung und Wort für Wort in fünf Sprachen; Wortlaut abgeglichen mit sanskritdocuments.org und shlokam.org, Versmass geprüft, Lesarten in den Erklärungen (`tools/stotra.py`, `tools/stotra_data/tandava*.py`, Gruppe in `tools/template.html`, `tools/build.py`).
 - Devī-Dhyānas um Nr. 198–206 ergänzt (Bālā, Vāruṇī, Māri, Śītalā, vierarmige Annapūrṇā, Saubhāgya-Vāgīśvarī und -Bhuvaneśvarī, Kaṇṇakī, Sarasvatī); Nr. 199 mit dem Lalitopākhyāna abgeglichen (`tools/dhy_data/r07_*.py`).
