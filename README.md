@@ -47,13 +47,17 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 - **Dhyānam** (eigene Gruppe, direkt nach Veda; Dhyāna-Ślokas aus „Sakala Devatā Dhyāna Mañjarī“, ein Text je Gottheit)
   - Gaṇapati-Dhyānas (Nr. 1–41: Pañcamukha, Siddhi, die 32 Formen des Śrītattvanidhi, Mūṣika, Gaṇanāyaka, Kumbhodara, Balipīṭha, Aṅkuśāstra)
   - Subrahmaṇya-Dhyānas (Nr. 42–78: Jñānaśakti, Skanda, Kārtikeya, Ṣaṇmukha, Guha, Bālasubrahmaṇya, Vallī, Devasenā, Mayūra, Iḍumba …)
-  - Śiva-Mūrti-Dhyānas (Nr. 79–126)
+  - Śiva-Mūrti-Dhyānas (Nr. 79–126, dazu 268 Jyotirliṅgas, 269 Śarabheśvara, 271 Śivasūrya)
+  - Bhairava-Dhyānas (Nr. 254–261, 266, 267)
   - Durgā-Dhyānas (Nr. 127–149)
   - Kālī-Dhyānas (Nr. 150–160)
   - Lakṣmī-Dhyānas (Nr. 161–172)
   - Devī-Dhyānas (Nr. 173–206)
   - Parivāra-Dhyānas (Nr. 207–211)
-  - Viṣṇu-Dhyānas (Nr. 212–218)
+  - Viṣṇu-Dhyānas (Nr. 212–236: Namen, Avatāras, Sudarśana)
+  - Weitere Dhyānas (Nr. 237–253, 278: Indra, Manmatha, Dhanvantari, Śāstā, Āñjaneya, Garuḍa, Viṣvaksena …)
+  - Heiligen-Dhyānas (Nr. 262–265, 270: die vier Samayācāryas und Aruṇagirinātar)
+  - Agni- und Yajña-Dhyānas (Nr. 272–277)
 - **Stotram** (eigene Gruppe, nach Dhyānam)
   - Śiva Tāṇḍava Stotram (17 Strophen)
 - **Tirumurai** (eigene Gruppe; Tevāram, Tiruvācakam …, ein Text je Patikam)
@@ -70,7 +74,7 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 - E-Mail-Adresse aus der Git-Historie entfernen (Commits 42da881, 8f2f4e5) – braucht Umschreiben der Historie und Force-Push, nur nach ausdrücklicher Freigabe.
 - Grosse Texte (z. B. Tiruccentūr mit allen Liedern) später in kleinere Dateien teilen; Suchindex bei vielen Liedern in Teile aufteilen.
 - Tiruppugazh: Lieder 51 ff. in Blöcken zu 10 bis 1326. Lied 8 ist erst mit einer Quelle (mayuragiri.com) geprüft; sobald kaumaram.com erreichbar ist, nachprüfen.
-- Dhyānam: weitere Blöcke aus der „Dhyāna Mañjarī“ (Viṣṇu ab Nr. 219, Bhairava, Nāyaṉmār …, bis Nr. 278). Unsicher im Gaṇapati-Block: 1, 19, 27, 37, 38, 40, 41 (siehe `unsure` in `tools/dhy_data/ganapati.py`).
+- Dhyānam: alle 278 Verse der „Dhyāna Mañjarī“ sind drin; offen ist die unabhängige Prüfung aller Verse (Blöcke zu 10). Viele Verse ab Nr. 219 haben keine Quelle im Netz und sind nur am Seitenbild und Versmass geprüft (`unsure` in `tools/dhy_data/r09_t.py` bis `r14_t.py`). Balarāma steht ohne eigene Nummer bei Nr. 226. Unsicher im Gaṇapati-Block: 1, 19, 27, 37, 38, 40, 41 (siehe `unsure` in `tools/dhy_data/ganapati.py`).
 - Vākya-Pañcāṅgam: mit gedrucktem tamilischem Vākya-Kalender (Dez. 2026) abgeglichen, Abweichung ≤ ~20 Min. Restabweichung (wächst gegen Neumond) eventuell später feinjustieren.
 - Śivapūjā Vedamantrāḥ, noch nicht übertragen (Grantha-Druck nicht sicher lesbar, keine Vedastelle zugeordnet): 9–18, 41–47, 49, 51, 62, 71, 79, 83, 85, 87, 89–91, 93, 98, 101, 102, 107, 116, 118, 122–129, 140, 142–144, 147, 148, 151, 152, 156, 162, 165, 166, 168, 171, 176. Hilfe: pro Nummer die ersten Worte angeben.
 - Śivapūjā Vedamantrāḥ, als unsicher markiert und mit dem Buch zu prüfen: 8, 30, 36, 38, 39, 48, 50, 52–58, 60, 66–68, 73, 76, 77, 84, 88, 109, 115, 119–121, 132–134, 136, 139, 141, 150, 153, 154, 160, 163, 164, 169, 174, 175.

@@ -11,6 +11,17 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ## 2026-12-27
 
 ### Hinzugefügt
+- **Dhyānam komplett (Nr. 219–278)** aus der „Sakala Devatā Dhyāna Mañjarī“, je Vers mit Text in Grantha/Tamil/Devanāgarī/IAST, Übersetzung, Erklärung und Wort für Wort in 5 Sprachen (`tools/dhy_data/r09_*` bis `r14_*`, `tools/dhyana.py`). Damit sind alle 278 Verse des Buchs auf der Seite. Neue Texte in der Gruppe Dhyānam:
+  - **Bhairava-Dhyānas** (`dhy_bhairava`, Nr. 254–261, 266, 267), direkt nach den Śiva-Dhyānas
+  - **Weitere Dhyānas** (`dhy_anya`, Nr. 237–253, 278: Indra, Manmatha, Dhanvantari, Lakṣmīnarasiṃha, Śāstā mit Pūrṇā und Puṣkalā, Kārtavīrya, Dattātreya, Āñjaneya, Śrīkara, Nidhis, Garuḍa, Viṣvaksena, Mahāśāstā)
+  - **Heiligen-Dhyānas** (`dhy_arulalar`, Nr. 262–265, 270: Jñānasambandha, Appar, Sundarar, Māṇikkavācaka, Aruṇagirinātar)
+  - **Agni- und Yajña-Dhyānas** (`dhy_agni`, Nr. 272–277)
+
+### Geändert
+- **Viṣṇu-Dhyānas** erweitert auf Nr. 212–236 (zwölf Namen, Nṛsiṃha, Rāma mit Balarāma, Kṛṣṇa, Buddha, Sudarśana, Vāsudeva bis Kalki); Einleitung angepasst.
+- **Śiva-Dhyānas** um Nr. 268 (Vers der zwölf Jyotirliṅgas), 269 (Śarabheśvara) und 271 (Śivasūrya) ergänzt; Einleitung angepasst.
+- Druckfehler des Buchs sind je Vers in `fix` und in der Erklärung genannt; unsichere Lesungen in `unsure`. Balarāma hat im Buch keine eigene Nummer und steht deshalb mit Rāma bei Nr. 226.
+- `README.md`: Inhalt und Pendent nachgeführt.
 - **Aktualisieren per Liṅga-Logo** (`tools/template.html`): Wer oben links (oder in der Seitenleiste) auf das Liṅga-Logo tippt, kommt wie bisher zur Startseite; zusätzlich sucht Nandi im Hintergrund nach einer neuen Version (`version.json`) und lässt den Service Worker nachladen. Gibt es eine, erscheint das bekannte Update-Banner (oder es wird je nach Einstellung direkt aktualisiert); sonst meldet kurz ein Hinweis «Nandi ist auf dem neuesten Stand» bzw. «Keine Verbindung» (5 Sprachen, `#toast`, `role="status"`). Kleine Tipp-Animation am Logo, abgeschaltet bei `prefers-reduced-motion`.
 - Auch das grosse Liṅga der Puṣpāñjali sucht beim Tippen nach einer neuen Version: auf der Startseite mit demselben Hinweis wie beim Logo, im Textkopf still.
 
