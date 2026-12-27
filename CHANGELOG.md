@@ -8,6 +8,17 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 > Neueste Einträge stehen oben. Pro Tag ein Abschnitt; darin die Gruppen *Hinzugefügt*, *Geändert*, *Entfernt*.
 > Jeder Punkt nennt kurz, **was** und **wo** (Datei oder Bereich der Seite). Siehe auch `AGENTS.md` und `CLAUDE.md`.
 
+## 2026-12-27
+
+### Hinzugefügt (Branch `content/dhyanam-198-218-stotram`)
+- Neue Bibliotheks-Gruppe **Stotram** (direkt nach Dhyānam) mit dem **Śiva Tāṇḍava Stotram** (Rāvaṇa zugeschrieben): 17 Strophen (15 + Phalaśruti) mit Übersetzung, Erklärung und Wort für Wort in fünf Sprachen; Wortlaut abgeglichen mit sanskritdocuments.org und shlokam.org, Versmass geprüft, Lesarten in den Erklärungen (`tools/stotra.py`, `tools/stotra_data/tandava*.py`, Gruppe in `tools/template.html`, `tools/build.py`).
+- Devī-Dhyānas um Nr. 198–206 ergänzt (Bālā, Vāruṇī, Māri, Śītalā, vierarmige Annapūrṇā, Saubhāgya-Vāgīśvarī und -Bhuvaneśvarī, Kaṇṇakī, Sarasvatī); Nr. 199 mit dem Lalitopākhyāna abgeglichen (`tools/dhy_data/r07_*.py`).
+- Neuer Text **Parivāra-Dhyānas**, Nr. 207–211 (Nandīśvara, Mahākāla, Dvārapālakas Ḍiṇḍī, Muṇḍī, Caṇḍa-Pracaṇḍa) (`r07_*.py`, `r08_*.py`).
+- Neuer Text **Viṣṇu-Dhyānas**, Nr. 212–218 (Sūryanārāyaṇa, Keśava, Nārāyaṇa, Mādhava, Govinda, Viṣṇu, Madhusūdana) (`r08_*.py`).
+
+### Geändert
+- `tools/dhyana.py`: Name einer Einheit (`h`) ist jetzt optional.
+
 ## 2026-12-20 (2)
 
 ### Hinzugefügt (Dhyānam, Branch `content/dhyanam-167-197`)
