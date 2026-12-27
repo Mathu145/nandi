@@ -957,7 +957,7 @@ applyZ();
 $("zm").addEventListener("click",()=>zoomBy(-1));
 $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
-const VER="df4e2c2f1f6a";let updShown=false;
+const VER="d661eaf7d32a";let updShown=false;
 let toastT=0;function toast(m){const t=$("toast");t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{t.hidden=true},2600)}
 function checkUpd(manual){if(updShown||!/^https?:$/.test(location.protocol)){if(manual&&!updShown)toast(UI[st.l].updOk);return}
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(manual&&!(j&&j.v&&j.v!==VER))toast(UI[st.l].updOk);if(j&&j.v&&j.v!==VER){let tried="";try{tried=sessionStorage.getItem("nandiUpd")||""}catch(e){}if(tried===j.v)return;updShown=true;updTo=j.v;if(st.un===false){doUpd();return}const u=UI[st.l];let n=15;$("updt").textContent=u.upd;$("updb").textContent=u.updB;
@@ -967,8 +967,8 @@ $("updb").addEventListener("click",doUpd);
 // Tippen auf das Liṅga-Logo (Kopfzeile und Seitenleiste): zur Startseite und im Hintergrund nach einer neuen Version suchen
 document.querySelectorAll("a.brand").forEach(a=>a.addEventListener("click",()=>{const i=a.querySelector("svg");if(i){i.classList.remove("chk");void i.offsetWidth;i.classList.add("chk")}
   try{navigator.serviceWorker&&navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).catch(()=>{})}catch(e){}checkUpd(true)}));
-// Tippen auf das grosse Liṅga (Puṣpāñjali, Startseite und Textkopf): Blumen wie bisher, dazu still im Hintergrund nach einer neuen Version suchen
-["hlb","lb"].forEach(id=>{const b=$(id);if(b)b.addEventListener("click",()=>{try{navigator.serviceWorker&&navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).catch(()=>{})}catch(e){}checkUpd()})});
+// Tippen auf das grosse Liṅga (Puṣpāñjali): Blumen wie bisher, dazu nach einer neuen Version suchen; auf der Startseite mit Hinweis, im Textkopf still
+["hlb","lb"].forEach(id=>{const b=$(id);if(b)b.addEventListener("click",()=>{try{navigator.serviceWorker&&navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).catch(()=>{})}catch(e){}checkUpd(id==="hlb")})});
 setTimeout(checkUpd,4000);setInterval(checkUpd,15*60*1000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)checkUpd()});
 $("rprog").addEventListener("click",e=>confirm2(e.currentTarget,()=>UI[st.l].rprog,()=>{stopAll();st.prog={};delete st.last;save();render()}));
 $("rall").addEventListener("click",e=>confirm2(e.currentTarget,()=>UI[st.l].rall,()=>{stopAll();const keep=st.prog,kl=st.loc,fv0=st.fav||[];for(const k of Object.keys(st))delete st[k];Object.assign(st,JSON.parse(JSON.stringify(DEF)),{prog:keep,fav:fv0,onb:1},kl?{loc:kl}:{});save();resetting=true;chrome();render();resetting=false}));

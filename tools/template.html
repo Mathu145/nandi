@@ -901,8 +901,8 @@ $("updb").addEventListener("click",doUpd);
 // Tippen auf das Liṅga-Logo (Kopfzeile und Seitenleiste): zur Startseite und im Hintergrund nach einer neuen Version suchen
 document.querySelectorAll("a.brand").forEach(a=>a.addEventListener("click",()=>{const i=a.querySelector("svg");if(i){i.classList.remove("chk");void i.offsetWidth;i.classList.add("chk")}
   try{navigator.serviceWorker&&navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).catch(()=>{})}catch(e){}checkUpd(true)}));
-// Tippen auf das grosse Liṅga (Puṣpāñjali, Startseite und Textkopf): Blumen wie bisher, dazu still im Hintergrund nach einer neuen Version suchen
-["hlb","lb"].forEach(id=>{const b=$(id);if(b)b.addEventListener("click",()=>{try{navigator.serviceWorker&&navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).catch(()=>{})}catch(e){}checkUpd()})});
+// Tippen auf das grosse Liṅga (Puṣpāñjali): Blumen wie bisher, dazu nach einer neuen Version suchen; auf der Startseite mit Hinweis, im Textkopf still
+["hlb","lb"].forEach(id=>{const b=$(id);if(b)b.addEventListener("click",()=>{try{navigator.serviceWorker&&navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).catch(()=>{})}catch(e){}checkUpd(id==="hlb")})});
 setTimeout(checkUpd,4000);setInterval(checkUpd,15*60*1000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)checkUpd()});
 $("rprog").addEventListener("click",e=>confirm2(e.currentTarget,()=>UI[st.l].rprog,()=>{stopAll();st.prog={};delete st.last;save();render()}));
 $("rall").addEventListener("click",e=>confirm2(e.currentTarget,()=>UI[st.l].rall,()=>{stopAll();const keep=st.prog,kl=st.loc,fv0=st.fav||[];for(const k of Object.keys(st))delete st[k];Object.assign(st,JSON.parse(JSON.stringify(DEF)),{prog:keep,fav:fv0,onb:1},kl?{loc:kl}:{});save();resetting=true;chrome();render();resetting=false}));
