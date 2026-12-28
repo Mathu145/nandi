@@ -10,6 +10,15 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-28
 
+### Geändert
+- **Dhyānam nach Gottheiten geordnet** (`tools/dhyana.py`): Jeder Vers steht jetzt im Text seiner Gottheit; die Sammeltexte „Weitere Dhyānas“, „Heiligen-Dhyānas“, „Parivāra-Dhyānas“ und „Dhyāna-Ślokas (zweite Sammlung)“ gibt es nicht mehr.
+  - Śiva-Dhyānas (vorher „Śiva-Mūrti-Dhyānas“) zusätzlich mit Nandīśvara, Mahākāla und den Torhütern (207–211), den vier Samayācāryas (262–265) und Pāśupata (277).
+  - Aruṇagirinātar (270) bei Subrahmaṇya; Dhanvantari, Lakṣmīnarasiṃha, Kārtavīrya, Dattātreya, Śrīkara, Śaṅkhanidhi, Padmanidhi, Puruṣottama, Garuḍa und Viṣvaksena bei Viṣṇu.
+  - Neue Texte: Śāstā (241–243, 278), Āñjaneya (246, 247), Indra (237), Manmatha (238), Vāstu-Brahmā (273); Agni-Dhyānas nur noch mit den Agni-Versen (272, 274–276).
+  - Die 26 Texte der zweiten Sammlung stehen bei Gaṇapati, Subrahmaṇya, Śiva, Bhairava und Devī, mit der Nummer „II.n“ hinter den Buchversen; Hinweis in der Quellenangabe.
+- Alte Links auf Dhyānam-Verse (z. B. `#dhy_anya-d246`, `#dhy_slokas-d38`) führen weiter zum Vers in seinem neuen Text (`tools/template.html`).
+- `README.md` und `CLAUDE.md` nachgeführt.
+
 ### Hinzugefügt
 - **Dhyāna-Ślokas (zweite Sammlung)** (`dhy_slokas`, `tools/dhy_data/sl1_*`, `sl2_*`): 19 Dhyānas aus der Sammlung „Dhyāna Ślokas“ (Dhyana Slogangal), die in der „Sakala Devatā Dhyāna Mañjarī“ nicht vorkommen – Gaṇapati (Vallabha, Mahā-Gaṇeśa, Mahā-Gaṇapati), Subrahmaṇya (Kārtikeya, Ṣaṇmukha, Śikhivāhana, Devasenā), Śiva-Formen und Devī (Candraśekhara-Devī, Naṭarāja, Śivakāmasundarī, Kāmāri, Kālāri, Dakṣiṇāmūrti, Śarabha, Somāskanda, Liṅgodbhava, Liṅga), Bhairava und Sadāśiva. Je Vers Text, Übersetzung, Erklärung und Wort für Wort in 5 Sprachen; Druckfehler in `fix`, unsichere Lesungen in `unsure`.
 - Dazu aus derselben Sammlung (`sl3_*`): die abweichenden Fassungen Nr. 14 (zu Nandi Nr. 27), 35 (zu 80) und 40 (zu 83), die Namenslisten Nr. 1 (16 Gaṇeśa-Formen), 22 (16 Namen Skandas) und 34 (25 Mūrtis – gedruckt sind nur 16) sowie Nr. 52, die Beschreibung des Vimāna als Leib Śivas. Die übrigen 26 Texte der Sammlung waren schon auf Nandi.

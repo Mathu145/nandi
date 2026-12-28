@@ -558,6 +558,8 @@ const num=(n,s)=>String(n).split("").map(d=>D.nums[s][+d]).join("");
 function isInfo(){const h=location.hash.slice(1);return h==="datenschutz"||h==="hilfe"||h==="rueckmeldung"}
 function isHome(){const h=location.hash.slice(1);return h===""||h==="start"||isInfo()}
 function loc(){const h=location.hash.slice(1);if(h.endsWith("-ganz")){const t=T.find(x=>x.id===h.slice(0,-5));if(t){const k=t.units.findIndex(x=>x.id===(st.vp||{})[t.id]);return{t,i:k<0?0:k,full:true}}}for(const t of T){const p=t.id+"-";if(h.startsWith(p)){const i=t.units.findIndex(u=>u.id===h.slice(p.length));if(i>=0)return{t,i}}}
+  // alte Dhyānam-Links (vor der Ordnung nach Gottheiten): Vers in seinem neuen Text suchen
+  {const m=h.match(/^(dhy_[a-z]+)-d(\d+)$/);if(m){const u=(m[1]==="dhy_slokas"?"s":"d")+m[2];for(const t of T)if(t.grp==="dhy"){const i=t.units.findIndex(x=>x.id===u);if(i>=0)return{t,i}}}}
   const i=T[0].units.findIndex(u=>u.id===h);if(i>=0)return{t:T[0],i};const t=T.find(x=>x.id===h);return{t:t||T[0],i:0}}
 const href=(t,u)=>"#"+t.id+"-"+u.id,hfull=t=>"#"+t.id+"-ganz",hverse=t=>{const k=t.units.find(x=>x.id===(st.vp||{})[t.id]);return href(t,k||t.units[0])};
 const sv=x=>st.sv?x:x.replace(SV,"");
