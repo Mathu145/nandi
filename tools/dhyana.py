@@ -163,6 +163,14 @@ TEXTS = [
         "6 dhyānas sobre el fuego, el lugar y los utensilios del rito (n.º 272–277): Bālāgni, Vāstubrahmā, Yauvanāgni, Vṛddhāgni, sruk y sruva (los cucharones del sacrificio) y Pāśupata."),
      [["https://en.wikipedia.org/wiki/Agni", "Wikipedia · Agni"]],
      ["Agni Dhyanam", "Vastu", "Homa", "Yajna", "Pashupata", "அக்னி", "வாஸ்து", "ஹோமம்", "Dhyana Shloka", "தியானம்"]),
+    (["sl1_t", "sl2_t", "sl3_t"], ["sl1_c", "sl2_c", "sl3_c"], "dhy_slokas", "Dhyāna-Ślokas (zweite Sammlung)",
+     L5("„தியான ஸ்லோகங்கள்“ என்ற இரண்டாம் தொகுப்பிலிருந்து 26 பாடங்கள்: சகலதேவதா தியான மஞ்சரியில் இல்லாத 19 தியானங்கள், அங்குள்ள மூன்று ஸ்லோகங்களின் வேறு பாடங்கள் (14, 35, 40), மூன்று நாமாவளிகள் (1, 22, 34) மற்றும் விமான வர்ணனை (52). எண்கள் அந்தத் தொகுப்பின்படி.",
+        "26 Texte aus der zweiten Sammlung „Dhyāna Ślokas“ (Dhyana Slogangal): 19 Dhyānas, die in der „Sakala Devatā Dhyāna Mañjarī“ nicht vorkommen, drei abweichende Fassungen von Versen, die dort stehen (14, 35, 40), drei Namenslisten (1, 22, 34) und die Beschreibung des Vimāna als Leib Śivas (52). Die Nummern folgen dieser Sammlung.",
+        "26 texts from the second collection “Dhyāna Ślokas” (Dhyana Slogangal): 19 dhyānas not found in the Sakala Devatā Dhyāna Mañjarī, three variant versions of verses found there (14, 35, 40), three lists of names (1, 22, 34) and the description of the vimāna as Śiva’s body (52). The numbers follow that collection.",
+        "26 textes de la deuxième collection « Dhyāna Ślokas » (Dhyana Slogangal) : 19 dhyānas absents de la Sakala Devatā Dhyāna Mañjarī, trois versions divergentes de versets qui s’y trouvent (14, 35, 40), trois listes de noms (1, 22, 34) et la description du vimāna comme corps de Śiva (52). Les numéros suivent cette collection.",
+        "26 textos de la segunda colección «Dhyāna Ślokas» (Dhyana Slogangal): 19 dhyānas que no están en la Sakala Devatā Dhyāna Mañjarī, tres versiones distintas de versos que sí están (14, 35, 40), tres listas de nombres (1, 22, 34) y la descripción del vimāna como cuerpo de Śiva (52). Los números siguen esa colección."),
+     [["https://sanskritdocuments.org/doc_shiva/sharabhasahasra.html", "sanskritdocuments.org · Śarabha-Sahasranāma (Dhyāna, Nr. 44)"]],
+     ["Dhyana Shloka", "Dhyana Slogangal", "Ganapati", "Subrahmanya", "Nataraja", "Dakshinamurti", "Somaskanda", "Lingodbhava", "Bhairava", "Sadashiva", "தியானம்", "தியான ஸ்லோகங்கள்"]),
 ]
 
 
