@@ -10,6 +10,11 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-28
 
+### Hinzugefügt
+- **Nandi als App installieren** (`manifest.webmanifest`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `tools/template.html`): Web-App-Manifest mit Liṅga-Symbol; in den Einstellungen neuer Abschnitt „App“ mit Knopf „Als App installieren“ (Chrome, Edge, Android), Anleitung für iPhone/iPad („Zum Home-Bildschirm“) und Mac-Safari („Zum Dock hinzufügen“); als App gestartet zeigt Nandi „Nandi ist als App installiert“. `sw.js` speichert Manifest und Symbole für offline.
+- **Lern-Erinnerung** (Einstellungen und neuer Schritt in der Einführung): bis zu 6 frei wählbare Uhrzeiten pro Tag; „Zum Kalender hinzufügen“ erstellt eine Kalenderdatei (`nandi-erinnerung.ics`) mit einem täglichen Termin samt Hinweis je Uhrzeit und Link zu Nandi. Kein Server, Uhrzeiten nur im Browser gespeichert (`st.rem`). 5 Sprachen.
+- Datenschutzerklärung (`tools/info_pages.py`): Absatz „Lern-Erinnerung und App“ in 5 Sprachen.
+
 ### Geändert
 - **Dhyānam nach Gottheiten geordnet** (`tools/dhyana.py`): Jeder Vers steht jetzt im Text seiner Gottheit; die Sammeltexte „Weitere Dhyānas“, „Heiligen-Dhyānas“, „Parivāra-Dhyānas“ und „Dhyāna-Ślokas (zweite Sammlung)“ gibt es nicht mehr.
   - Śiva-Dhyānas (vorher „Śiva-Mūrti-Dhyānas“) zusätzlich mit Nandīśvara, Mahākāla und den Torhütern (207–211), den vier Samayācāryas (262–265) und Pāśupata (277).

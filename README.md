@@ -94,6 +94,7 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 | `data/*.json` | Inhalte je Text und Suchindex, erst bei Bedarf geladen (wird erzeugt, Name mit Inhalts-Hash) |
 | `t/*.html`, `sitemap.xml` | statische Seiten je Text für Suchmaschinen (wird erzeugt) |
 | `sw.js` | Service Worker: gelesene Texte offline verfügbar |
+| `manifest.webmanifest`, `icon-*.png` | Web-App: Installieren auf Handy, Tablet und Computer |
 | `fonts/` | selbst gehostete Schriften (SIL OFL), erzeugt mit `tools/fonts.py` |
 | `og.png` | Vorschaubild für geteilte Links (`tools/og_image.py`) |
 | `tools/*_text.py`, `tools/*_content.py`, `tools/tp_data/`, `tools/tm_data/` | Texte, Übersetzungen, Erklärungen, Wörter |
