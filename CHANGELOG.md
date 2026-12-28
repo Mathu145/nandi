@@ -8,6 +8,13 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 > Neueste Einträge stehen oben. Pro Tag ein Abschnitt; darin die Gruppen *Hinzugefügt*, *Geändert*, *Entfernt*.
 > Jeder Punkt nennt kurz, **was** und **wo** (Datei oder Bereich der Seite). Siehe auch `AGENTS.md` und `CLAUDE.md`.
 
+## 2026-12-28
+
+### Hinzugefügt
+- **Dhyāna-Ślokas (zweite Sammlung)** (`dhy_slokas`, `tools/dhy_data/sl1_*`, `sl2_*`): 19 Dhyānas aus der Sammlung „Dhyāna Ślokas“ (Dhyana Slogangal), die in der „Sakala Devatā Dhyāna Mañjarī“ nicht vorkommen – Gaṇapati (Vallabha, Mahā-Gaṇeśa, Mahā-Gaṇapati), Subrahmaṇya (Kārtikeya, Ṣaṇmukha, Śikhivāhana, Devasenā), Śiva-Formen und Devī (Candraśekhara-Devī, Naṭarāja, Śivakāmasundarī, Kāmāri, Kālāri, Dakṣiṇāmūrti, Śarabha, Somāskanda, Liṅgodbhava, Liṅga), Bhairava und Sadāśiva. Je Vers Text, Übersetzung, Erklärung und Wort für Wort in 5 Sprachen; Druckfehler in `fix`, unsichere Lesungen in `unsure`.
+- Von den 52 Texten der Sammlung waren 26 schon auf Nandi; 3 Varianten (zu Nr. 27, 80, 83) und 4 Namenslisten bzw. die Vimāna-Beschreibung sind nicht aufgenommen.
+- `README.md`: Inhalt nachgeführt.
+
 ## 2026-12-27
 
 ### Hinzugefügt

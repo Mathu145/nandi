@@ -163,6 +163,14 @@ TEXTS = [
         "6 dhyānas sobre el fuego, el lugar y los utensilios del rito (n.º 272–277): Bālāgni, Vāstubrahmā, Yauvanāgni, Vṛddhāgni, sruk y sruva (los cucharones del sacrificio) y Pāśupata."),
      [["https://en.wikipedia.org/wiki/Agni", "Wikipedia · Agni"]],
      ["Agni Dhyanam", "Vastu", "Homa", "Yajna", "Pashupata", "அக்னி", "வாஸ்து", "ஹோமம்", "Dhyana Shloka", "தியானம்"]),
+    (["sl1_t", "sl2_t"], ["sl1_c", "sl2_c"], "dhy_slokas", "Dhyāna-Ślokas (zweite Sammlung)",
+     L5("„தியான ஸ்லோகங்கள்“ என்ற இரண்டாம் தொகுப்பிலிருந்து 19 தியானங்கள்; சகலதேவதா தியான மஞ்சரியில் இல்லாத ஸ்லோகங்கள் மட்டும். எண்கள் அந்தத் தொகுப்பின்படி: கணபதி (18, 20, 21), சுப்பிரமணியர் (26, 30, 31, 33), சிவனின் மூர்த்திகள் மற்றும் தேவி (37–46, 48), பைரவர் (49), சதாசிவர் (51).",
+        "19 Dhyānas aus der zweiten Sammlung „Dhyāna Ślokas“ (Dhyana Slogangal) – nur Verse, die in der „Sakala Devatā Dhyāna Mañjarī“ nicht vorkommen. Die Nummern folgen dieser Sammlung: Gaṇapati (18, 20, 21), Subrahmaṇya (26, 30, 31, 33), Śiva-Formen und Devī (37–46, 48), Bhairava (49), Sadāśiva (51).",
+        "19 dhyānas from the second collection “Dhyāna Ślokas” (Dhyana Slogangal) – only verses not found in the Sakala Devatā Dhyāna Mañjarī. The numbers follow that collection: Gaṇapati (18, 20, 21), Subrahmaṇya (26, 30, 31, 33), forms of Śiva and Devī (37–46, 48), Bhairava (49), Sadāśiva (51).",
+        "19 dhyānas de la deuxième collection « Dhyāna Ślokas » (Dhyana Slogangal) – uniquement des versets absents de la Sakala Devatā Dhyāna Mañjarī. Les numéros suivent cette collection : Gaṇapati (18, 20, 21), Subrahmaṇya (26, 30, 31, 33), formes de Śiva et Devī (37–46, 48), Bhairava (49), Sadāśiva (51).",
+        "19 dhyānas de la segunda colección «Dhyāna Ślokas» (Dhyana Slogangal): solo versos que no están en la Sakala Devatā Dhyāna Mañjarī. Los números siguen esa colección: Gaṇapati (18, 20, 21), Subrahmaṇya (26, 30, 31, 33), formas de Śiva y Devī (37–46, 48), Bhairava (49), Sadāśiva (51)."),
+     [["https://sanskritdocuments.org/doc_shiva/sharabhasahasra.html", "sanskritdocuments.org · Śarabha-Sahasranāma (Dhyāna, Nr. 44)"]],
+     ["Dhyana Shloka", "Dhyana Slogangal", "Ganapati", "Subrahmanya", "Nataraja", "Dakshinamurti", "Somaskanda", "Lingodbhava", "Bhairava", "Sadashiva", "தியானம்", "தியான ஸ்லோகங்கள்"]),
 ]
 
 

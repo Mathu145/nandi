@@ -58,6 +58,7 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
   - Weitere Dhyānas (Nr. 237–253, 278: Indra, Manmatha, Dhanvantari, Śāstā, Āñjaneya, Garuḍa, Viṣvaksena …)
   - Heiligen-Dhyānas (Nr. 262–265, 270: die vier Samayācāryas und Aruṇagirinātar)
   - Agni- und Yajña-Dhyānas (Nr. 272–277)
+  - Dhyāna-Ślokas, zweite Sammlung (19 Verse aus „Dhyāna Ślokas“, die in der „Dhyāna Mañjarī“ fehlen; Nummern dieser Sammlung)
 - **Stotram** (eigene Gruppe, nach Dhyānam)
   - Śiva Tāṇḍava Stotram (17 Strophen)
 - **Tirumurai** (eigene Gruppe; Tevāram, Tiruvācakam …, ein Text je Patikam)
