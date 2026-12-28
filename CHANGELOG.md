@@ -10,6 +10,10 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-28
 
+### Geändert
+- **Update-Hinweis unauffälliger** (`tools/template.html`): Die Meldung nach dem Tippen aufs Liṅga („Nandi ist auf dem neuesten Stand.“) ist jetzt ein kleiner, halbtransparenter Hinweis direkt unter der Kopfzeile (12,5 px, Punkt in Gold bzw. grau bei „Keine Verbindung“), blendet sanft ein und nach 1,8 s wieder aus; ohne Bewegung bei `prefers-reduced-motion`. Vorher dunkle Pille unten.
+- **Einstellungen → App: Knopf je Gerät**: „Zum Home-Bildschirm hinzufügen“ (iPhone/iPad), „Zum Dock hinzufügen“ (Mac-Safari), sonst „Als App installieren“. Wo der Browser das Installieren erlaubt (Chrome, Edge, Android), startet der Knopf es direkt; sonst klappt er eine Schritt-für-Schritt-Anleitung für das Gerät auf (5 Sprachen). Gilt auch im Einführungsschritt.
+
 ### Hinzugefügt
 - **Nandi als App installieren** (`manifest.webmanifest`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `tools/template.html`): Web-App-Manifest mit Liṅga-Symbol; in den Einstellungen neuer Abschnitt „App“ mit Knopf „Als App installieren“ (Chrome, Edge, Android), Anleitung für iPhone/iPad („Zum Home-Bildschirm“) und Mac-Safari („Zum Dock hinzufügen“); als App gestartet zeigt Nandi „Nandi ist als App installiert“. `sw.js` speichert Manifest und Symbole für offline.
 - **Lern-Erinnerung** (Einstellungen und neuer Schritt in der Einführung): bis zu 6 frei wählbare Uhrzeiten pro Tag; „Zum Kalender hinzufügen“ erstellt eine Kalenderdatei (`nandi-erinnerung.ics`) mit einem täglichen Termin samt Hinweis je Uhrzeit und Link zu Nandi. Kein Server, Uhrzeiten nur im Browser gespeichert (`st.rem`). 5 Sprachen.
