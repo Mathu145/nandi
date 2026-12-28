@@ -2,7 +2,7 @@
    - Seite (index.html) und version.json: zuerst Netz, sonst Zwischenspeicher (so kommen Updates sofort an).
    - data/*.json und fonts/*: zuerst Zwischenspeicher. Dateinamen enthalten einen Inhalts-Hash, ändern sich also bei jeder neuen Fassung. */
 const CACHE = "nandi-v1";
-const SHELL = ["./", "./index.html", "./fonts/fonts.css", "./favicon.svg", "./apple-touch-icon.png"];
+const SHELL = ["./", "./index.html", "./fonts/fonts.css", "./favicon.svg", "./apple-touch-icon.png", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
