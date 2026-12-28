@@ -10,6 +10,9 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-28
 
+### Behoben
+- **Update-Hinweis wieder mittig** (`tools/template.html`): Auf dem Handy war der Hinweis „Nandi ist auf dem neuesten Stand.“ nach rechts verschoben und abgeschnitten, weil die Breite der Seitenleiste auch ohne Seitenleiste mitgerechnet wurde. Jetzt immer in der Bildschirmmitte.
+
 ### Geändert
 - **Update-Hinweis unauffälliger** (`tools/template.html`): Die Meldung nach dem Tippen aufs Liṅga („Nandi ist auf dem neuesten Stand.“) ist jetzt ein kleiner, halbtransparenter Hinweis direkt unter der Kopfzeile (12,5 px, Punkt in Gold bzw. grau bei „Keine Verbindung“), blendet sanft ein und nach 1,8 s wieder aus; ohne Bewegung bei `prefers-reduced-motion`. Vorher dunkle Pille unten.
 - **Einstellungen → App: Knopf je Gerät**: „Zum Home-Bildschirm hinzufügen“ (iPhone/iPad), „Zum Dock hinzufügen“ (Mac-Safari), sonst „Als App installieren“. Wo der Browser das Installieren erlaubt (Chrome, Edge, Android), startet der Knopf es direkt; sonst klappt er eine Schritt-für-Schritt-Anleitung für das Gerät auf (5 Sprachen). Gilt auch im Einführungsschritt.
