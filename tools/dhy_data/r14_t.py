@@ -1,0 +1,117 @@
+# Dhyānas 269–278 aus „Sakala Devatā Dhyāna Mañjarī“ (Grantha), die letzten Verse des Buchs:
+# Śarabheśvara, Śoṇaśailamuni (Aruṇagirinātha), Śivasūrya, Bālāgni,
+# Vāstubrahmā, Yauvanāgni, Vṛddhāgni, Sruk-Sruva, Pāśupata, Mahāśāstā.
+# Text maschinell gelesen, Vers für Vers am Seitenbild (PDF-Seiten 43–45, Buchseiten 80–83)
+# und am Versmass geprüft. Nummern nach dem Text (lückenlos 269–278, im Anschluss an
+# Dvādaśa Jyotirliṅga 268 in r13). Das Inhaltsverzeichnis (PDF-Seite 5) führt dieselben Verse um drei
+# tiefer (266–275). Nach 278 folgen im Buch nur noch Śānti-Mantras (Buchseite 84), keine Dhyānas.
+# Die Druckschrift unterscheidet t/d/dh, k/kh, ṭ/ḍ nicht immer (tamilische Buchstaben);
+# das wird ohne "fix" in der üblichen Schreibung wiedergegeben.
+# "fix": Druckfehler des Buchs (Buch → hier). "unsure": Lesung oder Bedeutung nicht sicher.
+
+S = [
+{"n": 269, "h": "śarabheśvara", "lines": [
+  "mahāmeru samākāram aṣṭa pādaṃ ravi prabham |",
+  "dvātriṃśad bāhu saṃyuktaṃ sūrya somāgni locanam |",
+  "durgā kāla dvi pakṣaṃ ca sutīkṣṇa ghana garjitam |",
+  "ūrdhva keśaṃ mahā bāhuṃ nānālaṅkāra bhūṣitam |",
+  "vajra muṣṭy abhayaṃ cakraṃ śaktiṃ daṇḍāṅkuśau tathā |",
+  "khaḍgaṃ khaṭvāṅga paraśūn akṣamālāsthi śūlakam |",
+  "dhanuś ca musalaṃ cāgniṃ dadhānaṃ dakṣiṇaiḥ karaiḥ |",
+  "varadaṃ pāśa hastaṃ ca gadā bāṇa dhvajau tathā |",
+  "krakacaṃ kreḍa śaṅkhau ca kheṭaṃ nāgaṃ ca paṅkajam |",
+  "kapālaṃ pustakaṃ kuntaṃ durgāśliṣṭa karāmbujam |",
+  "halaṃ vāme dadhānaṃ ca bhīṣaṇaṃ kara paṅkajaiḥ |",
+  "daṃṣṭrollāsaṃ mahāsiṃhacchaṭācchaṭa nipīḍitam ||"],
+ "fix": [["dhanuṃś ca", "dhanuś ca"], ["mucalaṃ", "musalaṃ"], ["cāgni", "cāgniṃ"],
+         ["haraṃ", "halaṃ"], ["nipiḍitam", "nipīḍitam"]],
+ "unsure": ["musalaṃ und halaṃ: nach der Liste der Waffen Śarabhas im Śrītattvanidhi (laut Wikipedia „Sharabha“: rechts u. a. Musala und Feuer, links u. a. Pflug); der Druck hat mucalaṃ und haraṃ",
+            "nipīḍitam: der Druck hat kurzes i, das Versmass verlangt ī",
+            "kreḍa: so im Druck; Bedeutung unklar, vielleicht Druckfehler. Mit ihm ergeben sich genau 16 Gegenstände je Seite (32 Arme)",
+            "durgā kāla dvi pakṣaṃ: die zwei Flügel sind Durgā und Kāla bzw. Kālī; Wikipedia nennt Kālī und Durgā als Flügel",
+            "mahāsiṃhacchaṭācchaṭa nipīḍitam: wörtlich etwa „den grossen Löwen mit seiner Mähne niederdrückend“; der genaue Sinn von chaṭācchaṭa ist unsicher"]},
+{"n": 270, "h": "śoṇaśailamuni", "lines": [
+  "vande ṣaṇmukha bhakta ratnam amalaṃ bhasmāṅga rāgojjvalam |",
+  "rudrākṣābharaṇaṃ jaṭāṭavi dhutaṃ cinmudrayālaṅkṛtam |",
+  "vāmaṃ ṣaṇmukha kīrtana stava karaṃ śrī śoṇa śailodbhavam |",
+  "candraṃ vṛtta kavīśvaraṃ suhṛdayaṃ śrī śoṇa śailaṃ munim ||"],
+ "fix": [["śaṇmukha (Zeile 1)", "ṣaṇmukha"], ["rāgojvalam", "rāgojjvalam"],
+         ["cinmudra layaṃcā kṛtaṃ", "cinmudrayālaṅkṛtam"]],
+ "unsure": ["Überschrift im Buch: „śoṇaśailamuni (aruṇagirināda svāmi) dhyānam“; das Inhaltsverzeichnis nennt Aruṇagirinātar. Die maschinelle Lesung hatte nur „dhyānam“",
+            "cinmudrayālaṅkṛtam: der Druck (cinmudra layaṃcā kṛtaṃ) hat eine Silbe zu viel für den Śārdūlavikrīḍita; die Umstellung ist eine Vermutung nach dem Versmass",
+            "jaṭāṭavi dhutaṃ: so im Druck (vom Versmass gestützt); der Sinn („mit bewegtem Wald von Haarflechten“?) ist unsicher",
+            "vāmaṃ und candraṃ: wörtlich „lieblich“ bzw. „Mond“; wie sie hier gemeint sind, ist unsicher",
+            "stava karaṃ: im Druck kh/k nicht klar unterschieden (maschinell „vakharaṃ“); gelesen als „Verfasser von Lobliedern“"]},
+{"n": 271, "h": "śivasūrya", "lines": [
+  "abja dvaya karopetaṃ bhāskaraṃ rakta varṇakam |",
+  "abhayaṃ varadaṃ caiva loka sākṣi svarūpakam |",
+  "eka vaktraṃ dvi nayanaṃ sarvābharaṇa bhūṣitam |",
+  "sarvālaṅkāra saṃyuktaṃ saptāśva ratha vāhanam ||"],
+ "fix": [["varadaṃñcaiva", "varadaṃ caiva"], ["saptāsva", "saptāśva"]]},
+{"n": 272, "h": "bālāgni", "lines": [
+  "anala ruci sahasraṃ prodyataṃ pañca vaktraṃ",
+  "sruva paraśum abhītiṃ khaḍga kheṭañ ca savye |",
+  "varadaṃ dhala kheṭaṃ hy aṅkuśaṃ sruk vāme |",
+  "dadhatam udita rūpaṃ śaiva bālāgnaye ||"],
+ "fix": [["bārāgnaye", "bālāgnaye"]],
+ "unsure": ["Versmass Mālinī: Zeile 3 passt nicht (varadaṃ statt sechs kurzer Silben am Anfang), Zeile 4 hat eine Silbe zu wenig; der Text ist wohl verderbt",
+            "dhala: so im Druck, Bedeutung unklar (vielleicht hala, Pflug)",
+            "kheṭa (Schild) steht rechts und links; ob das so gemeint ist, ist unsicher",
+            "Zeile 4 endet mit dem Dativ bālāgnaye ohne Verb (etwa namaḥ)"]},
+{"n": 273, "h": "vāstubrahmā", "lines": [
+  "eka mukhaṃ dvi netrañ ca pralamba jaṭāyānvitam |",
+  "dvi hastañ ca dvi pādañ ca dīrgha gātraṃ tathaiva ca |",
+  "khaḍgaṃ dakṣiṇe haste syāt kapālaṃ vāma hastake |",
+  "evam eva krameṇaiva vāstu nāthaṃ prapūjayet ||"],
+ "fix": [["dīrghāgātraṃ", "dīrgha gātraṃ"]],
+ "unsure": ["jaṭāyānvitam: so im Druck; erwartet wäre jaṭānvitam, auch das Versmass ist hier unregelmässig"]},
+{"n": 274, "h": "yauvanāgni", "lines": [
+  "meṣa sthaṃ pañca vaktram aruṇa nibhaṃ sapta jihvā sametaṃ |",
+  "śūlaṃ vajraṃ ca khaḍgaṃ paraśum abhayadaṃ savya bhāge vahantam |",
+  "pāśaṃ śaktiṃ ca kheṭaṃ sṛṇim api varadaṃ vāma hastair dadhānam |",
+  "nānālaṅkāra yuktaṃ surucira vapuṣaṃ yauvanāgniṃ prapadye ||"],
+ "fix": [["paraśumabayadaṃ", "paraśum abhayadaṃ"]],
+ "unsure": ["Versmass Sragdharā: in Zeile 1 fehlen im mittleren Teil (aruṇa nibhaṃ) zwei kurze Silben; der Text ist dort wohl unvollständig"]},
+{"n": 275, "h": "vṛddhāgni", "lines": [
+  "padma hastaṃ pañca vaktraṃ daśa bhuja sahitaṃ rakta varṇaṃ trinetram |",
+  "śūlaṃ vajraṃ ca khaḍgaṃ paraśu sṛṇi gadā ṭaṅka pāśābja cakram |",
+  "bibhrāṇaṃ dakṣa vāmaiḥ kara tala kamalaiḥ sapta jihvā sudīptam |",
+  "dhyāyet svāhā svadhābhyāṃ sakala parivṛtaṃ kuṇḍa madhye śivāgnim ||"],
+ "fix": [["triṇetraṃ", "trinetram"], ["parasuṃ", "paraśu"], ["śivāgnam", "śivāgnim"]],
+ "unsure": ["padma hastaṃ: der erste Teil der Sragdharā verlangt hier drei lange Silben (etwa padmasthaṃ); der Druck hat padmahastaṃ, eine Silbe zu viel",
+            "paraśu: der Druck hat parasuṃ; das Versmass verlangt eine kurze Silbe ohne ṃ"]},
+{"n": 276, "h": "sruksruva", "lines": [
+  "umā śiva tanu yugmam ūrdhva bāhuṃ trinetraṃ |",
+  "caraṇa yuga viriñciṃ śāśvataṃ viṣṇu madhyam |",
+  "kamala ravi śaśāṅkaṃ nāḍavat sruk mukhāgre |",
+  "sakala manu mayāṅgaṃ sruk sruvākhyaṃ bhaje 'ham ||"],
+ "fix": [["triṇetraṃ", "trinetraṃ"], ["śāśvaṇaṃ", "śāśvataṃ"], ["srukṣsruvākhyaṃ", "sruk sruvākhyaṃ"], ["bhayeham", "bhaje 'ham"]],
+ "unsure": ["Zeile 3: Druck schwer lesbar (etwa nāḍavaksrumukhāgre); nāḍavat sruk mukhāgre ist eine Lesung nach Versmass (Mālinī), Sinn unsicher",
+            "Zeile 1: umā mit langem ā passt nicht in die Mālinī (die ersten sechs Silben kurz)",
+            "Welche Teile (Umā-Śiva, Brahmā, Viṣṇu, Lotos, Sonne, Mond) welchem Teil von Sruk und Sruva zugeordnet sind, ist nur teilweise klar"]},
+{"n": 277, "h": "pāśupata", "lines": [
+  "pañca vaktraṃ mahā ghoraṃ daśa bāhuṃ trilocanam |",
+  "vikṛtaṃ bhāsvarañ cograṃ kṛṣṇa piṅgordhva keśakam |",
+  "khaḍga kheṭaka nārāca dhanuḥ sūtraṃ kamaṇḍalum |",
+  "śaktiṃ triśūlaṃ paraśuṃ brahma daṇḍa karānvitam |",
+  "dhyātvā pāśupataṃ devaṃ sāṅgaṃ sampūjayed budhaḥ ||"],
+ "fix": [["bahmadaṇḍa", "brahma daṇḍa"]],
+ "unsure": ["sūtraṃ: Faden bzw. Schnur; welcher Gegenstand genau gemeint ist, sagt der Vers nicht",
+            "Nach budhaḥ steht im Druck ein Sternchen; eine Anmerkung dazu fand sich nicht"]},
+{"n": 278, "h": "mahāśāstā", "lines": [
+  "dvi bhujañ ca dvi netrañ ca śyāmābhaṃ bāla rūpakam |",
+  "nāga koḍaka vistīrṇaṃ nānābharaṇa bhūṣitam |",
+  "rakta vastra dharaṃ devaṃ rakta puṣpair alaṅkṛtam |",
+  "bālendu mauli saṃyuktaṃ madadvayañ ca dakṣiṇe |",
+  "vāma jānu stane dhṛtvā dakṣiṇe lambitaṃ bhavet |",
+  "dakṣiṇe kaṭakañ caiva puṣpam evan tu yojayet |",
+  "śukla yajñopavītan tu yoga paṭṭikayānvitam |",
+  "hāra keyūra makuṭaiḥ kaṭi sūtrodara bandhanaiḥ |",
+  "śaṅkha vaikuṇṭha rūpan tu mekhalā lambitaṃ bhavet ||"],
+ "fix": [["dvibhujāñca dvinetrāñca", "dvibhujañ ca dvinetrañ ca"]],
+ "unsure": ["nāga koḍaka vistīrṇaṃ: so im Druck, Sinn unklar",
+            "madadvayañ ca dakṣiṇe: so im Druck, Sinn unklar",
+            "vāma jānu stane dhṛtvā: wörtlich „das linke Knie an der Brust haltend“, vermutlich das linke Bein hochgezogen; nicht sicher",
+            "śaṅkha vaikuṇṭha rūpan tu: Sinn unklar",
+            "Nach bhavet steht im Druck ein Sternchen; danach folgen nur Śānti-Mantras, die nicht zum Dhyāna gehören und hier weggelassen sind"]},
+]
