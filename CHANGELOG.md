@@ -8,6 +8,11 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 > Neueste Einträge stehen oben. Pro Tag ein Abschnitt; darin die Gruppen *Hinzugefügt*, *Geändert*, *Entfernt*.
 > Jeder Punkt nennt kurz, **was** und **wo** (Datei oder Bereich der Seite). Siehe auch `AGENTS.md` und `CLAUDE.md`.
 
+## 2026-12-29
+
+### Behoben
+- **Überschrift «Zurücksetzen» in den Einstellungen** (`tools/template.html`): Über den Knöpfen zum Zurücksetzen fehlte die Überschrift, weil die Kennung `sgp` doppelt vergeben war (auch bei «Pañcāṅgam»). Der Abschnitt hat jetzt die eigene Kennung `sgx`; die Überschrift erscheint in allen 5 Sprachen.
+
 ## 2026-12-28
 
 ### Behoben

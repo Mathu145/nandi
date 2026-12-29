@@ -511,7 +511,7 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
   <div class="list"><button class="reset" id="sync"><span></span></button></div>
   <input class="tz" id="synclink" readonly hidden style="margin-top:8px;font-size:13px">
   <p class="sg" id="synch" style="margin-top:8px"></p>
-  <p class="sg" id="sgp"></p>
+  <p class="sg" id="sgx"></p>
   <div class="list"><button class="reset" id="rall"><span></span></button></div>
   <div class="list" style="margin-top:10px"><button class="reset" id="rprog"><span></span></button></div>
   <div class="list" style="margin-top:10px"><button class="reset" id="obagain"><span></span></button></div>
@@ -606,7 +606,7 @@ function chrome(){
   const set=(id,x)=>{$(id).textContent=x};
   $("sbtn").setAttribute("aria-label",u.sr);$("sbtn").title=u.sr;$("hsearch").querySelector("span").textContent=u.srAll;$("totop").setAttribute("aria-label",u.totop);$("totop").title=u.totop;SIX=null;
   set("sga",u.appG);set("sgr",u.remG);renderApp();set("tzl",u.tzL);set("ltza",u.tzA);fillTz();set("sgy",u.sync);set("synch",u.syncHint);$("sync").querySelector("span").textContent=u.syncB;
-  set("libt",u.lib);set("navstartt",u.home);set("soon",u.soon);set("srch",u.src);set("sht",u.disp);set("done",u.done);set("sgt",u.theme);set("sgs",u.scr);set("sgl",u.lng);set("sgv",u.show);set("lsv",u.sv);set("llat",u.lat);set("lsz",u.size);set("sgu",u.updG);set("lun",u.updS);set("unh",u.updH);set("sgp",u.reset);set("rhint",u.rhint);
+  set("libt",u.lib);set("navstartt",u.home);set("soon",u.soon);set("srch",u.src);set("sht",u.disp);set("done",u.done);set("sgt",u.theme);set("sgs",u.scr);set("sgl",u.lng);set("sgv",u.show);set("lsv",u.sv);set("llat",u.lat);set("lsz",u.size);set("sgu",u.updG);set("lun",u.updS);set("unh",u.updH);set("sgx",u.reset);set("rhint",u.rhint);
   $("rall").querySelector("span").textContent=u.rall;$("rprog").querySelector("span").textContent=u.rprog;$("obagain").querySelector("span").textContent=u.obAg;
   $("theme").querySelectorAll("button").forEach(b=>{b.textContent=u[b.dataset.th];b.setAttribute("aria-checked",st.th===b.dataset.th)});
   $("sgp").textContent=u.pmT;$("pmode").querySelectorAll("button").forEach(b=>{b.textContent=b.dataset.pm==="drk"?u.pmD:u.pmV;b.setAttribute("aria-checked",(st.pm||"drk")===b.dataset.pm)});
