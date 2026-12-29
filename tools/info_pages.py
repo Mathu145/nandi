@@ -6,6 +6,7 @@ FORM_KEY = "81e5f039-3e48-4d10-9422-5c2072c2be99"
 REPO = "https://github.com/Mathu145/nandi"
 ISSUES = REPO + "/issues/new"
 NAME = "Mathusan Sharma Aiyadurai Iyer"
+LINKEDIN = "https://www.linkedin.com/in/mathusansharma"
 DATE = {"de": "5. Dezember 2026", "en": "5 December 2026", "fr": "5 décembre 2026", "es": "5 de diciembre de 2026", "ta": "5 டிசம்பர் 2026"}
 
 INFO = {
@@ -272,4 +273,4 @@ for l in INFO:
     INFO[l].update(FS[l])
 
 def data():
-    return {"i": INFO, "email": EMAIL, "repo": REPO, "issues": ISSUES, "name": NAME, "key": FORM_KEY}
+    return {"i": INFO, "email": EMAIL, "repo": REPO, "issues": ISSUES, "name": NAME, "linkedin": LINKEDIN, "key": FORM_KEY}
