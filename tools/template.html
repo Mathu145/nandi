@@ -853,7 +853,8 @@ $("onext").addEventListener("click",()=>{if(obStep>=OBN-1)return obDone();obStep
 $("oback").addEventListener("click",()=>{if(obStep>0){obStep--;obRender()}});
 $("oskip").addEventListener("click",obDone);
 $("obagain").addEventListener("click",obOpen);
-function footHtml(){const I=INF.i[st.l];return I.foot.map(x=>`<p>${esc(x)}</p>`).join("")+`<p class="by">${esc(I.by)} ${esc(INF.name)}</p><nav><a href="#datenschutz">${esc(I.priv)}</a><a href="#hilfe">${esc(I.help)}</a><a href="#rueckmeldung">${esc(I.fT)}</a></nav>`}
+const nameLink=()=>`<a href="${esc(INF.linkedin)}" target="_blank" rel="me noopener" aria-label="${esc(INF.name)} (LinkedIn)">${esc(INF.name)}<span aria-hidden="true"> ↗</span></a>`;
+function footHtml(){const I=INF.i[st.l];return I.foot.map(x=>`<p>${esc(x)}</p>`).join("")+`<p class="by">${esc(I.by)} ${nameLink()}</p><nav><a href="#datenschutz">${esc(I.priv)}</a><a href="#hilfe">${esc(I.help)}</a><a href="#rueckmeldung">${esc(I.fT)}</a></nav>`}
 function formHtml(I){return `<p>${esc(I.fI)}</p><form class="fb" id="fbf" novalidate>
   <p class="fl">${esc(I.fA)}</p><div class="chips" role="radiogroup">${I.fK.map((k,i)=>`<button type="button" role="radio" aria-checked="${i===0}" data-k="${i}">${esc(k)}</button>`).join("")}</div>
   <label class="fl" for="fbm">${esc(I.fM)}</label><textarea id="fbm" rows="6" placeholder="${esc(I.fMp)}" required></textarea>
@@ -881,7 +882,7 @@ function renderInfo(){const I=INF.i[st.l],pv=location.hash==="#datenschutz",fbp=
   const ttl=pv?I.privT:fbp?I.fT:I.helpT;document.title=ttl+" · Nandi";
   let h=`<button class="ib2" id="infoback">‹ ${esc(I.back)}</button><h1>${esc(ttl)}</h1>`+(fbp?"":`<p class="stand">${esc(I.upd)} ${esc(I.date)}</p>`);
   if(fbp)h+=(INF.key?formHtml(I):"")+`<div class="cbtn"><a href="${esc(INF.issues)}" target="_blank" rel="noopener">${esc(I.gh)}<small>${esc(I.ghN)}</small></a></div>`;
-  else if(pv)h+=I.P.map(([a,b])=>`<h2>${esc(a)}</h2><p>${esc(b)}</p>`).join("");
+  else if(pv)h+=I.P.map(([a,b])=>`<h2>${esc(a)}</h2><p>${esc(b).replace(esc(INF.name),nameLink)}</p>`).join("");
   else{const [q,...rest]=I.H;
         h+=`<h2>${esc(q[0])}</h2><p>${esc(q[1])}</p><div class="cbtn"><a href="#rueckmeldung">${esc(I.fT)}<small>${esc(I.fLink)}</small></a><a href="${esc(INF.issues)}" target="_blank" rel="noopener">${esc(I.gh)}<small>${esc(I.ghN)}</small></a></div>`;
     h+=rest.map(([a,b])=>`<h2>${esc(a)}</h2><p>${esc(b)}</p>`).join("");

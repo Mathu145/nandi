@@ -10,6 +10,9 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-29
 
+### Hinzugefügt
+- **LinkedIn-Link beim Namen** (`tools/info_pages.py`, `tools/template.html`): Der Name in der Fusszeile («Erstellt von …») und in der Datenschutzerklärung («Verantwortlich») führt jetzt zum LinkedIn-Profil des Inhabers (neuer Tab, alle 5 Sprachen).
+
 ### Behoben
 - **Überschrift «Zurücksetzen» in den Einstellungen** (`tools/template.html`): Über den Knöpfen zum Zurücksetzen fehlte die Überschrift, weil die Kennung `sgp` doppelt vergeben war (auch bei «Pañcāṅgam»). Der Abschnitt hat jetzt die eigene Kennung `sgx`; die Überschrift erscheint in allen 5 Sprachen.
 
