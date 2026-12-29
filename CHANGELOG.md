@@ -8,6 +8,15 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 > Neueste Einträge stehen oben. Pro Tag ein Abschnitt; darin die Gruppen *Hinzugefügt*, *Geändert*, *Entfernt*.
 > Jeder Punkt nennt kurz, **was** und **wo** (Datei oder Bereich der Seite). Siehe auch `AGENTS.md` und `CLAUDE.md`.
 
+## 2026-12-29
+
+### Hinzugefügt
+- `docs/UEBERGABE.md`: Stand der Arbeit, Arbeitsweise des Inhabers, Prüfschritte und offene Entscheidungen für die Weiterarbeit (z. B. in Claude Code).
+- `docs/dhyanam-auftrag.md`, `docs/dhyanam-auftrag-sammlung2.md`: Auftragsvorlagen für die blockweise Dhyānam-Arbeit.
+
+### Geändert
+- `README.md` → Pendent: Lern-Erinnerung direkt von Nandi und doppelte Dhyāna-Verse ergänzt.
+
 ## 2026-12-28
 
 ### Behoben

@@ -75,6 +75,8 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 - E-Mail-Adresse aus der Git-Historie entfernen (Commits 42da881, 8f2f4e5) – braucht Umschreiben der Historie und Force-Push, nur nach ausdrücklicher Freigabe.
 - Grosse Texte (z. B. Tiruccentūr mit allen Liedern) später in kleinere Dateien teilen; Suchindex bei vielen Liedern in Teile aufteilen.
 - Tiruppugazh: Lieder 51 ff. in Blöcken zu 10 bis 1326. Lied 8 ist erst mit einer Quelle (mayuragiri.com) geprüft; sobald kaumaram.com erreichbar ist, nachprüfen.
+- Lern-Erinnerung direkt von Nandi (statt Kalender): Entscheidung des Inhabers offen – Vorschlag Cloudflare Workers + Web Push, siehe `docs/UEBERGABE.md`.
+- Dhyānam: doppelte Buchverse Nr. 120 (= 106) und Nr. 189 (= 174) – entfernen oder Hinweis ergänzen? (Inhaber fragen)
 - Dhyānam: alle 278 Verse der „Dhyāna Mañjarī“ sind drin; offen ist die unabhängige Prüfung aller Verse (Blöcke zu 10). Viele Verse ab Nr. 219 haben keine Quelle im Netz und sind nur am Seitenbild und Versmass geprüft (`unsure` in `tools/dhy_data/r09_t.py` bis `r14_t.py`). Balarāma steht ohne eigene Nummer bei Nr. 226. Unsicher im Gaṇapati-Block: 1, 19, 27, 37, 38, 40, 41 (siehe `unsure` in `tools/dhy_data/ganapati.py`).
 - Vākya-Pañcāṅgam: mit gedrucktem tamilischem Vākya-Kalender (Dez. 2026) abgeglichen, Abweichung ≤ ~20 Min. Restabweichung (wächst gegen Neumond) eventuell später feinjustieren.
 - Śivapūjā Vedamantrāḥ, noch nicht übertragen (Grantha-Druck nicht sicher lesbar, keine Vedastelle zugeordnet): 9–18, 41–47, 49, 51, 62, 71, 79, 83, 85, 87, 89–91, 93, 98, 101, 102, 107, 116, 118, 122–129, 140, 142–144, 147, 148, 151, 152, 156, 162, 165, 166, 168, 171, 176. Hilfe: pro Nummer die ersten Worte angeben.
