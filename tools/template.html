@@ -853,7 +853,7 @@ $("onext").addEventListener("click",()=>{if(obStep>=OBN-1)return obDone();obStep
 $("oback").addEventListener("click",()=>{if(obStep>0){obStep--;obRender()}});
 $("oskip").addEventListener("click",obDone);
 $("obagain").addEventListener("click",obOpen);
-const nameLink=()=>`<a href="${esc(INF.linkedin)}" target="_blank" rel="me noopener" aria-label="${esc(INF.name)} (LinkedIn)">${esc(INF.name)}<span aria-hidden="true"> ↗</span></a>`;
+const nameLink=()=>`<a href="${esc(INF.linkedin)}" target="_blank" rel="me noopener" aria-label="${esc(INF.name)} (LinkedIn)">${esc(INF.name)}</a>`;
 function footHtml(){const I=INF.i[st.l];return I.foot.map(x=>`<p>${esc(x)}</p>`).join("")+`<p class="by">${esc(I.by)} ${nameLink()}</p><nav><a href="#datenschutz">${esc(I.priv)}</a><a href="#hilfe">${esc(I.help)}</a><a href="#rueckmeldung">${esc(I.fT)}</a></nav>`}
 function formHtml(I){return `<p>${esc(I.fI)}</p><form class="fb" id="fbf" novalidate>
   <p class="fl">${esc(I.fA)}</p><div class="chips" role="radiogroup">${I.fK.map((k,i)=>`<button type="button" role="radio" aria-checked="${i===0}" data-k="${i}">${esc(k)}</button>`).join("")}</div>

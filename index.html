@@ -919,7 +919,7 @@ $("onext").addEventListener("click",()=>{if(obStep>=OBN-1)return obDone();obStep
 $("oback").addEventListener("click",()=>{if(obStep>0){obStep--;obRender()}});
 $("oskip").addEventListener("click",obDone);
 $("obagain").addEventListener("click",obOpen);
-const nameLink=()=>`<a href="${esc(INF.linkedin)}" target="_blank" rel="me noopener" aria-label="${esc(INF.name)} (LinkedIn)">${esc(INF.name)}<span aria-hidden="true"> ↗</span></a>`;
+const nameLink=()=>`<a href="${esc(INF.linkedin)}" target="_blank" rel="me noopener" aria-label="${esc(INF.name)} (LinkedIn)">${esc(INF.name)}</a>`;
 function footHtml(){const I=INF.i[st.l];return I.foot.map(x=>`<p>${esc(x)}</p>`).join("")+`<p class="by">${esc(I.by)} ${nameLink()}</p><nav><a href="#datenschutz">${esc(I.priv)}</a><a href="#hilfe">${esc(I.help)}</a><a href="#rueckmeldung">${esc(I.fT)}</a></nav>`}
 function formHtml(I){return `<p>${esc(I.fI)}</p><form class="fb" id="fbf" novalidate>
   <p class="fl">${esc(I.fA)}</p><div class="chips" role="radiogroup">${I.fK.map((k,i)=>`<button type="button" role="radio" aria-checked="${i===0}" data-k="${i}">${esc(k)}</button>`).join("")}</div>
@@ -1008,7 +1008,7 @@ applyZ();
 $("zm").addEventListener("click",()=>zoomBy(-1));
 $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
-const VER="503408546a68";let updShown=false;
+const VER="6b776e9bb002";let updShown=false;
 let toastT=0;function toast(m,k){const t=$("toast");t.textContent=m;t.dataset.k=k||"ok";t.hidden=false;clearTimeout(toastT);requestAnimationFrame(()=>requestAnimationFrame(()=>t.classList.add("on")));toastT=setTimeout(()=>{t.classList.remove("on");toastT=setTimeout(()=>{t.hidden=true},300)},1800)}
 function checkUpd(manual){if(updShown||!/^https?:$/.test(location.protocol)){if(manual&&!updShown)toast(UI[st.l].updOk);return}
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(manual&&!(j&&j.v&&j.v!==VER))toast(UI[st.l].updOk);if(j&&j.v&&j.v!==VER){let tried="";try{tried=sessionStorage.getItem("nandiUpd")||""}catch(e){}if(tried===j.v)return;updShown=true;updTo=j.v;if(st.un===false){doUpd();return}const u=UI[st.l];let n=15;$("updt").textContent=u.upd;$("updb").textContent=u.updB;
