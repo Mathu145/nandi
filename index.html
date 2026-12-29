@@ -1008,7 +1008,7 @@ applyZ();
 $("zm").addEventListener("click",()=>zoomBy(-1));
 $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
-const VER="6b776e9bb002";let updShown=false;
+const VER="f9ca015ca20c";let updShown=false;
 let toastT=0;function toast(m,k){const t=$("toast");t.textContent=m;t.dataset.k=k||"ok";t.hidden=false;clearTimeout(toastT);requestAnimationFrame(()=>requestAnimationFrame(()=>t.classList.add("on")));toastT=setTimeout(()=>{t.classList.remove("on");toastT=setTimeout(()=>{t.hidden=true},300)},1800)}
 function checkUpd(manual){if(updShown||!/^https?:$/.test(location.protocol)){if(manual&&!updShown)toast(UI[st.l].updOk);return}
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(manual&&!(j&&j.v&&j.v!==VER))toast(UI[st.l].updOk);if(j&&j.v&&j.v!==VER){let tried="";try{tried=sessionStorage.getItem("nandiUpd")||""}catch(e){}if(tried===j.v)return;updShown=true;updTo=j.v;if(st.un===false){doUpd();return}const u=UI[st.l];let n=15;$("updt").textContent=u.upd;$("updb").textContent=u.updB;
@@ -1082,7 +1082,10 @@ let ttm=0;const totop=()=>{const y=scrollY||document.documentElement.scrollTop;$
 addEventListener("scroll",totop,{passive:true});addEventListener("hashchange",()=>setTimeout(totop,50));
 $("totop").addEventListener("click",()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!$("sov").hidden){sClose();return}side(false);sheet(false);pop(false);return}if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||$("sheet").classList.contains("open"))return;if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)});
-window.addEventListener("hashchange",()=>{stopAll();render();window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
+const toTop=smooth=>window.scrollTo({top:0,behavior:smooth&&!matchMedia("(prefers-reduced-motion: reduce)").matches?"smooth":"auto"}),onStart=()=>isHome()&&!isInfo();
+window.addEventListener("hashchange",()=>{stopAll();render();toTop(!onStart())});
+/* Logo und «Start»: von überall sofort oben auf der Startseite; ist man schon dort, sanft nach oben scrollen */
+document.querySelectorAll('a[href="#start"]').forEach(a=>a.addEventListener("click",e=>{if(!onStart()||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();side(false);toTop(true)}));
 try{synth&&synth.addEventListener("voiceschanged",sayBtn)}catch(e){}
 {const PET=c=>`<svg viewBox="-6 -9 12 18"><path d="M0 -8 C5 -4 4.5 4 0 8 C-4.5 4 -5 -4 0 -8Z" fill="${c}"/><path d="M0 -6 C1.2 -2 1.2 3 0 6" stroke="rgba(0,0,0,.12)" stroke-width=".6" fill="none"/></svg>`;
  const COL=["var(--tint)","#f5f5f7","var(--tint)","#f7c948"];

@@ -1016,7 +1016,10 @@ let ttm=0;const totop=()=>{const y=scrollY||document.documentElement.scrollTop;$
 addEventListener("scroll",totop,{passive:true});addEventListener("hashchange",()=>setTimeout(totop,50));
 $("totop").addEventListener("click",()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!$("sov").hidden){sClose();return}side(false);sheet(false);pop(false);return}if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||$("sheet").classList.contains("open"))return;if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)});
-window.addEventListener("hashchange",()=>{stopAll();render();window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
+const toTop=smooth=>window.scrollTo({top:0,behavior:smooth&&!matchMedia("(prefers-reduced-motion: reduce)").matches?"smooth":"auto"}),onStart=()=>isHome()&&!isInfo();
+window.addEventListener("hashchange",()=>{stopAll();render();toTop(!onStart())});
+/* Logo und «Start»: von überall sofort oben auf der Startseite; ist man schon dort, sanft nach oben scrollen */
+document.querySelectorAll('a[href="#start"]').forEach(a=>a.addEventListener("click",e=>{if(!onStart()||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();side(false);toTop(true)}));
 try{synth&&synth.addEventListener("voiceschanged",sayBtn)}catch(e){}
 {const PET=c=>`<svg viewBox="-6 -9 12 18"><path d="M0 -8 C5 -4 4.5 4 0 8 C-4.5 4 -5 -4 0 -8Z" fill="${c}"/><path d="M0 -6 C1.2 -2 1.2 3 0 6" stroke="rgba(0,0,0,.12)" stroke-width=".6" fill="none"/></svg>`;
  const COL=["var(--tint)","#f5f5f7","var(--tint)","#f7c948"];
