@@ -10,6 +10,9 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-29
 
+### Geändert
+- **Logo führt immer an den Anfang der Startseite** (`tools/template.html`): Ein Klick auf das Nandi-Logo in der Kopfzeile oder auf «Start» in der Bibliothek öffnet von jeder Seite aus sofort die Startseite ganz oben. Ist man schon auf der Startseite, scrollt sie sanft nach oben (vorher blieb sie stehen); bei `prefers-reduced-motion` ohne Bewegung.
+
 ### Hinzugefügt
 - **LinkedIn-Link beim Namen** (`tools/info_pages.py`, `tools/template.html`): Der Name in der Fusszeile («Erstellt von …») und in der Datenschutzerklärung («Verantwortlich») führt jetzt zum LinkedIn-Profil des Inhabers (neuer Tab, alle 5 Sprachen).
 
