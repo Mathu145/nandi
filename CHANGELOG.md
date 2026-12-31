@@ -10,6 +10,21 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-31
 
+### Hinzugefügt (Seite intuitiver, Branch `feat/intuitiver`)
+- **Startseite** (`tools/template.html`): «Weiterlesen» mit der letzten Stelle (ist ein Text fertig, der nächste) und die Gruppen der Bibliothek als Kacheln; ein Tipp öffnet die Bibliothek bei dieser Gruppe.
+- **Favorit beim Titel** (`tools/template.html`): Das Buch-Symbol steht jetzt auch beim Lesen neben dem Titel.
+- **Wischen** (`tools/template.html`): links oder rechts zum nächsten oder vorherigen Vers.
+- **Ende des Textes** (`tools/template.html`): zeigt, was noch offen ist, und führt zum nächsten Text.
+- **Gesamttext zählt zum Fortschritt** (`tools/template.html`): Ein Vers zählt, wenn sein Ende 3 Sekunden sichtbar war; schnelles Scrollen zählt nicht.
+
+### Geändert (Seite intuitiver)
+- **Rundgang kürzer** (`tools/template.html`): das Wichtigste in 7 Schritten (Logo, Liṅga, Suche, Texte, Text auswählen, Weiterblättern, Einstellungen), danach auf Wunsch «Alles zeigen» mit weiteren 22 Schritten samt den neuen Funktionen.
+- **Bibliothek und Favoriten** öffnen einen angefangenen Text an der letzten Stelle statt am Anfang.
+- **Fortschritt eines Textes zurücksetzen** fragt zuerst nach.
+
+### Behoben (Seite intuitiver)
+- Auch bei der grössten Schrift ragt auf schmalen Handys nichts mehr über den Rand. «Wort für Wort» steht dort untereinander (`tools/template.html`).
+
 ### Hinzugefügt
 - **Rundgang nach der Einführung** (`tools/template.html`): führt in 25 kurzen Schritten durch die echte Seite, geordnet in 5 Teile – Startseite (Logo, Liṅga, Suche, Über Nandi, Meine Bibliothek, Pañcāṅgam, Saṅkalpam), Bibliothek (Menü, Gruppen, Text, Verse), Lesen (Titel, Ansicht, Bedeutung, Weiterblättern, Tags), Menüleiste (Suche, Schriftgrösse, Zahnrad) und alle Bereiche der Einstellungen. Der rote Rahmen pocht bei jedem Schritt. Teile lassen sich überspringen, der Rundgang ist jederzeit beendbar und unter «Daten und Zurücksetzen» wieder startbar; nach dem Neuladen geht er beim selben Schritt weiter. Er verändert den Lesefortschritt nicht. 5 Sprachen.
 - **Regel für neue Funktionen** (`AGENTS.md`, `CLAUDE.md`): Bei jeder neuen oder geänderten Funktion wird geprüft, ob sie in die Einführung oder in den Rundgang gehört.

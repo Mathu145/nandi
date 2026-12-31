@@ -41,7 +41,8 @@ async def main():
             await pg.wait_for_timeout(150); steps += 1
             if not await pg.evaluate("window.__h=document.querySelector('#trhole').getBoundingClientRect(),__h.width>20&&__h.height>20&&!!document.querySelector('#trp').textContent"):
                 fails.append(f"Rundgang: Schritt {steps} ohne Stelle oder Text")
-            await pg.click("#trg")
+            # am Ende des wichtigsten Teils «Alles zeigen» wählen
+            await pg.click("#trx" if await pg.evaluate("trx.textContent===%r" % "Alles zeigen") else "#trg")
         if steps < 20 or steps >= 60: fails.append(f"Rundgang: {steps} Schritte")
         fails += [f"JS-Fehler: {e}" for e in errs]
         await b.close()

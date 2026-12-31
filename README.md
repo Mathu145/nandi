@@ -11,7 +11,7 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
 - Startseite: Suche, Meine Bibliothek, Pañcāṅgam des Tages und Saṅkalpam (Dvīpa, Varṣa, Khaṇḍa nach Stotrasagar, dazu Land, Staat, Ort, Strasse). Der Ort folgt automatisch der Zeitzone und lässt sich in den Einstellungen ändern.
 - Eigene Seite «Über Nandi» (`#ueber`): Über Nandi und «Hindu-Dharma – oft gefragt» mit Quellen; erreichbar von der Startseite, der Bibliothek und der Fusszeile
 - Meine Bibliothek: Tippt man in der Bibliothek auf das Buch neben einem Text, wird er zum Favoriten: ganz rechts erscheint ein ॐ in der gewählten Schrift, und der Text steht auf der Startseite
-- Einführung beim ersten Besuch in 4 Schritten: Sprache, Schrift und Erscheinungsbild, Pañcāṅgam (Ort automatisch erkannt), Datenschutz; danach ein Rundgang durch alle Funktionen in 5 Teilen (beides in den Einstellungen erneut aufrufbar)
+- Einführung beim ersten Besuch in 4 Schritten: Sprache, Schrift und Erscheinungsbild, Pañcāṅgam (Ort automatisch erkannt), Datenschutz; danach ein Rundgang: das Wichtigste in 7 Schritten, auf Wunsch alles (beides in den Einstellungen erneut aufrufbar)
 - Einstellungen und Fortschritt werden pro Gerät gespeichert; Übertragung per Link
 - Lesefortschritt in Prozent pro Text und Gruppe; in der Bibliothek ist nur der Ast offen, in dem man liest; Bibliothek ein- und ausblendbar
 - Svaras im Taittirīya-Stil (Krishna Yajur Veda), ein- und ausblendbar
