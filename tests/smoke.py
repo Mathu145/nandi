@@ -22,14 +22,27 @@ async def main():
             await pg.evaluate(f"location.hash='#{tid}-ganz'"); await pg.wait_for_timeout(300)
             if not await pg.evaluate("document.querySelectorAll('.full .fv').length"):
                 fails.append(f"{tid}: Gesamttext leer")
-            first = await pg.evaluate(f"document.querySelector('#navg a[href^=\"#{tid}-\"]:not(.tfull)')?.getAttribute('href')")
-            if first:
-                await pg.evaluate(f"location.hash='{first}'"); await pg.wait_for_timeout(250)
-                if await pg.evaluate("document.querySelector('.loading[role=alert]')!==null"):
-                    fails.append(f"{tid}: Laden fehlgeschlagen")
+            await pg.evaluate(f"location.hash='#{tid}'"); await pg.wait_for_timeout(250)
+            if not await pg.evaluate("document.querySelectorAll('#main .verse, #main .cell').length"):
+                fails.append(f"{tid}: erster Abschnitt leer")
+            if await pg.evaluate("document.querySelector('.loading[role=alert]')!==null"):
+                fails.append(f"{tid}: Laden fehlgeschlagen")
         await pg.evaluate("location.hash='#start'"); await pg.wait_for_timeout(300)
         await pg.click("#hsearch"); await pg.fill("#sq", "Wasser"); await pg.wait_for_timeout(1500)
         if not await pg.evaluate("document.querySelectorAll('.sr').length"): fails.append("Suche ohne Treffer für 'Wasser'")
+        await pg.keyboard.press("Escape")
+        for h in ("ueber", "hilfe", "datenschutz"):
+            await pg.evaluate(f"location.hash='#{h}'"); await pg.wait_for_timeout(500)
+            if len(await pg.inner_text("#info")) < 800: fails.append(f"#{h}: Text fehlt")
+        # Rundgang: alle Schritte, jede Stelle muss vorhanden sein
+        await pg.evaluate("document.querySelector('#tagain').click()"); await pg.wait_for_timeout(200)
+        steps = 0
+        while await pg.evaluate("!document.querySelector('#tour').hidden") and steps < 60:
+            await pg.wait_for_timeout(150); steps += 1
+            if not await pg.evaluate("window.__h=document.querySelector('#trhole').getBoundingClientRect(),__h.width>20&&__h.height>20&&!!document.querySelector('#trp').textContent"):
+                fails.append(f"Rundgang: Schritt {steps} ohne Stelle oder Text")
+            await pg.click("#trg")
+        if steps < 20 or steps >= 60: fails.append(f"Rundgang: {steps} Schritte")
         fails += [f"JS-Fehler: {e}" for e in errs]
         await b.close()
     if fails:

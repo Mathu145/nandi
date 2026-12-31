@@ -156,7 +156,13 @@ print("Statische Seiten:", static_pages.build(os.path.join(HERE, ".."), TEXTS,
 SIDX = {"x": {s_: _put("s-x-" + s_, v) for s_, v in SX.items()}, "l": {L: _put("s-" + L, v) for L, v in SL.items()}}
 data = json.dumps({"texts": skel, "nums": NUMS, "files": FILES, "sidx": SIDX}, ensure_ascii=False, separators=(",", ":"))
 import know
-tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read().replace("__KNOW__", json.dumps({"k": know.K, "src": know.SRC}, ensure_ascii=False))
+tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
+# Lange Texte der Seiten «Über Nandi», Hilfe und Datenschutz: je Sprache eine Datei, erst bei Bedarf geladen
+import info_pages
+INFO = info_pages.data()
+INFO["know"], INFO["files"] = {L: know.K.get(L, know.K["en"])["h"] for L in LANGS}, {}
+for L in LANGS:
+    INFO["files"][L] = _put("info-" + L, {**{k: INFO["i"][L].pop(k) for k in ("P", "H", "F")}, "know": {**know.K.get(L, know.K["en"]), "srcs": know.SRC}})
 open(os.path.join(HERE, "..", "index.html"), "w", encoding="utf-8").write(tpl.replace("__DATA__", data))
 print("index.html gebaut:", ", ".join(f"{x['id']}={len(x['units'])}" for x in TEXTS))
 
@@ -237,7 +243,7 @@ html = (html.replace("__PANCHJS__", open(os.path.join(HERE, "panchanga.js"), enc
             .replace("__ZONES__", json.dumps(ZONES, separators=(",", ":")))
             .replace("__ZALIAS__", json.dumps(ALIAS, separators=(",", ":")))
             .replace("__FAVICON__", fav)
-            .replace("__INFO__", json.dumps(__import__("info_pages").data(), ensure_ascii=False))
+            .replace("__INFO__", json.dumps(INFO, ensure_ascii=False, separators=(",", ":")))
             .replace("__SKDATA__", json.dumps({"sub": SUB, "cont": CONT, "sk": SK, "w": SKWS}, ensure_ascii=False, separators=(",", ":"))))
 import hashlib
 VER = hashlib.sha1(html.encode("utf-8")).hexdigest()[:12]
