@@ -51,6 +51,7 @@ a{color:var(--tint)}
 .grp{font:600 22px/1.2 var(--head);color:var(--lab);display:flex;align-items:center;gap:10px;margin:14px 0 8px;padding:12px 14px;border:1px solid var(--sep);border-radius:14px;background:var(--goldbg);width:100%;cursor:pointer;text-align:left}
 .grp svg{color:var(--gold);flex:none}.grp .gname{flex:1}.grp .gcount{font:500 13px var(--ui);color:var(--gold);background:var(--bg2);border:1px solid var(--sep);border-radius:10px;padding:2px 8px}
 .grp svg,.disc svg{transition:transform .2s}.grp[aria-expanded=false] svg,.disc[aria-expanded=false] svg{transform:rotate(-90deg)}
+.grp .gname .ring{margin:5px 0 0;font:500 12px var(--ui);gap:6px}
 .nav{list-style:none;margin:0;padding:0}
 .item{display:flex;align-items:center;gap:2px}
 .item a{flex:1;display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 10px;border-radius:10px;color:var(--lab);text-decoration:none;font-size:17px;line-height:1.25}
@@ -559,7 +560,7 @@ const SOON=[["Purāṇa",{ta:"புராணங்கள் – சிவ ப�
 const AUDIO={}; /* Aufnahmen: AUDIO["gu-v1"]="audio/gu-v1.mp3" */
 const SV=/[॒̱॑᳚᳴̍̎]/g;
 const BCP={ta:"ta-IN",de:"de-DE",en:"en-GB",fr:"fr-FR",es:"es-ES"};
-const DEF={v:2,s:"gran",l:"en",th:"light",pm:"drk",sv:true,lat:true,z:1,sb:true,fold:{},tz:"auto",un:true};
+const DEF={v:2,s:"gran",l:"en",th:"light",pm:"drk",sv:true,lat:true,z:1,sb:true,tz:"auto",un:true};
 const st=Object.assign(JSON.parse(JSON.stringify(DEF)),{prog:{}});
 try{Object.assign(st,JSON.parse(localStorage.getItem("nandi")||"{}"))}catch(e){}
 try{const o=JSON.parse(localStorage.getItem("nandi-gu")||"null");if(o&&!localStorage.getItem("nandi")){if(o.prog&&o.prog.gu)st.prog.gu=o.prog.gu;else if(Array.isArray(o.read))st.prog.gu=o.read}}catch(e){}
@@ -582,7 +583,14 @@ const href=(t,u)=>"#"+t.id+"-"+u.id,hfull=t=>"#"+t.id+"-ganz",hverse=t=>{const k
 const sv=x=>st.sv?x:x.replace(SV,"");
 const lab=(t,x,u)=>x.h?x.n+" · "+(x.h[st.s]||x.h.iast):typeof x.n==="number"?(x.g?u[x.g]+" · ":"")+u[t.unit].replace("{n}",x.n):x.n==="E"?u.end:u.shanti;
 const rd=tid=>(st.prog[tid]=st.prog[tid]||[]);
-const folded=(tid,cur)=>tid in st.fold?st.fold[tid]:tid!==cur;
+/* Lesefortschritt: gelesene Abschnitte und Prozent (0 nur, wenn nichts gelesen ist; 100 nur, wenn alles gelesen ist) */
+const cnt=t=>RU(t).filter(x=>rd(t.id).includes(x.id)).length;
+const pctOf=(n,m)=>!n?0:n>=m?100:Math.min(99,Math.max(1,Math.round(100*n/m)));
+const pctT=p=>(p/100).toLocaleString(st.l,{style:"percent"});
+const readT=t=>{const n=cnt(t),m=RU(t).length;return UI[st.l].readN.replace("{n}",n).replace("{t}",m)+(n?" · "+pctT(pctOf(n,m)):"")};
+/* Bibliothek: offen ist nur der Ast, in dem man liest, dazu höchstens eine selbst geöffnete Gruppe (g) und ein Text (t).
+   Beim Weitergehen schliessen sich diese wieder. cg/ct: eigener Ast von Hand geschlossen. */
+let nav={k:"",id:"",g:"",t:"",cg:false,ct:false},navAt=[{id:""},-1];
 const synth=window.speechSynthesis;let speaking=false,audioEl=null;
 const pickVoice=bcp=>{try{const p=bcp.slice(0,2).toLowerCase(),vs=synth.getVoices().filter(v=>v.lang&&v.lang.replace("_","-").toLowerCase().startsWith(p));if(!vs.length)return null;
   const sc=v=>(v.lang.replace("_","-").toLowerCase()===bcp.toLowerCase()?2:0)+(/natural|neural|premium|enhanced|online/i.test(v.name)?6:0)+(/siri/i.test(v.name)?5:0)+(/google/i.test(v.name)?3:0)+(/microsoft/i.test(v.name)?1:0)-(/compact|espeak|eloquence/i.test(v.name)?6:0);
@@ -630,15 +638,23 @@ function chrome(){
   setMenu();applySb();
 }
 function sidebar(cur,ci){const FULLC=!!loc().full;
-  const u=UI[st.l],R=7,C=2*Math.PI*R;
-  const item=t=>{const r=rd(t.id),nr=RU(t).filter(x=>r.includes(x.id)).length,open=!folded(t.id,cur.id),isc=t.id===cur.id;
+  const u=UI[st.l],k=[cur.id,ci,FULLC].join();navAt=[cur,ci];
+  const moved=nav.k!==k;if(moved){const same=nav.id===cur.id;nav={k,id:cur.id,g:"",t:"",cg:same&&nav.cg,ct:same&&nav.ct}}
+  const bar=(p,x)=>`<span class="ring" role="img" aria-label="${esc(x)}"><span class="pbar"><i style="width:${Math.max(4,p)}%"></i></span>${pctT(p)}</span>`;
+  const item=t=>{const r=rd(t.id),nr=cnt(t),isc=t.id===cur.id,open=isc?!nav.ct:nav.t===t.id;
     const fv=st.fav.includes(t.id);
-    return `<li><div class="item"><button class="fav" data-fav="${t.id}" aria-pressed="${fv}" aria-label="${esc(fv?u.favRem:u.favAdd)}" title="${esc(fv?u.favRem:u.favAdd)}">${BOOK}</button><a href="${href(t,t.units[0])}" ${isc?'aria-current="page"':""}><span class="tt"><span>${esc(t.title)}</span><span class="ring" aria-label="${nr} / ${t.units.length} ${esc(u.read2)}"><span class="pbar"><i style="width:${nr?Math.max(4,100*nr/RU(t).length):0}%"></i></span>${nr}/${RU(t).length}</span></span></a><button class="disc" data-fold="${t.id}" aria-expanded="${open}" aria-label="${esc(u.tocT)}">${CHEV}</button><span class="omr">${fv?OMK():""}</span></div>
+    return `<li><div class="item"><button class="fav" data-fav="${t.id}" aria-pressed="${fv}" aria-label="${esc(fv?u.favRem:u.favAdd)}" title="${esc(fv?u.favRem:u.favAdd)}">${BOOK}</button><a href="${href(t,t.units[0])}" ${isc?'aria-current="page"':""}><span class="tt"><span>${esc(t.title)}</span>${nr?bar(pctOf(nr,RU(t).length),readT(t)):""}</span></a><button class="disc" data-fold="${t.id}" aria-expanded="${open}" aria-label="${esc(u.tocT)}">${CHEV}</button><span class="omr">${fv?OMK():""}</span></div>
      <ul class="toc" ${open?"":"hidden"}><li><a class="tfull" href="${hfull(t)}" ${isc&&FULLC?'aria-current="true"':""}>${FICON}<span>${esc(u.full)}</span></a></li>${t.units.map((x,j)=>`<li><a href="${href(t,x)}" ${isc&&!FULLC&&j===ci?'aria-current="true"':""}>${r.includes(x.id)?DONE:TODO}<span>${esc(lab(t,x,u))}</span></a></li>`).join("")}</ul>
      </li>`};
-  $("navg").innerHTML=GRP.filter(g=>T.some(t=>t.grp===g.id)).map(g=>{const ts=T.filter(t=>t.grp===g.id),fo=!!st.fold[g.id]&&!ts.some(t=>t.id===cur.id&&!isHome());
-    return `<button class="grp" data-grp="${g.id}" aria-expanded="${!fo}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span class="gname">${esc(gname(g))}</span><span class="gcount">${ts.length}</span></button><ul class="nav" ${fo?"hidden":""}>${ts.map(item).join("")}</ul>`}).join("");
+  $("navg").innerHTML=GRP.filter(g=>T.some(t=>t.grp===g.id)).map(g=>{const ts=T.filter(t=>t.grp===g.id),own=ts.some(t=>t.id===cur.id),fo=own?nav.cg:nav.g!==g.id,gn=ts.reduce((a,t)=>a+cnt(t),0),gm=ts.reduce((a,t)=>a+RU(t).length,0);
+    return `<button class="grp" data-grp="${g.id}" aria-expanded="${!fo}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span class="gname">${esc(gname(g))}${gn?bar(pctOf(gn,gm),pctT(pctOf(gn,gm))+" "+u.read2):""}</span><span class="gcount">${ts.length}</span></button><ul class="nav" ${fo?"hidden":""}>${ts.map(item).join("")}</ul>`}).join("");
+  if(moved)navShow();
 }
+/* aktuelle Stelle in der Bibliothek sichtbar halten, ohne die Seite selbst zu bewegen */
+function navShow(){const s=$("side"),n=$("navg"),a=n.querySelector(".toc:not([hidden]) [aria-current=true]")||n.querySelector("[aria-current=page]");if(!a||!a.offsetHeight){if(!navAt[0].id)s.scrollTop=0;return}
+  const b=s.getBoundingClientRect(),c=a.getBoundingClientRect();if(c.top<b.top+60||c.bottom>b.bottom-60)s.scrollTop+=c.top-b.top-b.height/3}
+/* nach dem Auf- oder Zuklappen bleiben Knopf und Tastaturfokus an ihrem Ort */
+function navFold(sel){const s=$("side"),y=document.querySelector(sel).getBoundingClientRect().top;sidebar(...navAt);const b=document.querySelector(sel);s.scrollTop+=b.getBoundingClientRect().top-y;b.focus({preventScroll:true})}
 /* Einleitungen über 4 Zeilen auf 3 kürzen, mit «Mehr»/«Weniger»; offen bleibt sie, solange man im selben Text ist */
 let ledeOpen="";
 function ledeCut(id){const p=$("lede"),b=$("lmore"),u=UI[st.l],open=ledeOpen===id;p.classList.remove("cut");const lh=parseFloat(getComputedStyle(p).lineHeight)||22,long=p.scrollHeight>lh*4.5;
@@ -656,7 +672,7 @@ function render(){
   if(!resetting&&!FULL&&!rd(t.id).includes(v.id)){rd(t.id).push(v.id);save()}
   document.title="Nandi – "+t.title;$("title").textContent=t.title;$("lede").textContent=t.lede[L];ledeCut(t.id);
   $("ztop").hidden=false;
-  {const nr=RU(t).filter(x=>rd(t.id).includes(x.id)).length,m=u.readN.replace("{n}",nr).replace("{t}",RU(t).length);$("meta").textContent=m;$("popm").textContent=m;$("poph").textContent=t.title;$("tmenu").setAttribute("aria-label",t.title+" – "+u.tmen)}
+  {const m=readT(t);$("meta").textContent=m;$("popm").textContent=m;$("poph").textContent=t.title;$("tmenu").setAttribute("aria-label",t.title+" – "+u.tmen)}
   $("pstart").querySelector("span").textContent=u.start;
   {const a=$("vmv"),b=$("vmf");a.textContent=u.vbv;b.textContent=u.full;a.setAttribute("href",hverse(t));b.setAttribute("href",hfull(t));a.setAttribute("aria-selected",!FULL);b.setAttribute("aria-selected",FULL)}$("preset").querySelector("span").textContent=u.rst;$("pcancel").querySelector("span").textContent=u.cancel;
   $("navbar").classList.toggle("isfull",FULL);renderTags(t);$("eyebrow").textContent=gname(GRP.find(g=>g.id===t.grp)||GRP[0]);
@@ -902,15 +918,14 @@ function renderTags(t){const u=UI[st.l],mine=(st.tags||{})[t.id]||[];
 function renderHome(){
   const u=UI[st.l],L=st.l,s=st.s;document.title="Nandi";$("ztop").hidden=true;
   $("htag").textContent=u.tag;$("hpanh").textContent=u.pan;$("habl").textContent=u.aboutH+" · "+(KNOW.k[L]||KNOW.k.en).h;$("hlibh").textContent=u.mylib;
-  const cnt=t=>RU(t).filter(x=>rd(t.id).includes(x.id)).length;
   renderPanch();renderSk();$("hfoot").innerHTML=footHtml();
   const fv=T.filter(t=>st.fav.includes(t.id));
-  $("hlib").innerHTML=fv.length?`<div class="group">${fv.map(t=>`<div class="ccard fv"><button class="fav" data-fav="${t.id}" aria-pressed="true" aria-label="${esc(u.favRem)}" title="${esc(u.favRem)}">${BOOK}</button><a class="cin" href="${href(t,t.units[0])}"><span class="tx"><b>${esc(t.title)}</b><small>${esc(gname(GRP.find(g=>g.id===t.grp)||GRP[0]))} · ${esc(u.readN.replace("{n}",cnt(t)).replace("{t}",RU(t).length))}</small><span class="pbar wide"><i style="width:${cnt(t)?Math.max(3,100*cnt(t)/RU(t).length):0}%"></i></span></span>${GO}</a><span class="omr">${OMK()}</span></div>`).join("")}</div>`
+  $("hlib").innerHTML=fv.length?`<div class="group">${fv.map(t=>`<div class="ccard fv"><button class="fav" data-fav="${t.id}" aria-pressed="true" aria-label="${esc(u.favRem)}" title="${esc(u.favRem)}">${BOOK}</button><a class="cin" href="${href(t,t.units[0])}"><span class="tx"><b>${esc(t.title)}</b><small>${esc(gname(GRP.find(g=>g.id===t.grp)||GRP[0]))} · ${esc(readT(t))}</small><span class="pbar wide"><i style="width:${cnt(t)?Math.max(3,100*cnt(t)/RU(t).length):0}%"></i></span></span>${GO}</a><span class="omr">${OMK()}</span></div>`).join("")}</div>`
     :`<div class="group"><div class="cell favempty">${OMK()}<div><p>${omTxt(u.favEmpty)}</p><button id="favopen">${esc(u.favOpen)}</button></div></div></div>`;
   sidebar({id:""},-1);
 }
 function go(d){if(isHome())return;const{t,i,full}=loc();if(full)return;const j=i+d;if(j<0||j>=t.units.length)return;location.hash=href(t,t.units[j]).slice(1)}
-function side(o){$("side").classList.toggle("open",o);$("scrim").classList.toggle("on",o||$("sheet").classList.contains("open"));$("menu").setAttribute("aria-expanded",o)}
+function side(o){if(o&&!$("side").classList.contains("open")){nav.k="";sidebar(...navAt)}$("side").classList.toggle("open",o);$("scrim").classList.toggle("on",o||$("sheet").classList.contains("open"));$("menu").setAttribute("aria-expanded",o)}
 /* Einstellungen: Übersicht (setPg "") mit Unterseiten */
 let setPg="";
 const PGS=[["lng",u=>u.lng,()=>LG.find(x=>x[0]===st.l)[1]],["view",u=>u.pgV,()=>SC.find(x=>x[0]===st.s)[2]],
@@ -942,9 +957,9 @@ addEventListener("resize",applySb);
 $("aa").addEventListener("click",()=>sheet(!$("sheet").classList.contains("open"),isHome()?"":"view"));
 $("done").addEventListener("click",()=>{sheet(false);$("aa").focus()});
 $("scrim").addEventListener("click",()=>{side(false);sheet(false);pop(false)});
-$("navg").addEventListener("click",e=>{const b=e.target.closest(".grp");if(!b)return;const g=b.dataset.grp;st.fold[g]=b.getAttribute("aria-expanded")==="true";save();const{t,i}=loc();sidebar(t,i)});
+$("navg").addEventListener("click",e=>{const b=e.target.closest(".grp");if(!b)return;const g=b.dataset.grp,o=b.getAttribute("aria-expanded")==="true";if(T.some(t=>t.grp===g&&t.id===nav.id))nav.cg=o;else nav.g=o?"":g;navFold(`.grp[data-grp="${g}"]`)});
 $("side").addEventListener("click",e=>{
-  const f=e.target.closest("[data-fold]");if(f){const{t,i}=loc(),id=f.dataset.fold;st.fold[id]=!folded(id,t.id);save();sidebar(t,i);return}
+  const f=e.target.closest("[data-fold]");if(f){const id=f.dataset.fold,o=f.getAttribute("aria-expanded")==="true";if(id===nav.id)nav.ct=o;else nav.t=o?"":id;navFold(`[data-fold="${id}"]`);return}
   if(e.target.closest("a")&&innerWidth<900)side(false)});
 $("pmode").addEventListener("click",e=>{const b=e.target.closest("[data-pm]");if(!b)return;st.pm=b.dataset.pm;save();chrome();render()});
 $("theme").addEventListener("click",e=>{const b=e.target.closest("[data-th]");if(!b)return;st.th=b.dataset.th;save();chrome()});
@@ -1008,7 +1023,7 @@ async function sRun(){const u=UI[st.l],q=NRM($("sq").value.trim()).o,MAX=150,tok
   if(tok!==sTok)return;
   const out=[];let n=0;
   if(!sScope)for(const it of idx){if(it.v||!(NRM(it.t.title).o.includes(q)||it.f.some(([,,N])=>N.o.includes(q))))continue;n++;
-    out.push(`<a class="sr srt" href="${hverse(it.t)}"><b>${esc(it.t.title)}</b><small>${esc(gname(GRP.find(g=>g.id===it.t.grp)||GRP[0]))} · ${esc(u.readN.replace("{n}",RU(it.t).filter(x=>rd(it.t.id).includes(x.id)).length).replace("{t}",RU(it.t).length))}</small></a>`)}
+    out.push(`<a class="sr srt" href="${hverse(it.t)}"><b>${esc(it.t.title)}</b><small>${esc(gname(GRP.find(g=>g.id===it.t.grp)||GRP[0]))} · ${esc(readT(it.t))}</small></a>`)}
   for(const it of idx){if(sScope?it.t!==sScope:!it.v)continue;
     for(const[k,x,N]of it.f){const p=N.o.indexOf(q);if(p<0)continue;n++;if(out.length<MAX){
       const a=N.m[p],b=N.m[p+q.length-1]+1,s0w=Math.max(0,a-60),sp=s0w?x.indexOf(" ",s0w):-1,s0=sp>=0&&sp<a?sp+1:s0w,s1w=Math.min(x.length,b+80),ep=x.lastIndexOf(" ",s1w),s1=s1w<x.length&&ep>b?ep:s1w;

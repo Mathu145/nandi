@@ -11,6 +11,8 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ## 2026-12-31
 
 ### Geändert
+- **Bibliothek klappt sich selbst zu** (`tools/template.html`): Offen bleibt nur der Ast, in dem man gerade liest (z. B. Veda › Bhāgya Sūktam › Mantra 7). Andere Gruppen und Texte lassen sich öffnen und schliessen sich wieder, sobald man weitergeht. Auf der Startseite ist alles geschlossen; die aktuelle Stelle bleibt sichtbar.
+- **Lesefortschritt in Prozent** (`tools/template.html`): bei jedem angefangenen Text und jeder Gruppe in der Bibliothek, dazu unter dem Titel, in «Meine Bibliothek» und in der Suche.
 - **Einführung einfacher** (`tools/template.html`): 4 statt 10 Schritte – Sprache; Schrift mit Hell/Dunkel; Pañcāṅgam mit automatisch erkanntem Ort; kurze Übersicht zu Bibliothek, Suche und Einstellungen samt Hinweis zum Datenschutz. Svaras, Ort, Aktualisierungen, App und Lern-Erinnerung stellt man in den Einstellungen ein. 5 Sprachen.
 - **Einstellungen übersichtlich** (`tools/template.html`): statt 12 Abschnitten untereinander eine Übersicht mit 6 Bereichen (Sprache, Schrift und Anzeige, Pañcāṅgam und Ort, Lern-Erinnerung, App und Aktualisierung, Daten und Zurücksetzen), rechts jeweils die aktuelle Einstellung.
   - Beim Lesen öffnet das Zahnrad direkt «Schrift und Anzeige»; «Ort ändern» öffnet direkt «Pañcāṅgam und Ort».

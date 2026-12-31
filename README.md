@@ -13,7 +13,7 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
 - Meine Bibliothek: Tippt man in der Bibliothek auf das Buch neben einem Text, wird er zum Favoriten: ganz rechts erscheint ein ॐ in der gewählten Schrift, und der Text steht auf der Startseite
 - Einführung beim ersten Besuch in 4 Schritten: Sprache, Schrift und Erscheinungsbild, Pañcāṅgam (Ort automatisch erkannt), kurze Übersicht (in den Einstellungen erneut aufrufbar)
 - Einstellungen und Fortschritt werden pro Gerät gespeichert; Übertragung per Link
-- Lesefortschritt pro Text, Bibliothek ein- und ausblendbar
+- Lesefortschritt in Prozent pro Text und Gruppe; in der Bibliothek ist nur der Ast offen, in dem man liest; Bibliothek ein- und ausblendbar
 - Svaras im Taittirīya-Stil (Krishna Yajur Veda), ein- und ausblendbar
 - Vorlesen der Erklärungen mit der Stimme des Geräts; Platz für echte Rezitationen (`audio/`)
 
