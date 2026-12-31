@@ -10,6 +10,9 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-31
 
+### Hinzugefügt
+- **Rundgang nach der Einführung** (`tools/template.html`): führt in 7 kurzen Schritten durch die echte Seite – Pañcāṅgam, Bibliothek, Text auswählen, Lesen, Weiterblättern, Suche, Einstellungen. Freiwillig, jederzeit beendbar, später unter «Daten und Zurücksetzen» wieder startbar. Er verändert den Lesefortschritt nicht. 5 Sprachen. Der letzte Schritt der Einführung bietet ihn an und ersetzt die bisherige Textübersicht.
+
 ### Geändert
 - **Bibliothek klappt sich selbst zu** (`tools/template.html`): Offen bleibt nur der Ast, in dem man gerade liest (z. B. Veda › Bhāgya Sūktam › Mantra 7). Andere Gruppen und Texte lassen sich öffnen und schliessen sich wieder, sobald man weitergeht. Auf der Startseite ist alles geschlossen; die aktuelle Stelle bleibt sichtbar.
 - **Lesefortschritt in Prozent** (`tools/template.html`): bei jedem angefangenen Text und jeder Gruppe in der Bibliothek, dazu unter dem Titel, in «Meine Bibliothek» und in der Suche.
