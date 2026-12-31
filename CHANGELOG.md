@@ -10,6 +10,12 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-31
 
+### Geändert
+- **Einstellungen übersichtlich** (`tools/template.html`): statt 12 Abschnitten untereinander eine Übersicht mit 6 Bereichen (Sprache, Schrift und Anzeige, Pañcāṅgam und Ort, Lern-Erinnerung, App und Aktualisierung, Daten und Zurücksetzen), rechts jeweils die aktuelle Einstellung.
+  - Beim Lesen öffnet das Zahnrad direkt «Schrift und Anzeige»; «Ort ändern» öffnet direkt «Pañcāṅgam und Ort».
+  - Felder für Zeitzone, Kontinent, Land und Region erscheinen nur noch, wenn man sie ändern kann.
+  - Kürzere Erklärungen; Zurücksetzen steht abgesetzt am Schluss. 5 Sprachen.
+
 ### Behoben
 - **Wörter nicht mehr mitten im Wort umgebrochen** (`tools/template.html`): Neuere Browser haben Grantha im Gesamttext und in langen Versen nach jeder Silbe umgebrochen. Jetzt bleibt jedes Wort zusammen, das auf eine Zeile passt.
 - **Grantha-Schrift bei «Wort für Wort» und in Vers-Überschriften**: Die Schrift fehlte in der Schriftliste, der Browser nahm eine Ersatzschrift (schräg, gesperrt, evtl. leere Kästchen). Jetzt überall die mitgelieferte Grantha-Schrift.
