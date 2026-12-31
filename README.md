@@ -8,7 +8,8 @@ Die heiligen Schriften der Shiva-Bhaktas – Vers für Vers, mit verständlicher
 - Originaltext in Grantha (Standard), Tamil, Devanagari und IAST
 - Übersetzung, Erklärung und „Wort für Wort“ auf Tamil (Standard), Deutsch, Englisch, Französisch und Spanisch
 - Helles (weiss/rot) oder dunkles (schwarz/rot) Erscheinungsbild
-- Startseite: Über Nandi, Meine Bibliothek, Pañcāṅgam des Tages und Saṅkalpam (Dvīpa, Varṣa, Khaṇḍa nach Stotrasagar, dazu Land, Staat, Ort, Strasse). Der Ort folgt automatisch der Zeitzone und lässt sich in den Einstellungen ändern.
+- Startseite: Suche, Meine Bibliothek, Pañcāṅgam des Tages und Saṅkalpam (Dvīpa, Varṣa, Khaṇḍa nach Stotrasagar, dazu Land, Staat, Ort, Strasse). Der Ort folgt automatisch der Zeitzone und lässt sich in den Einstellungen ändern.
+- Eigene Seite «Über Nandi» (`#ueber`): Über Nandi und «Hindu-Dharma – oft gefragt» mit Quellen; erreichbar von der Startseite, der Bibliothek und der Fusszeile
 - Meine Bibliothek: Tippt man in der Bibliothek auf das Buch neben einem Text, wird er zum Favoriten: ganz rechts erscheint ein ॐ in der gewählten Schrift, und der Text steht auf der Startseite
 - Einführung beim ersten Besuch: Sprache, Schrift, Erscheinungsbild, Zeitzone und Ort (je automatisch vom Gerät oder selbst gewählt), Anzeige, Favoriten (in den Einstellungen erneut aufrufbar)
 - Einstellungen und Fortschritt werden pro Gerät gespeichert; Übertragung per Link

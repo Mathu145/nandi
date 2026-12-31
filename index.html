@@ -130,7 +130,7 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
  .pcancel{display:none}
 }
 .lede{color:var(--lab2);font-size:15px;margin:10px 0 0;max-width:60ch}
-.know h2.gh{margin-top:22px}.klede{color:var(--lab2);font-size:15px;margin:-2px 4px 10px;line-height:1.5}
+.klede{color:var(--lab2);font-size:15px;margin:-2px 4px 10px;line-height:1.5}
 .kq{border-bottom:1px solid var(--sep)}.kq:last-child{border-bottom:0}.kq summary{list-style:none;cursor:pointer;padding:14px 44px 14px 16px;font-weight:600;font-size:16px;position:relative;color:var(--lab)}
 .kq summary::-webkit-details-marker{display:none}.kq summary::after{content:"";position:absolute;right:18px;top:50%;width:8px;height:8px;border-right:2px solid var(--gold,var(--tint));border-bottom:2px solid var(--gold,var(--tint));transform:translateY(-70%) rotate(45deg);transition:transform .2s}
 .kq[open] summary::after{transform:translateY(-30%) rotate(225deg)}.kq summary:focus-visible{outline:2px solid var(--tint);outline-offset:-2px;border-radius:8px}
@@ -293,7 +293,11 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
 .hfoot nav{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:6px}.hfoot a,.info a{color:var(--tint)}
 .info{padding-top:12px}.info .ib2{display:inline-flex;align-items:center;gap:4px;border:0;background:none;color:var(--tint);font:500 16px var(--ui);padding:8px 0;cursor:pointer}
 .info h1{font:600 clamp(30px,7vw,40px)/1.15 var(--head);margin:10px 0 6px}.info .stand{color:var(--lab2);font-size:14px;margin:0 0 18px}
+.habl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 10px;width:fit-content;max-width:100%;min-height:44px;margin:10px auto 0;padding:4px 12px;color:var(--lab2);font-size:15px;line-height:1.4;text-align:center;text-decoration:none;border-radius:10px}
+.habl b{color:var(--tint);font-weight:600;text-decoration:underline;text-underline-offset:3px}.habl:hover{background:var(--hover)}
 .info h2{font:600 19px/1.3 var(--head);margin:26px 0 6px}.info p{font-size:calc(16px*var(--z,1));line-height:1.65;color:var(--lab);margin:0 0 10px}
+.info .know{margin-top:34px}.info .know h2{font-size:23px}.info .klede{color:var(--lab2);font-size:calc(15px*var(--z,1));line-height:1.5;margin:0 0 12px}
+.info .kq p{margin:0 16px 12px}.info .kq p:last-child{margin-bottom:16px}.info .ktd{color:var(--lab2)}
 .info .cbtn{display:flex;flex-direction:column;gap:10px;margin:14px 0}.info .cbtn a{display:block;padding:14px 16px;border-radius:14px;background:var(--bg3);text-decoration:none;font-weight:600}
 .info .cbtn small{display:block;font-weight:400;color:var(--lab2);font-size:13px}
 .info dt{font-weight:600;margin-top:14px;font-size:calc(16px*var(--z,1))}.info dd{margin:4px 0 0;color:var(--lab2);line-height:1.6;font-size:calc(15px*var(--z,1))}
@@ -340,8 +344,6 @@ h1{font:700 clamp(28px,5vw,34px)/1.15 var(--uid);letter-spacing:-.025em;margin:0
 .soonrow+.soonrow{border-top:.5px solid var(--sep)}
 .soonrow b{color:var(--lab);font-weight:500;font-size:17px;display:block}.soonrow small{font-size:13px}
 .soonrow .badge{margin-left:auto;font-size:13px;padding:3px 10px;border-radius:12px;background:var(--bg3);color:var(--lab2);white-space:nowrap}
-.about .cell p{margin:0 0 10px;font-size:16px;line-height:1.6}.about .cell p:last-child{margin:0}
-:root[lang=ta] .about .cell p{line-height:1.75}
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}
 .how div{background:var(--bg2);border-radius:12px;padding:14px 16px}
 .how b{display:block;font-size:15px;margin-bottom:4px}.how span{font-size:15px;color:var(--lab2)}
@@ -412,7 +414,7 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
 <aside class="side" id="side">
   <a class="brand" href="#start"><svg width="24" height="24" viewBox="0 0 150 124" aria-hidden="true"><use href="#linga"/></svg>Nandi</a>
   <h2 id="libt"></h2>
-  <ul class="nav"><li><div class="item"><a href="#start" id="navstart"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg><span id="navstartt"></span></a></div></li></ul>
+  <ul class="nav"><li><div class="item"><a href="#start" id="navstart"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg><span id="navstartt"></span></a></div></li><li><div class="item"><a href="#ueber" id="navueber"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8v.01"/></svg><span id="navuebert"></span></a></div></li></ul>
   <div id="navg"></div>
   <p class="soon" id="soon"></p>
 </aside>
@@ -429,9 +431,7 @@ h1{font-family:var(--head);font-weight:600;letter-spacing:-.005em}
   <svg class="yantra" viewBox="-100 -100 200 200" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true"><path d="M-80 -80 L-14 -80 L-14 -88 L-20 -88 L-20 -92 L20 -92 L20 -88 L14 -88 L14 -80 L80 -80 L80 -14 L88 -14 L88 -20 L92 -20 L92 20 L88 20 L88 14 L80 14 L80 80 L14 80 L14 88 L20 88 L20 92 L-20 92 L-20 88 L-14 88 L-14 80 L-80 80 L-80 14 L-88 14 L-88 20 L-92 20 L-92 -20 L-88 -20 L-88 -14 L-80 -14Z" stroke-width="1.4"/><path d="M-74 -74 L-14 -74 L-14 -82 L-20 -82 L-20 -86 L20 -86 L20 -82 L14 -82 L14 -74 L74 -74 L74 -14 L82 -14 L82 -20 L86 -20 L86 20 L82 20 L82 14 L74 14 L74 74 L14 74 L14 82 L20 82 L20 86 L-20 86 L-20 82 L-14 82 L-14 74 L-74 74 L-74 14 L-82 14 L-82 20 L-86 20 L-86 -20 L-82 -20 L-82 -14 L-74 -14Z" stroke-width=".8" opacity=".6"/><circle r="62" stroke-width="1"/><path d="M-13.01 -31.41Q-15.09 -49.76 0 -58Q15.09 -49.76 13.01 -31.41M13.01 -31.41Q24.51 -45.86 41.01 -41.01Q45.86 -24.51 31.41 -13.01M31.41 -13.01Q49.76 -15.09 58 0Q49.76 15.09 31.41 13.01M31.41 13.01Q45.86 24.51 41.01 41.01Q24.51 45.86 13.01 31.41M13.01 31.41Q15.09 49.76 0 58Q-15.09 49.76 -13.01 31.41M-13.01 31.41Q-24.51 45.86 -41.01 41.01Q-45.86 24.51 -31.41 13.01M-31.41 13.01Q-49.76 15.09 -58 0Q-49.76 -15.09 -31.41 -13.01M-31.41 -13.01Q-45.86 -24.51 -41.01 -41.01Q-24.51 -45.86 -13.01 -31.41" stroke-width="1.1"/><circle r="34" stroke-width="1"/><path d="M0 -30 L25.98 15 L-25.98 15Z" stroke-width="1.3"/><path d="M0 30 L-25.98 -15 L25.98 -15Z" stroke-width="1.3"/><circle r="3.2" fill="var(--tint)" stroke="none"/></svg>
   </section>
   <button class="hsearch" id="hsearch"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span></span></button>
-  <p class="gh" id="habouth"></p>
-  <div class="group about"><div class="cell" id="habout"></div></div>
-  <section class="know" id="know" aria-labelledby="knowh"><h2 class="gh" id="knowh"></h2><p class="klede" id="klede"></p><div class="group" id="kq"></div><details class="ksrc"><summary id="ksrch"></summary><ul id="ksrc"></ul></details></section>
+  <a class="habl" id="habl" href="#ueber"></a>
   <p class="gh" id="hlibh"></p><div id="hlib"></div>
   <p class="gh" id="hpanh"></p>
   <div class="group pan"><div class="cell">
@@ -558,7 +558,7 @@ if(!SC.some(x=>x[0]===st.s))st.s=DEF.s;if(!UI[st.l])st.l=DEF.l;
 const $=id=>document.getElementById(id);let resetting=false;
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const num=(n,s)=>String(n).split("").map(d=>D.nums[s][+d]).join("");
-function isInfo(){const h=location.hash.slice(1);return h==="datenschutz"||h==="hilfe"||h==="rueckmeldung"}
+function isInfo(){const h=location.hash.slice(1);return h==="ueber"||h==="datenschutz"||h==="hilfe"||h==="rueckmeldung"}
 function isHome(){const h=location.hash.slice(1);return h===""||h==="start"||isInfo()}
 function loc(){const h=location.hash.slice(1);if(h.endsWith("-ganz")){const t=T.find(x=>x.id===h.slice(0,-5));if(t){const k=t.units.findIndex(x=>x.id===(st.vp||{})[t.id]);return{t,i:k<0?0:k,full:true}}}for(const t of T){const p=t.id+"-";if(h.startsWith(p)){const i=t.units.findIndex(u=>u.id===h.slice(p.length));if(i>=0)return{t,i}}}
   // alte Dhyānam-Links (vor der Ordnung nach Gottheiten): Vers in seinem neuen Text suchen
@@ -606,7 +606,7 @@ function chrome(){
   const set=(id,x)=>{$(id).textContent=x};
   $("sbtn").setAttribute("aria-label",u.sr);$("sbtn").title=u.sr;$("hsearch").querySelector("span").textContent=u.srAll;$("totop").setAttribute("aria-label",u.totop);$("totop").title=u.totop;SIX=null;
   set("sga",u.appG);set("sgr",u.remG);renderApp();set("tzl",u.tzL);set("ltza",u.tzA);fillTz();set("sgy",u.sync);set("synch",u.syncHint);$("sync").querySelector("span").textContent=u.syncB;
-  set("libt",u.lib);set("navstartt",u.home);set("soon",u.soon);set("srch",u.src);set("sht",u.disp);set("done",u.done);set("sgt",u.theme);set("sgs",u.scr);set("sgl",u.lng);set("sgv",u.show);set("lsv",u.sv);set("llat",u.lat);set("lsz",u.size);set("sgu",u.updG);set("lun",u.updS);set("unh",u.updH);set("sgx",u.reset);set("rhint",u.rhint);
+  set("libt",u.lib);set("navstartt",u.home);set("navuebert",u.aboutH);set("soon",u.soon);set("srch",u.src);set("sht",u.disp);set("done",u.done);set("sgt",u.theme);set("sgs",u.scr);set("sgl",u.lng);set("sgv",u.show);set("lsv",u.sv);set("llat",u.lat);set("lsz",u.size);set("sgu",u.updG);set("lun",u.updS);set("unh",u.updH);set("sgx",u.reset);set("rhint",u.rhint);
   $("rall").querySelector("span").textContent=u.rall;$("rprog").querySelector("span").textContent=u.rprog;$("obagain").querySelector("span").textContent=u.obAg;
   $("theme").querySelectorAll("button").forEach(b=>{b.textContent=u[b.dataset.th];b.setAttribute("aria-checked",st.th===b.dataset.th)});
   $("sgp").textContent=u.pmT;$("pmode").querySelectorAll("button").forEach(b=>{b.textContent=b.dataset.pm==="drk"?u.pmD:u.pmV;b.setAttribute("aria-checked",(st.pm||"drk")===b.dataset.pm)});
@@ -626,10 +626,11 @@ function sidebar(cur,ci){const FULLC=!!loc().full;
   $("navg").innerHTML=GRP.filter(g=>T.some(t=>t.grp===g.id)).map(g=>{const ts=T.filter(t=>t.grp===g.id),fo=!!st.fold[g.id]&&!ts.some(t=>t.id===cur.id&&!isHome());
     return `<button class="grp" data-grp="${g.id}" aria-expanded="${!fo}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span class="gname">${esc(gname(g))}</span><span class="gcount">${ts.length}</span></button><ul class="nav" ${fo?"hidden":""}>${ts.map(item).join("")}</ul>`}).join("");
 }
+function navCur(id){["navstart","navueber"].forEach(x=>x===id?$(x).setAttribute("aria-current","page"):$(x).removeAttribute("aria-current"))}
 function render(){
   if(isInfo())return renderInfo();$("info").hidden=true;
   const home=isHome();$("home").hidden=!home;$("reader").hidden=home;document.querySelector(".tb").hidden=home;$("progbar").parentNode.hidden=home;
-  $("navstart").toggleAttribute("aria-current",home);if(home)$("navstart").setAttribute("aria-current","page");
+  navCur(home?"navstart":"");
   if(home)return renderHome();
   {const{t:lt}=loc();if(!lt.loaded){const u0=UI[st.l];$("title").textContent=lt.title;$("lede").textContent=lt.lede[st.l];$("main").innerHTML=`<p class="loading" role="status">${esc(u0.loading)}</p>`;
     loadText(lt).then(()=>{if(loc().t===lt)render()}).catch(()=>{if(loc().t===lt)$("main").innerHTML=`<p class="loading" role="alert">${esc(UI[st.l].loadErr)} <button class="pill" id="retry">${esc(UI[st.l].retry)}</button></p>`});return}}
@@ -920,7 +921,7 @@ $("oback").addEventListener("click",()=>{if(obStep>0){obStep--;obRender()}});
 $("oskip").addEventListener("click",obDone);
 $("obagain").addEventListener("click",obOpen);
 const nameLink=()=>`<a href="${esc(INF.linkedin)}" target="_blank" rel="me noopener" aria-label="${esc(INF.name)} (LinkedIn)">${esc(INF.name)}</a>`;
-function footHtml(){const I=INF.i[st.l];return I.foot.map(x=>`<p>${esc(x)}</p>`).join("")+`<p class="by">${esc(I.by)} ${nameLink()}</p><nav><a href="#datenschutz">${esc(I.priv)}</a><a href="#hilfe">${esc(I.help)}</a><a href="#rueckmeldung">${esc(I.fT)}</a></nav>`}
+function footHtml(){const I=INF.i[st.l];return I.foot.map(x=>`<p>${esc(x)}</p>`).join("")+`<p class="by">${esc(I.by)} ${nameLink()}</p><nav><a href="#ueber">${esc(UI[st.l].aboutH)}</a><a href="#datenschutz">${esc(I.priv)}</a><a href="#hilfe">${esc(I.help)}</a><a href="#rueckmeldung">${esc(I.fT)}</a></nav>`}
 function formHtml(I){return `<p>${esc(I.fI)}</p><form class="fb" id="fbf" novalidate>
   <p class="fl">${esc(I.fA)}</p><div class="chips" role="radiogroup">${I.fK.map((k,i)=>`<button type="button" role="radio" aria-checked="${i===0}" data-k="${i}">${esc(k)}</button>`).join("")}</div>
   <label class="fl" for="fbm">${esc(I.fM)}</label><textarea id="fbm" rows="6" placeholder="${esc(I.fMp)}" required></textarea>
@@ -943,30 +944,36 @@ function wireForm(){const f=$("fbf");if(!f)return;const I=INF.i[st.l],m=$("fbm")
       .catch(()=>{$("fbr").textContent=I.fErr;try{hcaptcha.reset(hcW)}catch(e){}bt.disabled=true})}
   mountHc()}
 window.addEventListener("hashchange",e=>{if(/#rueckmeldung$/.test(e.newURL)&&!/#(hilfe|datenschutz|rueckmeldung)$/.test(e.oldURL))fbFrom=(e.oldURL.split("#")[1]||"start")});
-function renderInfo(){const I=INF.i[st.l],pv=location.hash==="#datenschutz",fbp=location.hash==="#rueckmeldung";
+/* Eigene Seite «Über Nandi» (#ueber): Über Nandi und «Hindu-Dharma – oft gefragt» */
+const isAbout=()=>location.hash==="#ueber";
+function aboutHtml(){const u=UI[st.l];
+  return u.about.map(x=>`<p>${esc(x)}</p>`).join("")+`<section class="know" aria-labelledby="knowh"><h2 id="knowh"></h2><p class="klede" id="klede"></p><div class="group" id="kq"></div><details class="ksrc"><summary id="ksrch"></summary><ul id="ksrc"></ul></details></section>`}
+function fillKnow(){const L=st.l;
+  {const k=KNOW.k[L]||KNOW.k.en,bf=x=>esc(x).replace(/&lt;(\/?)b&gt;/g,"<$1b>");$("knowh").textContent=k.h;$("klede").textContent=k.lede;$("ksrch").textContent=k.src;
+   const ktree=t=>{let o="",open=false;for(const[n,i,d,l]of t){if(!l){if(open)o+="</ul></div>";o+=`<div class="ktc"><div class="kth"><span class="ktn">${esc(n)}</span><span class="kti" lang="sa-Latn">${esc(i)}</span></div><p class="ktd">${esc(d)}</p><ul>`;open=true}else o+=`<li class="ktl${l}"><span><span class="ktn">${esc(n)}</span><span class="ktd">${esc(d)}</span></span><span class="kti" lang="sa-Latn">${esc(i)}</span></li>`}return o+(open?"</ul></div>":"")};
+   $("kq").innerHTML=k.q.map(([q,a])=>`<details class="kq"><summary>${esc(q)}</summary>${a.map(x=>x&&x.tree?`<div class="ktree" lang="${L}">${ktree(x.tree)}</div>`:`<p lang="${L}">${bf(x)}</p>`).join("")}</details>`).join("");
+   $("ksrc").innerHTML=KNOW.src.map(([h,x])=>`<li><a href="${h}" target="_blank" rel="noopener">${esc(x)}<span aria-hidden="true">↗</span></a></li>`).join("")}}
+function renderInfo(){const I=INF.i[st.l],pv=location.hash==="#datenschutz",fbp=location.hash==="#rueckmeldung",ab=isAbout();navCur(ab?"navueber":"");
   $("home").hidden=true;$("reader").hidden=true;document.querySelector(".tb").hidden=true;$("progbar").parentNode.hidden=true;$("ztop").hidden=true;$("info").hidden=false;
-  const ttl=pv?I.privT:fbp?I.fT:I.helpT;document.title=ttl+" · Nandi";
-  let h=`<button class="ib2" id="infoback">‹ ${esc(I.back)}</button><h1>${esc(ttl)}</h1>`+(fbp?"":`<p class="stand">${esc(I.upd)} ${esc(I.date)}</p>`);
-  if(fbp)h+=(INF.key?formHtml(I):"")+`<div class="cbtn"><a href="${esc(INF.issues)}" target="_blank" rel="noopener">${esc(I.gh)}<small>${esc(I.ghN)}</small></a></div>`;
+  const ttl=ab?UI[st.l].aboutH:pv?I.privT:fbp?I.fT:I.helpT;document.title=ttl+" · Nandi";
+  let h=`<button class="ib2" id="infoback">‹ ${esc(I.back)}</button><h1>${esc(ttl)}</h1>`+(fbp||ab?"":`<p class="stand">${esc(I.upd)} ${esc(I.date)}</p>`);
+  if(ab)h+=aboutHtml();
+  else if(fbp)h+=(INF.key?formHtml(I):"")+`<div class="cbtn"><a href="${esc(INF.issues)}" target="_blank" rel="noopener">${esc(I.gh)}<small>${esc(I.ghN)}</small></a></div>`;
   else if(pv)h+=I.P.map(([a,b])=>`<h2>${esc(a)}</h2><p>${esc(b).replace(esc(INF.name),nameLink)}</p>`).join("");
   else{const [q,...rest]=I.H;
         h+=`<h2>${esc(q[0])}</h2><p>${esc(q[1])}</p><div class="cbtn"><a href="#rueckmeldung">${esc(I.fT)}<small>${esc(I.fLink)}</small></a><a href="${esc(INF.issues)}" target="_blank" rel="noopener">${esc(I.gh)}<small>${esc(I.ghN)}</small></a></div>`;
     h+=rest.map(([a,b])=>`<h2>${esc(a)}</h2><p>${esc(b)}</p>`).join("");
     h+=`<h2>${esc(I.fq)}</h2><dl>${I.F.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${omTxt(b)}</dd>`).join("")}</dl>`;
     h+=`<p style="margin-top:22px">${esc(I.src)}: <a href="${esc(INF.repo)}" target="_blank" rel="noopener">github.com/Mathu145/nandi</a> · <a href="#datenschutz">${esc(I.priv)}</a></p>`}
-  $("info").innerHTML=h;wireForm();$("infoback").onclick=()=>{if(history.length>1)history.back();else location.hash="#start"};sidebar({id:""},-1)}
+  $("info").innerHTML=h;if(ab)fillKnow();wireForm();$("infoback").onclick=()=>{if(history.length>1)history.back();else location.hash="#start"};sidebar({id:""},-1)}
 function renderTags(t){const u=UI[st.l],mine=(st.tags||{})[t.id]||[];
   $("tagh").textContent=u.tags;$("tagi").placeholder=u.tagAdd;$("tagb").textContent=u.tagB;$("taghint").textContent=u.tagHint;$("tagf").dataset.t=t.id;
   $("tagl").innerHTML=t.tags.map(x=>`<button class="tag" data-q="${esc(x)}">${esc(x)}</button>`).join("")+mine.map((x,j)=>`<span class="tag mine" data-q="${esc(x)}">${esc(x)}<button class="x" data-rm="${j}" aria-label="${esc(u.tagRem)}">×</button></span>`).join("")}
 function renderHome(){
   const u=UI[st.l],L=st.l,s=st.s;document.title="Nandi";$("ztop").hidden=true;
-  $("htag").textContent=u.tag;$("hpanh").textContent=u.pan;$("habouth").textContent=u.aboutH;$("habout").innerHTML=u.about.map(x=>`<p lang="${st.l}">${esc(x)}</p>`).join("");$("hlibh").textContent=u.mylib;
+  $("htag").textContent=u.tag;$("hpanh").textContent=u.pan;$("habl").innerHTML=`<b>${esc(u.aboutH)}</b><span>${esc((KNOW.k[L]||KNOW.k.en).h)}</span>`;$("hlibh").textContent=u.mylib;
   const cnt=t=>RU(t).filter(x=>rd(t.id).includes(x.id)).length;
   renderPanch();renderSk();$("hfoot").innerHTML=footHtml();
-  {const k=KNOW.k[L]||KNOW.k.en,bf=x=>esc(x).replace(/&lt;(\/?)b&gt;/g,"<$1b>");$("knowh").textContent=k.h;$("klede").textContent=k.lede;$("ksrch").textContent=k.src;
-   const ktree=t=>{let o="",open=false;for(const[n,i,d,l]of t){if(!l){if(open)o+="</ul></div>";o+=`<div class="ktc"><div class="kth"><span class="ktn">${esc(n)}</span><span class="kti" lang="sa-Latn">${esc(i)}</span></div><p class="ktd">${esc(d)}</p><ul>`;open=true}else o+=`<li class="ktl${l}"><span><span class="ktn">${esc(n)}</span><span class="ktd">${esc(d)}</span></span><span class="kti" lang="sa-Latn">${esc(i)}</span></li>`}return o+(open?"</ul></div>":"")};
-   $("kq").innerHTML=k.q.map(([q,a])=>`<details class="kq"><summary>${esc(q)}</summary>${a.map(x=>x&&x.tree?`<div class="ktree" lang="${L}">${ktree(x.tree)}</div>`:`<p lang="${L}">${bf(x)}</p>`).join("")}</details>`).join("");
-   $("ksrc").innerHTML=KNOW.src.map(([h,x])=>`<li><a href="${h}" target="_blank" rel="noopener">${esc(x)}<span aria-hidden="true">↗</span></a></li>`).join("")}
   const fv=T.filter(t=>st.fav.includes(t.id));
   $("hlib").innerHTML=fv.length?`<div class="group">${fv.map(t=>`<div class="ccard fv"><button class="fav" data-fav="${t.id}" aria-pressed="true" aria-label="${esc(u.favRem)}" title="${esc(u.favRem)}">${BOOK}</button><a class="cin" href="${href(t,t.units[0])}"><span class="tx"><b>${esc(t.title)}</b><small>${esc(gname(GRP.find(g=>g.id===t.grp)||GRP[0]))} · ${esc(u.readN.replace("{n}",cnt(t)).replace("{t}",RU(t).length))}</small><span class="pbar wide"><i style="width:${cnt(t)?Math.max(3,100*cnt(t)/RU(t).length):0}%"></i></span></span>${GO}</a><span class="omr">${OMK()}</span></div>`).join("")}</div>`
     :`<div class="group"><div class="cell favempty">${OMK()}<div><p>${omTxt(u.favEmpty)}</p><button id="favopen">${esc(u.favOpen)}</button></div></div></div>`;
@@ -1008,7 +1015,7 @@ applyZ();
 $("zm").addEventListener("click",()=>zoomBy(-1));
 $("zp").addEventListener("click",()=>zoomBy(1));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-zoom]");if(b)zoomBy(+b.dataset.zoom)});
-const VER="f9ca015ca20c";let updShown=false;
+const VER="e6fa94c2cf90";let updShown=false;
 let toastT=0;function toast(m,k){const t=$("toast");t.textContent=m;t.dataset.k=k||"ok";t.hidden=false;clearTimeout(toastT);requestAnimationFrame(()=>requestAnimationFrame(()=>t.classList.add("on")));toastT=setTimeout(()=>{t.classList.remove("on");toastT=setTimeout(()=>{t.hidden=true},300)},1800)}
 function checkUpd(manual){if(updShown||!/^https?:$/.test(location.protocol)){if(manual&&!updShown)toast(UI[st.l].updOk);return}
   fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(manual&&!(j&&j.v&&j.v!==VER))toast(UI[st.l].updOk);if(j&&j.v&&j.v!==VER){let tried="";try{tried=sessionStorage.getItem("nandiUpd")||""}catch(e){}if(tried===j.v)return;updShown=true;updTo=j.v;if(st.un===false){doUpd();return}const u=UI[st.l];let n=15;$("updt").textContent=u.upd;$("updb").textContent=u.updB;

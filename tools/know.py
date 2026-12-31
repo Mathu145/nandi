@@ -1,4 +1,4 @@
-"""Startseite: Block „Hindu-Dharma – oft gefragt“ in 5 Sprachen.
+"""Seite «Über Nandi» (#ueber): Block „Hindu-Dharma – oft gefragt“ in 5 Sprachen.
 
 Regel: nur geprüfte Aussagen; jede Kernaussage hat eine Quelle in SRC.
 Antworten sind Listen von Absätzen. <b>…</b> ist als einziges HTML erlaubt (wird im Template sicher umgesetzt).
