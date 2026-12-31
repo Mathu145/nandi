@@ -10,6 +10,14 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-31
 
+### Hinzugefügt («Weiterlesen», Branch `fix/weiterlesen`)
+- **Karte entfernen** (`tools/template.html`): × nimmt den Text aus «Weiterlesen», mit «Rückgängig» und «Nie mehr anzeigen»; der Lesefortschritt bleibt.
+- **Schalter** (`tools/template.html`): Einstellungen → Schrift und Anzeige → «Weiterlesen» auf der Startseite. × ist auch im Rundgang erklärt.
+
+### Behoben («Weiterlesen»)
+- Nach dem Zurücksetzen des Fortschritts (ein Text oder alles) verschwindet «Weiterlesen»; der offene Vers wird nicht sofort wieder als gelesen vermerkt (`tools/template.html`).
+- Lädt eine Schrift erst nach dem Text, werden die Zeilen neu eingepasst; bei grosser Schrift konnte sonst das Ende einer Zeile fehlen (`tools/template.html`).
+
 ### Hinzugefügt (Seite intuitiver, Branch `feat/intuitiver`)
 - **Startseite** (`tools/template.html`): «Weiterlesen» mit der letzten Stelle (ist ein Text fertig, der nächste) und die Gruppen der Bibliothek als Kacheln; ein Tipp öffnet die Bibliothek bei dieser Gruppe.
 - **Favorit beim Titel** (`tools/template.html`): Das Buch-Symbol steht jetzt auch beim Lesen neben dem Titel.
