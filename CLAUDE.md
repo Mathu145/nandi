@@ -25,6 +25,7 @@ Die Reihenfolge steht in `tools/extra_texts.py` (ORDER) bzw. in `tools/build.py`
 
 ## Allgemein
 - **Pflicht:** Jede Änderung bekommt im selben Commit einen Eintrag in `CHANGELOG.md` (neueste oben, pro Tag, Hinzugefügt/Geändert/Entfernt, was und wo). Gilt für jede Person und jedes KI-Werkzeug. Siehe `AGENTS.md`.
+- **Pflicht:** Bei jeder neuen oder geänderten Funktion prüfen, ob sie in die Einführung oder in den Rundgang gehört (Pflicht 3 in `AGENTS.md`).
 - Jeder Text: sasvara-Text, Übersetzung, Erklärung und Wort für Wort in ta, de, en, fr, es.
 - **Git (seit 5.12.2026, Skill senior-web-expert):** nie direkt auf `main`. Eigener Branch, `python tools/build.py`, `python tests/smoke.py` (Server: `python -m http.server 8765`), committen (inkl. `index.html`, `version.json`, `data/`, `t/`, `sitemap.xml`), Branch pushen, Pull Request erstellen. Nie selbst mergen; vor Force-Push oder Umschreiben der Historie immer fragen. `version.json` löst nach dem Merge bei den Nutzern „Neue Version verfügbar“ aus.
 - **Aufbau:** `index.html` ist nur das Gerüst. Die Inhalte jedes Textes liegen in `data/<id>.<hash>.json` und werden erst beim Öffnen geladen; Suchindex in `data/s-*.json`. `sw.js` macht Gelesenes offline verfügbar. Schriften liegen in `fonts/` (selbst gehostet, `tools/fonts.py`), nie wieder von Google laden. `t/<id>.html` und `sitemap.xml` sind statische Seiten für Suchmaschinen (`tools/static_pages.py`).

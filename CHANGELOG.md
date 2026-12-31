@@ -11,9 +11,13 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ## 2026-12-31
 
 ### Hinzugefügt
-- **Rundgang nach der Einführung** (`tools/template.html`): führt in 7 kurzen Schritten durch die echte Seite – Pañcāṅgam, Bibliothek, Text auswählen, Lesen, Weiterblättern, Suche, Einstellungen. Freiwillig, jederzeit beendbar, später unter «Daten und Zurücksetzen» wieder startbar. Er verändert den Lesefortschritt nicht. 5 Sprachen. Der letzte Schritt der Einführung bietet ihn an und ersetzt die bisherige Textübersicht.
+- **Rundgang nach der Einführung** (`tools/template.html`): führt in 25 kurzen Schritten durch die echte Seite, geordnet in 5 Teile – Startseite (Logo, Liṅga, Suche, Über Nandi, Meine Bibliothek, Pañcāṅgam, Saṅkalpam), Bibliothek (Menü, Gruppen, Text, Verse), Lesen (Titel, Ansicht, Bedeutung, Weiterblättern, Tags), Menüleiste (Suche, Schriftgrösse, Zahnrad) und alle Bereiche der Einstellungen. Der rote Rahmen pocht bei jedem Schritt. Teile lassen sich überspringen, der Rundgang ist jederzeit beendbar und unter «Daten und Zurücksetzen» wieder startbar; nach dem Neuladen geht er beim selben Schritt weiter. Er verändert den Lesefortschritt nicht. 5 Sprachen.
+- **Regel für neue Funktionen** (`AGENTS.md`, `CLAUDE.md`): Bei jeder neuen oder geänderten Funktion wird geprüft, ob sie in die Einführung oder in den Rundgang gehört.
+- **Rauchtest erweitert** (`tests/smoke.py`): prüft auch Über Nandi, Hilfe, Datenschutz und jeden Schritt des Rundgangs.
 
 ### Geändert
+- **Zurücksetzen der Einstellungen** (`tools/template.html`): schliesst alles und startet die Einführung; danach folgt immer der Rundgang. Eigene Tags bleiben neu erhalten.
+- **Schneller** (`tools/build.py`, `tools/template.html`): Lange Texte von Über Nandi, Hilfe und Datenschutz liegen je Sprache in `data/info-*.json` und werden erst bei Bedarf geladen (im Leerlauf vorab, damit sie offline da sind). Verslisten zugeklappter Texte werden nicht mehr erzeugt. Beim Öffnen eines Textes springt der Inhalt nicht mehr.
 - **Bibliothek klappt sich selbst zu** (`tools/template.html`): Offen bleibt nur der Ast, in dem man gerade liest (z. B. Veda › Bhāgya Sūktam › Mantra 7). Andere Gruppen und Texte lassen sich öffnen und schliessen sich wieder, sobald man weitergeht. Auf der Startseite ist alles geschlossen; die aktuelle Stelle bleibt sichtbar.
 - **Lesefortschritt in Prozent** (`tools/template.html`): bei jedem angefangenen Text und jeder Gruppe in der Bibliothek, dazu unter dem Titel, in «Meine Bibliothek» und in der Suche.
 - **Einführung einfacher** (`tools/template.html`): 4 statt 10 Schritte – Sprache; Schrift mit Hell/Dunkel; Pañcāṅgam mit automatisch erkanntem Ort; kurze Übersicht zu Bibliothek, Suche und Einstellungen samt Hinweis zum Datenschutz. Svaras, Ort, Aktualisierungen, App und Lern-Erinnerung stellt man in den Einstellungen ein. 5 Sprachen.
@@ -23,6 +27,12 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
   - Kürzere Erklärungen; Zurücksetzen steht abgesetzt am Schluss. 5 Sprachen.
 
 ### Behoben
+- **Lange Titel und Wörter** (`tools/template.html`): ragen auf schmalen Handys und bei grosser Schrift nicht mehr über den Rand (z. B. Puṇyāhavācanam, Tiruppugazh).
+- **ॐ bei «Noch keine Favoriten»** (`tools/template.html`): war auf dem Handy abgeschnitten.
+- **Zurück-Taste** (`tools/template.html`): schliesst offene Suche, Einstellungen und Bibliothek, statt sie über der neuen Seite stehen zu lassen.
+- **Tastatur und Vorlesehilfen** (`tools/template.html`): erreichen verdeckte oder ausgeblendete Bereiche nicht mehr; nach dem Schliessen kehrt der Fokus zum Knopf zurück.
+- **Beschädigte gespeicherte Daten** und **unbekannte Adressen** (`tools/template.html`): Die Seite startet trotzdem; unbekannte Adressen führen zur Startseite statt zu einem beliebigen Text.
+- **Aktualisierung** lädt die Seite nicht mehr mitten in Einführung oder Rundgang neu.
 - **Wörter nicht mehr mitten im Wort umgebrochen** (`tools/template.html`): Neuere Browser haben Grantha im Gesamttext und in langen Versen nach jeder Silbe umgebrochen. Jetzt bleibt jedes Wort zusammen, das auf eine Zeile passt.
 - **Grantha-Schrift bei «Wort für Wort» und in Vers-Überschriften**: Die Schrift fehlte in der Schriftliste, der Browser nahm eine Ersatzschrift (schräg, gesperrt, evtl. leere Kästchen). Jetzt überall die mitgelieferte Grantha-Schrift.
 - **Suche findet Wörter mit ṃ, ṣ, ṇ, ṭ, ḥ, ṛ auch ohne Sonderzeichen** (z. B. «narasimha», «vishnu», «krishna»).

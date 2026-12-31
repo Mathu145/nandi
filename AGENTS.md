@@ -9,4 +9,9 @@ Das gilt für jede Person und jedes Werkzeug, ohne Ausnahme.
 Zweck, Änderungen, Testschritten und Risiken. Zusammengeführt wird nur vom Projektinhaber nach dem Review.
 Der Workflow `.github/workflows/check.yml` (Build + Rauchtest) muss grün sein.
 
+**Pflicht 3 – Einführung und Rundgang:** Bei jeder neuen, geänderten oder entfernten Funktion prüfen, ob sie in die
+Einführung (`obRender`, nur Grundeinstellungen für den ersten Besuch) oder in den Rundgang (`TOUR` und Texte `trT` in
+`tools/template.html`, 5 Sprachen, gleiche Reihenfolge) gehört. Falls ja, im selben Pull Request ergänzen und mit
+`tests/smoke.py` prüfen. Im Pull Request in einem Satz festhalten, was die Prüfung ergeben hat.
+
 Weitere Regeln (Reihenfolge der Bibliothek, Gruppen, Wahrheit vor Vollständigkeit, Inhalte in 5 Sprachen, Bauen) stehen in `CLAUDE.md` und gelten genauso.
