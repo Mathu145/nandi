@@ -11,6 +11,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ## 2026-12-31
 
 ### Geändert
+- **Einführung einfacher** (`tools/template.html`): 4 statt 10 Schritte – Sprache; Schrift mit Hell/Dunkel; Pañcāṅgam mit automatisch erkanntem Ort; kurze Übersicht zu Bibliothek, Suche und Einstellungen samt Hinweis zum Datenschutz. Svaras, Ort, Aktualisierungen, App und Lern-Erinnerung stellt man in den Einstellungen ein. 5 Sprachen.
 - **Einstellungen übersichtlich** (`tools/template.html`): statt 12 Abschnitten untereinander eine Übersicht mit 6 Bereichen (Sprache, Schrift und Anzeige, Pañcāṅgam und Ort, Lern-Erinnerung, App und Aktualisierung, Daten und Zurücksetzen), rechts jeweils die aktuelle Einstellung.
   - Beim Lesen öffnet das Zahnrad direkt «Schrift und Anzeige»; «Ort ändern» öffnet direkt «Pañcāṅgam und Ort».
   - Felder für Zeitzone, Kontinent, Land und Region erscheinen nur noch, wenn man sie ändern kann.
