@@ -8,6 +8,15 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 > Neueste Einträge stehen oben. Pro Tag ein Abschnitt; darin die Gruppen *Hinzugefügt*, *Geändert*, *Entfernt*.
 > Jeder Punkt nennt kurz, **was** und **wo** (Datei oder Bereich der Seite). Siehe auch `AGENTS.md` und `CLAUDE.md`.
 
+## 2026-12-31
+
+### Hinzugefügt
+- **Eigene Seite «Über Nandi»** (`#ueber`, `tools/template.html`): «Über Nandi» und «Hindu-Dharma – oft gefragt» samt Quellen stehen jetzt auf einer eigenen Seite. Links dazu unter der Suche auf der Startseite, in der Bibliothek unter «Start» und in der Fusszeile (5 Sprachen). Texte unverändert.
+
+### Geändert
+- **Startseite kürzer** (`tools/template.html`): nur noch Liṅga und Suche, Meine Bibliothek, Pañcāṅgam, Saṅkalpam und Fusszeile.
+- In der Bibliothek ist «Start» auf den Infoseiten (Datenschutz, Hilfe, Rückmeldung) nicht mehr als aktuelle Seite markiert.
+
 ## 2026-12-29
 
 ### Geändert
