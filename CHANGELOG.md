@@ -10,6 +10,25 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 
 ## 2026-12-31
 
+### Behoben
+- **Wörter nicht mehr mitten im Wort umgebrochen** (`tools/template.html`): Neuere Browser haben Grantha im Gesamttext und in langen Versen nach jeder Silbe umgebrochen. Jetzt bleibt jedes Wort zusammen, das auf eine Zeile passt.
+- **Grantha-Schrift bei «Wort für Wort» und in Vers-Überschriften**: Die Schrift fehlte in der Schriftliste, der Browser nahm eine Ersatzschrift (schräg, gesperrt, evtl. leere Kästchen). Jetzt überall die mitgelieferte Grantha-Schrift.
+- **Suche findet Wörter mit ṃ, ṣ, ṇ, ṭ, ḥ, ṛ auch ohne Sonderzeichen** (z. B. «narasimha», «vishnu», «krishna»).
+- «Sonnenuntergang» im Pañcāṅgam ragte auf dem Handy aus dem Feld.
+
+### Geändert
+- **Benutzerfreundlichkeit, ganze Seite durchgesehen** (`tools/template.html`):
+  - Startseite: Der Link «Über Nandi · Hindu-Dharma – oft gefragt» ist ganz unterstrichen.
+  - Suche: Passende Texte stehen zuoberst (z. B. «rudram» → Śrī Rudram). Ohne Treffer gibt es einen Tipp und, bei der Suche in einem Text, den Knopf «In allen Texten suchen».
+  - Lesen: Lange Einleitungen sind auf 3 Zeilen gekürzt («Mehr anzeigen»); Verse werden nie kleiner als 16 px; die Spalte mit den Bedeutungen bei «Wort für Wort» ist breiter.
+  - Grössere Tippflächen (Logo, Fusszeile, «Bibliothek öffnen», «Ort ändern»); Pañcāṅgam-Auswahl in der Einführung besser lesbar.
+
+### Entfernt
+- Knopf «Rezitation: Aufnahme folgt» (erscheint wieder, sobald es eine Aufnahme gibt) und die Vorlese-Knöpfe samt Hinweis auf Geräten ohne passende Stimme.
+
+### Hinzugefügt
+- **Pendenzen** (`README.md`): YouTube-Links zum Lernen und Lern-Erinnerung direkt von Nandi aufgenommen.
+
 ### Hinzugefügt
 - **Eigene Seite «Über Nandi»** (`#ueber`, `tools/template.html`): «Über Nandi» und «Hindu-Dharma – oft gefragt» samt Quellen stehen jetzt auf einer eigenen Seite. Links dazu unter der Suche auf der Startseite, in der Bibliothek unter «Start» und in der Fusszeile (5 Sprachen). Texte unverändert.
 

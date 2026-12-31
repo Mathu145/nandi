@@ -71,6 +71,8 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
   - Tiruccentūr (Lieder 21–50)
 
 ## Pendent
+- YouTube-Links zum Lernen: je Text ein Knopf «Auf YouTube anhören» (Link, kein eingebettetes Video, damit keine Daten an Google gehen). Ein, höchstens zwei Videos pro Text, nur offizielle Kanäle, Kanalname dazu; bei Veda-Texten muss die Rezitation zum Kṛṣṇa-Yajurveda (Taittirīya) passen. Der Inhaber wählt die Videos aus. Start: Gaṇapati Upaniṣad, Puruṣa Sūktam, Śrī Rudram, Durgā Sūktam, Śiva Tāṇḍava Stotram. Datenschutzerklärung beim Einbau prüfen.
+- Lern-Erinnerung direkt von Nandi statt über den Kalender: braucht einen kleinen Server für Benachrichtigungen (Vorschlag: Cloudflare Workers mit Web Push). Entscheidung des Inhabers offen.
 - Google Search Console: Seite eintragen und `https://mathu145.github.io/nandi/sitemap.xml` einreichen (nur der Inhaber kann das). Eine `robots.txt` wirkt bei GitHub-Projektseiten nicht, weil sie im Hauptverzeichnis der Domain liegen müsste.
 - Recht: prüfen lassen, ob „Name + Kontaktformular“ in der Datenschutzerklärung nach revDSG genügt oder ob eine Kontaktadresse nötig ist (z. B. eigene E-Mail-Adresse nur für Nandi).
 - E-Mail-Adresse aus der Git-Historie entfernen (Commits 42da881, 8f2f4e5) – braucht Umschreiben der Historie und Force-Push, nur nach ausdrücklicher Freigabe.
