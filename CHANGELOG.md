@@ -11,6 +11,9 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ## 2026-12-31
 
 ### Hinzugefügt
+- **Pendenzen** (`README.md`): YouTube-Links zum Lernen und Lern-Erinnerung direkt von Nandi aufgenommen.
+
+### Hinzugefügt
 - **Eigene Seite «Über Nandi»** (`#ueber`, `tools/template.html`): «Über Nandi» und «Hindu-Dharma – oft gefragt» samt Quellen stehen jetzt auf einer eigenen Seite. Links dazu unter der Suche auf der Startseite, in der Bibliothek unter «Start» und in der Fusszeile (5 Sprachen). Texte unverändert.
 
 ### Geändert
