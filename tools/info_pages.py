@@ -33,7 +33,7 @@ INFO = {
   ["Über das Vorlesen", "Vorgelesen wird mit der Stimme deines Geräts. Natürlichere Stimmen kannst du selbst installieren, auf dem iPhone unter Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen (eine „Premium“- oder „Erweitert“-Stimme laden)."]],
  "F": [
   ["Wie ändere ich Schrift, Sprache oder Textgrösse?", "Über das Zahnrad oben rechts. Die Textgrösse auch direkt mit A− und A+ oben auf jeder Textseite."],
-  ["Wie markiere ich einen Text als Favorit?", "Öffne die Bibliothek über das Menü und tippe auf das Buch neben dem Text. Rechts erscheint ein ॐ, und der Text steht auf der Startseite unter „Meine Bibliothek“."],
+  ["Wie markiere ich einen Vers oder Text als Favorit?", "Tippe beim Lesen auf das Buch neben dem Vers. Den ganzen Text speicherst du mit dem Buch in der Ansicht „Gesamttext“ oder in der Bibliothek. Alles steht auf der Startseite unter „Meine Bibliothek“."],
   ["Wie setze ich den Fortschritt zurück?", "Für einen Text über das Menü am Titel, für alles in den Einstellungen unter „Gesamten Lesefortschritt zurücksetzen“."],
   ["Wie nehme ich meine Einstellungen auf ein anderes Gerät mit?", "In den Einstellungen unter „Auf anderes Gerät übertragen“ den Link kopieren und auf dem anderen Gerät öffnen."],
   ["Was bedeutet „Neue Version verfügbar“?", "Die Seite wurde aktualisiert. Tippe auf „Aktualisieren“; deine Einstellungen und dein Fortschritt bleiben erhalten."]],
@@ -62,7 +62,7 @@ INFO = {
   ["About reading aloud", "Reading aloud uses your device's voice. You can install more natural voices yourself; on iPhone under Settings → Accessibility → Spoken Content → Voices (download a “Premium” or “Enhanced” voice)."]],
  "F": [
   ["How do I change script, language or text size?", "With the gear at the top right. Text size also directly with A− and A+ at the top of every text page."],
-  ["How do I mark a text as a favourite?", "Open the library from the menu and tap the book next to the text. An ॐ appears on the right and the text shows up on the home page under “My library”."],
+  ["How do I mark a verse or text as a favourite?", "While reading, tap the book next to the verse. To save the whole text, tap the book in the full text view or in the library. Everything shows up on the home page under “My library”."],
   ["How do I reset my progress?", "For one text via the menu at its title; for everything in Settings under “Reset all reading progress”."],
   ["How do I take my settings to another device?", "In Settings under “Move to another device”, copy the link and open it on the other device."],
   ["What does “A new version is available” mean?", "The site was updated. Tap “Update”; your settings and progress are kept."]],
@@ -91,7 +91,7 @@ INFO = {
   ["À propos de la lecture", "La lecture utilise la voix de votre appareil. Vous pouvez installer des voix plus naturelles ; sur iPhone dans Réglages → Accessibilité → Contenu énoncé → Voix (voix « Premium » ou « Améliorée »)."]],
  "F": [
   ["Comment changer l'écriture, la langue ou la taille du texte ?", "Avec la roue dentée en haut à droite. La taille aussi directement avec A− et A+ en haut de chaque page de texte."],
-  ["Comment marquer un texte comme favori ?", "Ouvrez la bibliothèque par le menu et touchez le livre à côté du texte. Un ॐ apparaît à droite et le texte s'affiche sur l'accueil sous « Ma bibliothèque »."],
+  ["Comment marquer un verset ou un texte comme favori ?", "Pendant la lecture, touchez le livre à côté du verset. Pour le texte entier, touchez le livre dans l'affichage du texte complet ou dans la bibliothèque. Tout s'affiche sur l'accueil sous « Ma bibliothèque »."],
   ["Comment réinitialiser ma progression ?", "Pour un texte via le menu de son titre ; pour tout dans les réglages sous « Réinitialiser toute la progression de lecture »."],
   ["Comment emporter mes réglages sur un autre appareil ?", "Dans les réglages, sous « Transférer vers un autre appareil », copiez le lien et ouvrez-le sur l'autre appareil."],
   ["Que signifie « Une nouvelle version est disponible » ?", "Le site a été mis à jour. Touchez « Mettre à jour » ; vos réglages et votre progression sont conservés."]],
@@ -120,7 +120,7 @@ INFO = {
   ["Sobre la lectura en voz alta", "Se lee con la voz de tu dispositivo. Puedes instalar voces más naturales; en el iPhone en Ajustes → Accesibilidad → Contenido leído → Voces (voz «Premium» o «Mejorada»)."]],
  "F": [
   ["¿Cómo cambio la escritura, el idioma o el tamaño del texto?", "Con el engranaje arriba a la derecha. El tamaño también directamente con A− y A+ arriba en cada página de texto."],
-  ["¿Cómo marco un texto como favorito?", "Abre la biblioteca desde el menú y toca el libro junto al texto. Aparece un ॐ a la derecha y el texto se muestra en el inicio bajo «Mi biblioteca»."],
+  ["¿Cómo marco un verso o un texto como favorito?", "Al leer, toca el libro junto al verso. Para el texto completo, toca el libro en la vista de texto completo o en la biblioteca. Todo aparece en el inicio, en «Mi biblioteca»."],
   ["¿Cómo restablezco mi progreso?", "Para un texto desde el menú de su título; para todo en Ajustes, en «Restablecer todo el progreso de lectura»."],
   ["¿Cómo llevo mis ajustes a otro dispositivo?", "En Ajustes, en «Pasar a otro dispositivo», copia el enlace y ábrelo en el otro dispositivo."],
   ["¿Qué significa «Hay una nueva versión»?", "El sitio se actualizó. Toca «Actualizar»; tus ajustes y tu progreso se conservan."]],
@@ -149,7 +149,7 @@ INFO = {
   ["படித்துக் காட்டுதல் பற்றி", "உங்கள் சாதனத்தின் குரலில் வாசிக்கப்படுகிறது. இயல்பான குரல்களை நீங்களே நிறுவலாம்; iPhone இல் Settings → Accessibility → Spoken Content → Voices („Premium“ அல்லது „Enhanced“ குரல்)."]],
  "F": [
   ["எழுத்து, மொழி அல்லது எழுத்தளவை எப்படி மாற்றுவது?", "மேலே வலதுபுறம் உள்ள பல்சக்கரக் குறி மூலம். எழுத்தளவை ஒவ்வொரு நூல் பக்கத்தின் மேலும் A−, A+ மூலம் மாற்றலாம்."],
-  ["ஒரு நூலைப் பிடித்தவையாக எப்படிக் குறிப்பது?", "பட்டியல் மூலம் நூலகத்தைத் திறந்து நூலின் அருகிலுள்ள புத்தகக் குறியைத் தொடவும். வலதுபுறம் ॐ தோன்றும்; நூல் முகப்பில் „என் நூலகம்“ கீழ் வரும்."],
+  ["ஒரு பாடலை அல்லது நூலைப் பிடித்தவையாக எப்படிக் குறிப்பது?", "படிக்கும்போது பாடலின் அருகிலுள்ள புத்தகக் குறியைத் தொடவும். முழு நூலுக்கு, „முழு உரை“ காட்சியில் அல்லது நூலகத்தில் உள்ள குறியைத் தொடவும். எல்லாம் முகப்பில் „என் நூலகம்“ கீழ் வரும்."],
   ["முன்னேற்றத்தை எப்படி மீட்டமைப்பது?", "ஒரு நூலுக்கு அதன் தலைப்பின் பட்டியல் மூலம்; எல்லாவற்றுக்கும் அமைப்புகளில் „எல்லா வாசிப்பு முன்னேற்றத்தையும் மீட்டமை“."],
   ["அமைப்புகளை மற்றொரு சாதனத்திற்கு எப்படி எடுத்துச் செல்வது?", "அமைப்புகளில் „மற்றொரு சாதனத்திற்கு மாற்று“ இணைப்பை நகலெடுத்து மற்ற சாதனத்தில் திறக்கவும்."],
   ["„புதிய பதிப்பு கிடைக்கிறது“ என்றால் என்ன?", "தளம் புதுப்பிக்கப்பட்டது. „புதுப்பி“ ஐத் தொடவும்; உங்கள் அமைப்புகளும் முன்னேற்றமும் மாறாது."]],
