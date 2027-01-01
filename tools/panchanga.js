@@ -42,7 +42,7 @@ function compute(z,lat,lon,now=new Date(),sys="drk"){
   if(sys==="vakya"){const A=Math.round(Date.UTC(y,m-1,d)/864e5+2440588)-588466;const Ai=A+(inst-Date.UTC(y,m-1,d))/864e5;ss=vSun(Ai);ms=vMoon(Ai)}
   const el=n360(ms-ss);
   const ti=Math.floor(el/12),rasi=Math.floor(ss/30),wd=new Date(Date.UTC(y,m-1,d)).getUTCDay();
-  const yr=y-((m<=4&&rasi>=9)?1:0);
+  const yr=y-((m<=4&&rasi>=8)?1:0);// Januar bis Mēṣa (Mitte April) gehört noch zum Vorjahr; am 1. Januar steht die Sonne in Dhanus (8)
   const yg=Math.floor(n360(ss+ms)/(360/27)),kn=Math.floor(el/6),kar=kn===0?10:kn>=57?kn-50:(kn-1)%7,cr=Math.floor(ms/30);
   const ascAt=t=>{const jn=t.getTime()/864e5+2440587.5,ra=n360(280.46061837+360.98564736629*(jn-2451545)+lon)*Math.PI/180,ep=23.4393*Math.PI/180,ph=lat*Math.PI/180;
     return n360(n360(Math.atan2(Math.cos(ra),-(Math.sin(ra)*Math.cos(ep)+Math.tan(ph)*Math.sin(ep)))*180/Math.PI)-ayan(jn))};

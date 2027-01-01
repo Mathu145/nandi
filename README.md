@@ -104,6 +104,7 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
 | `tools/template.html` | Design und Logik der Seite |
 | `tools/build.py` | baut alles neu |
 | `tests/smoke.py`, `.github/workflows/check.yml` | Rauchtest, läuft bei jedem Pull Request |
+| `tests/panchanga.js` | Prüft das Pañcāṅgam Tag für Tag (`node tests/panchanga.js`) |
 
 Neu bauen und testen:
 ```
@@ -111,6 +112,7 @@ pip install -r requirements.txt
 python tools/build.py
 python -m http.server 8765 &   # dann:
 python tests/smoke.py
+node tests/panchanga.js
 ```
 
 Arbeitsablauf: eigener Branch → Pull Request → Review → Merge durch den Projektinhaber (siehe `AGENTS.md`).

@@ -8,6 +8,15 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 > Neueste Einträge stehen oben. Pro Tag ein Abschnitt; darin die Gruppen *Hinzugefügt*, *Geändert*, *Entfernt*.
 > Jeder Punkt nennt kurz, **was** und **wo** (Datei oder Bereich der Seite). Siehe auch `AGENTS.md` und `CLAUDE.md`.
 
+## 2027-01-01
+
+### Geändert
+- **Favoriten für einzelne Verse** (`tools/template.html`): Das Buch steht jetzt neben der Versüberschrift und speichert nur diesen Vers; im Gesamttext und in der Bibliothek speichert es den ganzen Text. Hat ein Vers einen eigenen Titel, erscheint er damit unter «Meine Bibliothek». Bestehende Favoriten bleiben als ganze Texte erhalten.
+- **Rundgang und Hilfe** (`tools/template.html`, `tools/info_pages.py`): Favoriten in allen 5 Sprachen neu erklärt.
+
+### Behoben
+- **Saṃvatsara im Januar** (`tools/panchanga.js`): Vom 1. Januar bis Makara Saṅkrānti (Mitte Januar) zeigten Pañcāṅgam und Saṅkalpam schon das nächste Jahr. Neuer Test `tests/panchanga.js`, läuft auch in der automatischen Prüfung.
+
 ## 2026-12-31
 
 ### Hinzugefügt («Weiterlesen», Branch `fix/weiterlesen`)
