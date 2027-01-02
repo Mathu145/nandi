@@ -1,4 +1,4 @@
-"""Stotras für Nandi, Bibliotheks-Gruppe "stotra" (Stotram, direkt nach Dhyānam).
+"""Stotras für Nandi, Bibliotheks-Gruppe "stotra" (Stotram, nach Nāmāvali).
 
 Je Stotra eine Textdatei tools/stotra_data/<name>.py (Liste S, Format wie bei den Dhyānas, "h" leer)
 und eine Inhaltsdatei <name>_c.py (C[n] mit t, e, w; dazu LEDE und SRC). Eintrag in TEXTS.
