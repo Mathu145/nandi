@@ -17,7 +17,7 @@ INFO = {
  "privT": "Datenschutz", "helpT": "Hilfe & Kontakt", "upd": "Stand",
  "P": [
   ["Kurz gesagt", "Kein Konto, keine Werbung, keine Cookies, keine Analyse- oder Tracking-Werkzeuge. Was du eingibst, bleibt auf deinem Gerät."],
-  ["Was auf deinem Gerät bleibt", "Einstellungen, Lesefortschritt, Favoriten, Zeitzone und dein Saṅkalpam-Ort (auch Strasse und Nummer) werden nur im Speicher deines Browsers abgelegt und nie an mich oder andere gesendet. Wenn du die Website-Daten im Browser löschst, sind sie weg."],
+  ["Was auf deinem Gerät bleibt", "Einstellungen, Lesefortschritt, Favoriten, Markierungen, Zeitzone und dein Saṅkalpam-Ort (auch Strasse und Nummer) werden nur im Speicher deines Browsers abgelegt und nie an mich oder andere gesendet. Wenn du die Website-Daten im Browser löschst, sind sie weg."],
   ["Link für ein anderes Gerät", "Der Link unter „Auf anderes Gerät übertragen“ enthält alle deine Einstellungen, auch deinen Saṅkalpam-Ort. Teile ihn nur mit deinen eigenen Geräten."],
   ["Standort", "Die Seite fragt nie nach deinem Standort. Pañcāṅgam, Sonnenzeiten und Saṅkalpam-Ort werden auf deinem Gerät aus der Zeitzone berechnet oder aus dem, was du selbst einstellst."],
   ["Lern-Erinnerung und App", "Die Uhrzeiten deiner Lern-Erinnerung bleiben im Speicher deines Browsers. „Zum Kalender hinzufügen“ erstellt auf deinem Gerät eine Kalenderdatei, die du selbst in deinen Kalender übernimmst; es gibt keinen Benachrichtigungs-Server und es wird nichts an mich gesendet. Auch das Installieren als App läuft nur über deinen Browser."],
@@ -33,6 +33,7 @@ INFO = {
   ["Über das Vorlesen", "Vorgelesen wird mit der Stimme deines Geräts. Natürlichere Stimmen kannst du selbst installieren, auf dem iPhone unter Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen (eine „Premium“- oder „Erweitert“-Stimme laden)."]],
  "F": [
   ["Wie ändere ich Schrift, Sprache oder Textgrösse?", "Über das Zahnrad oben rechts. Die Textgrösse auch direkt mit A− und A+ oben auf jeder Textseite."],
+  ["Was ist der Lesemodus?", "Öffne einen Text in der Ansicht „Gesamttext“ und tippe auf „Lesemodus“. Du siehst nur noch den Text, und der Bildschirm bleibt an, wenn dein Browser das unterstützt. Ein Tipp auf den Text blendet die Leiste ein und aus. Mit dem Stift markierst du Zeilen; die Markierungen bleiben auf deinem Gerät. Unten steht in Prozent, wie weit du bist."],
   ["Wie markiere ich einen Vers oder Text als Favorit?", "Tippe beim Lesen auf das Buch neben dem Vers. Den ganzen Text speicherst du mit dem Buch in der Ansicht „Gesamttext“ oder in der Bibliothek. Alles steht auf der Startseite unter „Meine Bibliothek“."],
   ["Wie setze ich den Fortschritt zurück?", "Für einen Text über das Menü am Titel, für alles in den Einstellungen unter „Gesamten Lesefortschritt zurücksetzen“."],
   ["Wie nehme ich meine Einstellungen auf ein anderes Gerät mit?", "In den Einstellungen unter „Auf anderes Gerät übertragen“ den Link kopieren und auf dem anderen Gerät öffnen."],
@@ -46,7 +47,7 @@ INFO = {
  "privT": "Privacy", "helpT": "Help & contact", "upd": "Last updated",
  "P": [
   ["In short", "No account, no advertising, no cookies, no analytics or tracking tools. What you enter stays on your device."],
-  ["What stays on your device", "Settings, reading progress, favourites, time zone and your saṅkalpam place (including street and number) are kept only in your browser's storage and are never sent to me or anyone else. Clearing the site's data in your browser removes them."],
+  ["What stays on your device", "Settings, reading progress, favourites, highlights, time zone and your saṅkalpam place (including street and number) are kept only in your browser's storage and are never sent to me or anyone else. Clearing the site's data in your browser removes them."],
   ["Link for another device", "The link under “Move to another device” contains all your settings, including your saṅkalpam place. Only share it with your own devices."],
   ["Location", "The site never asks for your location. The pañcāṅgam, sun times and saṅkalpam place are worked out on your device from the time zone, or from what you set yourself."],
   ["Study reminder and app", "The times of your study reminder stay in your browser's storage. “Add to calendar” creates a calendar file on your device that you add to your calendar yourself; there is no notification server and nothing is sent to me. Installing Nandi as an app also happens only through your browser."],
@@ -62,6 +63,7 @@ INFO = {
   ["About reading aloud", "Reading aloud uses your device's voice. You can install more natural voices yourself; on iPhone under Settings → Accessibility → Spoken Content → Voices (download a “Premium” or “Enhanced” voice)."]],
  "F": [
   ["How do I change script, language or text size?", "With the gear at the top right. Text size also directly with A− and A+ at the top of every text page."],
+  ["What is reading mode?", "Open a text in the full text view and tap “Reading mode”. You see only the text, and the screen stays on if your browser supports it. Tap the text to show or hide the bar. Use the pen to highlight lines; highlights stay on your device. At the bottom you see how far you are, in percent."],
   ["How do I mark a verse or text as a favourite?", "While reading, tap the book next to the verse. To save the whole text, tap the book in the full text view or in the library. Everything shows up on the home page under “My library”."],
   ["How do I reset my progress?", "For one text via the menu at its title; for everything in Settings under “Reset all reading progress”."],
   ["How do I take my settings to another device?", "In Settings under “Move to another device”, copy the link and open it on the other device."],
@@ -75,7 +77,7 @@ INFO = {
  "privT": "Confidentialité", "helpT": "Aide et contact", "upd": "Mis à jour le",
  "P": [
   ["En bref", "Pas de compte, pas de publicité, pas de cookies, aucun outil d'analyse ou de suivi. Ce que vous saisissez reste sur votre appareil."],
-  ["Ce qui reste sur votre appareil", "Réglages, progression, favoris, fuseau horaire et votre lieu pour le saṅkalpam (rue et numéro compris) sont enregistrés uniquement dans la mémoire de votre navigateur et ne sont jamais envoyés à moi ni à personne. Effacer les données du site dans le navigateur les supprime."],
+  ["Ce qui reste sur votre appareil", "Réglages, progression, favoris, surlignages, fuseau horaire et votre lieu pour le saṅkalpam (rue et numéro compris) sont enregistrés uniquement dans la mémoire de votre navigateur et ne sont jamais envoyés à moi ni à personne. Effacer les données du site dans le navigateur les supprime."],
   ["Lien pour un autre appareil", "Le lien sous « Transférer vers un autre appareil » contient tous vos réglages, y compris votre lieu pour le saṅkalpam. Ne le partagez qu'avec vos propres appareils."],
   ["Localisation", "Le site ne demande jamais votre position. Le pañcāṅgam, les heures du soleil et le lieu du saṅkalpam sont calculés sur votre appareil à partir du fuseau horaire ou de ce que vous réglez vous-même."],
   ["Rappel d’étude et application", "Les heures de votre rappel d’étude restent dans le stockage de votre navigateur. « Ajouter au calendrier » crée sur votre appareil un fichier de calendrier que vous importez vous-même ; il n’y a aucun serveur de notifications et rien ne m’est envoyé. L’installation comme application passe elle aussi uniquement par votre navigateur."],
@@ -91,6 +93,7 @@ INFO = {
   ["À propos de la lecture", "La lecture utilise la voix de votre appareil. Vous pouvez installer des voix plus naturelles ; sur iPhone dans Réglages → Accessibilité → Contenu énoncé → Voix (voix « Premium » ou « Améliorée »)."]],
  "F": [
   ["Comment changer l'écriture, la langue ou la taille du texte ?", "Avec la roue dentée en haut à droite. La taille aussi directement avec A− et A+ en haut de chaque page de texte."],
+  ["Qu'est-ce que le mode lecture ?", "Ouvrez un texte dans l'affichage « Texte intégral » et touchez « Mode lecture ». Vous ne voyez plus que le texte, et l'écran reste allumé si votre navigateur le permet. Touchez le texte pour afficher ou masquer la barre. Le crayon surligne des lignes ; les surlignages restent sur votre appareil. En bas, un pourcentage indique où vous en êtes."],
   ["Comment marquer un verset ou un texte comme favori ?", "Pendant la lecture, touchez le livre à côté du verset. Pour le texte entier, touchez le livre dans l'affichage du texte complet ou dans la bibliothèque. Tout s'affiche sur l'accueil sous « Ma bibliothèque »."],
   ["Comment réinitialiser ma progression ?", "Pour un texte via le menu de son titre ; pour tout dans les réglages sous « Réinitialiser toute la progression de lecture »."],
   ["Comment emporter mes réglages sur un autre appareil ?", "Dans les réglages, sous « Transférer vers un autre appareil », copiez le lien et ouvrez-le sur l'autre appareil."],
@@ -104,7 +107,7 @@ INFO = {
  "privT": "Privacidad", "helpT": "Ayuda y contacto", "upd": "Actualizado el",
  "P": [
   ["En resumen", "Sin cuenta, sin publicidad, sin cookies, sin herramientas de análisis ni seguimiento. Lo que introduces se queda en tu dispositivo."],
-  ["Lo que se queda en tu dispositivo", "Ajustes, progreso, favoritos, zona horaria y tu lugar para el saṅkalpam (calle y número incluidos) se guardan solo en el almacenamiento de tu navegador y nunca se envían a mí ni a nadie. Al borrar los datos del sitio en el navegador desaparecen."],
+  ["Lo que se queda en tu dispositivo", "Ajustes, progreso, favoritos, resaltados, zona horaria y tu lugar para el saṅkalpam (calle y número incluidos) se guardan solo en el almacenamiento de tu navegador y nunca se envían a mí ni a nadie. Al borrar los datos del sitio en el navegador desaparecen."],
   ["Enlace para otro dispositivo", "El enlace de «Pasar a otro dispositivo» contiene todos tus ajustes, también tu lugar para el saṅkalpam. Compártelo solo con tus propios dispositivos."],
   ["Ubicación", "El sitio nunca pide tu ubicación. El pañcāṅgam, las horas del sol y el lugar del saṅkalpam se calculan en tu dispositivo a partir de la zona horaria o de lo que configures tú."],
   ["Recordatorio de estudio y aplicación", "Las horas de tu recordatorio de estudio se quedan en el almacenamiento de tu navegador. «Añadir al calendario» crea en tu dispositivo un archivo de calendario que tú mismo añades a tu calendario; no hay ningún servidor de notificaciones y no se me envía nada. La instalación como aplicación también se hace solo a través de tu navegador."],
@@ -120,6 +123,7 @@ INFO = {
   ["Sobre la lectura en voz alta", "Se lee con la voz de tu dispositivo. Puedes instalar voces más naturales; en el iPhone en Ajustes → Accesibilidad → Contenido leído → Voces (voz «Premium» o «Mejorada»)."]],
  "F": [
   ["¿Cómo cambio la escritura, el idioma o el tamaño del texto?", "Con el engranaje arriba a la derecha. El tamaño también directamente con A− y A+ arriba en cada página de texto."],
+  ["¿Qué es el modo lectura?", "Abre un texto en la vista «Texto completo» y toca «Modo lectura». Verás solo el texto, y la pantalla seguirá encendida si tu navegador lo permite. Toca el texto para mostrar u ocultar la barra. Con el lápiz resaltas líneas; los resaltados se quedan en tu dispositivo. Abajo ves en porcentaje hasta dónde has llegado."],
   ["¿Cómo marco un verso o un texto como favorito?", "Al leer, toca el libro junto al verso. Para el texto completo, toca el libro en la vista de texto completo o en la biblioteca. Todo aparece en el inicio, en «Mi biblioteca»."],
   ["¿Cómo restablezco mi progreso?", "Para un texto desde el menú de su título; para todo en Ajustes, en «Restablecer todo el progreso de lectura»."],
   ["¿Cómo llevo mis ajustes a otro dispositivo?", "En Ajustes, en «Pasar a otro dispositivo», copia el enlace y ábrelo en el otro dispositivo."],
@@ -133,7 +137,7 @@ INFO = {
  "privT": "தனியுரிமை", "helpT": "உதவி & தொடர்பு", "upd": "புதுப்பிக்கப்பட்டது",
  "P": [
   ["சுருக்கமாக", "கணக்கு இல்லை, விளம்பரம் இல்லை, குக்கீகள் இல்லை, பகுப்பாய்வு அல்லது கண்காணிப்புக் கருவிகள் இல்லை. நீங்கள் உள்ளிடுவது உங்கள் சாதனத்திலேயே இருக்கும்."],
-  ["உங்கள் சாதனத்தில் இருப்பவை", "அமைப்புகள், படித்த முன்னேற்றம், பிடித்தவை, நேர மண்டலம், சங்கல்ப இடம் (தெரு, எண் உட்பட) உங்கள் உலாவியின் சேமிப்பில் மட்டுமே இருக்கும்; எனக்கோ வேறு யாருக்கோ அனுப்பப்படாது. உலாவியில் தளத் தரவை அழித்தால் அவை நீங்கும்."],
+  ["உங்கள் சாதனத்தில் இருப்பவை", "அமைப்புகள், படித்த முன்னேற்றம், பிடித்தவை, குறியிட்ட வரிகள், நேர மண்டலம், சங்கல்ப இடம் (தெரு, எண் உட்பட) உங்கள் உலாவியின் சேமிப்பில் மட்டுமே இருக்கும்; எனக்கோ வேறு யாருக்கோ அனுப்பப்படாது. உலாவியில் தளத் தரவை அழித்தால் அவை நீங்கும்."],
   ["மற்றொரு சாதனத்திற்கான இணைப்பு", "„மற்றொரு சாதனத்திற்கு மாற்று“ இணைப்பில் உங்கள் சங்கல்ப இடம் உட்பட எல்லா அமைப்புகளும் உள்ளன. அதை உங்கள் சொந்தச் சாதனங்களுடன் மட்டும் பகிருங்கள்."],
   ["இருப்பிடம்", "இந்தத் தளம் உங்கள் இருப்பிடத்தைக் கேட்பதில்லை. பஞ்சாங்கம், சூரிய நேரங்கள், சங்கல்ப இடம் ஆகியவை நேர மண்டலத்திலிருந்தோ நீங்கள் அமைத்ததிலிருந்தோ உங்கள் சாதனத்திலேயே கணக்கிடப்படுகின்றன."],
   ["கற்றல் நினைவூட்டலும் செயலியும்", "உங்கள் கற்றல் நினைவூட்டலின் நேரங்கள் உங்கள் உலாவியின் சேமிப்பில் மட்டுமே இருக்கும். „நாட்காட்டியில் சேர்“ உங்கள் சாதனத்திலேயே ஒரு நாட்காட்டிக் கோப்பை உருவாக்கும்; அதை நீங்களே உங்கள் நாட்காட்டியில் சேர்க்கிறீர்கள். அறிவிப்புச் சேவையகம் எதுவும் இல்லை, எனக்கு எதுவும் அனுப்பப்படுவதில்லை. செயலியாக நிறுவுவதும் உங்கள் உலாவி வழியாக மட்டுமே நடக்கும்."],
@@ -149,6 +153,7 @@ INFO = {
   ["படித்துக் காட்டுதல் பற்றி", "உங்கள் சாதனத்தின் குரலில் வாசிக்கப்படுகிறது. இயல்பான குரல்களை நீங்களே நிறுவலாம்; iPhone இல் Settings → Accessibility → Spoken Content → Voices („Premium“ அல்லது „Enhanced“ குரல்)."]],
  "F": [
   ["எழுத்து, மொழி அல்லது எழுத்தளவை எப்படி மாற்றுவது?", "மேலே வலதுபுறம் உள்ள பல்சக்கரக் குறி மூலம். எழுத்தளவை ஒவ்வொரு நூல் பக்கத்தின் மேலும் A−, A+ மூலம் மாற்றலாம்."],
+  ["வாசிப்பு முறை என்றால் என்ன?", "ஒரு நூலை „முழு உரை“ காட்சியில் திறந்து „வாசிப்பு முறை“ என்பதைத் தட்டவும். உரை மட்டுமே தெரியும்; உங்கள் உலாவி ஆதரித்தால் திரை அணையாது. பட்டையைக் காட்ட அல்லது மறைக்க உரையைத் தட்டவும். பேனாவால் வரிகளைக் குறியிடலாம்; குறிகள் உங்கள் சாதனத்தில் மட்டும் இருக்கும். கீழே எவ்வளவு தூரம் வந்துள்ளீர்கள் என்பது சதவீதத்தில் தெரியும்."],
   ["ஒரு பாடலை அல்லது நூலைப் பிடித்தவையாக எப்படிக் குறிப்பது?", "படிக்கும்போது பாடலின் அருகிலுள்ள புத்தகக் குறியைத் தொடவும். முழு நூலுக்கு, „முழு உரை“ காட்சியில் அல்லது நூலகத்தில் உள்ள குறியைத் தொடவும். எல்லாம் முகப்பில் „என் நூலகம்“ கீழ் வரும்."],
   ["முன்னேற்றத்தை எப்படி மீட்டமைப்பது?", "ஒரு நூலுக்கு அதன் தலைப்பின் பட்டியல் மூலம்; எல்லாவற்றுக்கும் அமைப்புகளில் „எல்லா வாசிப்பு முன்னேற்றத்தையும் மீட்டமை“."],
   ["அமைப்புகளை மற்றொரு சாதனத்திற்கு எப்படி எடுத்துச் செல்வது?", "அமைப்புகளில் „மற்றொரு சாதனத்திற்கு மாற்று“ இணைப்பை நகலெடுத்து மற்ற சாதனத்தில் திறக்கவும்."],

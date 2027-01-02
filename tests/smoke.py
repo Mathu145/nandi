@@ -33,6 +33,12 @@ async def main():
                     if not await pg.evaluate("document.querySelectorAll('#main .verse').length"): fails.append(f"{tid}: Name ohne Erklärung")
             if await pg.evaluate("document.querySelector('.loading[role=alert]')!==null"):
                 fails.append(f"{tid}: Laden fehlgeschlagen")
+        # Lesemodus: nur der Text, Prozent, Zeile markieren, schliessen
+        await pg.evaluate("location.hash='#nam_ganesha16-ganz'"); await pg.wait_for_timeout(300)
+        await pg.click("#rvgo"); await pg.wait_for_timeout(300)
+        if await pg.evaluate("!!document.querySelector('.top').offsetHeight||!document.querySelector('#rvpc').textContent"): fails.append("Lesemodus: Kopfzeile sichtbar oder Prozent fehlt")
+        await pg.click("#rvmk"); await pg.click("#main .fv .ln"); await pg.click("#rvx"); await pg.wait_for_timeout(300)
+        if not await pg.evaluate("location.hash==='#nam_ganesha16-ganz'&&!!document.querySelector('.top').offsetHeight&&document.querySelectorAll('#main .fv .mk').length===1"): fails.append("Lesemodus: Schliessen oder Markierung")
         await pg.evaluate("location.hash='#start'"); await pg.wait_for_timeout(300)
         await pg.click("#hsearch"); await pg.fill("#sq", "Wasser"); await pg.wait_for_timeout(1500)
         if not await pg.evaluate("document.querySelectorAll('.sr').length"): fails.append("Suche ohne Treffer für 'Wasser'")
