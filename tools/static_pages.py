@@ -12,7 +12,7 @@ def build(root, texts, ui_en_unit):
     for tx in texts:
         native = "taml" if tx.get("lang") == "ta" else "deva"
         lang_native = "ta" if tx.get("lang") == "ta" else "sa"
-        first = tx["units"][0]["id"]
+        first = "ganz" if tx["grp"] == "nam" else tx["units"][0]["id"]  # Nāmāvali: direkt alle Namen
         parts = []
         for u in tx["units"]:
             if not u["l"]["iast"]: continue

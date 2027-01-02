@@ -15,6 +15,9 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 - **Gaṇeśa Ṣoḍaśanāmāvali** (`tools/namavali.py`): die 16 Namen mit Übersetzung, Erklärung und Wort für Wort in 5 Sprachen. Abgeglichen mit der Vighneśvara-Pūjā (Stotra Samhita) und sanskritdocuments.org. Bei Dhūmaketu und Heramba nennt die Erklärung, dass es mehrere Deutungen gibt.
 - **Je 16 Namen von Subrahmaṇya (Murugan), Durgā und Viṣṇu** (`tools/namavali.py`): Murugan nach Skanda-Ṣaṣṭhī-Pūjā und Stotra (Śaṅkarasaṃhitā), Durgā nach dem Brahmavaivarta-Purāṇa (mit dessen eigenen Erklärungen), Viṣṇu nach Nāmāvali und Stotra (mit dem Anlass zu jedem Namen).
 
+### Geändert
+- **Nāmāvali direkt offen** (`tools/template.html`): In der Bibliothek hat eine Nāmāvali keine Unterliste mehr. Ein Klick zeigt sofort alle Namen untereinander; ein Tipp auf einen Namen führt zu Bedeutung und Erklärung. Gilt auch für künftige 108 und 1008 Namen.
+
 ## 2027-01-01
 
 ### Geändert
