@@ -602,12 +602,14 @@ const SOON=[["Purāṇa",{ta:"புராணங்கள் – சிவ ப�
 const AUDIO={}; /* Aufnahmen: AUDIO["gu-v1"]="audio/gu-v1.mp3" */
 const SV=/[॒̱॑᳚᳴̍̎]/g;
 const BCP={ta:"ta-IN",de:"de-DE",en:"en-GB",fr:"fr-FR",es:"es-ES"};
-const DEF={v:2,s:"gran",l:"en",th:"light",pm:"drk",sv:true,lat:true,z:1,sb:true,tz:"auto",un:true};
+/* Einmaliger Neustart für alle: Daten mit älterem Stand (gen) werden beim ersten Öffnen ganz gelöscht, danach beginnt die Seite wie beim
+   ersten Besuch. GEN nur erhöhen, wenn wirklich wieder alle neu beginnen sollen: Favoriten und Fortschritt sind dann endgültig weg. */
+const GEN=1;try{localStorage.removeItem("nandi-gu");const o=JSON.parse(localStorage.getItem("nandi")||"null");if(o&&!(o.gen>=GEN))localStorage.removeItem("nandi")}catch(e){}
+const DEF={v:2,gen:GEN,s:"gran",l:"en",th:"light",pm:"drk",sv:true,lat:true,z:1,sb:true,tz:"auto",un:true};
 const st=Object.assign(JSON.parse(JSON.stringify(DEF)),{prog:{}});
 try{Object.assign(st,JSON.parse(localStorage.getItem("nandi")||"{}"))}catch(e){}
-try{const o=JSON.parse(localStorage.getItem("nandi-gu")||"null");if(o&&!localStorage.getItem("nandi")){if(o.prog&&o.prog.gu)st.prog.gu=o.prog.gu;else if(Array.isArray(o.read))st.prog.gu=o.read}}catch(e){}
 try{const q=new URLSearchParams(location.search).get("n");if(q){const o=JSON.parse(decodeURIComponent(escape(atob(q.replace(/-/g,"+").replace(/_/g,"/")))));if(o&&typeof o==="object"){Object.assign(st,o);try{localStorage.setItem("nandi",JSON.stringify(st))}catch(e){}}history.replaceState(null,"",location.pathname+location.hash)}}catch(e){}
-let fresh=false;try{fresh=!localStorage.getItem("nandi")&&!localStorage.getItem("nandi-gu")}catch(e){}
+let fresh=false;try{fresh=!localStorage.getItem("nandi")}catch(e){}
 const devL=()=>{const nl=(navigator.language||"en").slice(0,2);return ["en","ta","de","fr","es"].includes(nl)?nl:"en"};
 if(fresh){st.onb=0;st.l=devL()}
 /* gespeicherte Daten absichern: Falsches durch Standardwerte ersetzen */

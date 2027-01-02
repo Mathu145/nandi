@@ -20,6 +20,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 - **Zweite Murugan-Liste** (`tools/namavali.py`): «Subrahmaṇya Ṣoḍaśanāmāvali 2» (jñānaśaktidharaḥ skandaḥ …) nach sanskritdocuments.org.
 
 ### Geändert
+- **Einmaliger Neustart für alle** (`tools/template.html`, `GEN`): Beim ersten Öffnen nach dieser Version werden alle auf dem Gerät gespeicherten Daten gelöscht (Einstellungen, Favoriten, Lesefortschritt, eigene Tags, Ort). Danach beginnen Einführung und Rundgang wie beim ersten Besuch. Entscheid des Inhabers.
 - **Nāmāvali direkt offen** (`tools/template.html`): In der Bibliothek hat eine Nāmāvali keine Unterliste mehr. Ein Klick zeigt sofort alle Namen untereinander; ein Tipp auf einen Namen führt zu Bedeutung und Erklärung. Gilt auch für künftige 108 und 1008 Namen.
 - **Namensformen nach Rückmeldung** (`tools/namavali.py`): Gaṇeśa Nr. 11 heisst jetzt Bhālacandra (vorher Phālacandra); Murugan Nr. 14 und 15 stehen wie in der Pūjā-Ausgabe (ṣaṇmāturāya, krauñcabhitre).
 
