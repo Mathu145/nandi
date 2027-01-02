@@ -119,6 +119,8 @@ import tirumurai
 TEXTS += tirumurai.texts()     # Gruppe "tm": Tirumurai (Tevāram …)
 import dhyana
 TEXTS += dhyana.texts()        # Gruppe "dhy": Dhyānam (Dhyāna-Ślokas je Gottheit)
+import namavali
+TEXTS += namavali.texts()      # Gruppe "nam": Nāmāvali (16, 108, 1000 Namen)
 import stotra
 TEXTS += stotra.texts()        # Gruppe "stotra": Stotram (Śiva Tāṇḍava …)
 for _x in TEXTS:   # Standard-Tags: Name in allen Schriften + einfache Lateinschreibung
@@ -152,7 +154,7 @@ for tx in TEXTS:
                  "units": [{k: u[k] for k in ("id", "n", "g", "h") if u.get(k) is not None} for u in tx["units"]]})
 import static_pages
 print("Statische Seiten:", static_pages.build(os.path.join(HERE, ".."), TEXTS,
-      {"man": "Mantra {n}", "sec": "Section {n}", "anu": "Anuvāka {n}", "pad": "Song {n}", "ver": "Verse {n}", "part": "Part {n}", "dhy": "Dhyāna {n}", "pat": "Verse {n}"}))
+      {"man": "Mantra {n}", "sec": "Section {n}", "anu": "Anuvāka {n}", "pad": "Song {n}", "ver": "Verse {n}", "part": "Part {n}", "dhy": "Dhyāna {n}", "nam": "Name {n}", "pat": "Verse {n}"}))
 SIDX = {"x": {s_: _put("s-x-" + s_, v) for s_, v in SX.items()}, "l": {L: _put("s-" + L, v) for L, v in SL.items()}}
 data = json.dumps({"texts": skel, "nums": NUMS, "files": FILES, "sidx": SIDX}, ensure_ascii=False, separators=(",", ":"))
 import know
