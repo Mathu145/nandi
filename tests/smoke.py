@@ -14,7 +14,7 @@ async def main():
         pg = await b.new_page(viewport={"width": 390, "height": 800})
         errs = []
         pg.on("pageerror", lambda e: errs.append(str(e)))
-        await pg.add_init_script("localStorage.setItem('nandi',JSON.stringify({v:2,onb:1,l:'de',s:'deva'}))")
+        await pg.add_init_script("localStorage.setItem('nandi',JSON.stringify({v:2,gen:1,onb:1,l:'de',s:'deva'}))")
         await pg.goto(URL + "#start"); await pg.wait_for_timeout(1200)
         ids = await pg.evaluate("[...new Set([...document.querySelectorAll('#navg .item a')].map(a=>a.getAttribute('href').slice(1).split('-')[0]))]")
         if len(ids) < 20: fails.append(f"zu wenige Texte in der Bibliothek: {len(ids)}")
@@ -33,6 +33,12 @@ async def main():
                     if not await pg.evaluate("document.querySelectorAll('#main .verse').length"): fails.append(f"{tid}: Name ohne Erklärung")
             if await pg.evaluate("document.querySelector('.loading[role=alert]')!==null"):
                 fails.append(f"{tid}: Laden fehlgeschlagen")
+        # Lesemodus: nur der Text, Prozent, Zeile markieren, schliessen
+        await pg.evaluate("location.hash='#nam_ganesha16-ganz'"); await pg.wait_for_timeout(300)
+        await pg.click("#rvgo"); await pg.wait_for_timeout(300)
+        if await pg.evaluate("!!document.querySelector('.top').offsetHeight||!document.querySelector('#rvpc').textContent"): fails.append("Lesemodus: Kopfzeile sichtbar oder Prozent fehlt")
+        await pg.click("#rvmk"); await pg.click("#main .fv .ln"); await pg.click("#rvx"); await pg.wait_for_timeout(300)
+        if not await pg.evaluate("location.hash==='#nam_ganesha16-ganz'&&!!document.querySelector('.top').offsetHeight&&document.querySelectorAll('#main .fv .mk').length===1"): fails.append("Lesemodus: Schliessen oder Markierung")
         await pg.evaluate("location.hash='#start'"); await pg.wait_for_timeout(300)
         await pg.click("#hsearch"); await pg.fill("#sq", "Wasser"); await pg.wait_for_timeout(1500)
         if not await pg.evaluate("document.querySelectorAll('.sr').length"): fails.append("Suche ohne Treffer für 'Wasser'")
@@ -50,6 +56,15 @@ async def main():
             # am Ende des wichtigsten Teils «Alles zeigen» wählen
             await pg.click("#trx" if await pg.evaluate("trx.textContent===%r" % "Alles zeigen") else "#trg")
         if steps < 20 or steps >= 60: fails.append(f"Rundgang: {steps} Schritte")
+        # Einmaliger Neustart: alte Daten (ohne gen) werden ganz gelöscht, neue bleiben
+        for gen, want in (("", [0, [], {}, False]), ("gen:1,", [1, ["gu"], {"gu": ["v1"]}, True])):
+            c2 = await b.new_context(); p2 = await c2.new_page()
+            await p2.goto(URL.rsplit("/", 1)[0] + "/version.json")
+            await p2.evaluate("localStorage.setItem('nandi',JSON.stringify({v:2,%sonb:1,l:'de',s:'deva',fav:['gu'],prog:{gu:['v1']}}))" % gen)
+            await p2.goto(URL + "#start"); await p2.wait_for_timeout(900)
+            got = await p2.evaluate("(()=>{const o=JSON.parse(localStorage.nandi||'{}');return[o.onb||0,o.fav||[],o.prog||{},document.querySelector('#onb').hidden]})()")
+            if got != want: fails.append(f"Neustart ({gen or 'alt'}): {got}")
+            await c2.close()
         fails += [f"JS-Fehler: {e}" for e in errs]
         await b.close()
     if fails:

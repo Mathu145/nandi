@@ -11,12 +11,16 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ## 2027-01-02
 
 ### Hinzugefügt
+- **Lesemodus** (`tools/template.html`, Adresse `#<text>-lesen`): Knopf mit offenem Buch im «Gesamttext». Zeigt nur den Text, der Bildschirm bleibt an (wo der Browser es kann), unten steht die Stelle in Prozent. Ein Tipp blendet die Leiste ein und aus: Schriftgrösse, IAST, hell/dunkel, Markieren, Schliessen. Beim Öffnen und Schliessen bleibt die Stelle erhalten.
+- **Zeilen markieren** (`tools/template.html`): im Lesemodus mit dem Stift; sichtbar in allen Ansichten, gespeichert auf dem Gerät (`st.mk`), bleibt beim Zurücksetzen der Einstellungen erhalten.
+- **Rundgang, Hilfe und Datenschutz** (`tools/template.html`, `tools/info_pages.py`): Schritt und Frage zum Lesemodus, Markierungen in der Liste der lokal gespeicherten Daten.
 - **Gruppe «Nāmāvali»** (`tools/namavali.py`, `tools/template.html`): neuer Ordner nach Dhyānam für die 16, 108 und 1000 Namen der Gottheiten.
 - **Gaṇeśa Ṣoḍaśanāmāvali** (`tools/namavali.py`): die 16 Namen mit Übersetzung, Erklärung und Wort für Wort in 5 Sprachen. Abgeglichen mit der Vighneśvara-Pūjā (Stotra Samhita) und sanskritdocuments.org. Bei Dhūmaketu und Heramba nennt die Erklärung, dass es mehrere Deutungen gibt.
 - **Je 16 Namen von Subrahmaṇya (Murugan), Durgā und Viṣṇu** (`tools/namavali.py`): Murugan nach Skanda-Ṣaṣṭhī-Pūjā und Stotra (Śaṅkarasaṃhitā), Durgā nach dem Brahmavaivarta-Purāṇa (mit dessen eigenen Erklärungen), Viṣṇu nach Nāmāvali und Stotra (mit dem Anlass zu jedem Namen).
 - **Zweite Murugan-Liste** (`tools/namavali.py`): «Subrahmaṇya Ṣoḍaśanāmāvali 2» (jñānaśaktidharaḥ skandaḥ …) nach sanskritdocuments.org.
 
 ### Geändert
+- **Einmaliger Neustart für alle** (`tools/template.html`, `GEN`): Beim ersten Öffnen nach dieser Version werden alle auf dem Gerät gespeicherten Daten gelöscht (Einstellungen, Favoriten, Lesefortschritt, eigene Tags, Ort). Danach beginnen Einführung und Rundgang wie beim ersten Besuch. Entscheid des Inhabers.
 - **Nāmāvali direkt offen** (`tools/template.html`): In der Bibliothek hat eine Nāmāvali keine Unterliste mehr. Ein Klick zeigt sofort alle Namen untereinander; ein Tipp auf einen Namen führt zu Bedeutung und Erklärung. Gilt auch für künftige 108 und 1008 Namen.
 - **Namensformen nach Rückmeldung** (`tools/namavali.py`): Gaṇeśa Nr. 11 heisst jetzt Bhālacandra (vorher Phālacandra); Murugan Nr. 14 und 15 stehen wie in der Pūjā-Ausgabe (ṣaṇmāturāya, krauñcabhitre).
 
