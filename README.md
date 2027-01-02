@@ -62,7 +62,7 @@ Alle Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Wer an Nandi arbeitet (
   - Vāstu-Brahmā-Dhyāna (Nr. 273)
 - **Nāmāvali** (eigene Gruppe, direkt nach Dhyānam; für Ṣoḍaśa-, Aṣṭottaraśata- und Sahasranāmāvalis)
   - Gaṇeśa Ṣoḍaśanāmāvali (16 Namen)
-  - Subrahmaṇya (Murugan) Ṣoḍaśanāmāvali (16 Namen)
+  - Subrahmaṇya (Murugan) Ṣoḍaśanāmāvali 1 und 2 (zwei Listen mit je 16 Namen)
   - Durgā Ṣoḍaśanāmāvali (16 Namen, Brahmavaivarta-Purāṇa)
   - Viṣṇu Ṣoḍaśanāmāvali (16 Namen)
 - **Stotram** (eigene Gruppe, nach Nāmāvali)

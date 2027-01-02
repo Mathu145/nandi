@@ -25,6 +25,12 @@ async def main():
             await pg.evaluate(f"location.hash='#{tid}'"); await pg.wait_for_timeout(250)
             if not await pg.evaluate("document.querySelectorAll('#main .verse, #main .cell').length"):
                 fails.append(f"{tid}: erster Abschnitt leer")
+            if tid.startswith("nam_"):  # Nāmāvali: keine Unterliste, direkt alle Namen, ein Name führt zur Erklärung
+                if await pg.evaluate(f"!!document.querySelector('#navg [data-fold={tid}]')"): fails.append(f"{tid}: Unterliste in der Bibliothek")
+                if not await pg.evaluate("document.querySelectorAll('.full .fv a').length"): fails.append(f"{tid}: Namen nicht direkt offen")
+                else:
+                    await pg.click(".full .fv a"); await pg.wait_for_timeout(250)
+                    if not await pg.evaluate("document.querySelectorAll('#main .verse').length"): fails.append(f"{tid}: Name ohne Erklärung")
             if await pg.evaluate("document.querySelector('.loading[role=alert]')!==null"):
                 fails.append(f"{tid}: Laden fehlgeschlagen")
         await pg.evaluate("location.hash='#start'"); await pg.wait_for_timeout(300)
