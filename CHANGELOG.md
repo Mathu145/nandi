@@ -13,6 +13,7 @@ Es dient allen, die an der Seite arbeiten – Menschen wie KI-Werkzeugen –, da
 ### Hinzugefügt
 - **Gruppe «Nāmāvali»** (`tools/namavali.py`, `tools/template.html`): neuer Ordner nach Dhyānam für die 16, 108 und 1000 Namen der Gottheiten.
 - **Gaṇeśa Ṣoḍaśanāmāvali** (`tools/namavali.py`): die 16 Namen mit Übersetzung, Erklärung und Wort für Wort in 5 Sprachen. Abgeglichen mit der Vighneśvara-Pūjā (Stotra Samhita) und sanskritdocuments.org. Bei Dhūmaketu und Heramba nennt die Erklärung, dass es mehrere Deutungen gibt.
+- **Je 16 Namen von Subrahmaṇya (Murugan), Durgā und Viṣṇu** (`tools/namavali.py`): Murugan nach Skanda-Ṣaṣṭhī-Pūjā und Stotra (Śaṅkarasaṃhitā), Durgā nach dem Brahmavaivarta-Purāṇa (mit dessen eigenen Erklärungen), Viṣṇu nach Nāmāvali und Stotra (mit dem Anlass zu jedem Namen).
 
 ## 2027-01-01
 
