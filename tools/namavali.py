@@ -24,7 +24,7 @@ def T(ta, de, en, fr, es):
 
 # Gaṇeśa, 16 Namen. Wortlaut nach der Vighneśvara-Pūjā der Ausgabe „Puja Vidhanam“ (stotrasamhita, Devanāgarī),
 # Reihenfolge und Namen gleich wie „Gaṇapati Ṣoḍaśanāmāvaliḥ“ auf sanskritdocuments.org
-# (dort Nr. 11 „bhālacandrāya“). Die Strophe „sumukhaś caikadantaś ca“ hat als Nr. 8 „gaṇādhipaḥ“.
+# (dort Nr. 11 „bhālacandrāya“, so hier auf Wunsch des Inhabers; die Pūjā-Ausgabe hat „phālacandrāya“). Die Strophe „sumukhaś caikadantaś ca“ hat als Nr. 8 „gaṇādhipaḥ“.
 GANESHA16 = [
  ("sumukha", "sumukhāya",
   T("அழகிய முகம் உடையவருக்கு", "dem mit dem schönen Antlitz", "the one with the beautiful face", "celui au beau visage", "al de hermoso rostro"),
@@ -77,11 +77,11 @@ GANESHA16 = [
   T("கணங்களின் தலைவருக்கு", "dem Vorsteher der Gaṇas", "the overseer of the gaṇas", "celui qui préside aux gaṇas", "al que preside a los gaṇas"),
   L5("„கண“ என்பது சிவனின் பரிவாரக் கூட்டங்கள்; „அத்யக்ஷ“ என்றால் தலைவர், மேற்பார்வையாளர்.", "Die «gaṇas» sind die Scharen im Gefolge Śivas; «adhyakṣa» heisst Vorsteher, Aufseher.", "The “gaṇas” are the hosts attending Śiva; “adhyakṣa” means overseer, chief.", "Les « gaṇas » sont les troupes de la suite de Śiva ; « adhyakṣa » signifie celui qui préside, le chef.", "Los «gaṇas» son las huestes del séquito de Śiva; «adhyakṣa» significa el que preside, el jefe."),
   [W("gaṇādhyakṣāya", "கணங்களின் தலைவருக்கு", "dem Vorsteher der Gaṇas", "to the overseer of the gaṇas", "à celui qui préside aux gaṇas", "al que preside a los gaṇas")]),
- ("phālacandra", "phālacandrāya",
+ ("bhālacandra", "bhālacandrāya",
   T("நெற்றியில் சந்திரனை அணிந்தவருக்கு", "dem, der den Mond auf der Stirn trägt", "the one who bears the moon on his forehead", "celui qui porte la lune sur le front", "al que lleva la luna en la frente"),
-  L5("„பால“ என்றால் நெற்றி, „சந்த்ர“ என்றால் சந்திரன். பாடபேதம்: „பாலசந்த்ராய“ (bhālacandrāya), அதே பொருள்.", "«Phāla» heisst Stirn, «candra» heisst Mond. Andere Fassungen lesen «bhālacandrāya»; die Bedeutung ist dieselbe.", "“Phāla” means forehead, “candra” means moon. Other versions read “bhālacandrāya”, with the same meaning.",
-     "« Phāla » signifie front, « candra » lune. D’autres versions lisent « bhālacandrāya », de même sens.", "«Phāla» significa frente, «candra», luna. Otras versiones leen «bhālacandrāya», con el mismo sentido."),
-  [W("phāla", "நெற்றி", "Stirn", "forehead", "front", "frente"), W("candrāya", "சந்திரனை அணிந்தவருக்கு", "dem mit dem Mond", "to the one with the moon", "à celui à la lune", "al de la luna")]),
+  L5("„பால“ என்றால் நெற்றி, „சந்த்ர“ என்றால் சந்திரன். பாடபேதம்: „பாலசந்த்ராய“ (phālacandrāya), அதே பொருள்.", "«Bhāla» heisst Stirn, «candra» heisst Mond. Andere Fassungen lesen «phālacandrāya»; die Bedeutung ist dieselbe.", "“Bhāla” means forehead, “candra” means moon. Other versions read “phālacandrāya”, with the same meaning.",
+     "« Bhāla » signifie front, « candra » lune. D’autres versions lisent « phālacandrāya », de même sens.", "«Bhāla» significa frente, «candra», luna. Otras versiones leen «phālacandrāya», con el mismo sentido."),
+  [W("bhāla", "நெற்றி", "Stirn", "forehead", "front", "frente"), W("candrāya", "சந்திரனை அணிந்தவருக்கு", "dem mit dem Mond", "to the one with the moon", "à celui à la lune", "al de la luna")]),
  ("gajānana", "gajānanāya",
   T("யானை முகம் உடையவருக்கு", "dem mit dem Gesicht eines Elefanten", "the elephant-faced one", "celui au visage d’éléphant", "al de rostro de elefante"),
   L5("„கஜ“ (யானை) + „ஆநந“ (முகம்) சேர்ந்து „கஜாநந“ ஆகிறது.", "«Gaja» (Elefant) und «ānana» (Gesicht) verbinden sich zu «gajānana».", "“Gaja” (elephant) and “ānana” (face) join to form “gajānana”.", "« Gaja » (éléphant) et « ānana » (visage) s’unissent en « gajānana ».", "«Gaja» (elefante) y «ānana» (rostro) se unen en «gajānana»."),
@@ -109,7 +109,7 @@ GANESHA16 = [
 ]
 # Murugan, 16 Namen: „Subrahmaṇya Ṣoḍaśanāmastotram“ (Śaṅkarasaṃhitā, Śivarahasyakhaṇḍa) und Ṣoḍaśa-Nāma-Pūjā in
 # „Puja Vidhanam“ (skanda-shashthi-puja). Gleiche 16 Namen; die Pūjā druckt Nr. 14 „ṣaṇmāturāya“, Nr. 15 „krauñcabhitre“.
-# Hier die Formen zum Stotra (ṣāṇmāturaḥ, krauñcabhit). Es gibt daneben eine andere Liste (jñānaśaktidharaḥ skandaḥ …).
+# Hier auf Wunsch des Inhabers wie in der Pūjā; das Stotra hat ṣāṇmāturaḥ, krauñcabhit. Zweite Liste: MURUGAN16B.
 MURUGAN16 = [
  ("jñānaśaktyātman", "jñānaśaktyātmane",
   T("ஞானசக்தியே வடிவானவருக்கு", "dem, dessen Wesen die Kraft der Erkenntnis ist", "the one whose nature is the power of knowledge", "celui dont l’être est la puissance de la connaissance", "a aquel cuya esencia es el poder del conocimiento"),
@@ -163,18 +163,73 @@ MURUGAN16 = [
   T("பிரம்மச்சாரிக்கு", "dem Brahmacārin", "the brahmacārin", "celui qui est brahmacārin", "al brahmacārin"),
   L5("பிரம்மச்சாரி என்பவர் பிரம்மத்தை நாடி, கட்டுப்பாட்டுடன் கற்று வாழ்பவர்.", "Ein Brahmacārin lebt enthaltsam und dem heiligen Wissen gewidmet.", "A brahmacārin lives in self-restraint, devoted to sacred knowledge.", "Un brahmacārin vit dans la continence, voué au savoir sacré.", "Un brahmacārin vive con continencia, dedicado al saber sagrado."),
   [W("brahmacāriṇe", "பிரம்மச்சாரிக்கு", "dem Brahmacārin", "to the brahmacārin", "au brahmacārin", "al brahmacārin")]),
- ("ṣāṇmātura", "ṣāṇmāturāya",
+ ("ṣaṇmātura", "ṣaṇmāturāya",
   T("ஆறு தாய்மார்களின் மகனுக்கு", "dem Sohn der sechs Mütter", "the son of six mothers", "celui qui est le fils de six mères", "al hijo de seis madres"),
-  L5("ஆறு தாய்மார்கள் என்பவர்கள் கார்த்திகைப் பெண்கள். ஸ்தோத்திரத்தின் வடிவம் „ஷாண்மாதுர“; பூஜைப் பதிப்பு „ஷண்மாதுராய“ என்று அச்சிடுகிறது.", "Die sechs Mütter sind die Kṛttikās. Form nach dem Stotra (ṣāṇmātura); die Pūjā-Ausgabe druckt «ṣaṇmāturāya».", "The six mothers are the Kṛttikās. The form follows the stotra (ṣāṇmātura); the pūjā edition prints “ṣaṇmāturāya”.", "Les six mères sont les Kṛttikās. Forme d’après le stotra (ṣāṇmātura) ; l’édition de la pūjā imprime « ṣaṇmāturāya ».", "Las seis madres son las Kṛttikās. La forma sigue el stotra (ṣāṇmātura); la edición de la pūjā imprime «ṣaṇmāturāya»."),
-  [W("ṣāṇmāturāya", "ஆறு தாய்மார்களின் மகனுக்கு", "dem Sohn der sechs Mütter", "to the son of six mothers", "au fils de six mères", "al hijo de seis madres")]),
- ("krauñcabhid", "krauñcabhide",
+  L5("ஆறு தாய்மார்கள் என்பவர்கள் கார்த்திகைப் பெண்கள். வடிவம் பூஜைப் பதிப்பின்படி; ஸ்தோத்திரத்தில் „ஷாண்மாதுர“ என்று உள்ளது.", "Die sechs Mütter sind die Kṛttikās. Form nach der Pūjā-Ausgabe; im Stotra steht «ṣāṇmātura».", "The six mothers are the Kṛttikās. The form follows the pūjā edition; the stotra has “ṣāṇmātura”.", "Les six mères sont les Kṛttikās. Forme d’après l’édition de la pūjā ; le stotra porte « ṣāṇmātura ».", "Las seis madres son las Kṛttikās. La forma sigue la edición de la pūjā; el stotra dice «ṣāṇmātura»."),
+  [W("ṣaṇmāturāya", "ஆறு தாய்மார்களின் மகனுக்கு", "dem Sohn der sechs Mütter", "to the son of six mothers", "au fils de six mères", "al hijo de seis madres")]),
+ ("krauñcabhit", "krauñcabhitre",
   T("கிரௌஞ்ச மலையைப் பிளந்தவருக்கு", "dem, der den Berg Krauñca gespalten hat", "the one who split Mount Krauñca", "celui qui a fendu le mont Krauñca", "al que hendió el monte Krauñca"),
-  L5("„பித்“ என்றால் பிளப்பவர். ஸ்தோத்திரத்தில் „க்ரௌஞ்சபித்“; அதன் நான்காம் வேற்றுமை „க்ரௌஞ்சபிதே“. பூஜைப் பதிப்பு „க்ரௌஞ்சபித்ரே“ என்று அச்சிடுகிறது.", "«Bhid» heisst spaltend. Im Stotra steht «krauñcabhit», der Dativ dazu ist «krauñcabhide»; die Pūjā-Ausgabe druckt «krauñcabhitre».", "“Bhid” means splitting. The stotra has “krauñcabhit”, whose dative is “krauñcabhide”; the pūjā edition prints “krauñcabhitre”.", "« Bhid » signifie qui fend. Le stotra porte « krauñcabhit », dont le datif est « krauñcabhide » ; l’édition de la pūjā imprime « krauñcabhitre ».", "«Bhid» significa que hiende. El stotra dice «krauñcabhit», cuyo dativo es «krauñcabhide»; la edición de la pūjā imprime «krauñcabhitre»."),
-  [W("krauñca", "கிரௌஞ்ச மலை", "der Berg Krauñca", "Mount Krauñca", "le mont Krauñca", "el monte Krauñca"), W("bhide", "பிளந்தவருக்கு", "dem Spalter", "to the splitter", "à celui qui fend", "al que hiende")]),
+  L5("„பித்“ என்றால் பிளப்பவர்; கிரௌஞ்சம் ஒரு மலை. வடிவம் பூஜைப் பதிப்பின்படி; ஸ்தோத்திரத்தில் „க்ரௌஞ்சபித்“ என்று உள்ளது.", "«Bhid» heisst spaltend; Krauñca ist ein Berg. Form nach der Pūjā-Ausgabe; im Stotra steht «krauñcabhit».", "“Bhid” means splitting; Krauñca is a mountain. The form follows the pūjā edition; the stotra has “krauñcabhit”.", "« Bhid » signifie qui fend ; Krauñca est une montagne. Forme d’après l’édition de la pūjā ; le stotra porte « krauñcabhit ».", "«Bhid» significa que hiende; Krauñca es una montaña. La forma sigue la edición de la pūjā; el stotra dice «krauñcabhit»."),
+  [W("krauñca", "கிரௌஞ்ச மலை", "der Berg Krauñca", "Mount Krauñca", "le mont Krauñca", "el monte Krauñca"), W("bhitre", "பிளந்தவருக்கு", "dem Spalter", "to the splitter", "à celui qui fend", "al que hiende")]),
  ("śikhivāhana", "śikhivāhanāya",
   T("மயிலை வாகனமாக உடையவருக்கு", "dem, dessen Reittier der Pfau ist", "the one whose mount is the peacock", "celui dont la monture est le paon", "a aquel cuya montura es el pavo real"),
   L5("„சிகிந்“ என்றால் கொண்டை உடையது, அதாவது மயில்; „வாஹந“ என்றால் வாகனம்.", "«Śikhin» heisst der mit dem Schopf, also der Pfau; «vāhana» heisst Reittier.", "“Śikhin” means the crested one, that is, the peacock; “vāhana” means mount.", "« Śikhin » signifie celui à la huppe, c’est-à-dire le paon ; « vāhana » la monture.", "«Śikhin» significa el de la cresta, es decir, el pavo real; «vāhana», montura."),
   [W("śikhi", "மயில்", "Pfau", "peacock", "paon", "pavo real"), W("vāhanāya", "வாகனமாக உடையவருக்கு", "dem mit dem Reittier", "to the one with the mount", "à celui dont la monture est", "al que tiene por montura")]),
+]
+
+
+# Murugan, zweite Liste: „Śrīsubrahmaṇya Ṣoḍaśanāmāni“ (jñānaśaktidharaḥ skandaḥ devasenāpatis tathā …), sanskritdocuments.org.
+# Dort als Strophe im Nominativ, die Dativformen sind daraus gebildet.
+MURUGAN16B = [
+ ("jñānaśaktidhara", "jñānaśaktidharāya",
+  T("ஞானசக்தியை ஏந்தியவருக்கு", "dem Träger der Kraft der Erkenntnis", "the bearer of the power of knowledge", "celui qui porte la puissance de la connaissance", "al portador del poder del conocimiento"),
+  L5("„ஞாநசக்தி“ என்றால் அறிவின் ஆற்றல், „தர“ என்றால் ஏந்தியவர். „சக்தி“ என்ற சொல் வேலையும் குறிக்கும்.", "«Jñānaśakti» ist die Kraft der Erkenntnis, «dhara» heisst tragend. «Śakti» heisst auch Speer.", "“Jñānaśakti” is the power of knowledge, “dhara” means bearing. “Śakti” also means spear.", "« Jñānaśakti » est la puissance de la connaissance, « dhara » signifie qui porte. « Śakti » signifie aussi lance.", "«Jñānaśakti» es el poder del conocimiento, «dhara» significa que porta. «Śakti» también significa lanza."),
+  [W("jñānaśakti", "ஞானசக்தி", "Kraft der Erkenntnis", "power of knowledge", "puissance de la connaissance", "poder del conocimiento"), W("dharāya", "ஏந்தியவருக்கு", "dem Träger", "to the bearer", "à celui qui porte", "al portador")]),
+ MURUGAN16[1],
+ ("devasenāpati", "devasenāpataye",
+  T("தேவர்களின் படைத்தலைவருக்கு", "dem Heerführer der Götter", "the commander of the army of the gods", "celui qui commande l’armée des dieux", "al jefe del ejército de los dioses"),
+  L5("„தேவ“ (தேவர்), „ஸேநா“ (படை), „பதி“ (தலைவர்). தேவசேனையின் கணவர் என்றும் பொருள் கொள்ளலாம்.", "«Deva» (Gott), «senā» (Heer) und «pati» (Herr). Der Name lässt sich auch als Gemahl der Devasenā verstehen.", "“Deva” (god), “senā” (army) and “pati” (lord). The name can also be understood as the husband of Devasenā.", "« Deva » (dieu), « senā » (armée) et « pati » (seigneur). On peut aussi comprendre l’époux de Devasenā.", "«Deva» (dios), «senā» (ejército) y «pati» (señor). También puede entenderse como el esposo de Devasenā."),
+  [W("devasenā", "தேவர்களின் படை", "Heer der Götter", "army of the gods", "armée des dieux", "ejército de los dioses"), W("pataye", "தலைவருக்கு", "dem Herrn", "to the lord", "au seigneur", "al señor")]),
+ ("subrahmaṇya", "subrahmaṇyāya",
+  T("சுப்ரமண்யருக்கு", "Subrahmaṇya", "Subrahmaṇya", "Subrahmaṇya", "a Subrahmaṇya"),
+  L5("„ஸு“ என்றால் நல்ல; „ப்ரஹ்மண்ய“ என்பது வேதம், தவம், ஞானம் ஆகியவற்றுக்கு அருள்பவர் என்று விளக்கப்படுகிறது.", "«Su» heisst gut; «brahmaṇya» wird erklärt als der, der den Veden, der Askese und der Erkenntnis wohlgesinnt ist.", "“Su” means good; “brahmaṇya” is explained as the one who is kind to the Vedas, austerity and knowledge.", "« Su » signifie bon ; « brahmaṇya » est expliqué comme celui qui est favorable aux Vedas, à l’ascèse et à la connaissance.", "«Su» significa bueno; «brahmaṇya» se explica como el que es favorable a los Vedas, la ascesis y el conocimiento."),
+  [W("subrahmaṇyāya", "சுப்ரமண்யருக்கு", "Subrahmaṇya (Dativ)", "to Subrahmaṇya", "à Subrahmaṇya", "a Subrahmaṇya")]),
+ ("gajārūḍha", "gajārūḍhāya",
+  T("யானை மேல் அமர்ந்தவருக்கு", "dem auf dem Elefanten Reitenden", "the one mounted on an elephant", "celui qui est monté sur un éléphant", "al que va montado en un elefante"),
+  L5("„கஜ“ என்றால் யானை, „ஆரூட“ என்றால் ஏறி அமர்ந்தவர்.", "«Gaja» heisst Elefant, «ārūḍha» aufgestiegen.", "“Gaja” means elephant, “ārūḍha” mounted.", "« Gaja » signifie éléphant, « ārūḍha » monté.", "«Gaja» significa elefante, «ārūḍha», montado."),
+  [W("gaja", "யானை", "Elefant", "elephant", "éléphant", "elefante"), W("ārūḍhāya", "ஏறி அமர்ந்தவருக்கு", "dem Aufgestiegenen", "to the one mounted", "à celui qui est monté", "al montado")]),
+ ("śarakānanasambhava", "śarakānanasambhavāya",
+  T("நாணற்காட்டில் தோன்றியவருக்கு", "dem im Schilfwald Geborenen", "the one born in the forest of reeds", "celui qui est né dans la forêt de roseaux", "al nacido en el bosque de juncos"),
+  L5("„சர“ (நாணல்), „காநந“ (காடு), „ஸம்பவ“ (தோற்றம்). சரவணபவன் என்ற பெயரும் இதே பொருள் கொண்டது.", "«Śara» (Schilf), «kānana» (Wald) und «sambhava» (Entstehung). Den gleichen Sinn hat der Name Śaravaṇabhava.", "“Śara” (reed), “kānana” (forest) and “sambhava” (birth). The name Śaravaṇabhava has the same sense.", "« Śara » (roseau), « kānana » (forêt) et « sambhava » (naissance). Le nom Śaravaṇabhava a le même sens.", "«Śara» (junco), «kānana» (bosque) y «sambhava» (nacimiento). El nombre Śaravaṇabhava tiene el mismo sentido."),
+  [W("śarakānana", "நாணற்காடு", "Schilfwald", "forest of reeds", "forêt de roseaux", "bosque de juncos"), W("sambhavāya", "தோன்றியவருக்கு", "dem Geborenen", "to the one born", "à celui né", "al nacido")]),
+ ("kārtikeya", "kārtikeyāya", *MURUGAN16[6][2:4],
+  [W("kārtikeyāya", "கார்த்திகேயருக்கு", "dem Sohn der Kṛttikās", "to the son of the Kṛttikās", "au fils des Kṛttikās", "al hijo de las Kṛttikās")]),
+ MURUGAN16[7],
+ MURUGAN16[8],
+ ("tārakāntaka", "tārakāntakāya",
+  T("தாரகனின் முடிவானவருக்கு", "dem, der Tāraka das Ende brachte", "the one who brought about the end of Tāraka", "celui qui mit fin à Tāraka", "al que puso fin a Tāraka"),
+  L5("தாரகன் என்பது ஓர் அசுரனின் பெயர்; „அந்தக“ என்றால் முடிவு செய்பவர்.", "Tāraka ist der Name eines Asura; «antaka» heisst der ein Ende macht.", "Tāraka is the name of an asura; “antaka” means the one who makes an end.", "Tāraka est le nom d’un asura ; « antaka » signifie celui qui met fin.", "Tāraka es el nombre de un asura; «antaka» significa el que pone fin."),
+  [W("tāraka", "தாரகன் என்ற அசுரன்", "der Asura Tāraka", "the asura Tāraka", "l’asura Tāraka", "el asura Tāraka"), W("antakāya", "முடிவு செய்தவருக்கு", "dem, der das Ende bringt", "to the one who ends", "à celui qui met fin", "al que pone fin")]),
+ ("senānī", "senānye",
+  T("படைத்தலைவருக்கு", "dem Anführer des Heeres", "the leader of the army", "celui qui conduit l’armée", "al que guía el ejército"),
+  L5("„ஸேநா“ என்றால் படை, „நீ“ என்றால் வழிநடத்துபவர்.", "«Senā» heisst Heer, «nī» führend.", "“Senā” means army, “nī” leading.", "« Senā » signifie armée, « nī » qui conduit.", "«Senā» significa ejército, «nī», que guía."),
+  [W("senānye", "படைத்தலைவருக்கு", "dem Heerführer", "to the army leader", "au chef d’armée", "al jefe del ejército")]),
+ ("brahmaśāstṛ", "brahmaśāstre",
+  T("பிரம்மாவுக்குப் போதித்தவருக்கு", "dem, der Brahmā unterwies", "the one who instructed Brahmā", "celui qui instruisit Brahmā", "al que instruyó a Brahmā"),
+  L5("„சாஸ்த்ரு“ என்றால் போதிப்பவர், கண்டிப்பவர்.", "«Śāstṛ» heisst der Unterweisende, auch der Zurechtweisende.", "“Śāstṛ” means the one who instructs, also the one who chastises.", "« Śāstṛ » signifie celui qui instruit, et aussi celui qui corrige.", "«Śāstṛ» significa el que instruye y también el que corrige."),
+  [W("brahma", "பிரம்மா", "Brahmā", "Brahmā", "Brahmā", "Brahmā"), W("śāstre", "போதித்தவருக்கு", "dem Unterweisenden", "to the instructor", "à celui qui instruit", "al que instruye")]),
+ ("vallīkalyāṇasundara", "vallīkalyāṇasundarāya",
+  T("வள்ளியின் திருமணத்தில் அழகராக விளங்குபவருக்கு", "dem Schönen bei der Hochzeit mit Vallī", "the one who is beautiful at the wedding with Vallī", "celui qui resplendit de beauté aux noces avec Vallī", "al hermoso en la boda con Vallī"),
+  L5("„கல்யாண“ என்றால் மங்களம்; தமிழில் போல திருமணம் என்றும் பொருள்; „ஸுந்தர“ என்றால் அழகர்.", "«Kalyāṇa» heisst glückverheissend, im Süden auch Hochzeit; «sundara» heisst schön.", "“Kalyāṇa” means auspicious, in the South also wedding; “sundara” means beautiful.", "« Kalyāṇa » signifie de bon augure et, dans le Sud, aussi mariage ; « sundara » signifie beau.", "«Kalyāṇa» significa auspicioso y, en el sur, también boda; «sundara» significa hermoso."),
+  [W("vallī", "வள்ளி", "Vallī", "Vallī", "Vallī", "Vallī"), W("kalyāṇa", "திருமணம்", "Hochzeit", "wedding", "noces", "boda"), W("sundarāya", "அழகருக்கு", "dem Schönen", "to the beautiful one", "à celui qui est beau", "al hermoso")]),
+ ("bāla", "bālāya",
+  T("குழந்தை வடிவானவருக்கு", "dem Kind", "the child", "celui qui est enfant", "al niño"),
+  L5("„பால“ என்றால் குழந்தை, சிறுவன். பாலமுருகன் என்ற பெயரும் இதிலிருந்து வருகிறது.", "«Bāla» heisst Kind, Knabe; daher auch der Name Bālamurugan.", "“Bāla” means child, boy; hence also the name Bālamurugan.", "« Bāla » signifie enfant, garçon ; d’où aussi le nom Bālamurugan.", "«Bāla» significa niño; de ahí también el nombre Bālamurugan."),
+  [W("bālāya", "குழந்தைக்கு", "dem Kind", "to the child", "à l’enfant", "al niño")]),
+ ("krauñcabhettṛ", "krauñcabhettre", MURUGAN16[14][2],
+  L5("„பேத்த்ரு“ என்றால் பிளப்பவர்; கிரௌஞ்சம் ஒரு மலை.", "«Bhettṛ» heisst Spalter; Krauñca ist ein Berg.", "“Bhettṛ” means splitter; Krauñca is a mountain.", "« Bhettṛ » signifie celui qui fend ; Krauñca est une montagne.", "«Bhettṛ» significa el que hiende; Krauñca es una montaña."),
+  [W("krauñca", "கிரௌஞ்ச மலை", "der Berg Krauñca", "Mount Krauñca", "le mont Krauñca", "el monte Krauñca"), W("bhettre", "பிளந்தவருக்கு", "dem Spalter", "to the splitter", "à celui qui fend", "al que hiende")]),
+ MURUGAN16[15],
 ]
 
 
@@ -289,7 +344,7 @@ DURGA16 = [
   L5("புராணத்தின் விளக்கம்: „ஸநா“ என்றால் எல்லாக் காலத்திலும்; எங்கும் எப்போதும் இருப்பவள்.", "Das Purāṇa erklärt: «sanā» heisst zu aller Zeit; sie ist überall und immer gegenwärtig.", "The Purāṇa explains: “sanā” means at all times; she is present everywhere and always.", "Le Purāṇa explique : « sanā » signifie en tout temps ; elle est présente partout et toujours.", "El Purāṇa explica: «sanā» significa en todo tiempo; está presente en todas partes y siempre."),
   [W("sanātanyai", "எப்போதும் இருப்பவளுக்கு", "der Immerwährenden", "to the everlasting one", "à celle qui est de tout temps", "a la que es desde siempre")]),
 ]
-assert all(len(x) == 16 for x in (GANESHA16, MURUGAN16, VISHNU16, DURGA16))
+assert all(len(x) == 16 for x in (GANESHA16, MURUGAN16, MURUGAN16B, VISHNU16, DURGA16))
 
 TAGS16 = ["16 names", "16 Namen", "Shodasha Namavali", "ஷோடச நாமாவளி", "Namavali", "நாமாவளி", "Archana", "அர்ச்சனை"]
 
@@ -308,9 +363,9 @@ TEXTS = [
   "src": [["https://github.com/stotrasamhita/puja-vidhanam", "Stotra Samhita · Puja Vidhanam, Vighneśvara-Pūjā (Arcanā)"],
           ["https://sanskritdocuments.org/doc_ganesha/gaNapatiShoDashanAmAvaliH.html", "sanskritdocuments.org · Gaṇapati Ṣoḍaśanāmāvaliḥ"]],
   "tags": ["Ganesha", "Ganapati", "Vinayaka", "Pillaiyar", "கணேசர்", "விநாயகர்", "பிள்ளையார்", *TAGS16]},
- {"id": "nam_murugan16", "title": "Subrahmaṇya Ṣoḍaśanāmāvali", "names": MURUGAN16,
-  "lede": L5("முருகனின் 16 திருநாமங்கள், ஸ்கந்தஷஷ்டி பூஜையில் அர்ச்சனைக்கு ஓதப்படுபவை.", "Die 16 Namen Murugans (Subrahmaṇya), wie sie in der Skanda-Ṣaṣṭhī-Pūjā gesprochen werden.",
-             "The 16 names of Murugan (Subrahmaṇya) as recited in the Skanda Ṣaṣṭhī pūjā.", "Les 16 noms de Murugan (Subrahmaṇya), récités dans la pūjā de Skanda Ṣaṣṭhī.", "Los 16 nombres de Murugan (Subrahmaṇya), recitados en la pūjā de Skanda Ṣaṣṭhī."),
+ {"id": "nam_murugan16", "title": "Subrahmaṇya Ṣoḍaśanāmāvali 1", "names": MURUGAN16,
+  "lede": L5("முருகனின் 16 திருநாமங்கள், ஸ்கந்தஷஷ்டி பூஜையில் அர்ச்சனைக்கு ஓதப்படுபவை; „ஞாநசக்த்யாத்மந்“ என்று தொடங்குகின்றன.", "Die 16 Namen Murugans (Subrahmaṇya), wie sie in der Skanda-Ṣaṣṭhī-Pūjā gesprochen werden. Sie beginnen mit «Jñānaśaktyātman».",
+             "The 16 names of Murugan (Subrahmaṇya) as recited in the Skanda Ṣaṣṭhī pūjā. They begin with “Jñānaśaktyātman”.", "Les 16 noms de Murugan (Subrahmaṇya), récités dans la pūjā de Skanda Ṣaṣṭhī. Ils commencent par « Jñānaśaktyātman ».", "Los 16 nombres de Murugan (Subrahmaṇya), recitados en la pūjā de Skanda Ṣaṣṭhī. Empiezan con «Jñānaśaktyātman»."),
   "note": L5("பெயர்களும் வரிசையும் பூஜையிலும் ஸ்தோத்திரத்திலும் (சங்கரஸம்ஹிதை) ஒன்றே. 16 பெயர்கள் கொண்ட வேறொரு பட்டியலும் உள்ளது. மொழிபெயர்ப்பும் விளக்கமும் வரைவு.",
              "Namen und Reihenfolge sind in der Pūjā und im Stotra (Śaṅkarasaṃhitā) gleich. Es gibt noch eine andere Liste mit 16 Namen. Übersetzung und Erklärung sind ein Entwurf.",
              "Names and order are the same in the pūjā and in the stotra (Śaṅkarasaṃhitā). Another list of 16 names also exists. Translation and explanation are a draft.",
@@ -318,6 +373,16 @@ TEXTS = [
              "Los nombres y su orden son iguales en la pūjā y en el stotra (Śaṅkarasaṃhitā). Existe otra lista de 16 nombres. Traducción y explicación son un borrador."),
   "src": [["https://github.com/stotrasamhita/puja-vidhanam", "Stotra Samhita · Puja Vidhanam, Skanda-Ṣaṣṭhī-Pūjā"],
           ["https://github.com/stotrasamhita/stotra-sangrahah", "Stotra Samhita · Subrahmaṇya Ṣoḍaśanāmastotram (Śaṅkarasaṃhitā)"]],
+  "tags": ["Murugan", "Subrahmanya", "Skanda", "Kartikeya", "முருகன்", "சுப்ரமண்யர்", "கந்தன்", *TAGS16]},
+ {"id": "nam_murugan16b", "title": "Subrahmaṇya Ṣoḍaśanāmāvali 2", "names": MURUGAN16B,
+  "lede": L5("முருகனின் 16 திருநாமங்களின் மற்றொரு பட்டியல்; „ஞாநசக்திதர“ என்று தொடங்குகிறது.", "Eine zweite Liste mit 16 Namen Murugans (Subrahmaṇya). Sie beginnt mit «Jñānaśaktidhara».",
+             "A second list of 16 names of Murugan (Subrahmaṇya). It begins with “Jñānaśaktidhara”.", "Une seconde liste de 16 noms de Murugan (Subrahmaṇya). Elle commence par « Jñānaśaktidhara ».", "Una segunda lista de 16 nombres de Murugan (Subrahmaṇya). Empieza con «Jñānaśaktidhara»."),
+  "note": L5("மூலத்தில் பெயர்கள் ஸ்லோகமாக உள்ளன; „ஓம் … நம:“ என்ற அர்ச்சனை வடிவம் அதிலிருந்து அமைக்கப்பட்டது. மொழிபெயர்ப்பும் விளக்கமும் வரைவு.",
+             "In der Quelle stehen die Namen als Strophe; die Form «oṃ … namaḥ» für die Arcanā ist daraus gebildet. Übersetzung und Erklärung sind ein Entwurf.",
+             "In the source the names stand in a stanza; the form “oṃ … namaḥ” for the arcanā is derived from it. Translation and explanation are a draft.",
+             "Dans la source, les noms forment une strophe ; la forme « oṃ … namaḥ » pour l’arcanā en est tirée. Traduction et explication sont un brouillon.",
+             "En la fuente los nombres forman una estrofa; la forma «oṃ … namaḥ» para la arcanā se deriva de ella. Traducción y explicación son un borrador."),
+  "src": [["https://sanskritdocuments.org/doc_subrahmanya/subrahmaNyaShoDashanAma.html", "sanskritdocuments.org · Śrīsubrahmaṇya Ṣoḍaśanāmāni"]],
   "tags": ["Murugan", "Subrahmanya", "Skanda", "Kartikeya", "முருகன்", "சுப்ரமண்யர்", "கந்தன்", *TAGS16]},
  {"id": "nam_durga16", "title": "Durgā Ṣoḍaśanāmāvali", "names": DURGA16,
   "lede": L5("பிரம்மவைவர்த்த புராணத்தில் உள்ள துர்க்கையின் 16 திருநாமங்கள்.", "Die 16 Namen Durgās aus dem Brahmavaivarta-Purāṇa, das jeden Namen selbst erklärt.",
